@@ -26,7 +26,7 @@ Gleam	Tia Sáng	co-che	Loại kết thúc tương đối hạnh phúc (Endings: 
 Below	Dưới Sóng	co-che	Trạng thái tàu đang lặn (DLC Zubmariner). Chỉ áp khi là tên quality; "below" thường dịch tự nhiên	approved	
 Abyssal Rites: Above an Abyss	Lễ Vực Thẳm: Trên Vực	co-che	Quality tiến trình nghi lễ lặn xuống vực (các cấp Abyss of Graves…). "Abyssal Rites" = "Lễ Vực Thẳm" cho mọi quality cùng tiền tố; rút gọn để ≤ 24 ký tự	approved	
 Abyssal Rites: Diving...	Lễ Vực Thẳm: Lặn Sâu...	co-che	Quality đang lặn trong nghi lễ vực thẳm; giữ "..." của gốc, ≤ 24 ký tự	approved	
-Something Awaits You	Có Chuyện Đang Chờ	co-che	Báo hiệu có câu chuyện ở cảng kế tiếp. Lược "bạn" để không phụ thuộc PA-NGOI	approved	
+Something Awaits You	Có Gì Đó Đang Đợi	co-che	Báo hiệu có câu chuyện ở cảng kế tiếp. Trong [...], đặt nguyên tên sau "có" hoặc "tốn một điểm". Có thể viết lại câu cho xuôi, luôn giữ nguyên tên. Ví dụ [Bạn cần có Có Gì Đó Đang Đợi để vào Họng.] và [Lựa chọn này tốn một điểm Có Gì Đó Đang Đợi.]	approved	Có Chuyện Đang Chờ|Điều Gì Đó Đang Đợi Bạn
 Current Ship	Tàu Hiện Tại	giao-dien	Quality ghi loại tàu đang dùng	approved	
 Ship Weight	Trọng Lượng Tàu	giao-dien	Thông số tàu, ảnh hưởng tốc độ	approved	
 Engine Power	Công Suất Máy	giao-dien	Thông số động cơ	approved	
@@ -75,7 +75,7 @@ Favour	Ân Huệ	co-che	Ân huệ của một phe, tiền tố quality "Favours:
 Network	Mạng Lưới	co-che	Mạng lưới tình báo/quen biết ở một cảng (tối đa 7), tiền tố "Networks: ...". Chỉ áp khi là cơ chế	approved	
 Captain	Thuyền Trưởng	chuc-danh	Người chơi. Viết thường trong câu kể ("thuyền trưởng X"), hoa ở đầu câu và khi hô gọi; "Cap'n", "Skipper" cũng là thuyền trưởng (van-phong 3). Chỉ áp khi là danh xưng/chức danh của thuyền trưởng	approved	
 Officer	Sĩ Quan	chuc-danh	Thành viên chủ chốt của tàu, mỗi người giữ một vị trí và tăng chỉ số. Viết hoa khi gốc hoa (Officers bàn Bí Mật). Chỉ áp khi viết hoa là vị trí trên tàu; viết thường là danh từ thường	approved	
-First Officer	Đại Phó	chuc-danh	Vị trí sĩ quan số hai trên tàu (quality well-known). PA1 "Đại Phó" (thuật ngữ hàng hải Việt chuẩn, ngắn) / PA2 "Phó Thuyền Trưởng" (dễ hiểu với người không quen nghề biển, như bản tạm trong van-phong)	proposed	
+First Officer	Đại Phó	chuc-danh	Vị trí sĩ quan số hai trên tàu (quality well-known). PA1 "Đại Phó" (thuật ngữ hàng hải Việt chuẩn, ngắn) / PA2 "Phó Thuyền Trưởng" (dễ hiểu với người không quen nghề biển)	proposed	
 First Mate	Đại Phó	chuc-danh	Cùng nghĩa với First Officer (người dưới quyền thuyền trưởng), cũng gọi riêng một nhân vật ở Zubmariner. Đi theo phương án của First Officer	proposed	
 Chief Engineer	Máy Trưởng	chuc-danh	Sĩ quan phụ trách động cơ. "Máy trưởng" là chức danh hàng hải Việt đúng nghĩa	approved	
 Gunnery Officer	Sĩ Quan Pháo Thủ	chuc-danh	Sĩ quan phụ trách súng pháo	approved	
@@ -406,8 +406,8 @@ zoul	linh zồn	khai-niem	"soul" chèn z, nhân vật đeo mặt nạ thèm mua 
 zzouls	linh zzồn	khai-niem	Dạng kéo dài của zouls (hai chữ z). Theo PA-Z: PA1/PA2/PA3 đều "linh zzồn", ghi CHOI-CHU	proposed	
 zider	rượu záo	vat-pham	"cider" chèn z (rượu táo Đảo Thịt Cừu; câu gốc tự sửa lại "Cider!"). Dựng lại bằng z ("rượu táo" → "rượu záo") rồi câu sau sửa thành "rượu táo", ghi CHOI-CHU. Theo PA-Z: PA1/PA2/PA3 đều "rượu záo"	proposed	
 zong	khúc za	khai-niem	"song" chèn z (bài ca, trường ca). Dựng lại bằng z ("khúc ca" → "khúc za"), ghi CHOI-CHU. Theo PA-Z: PA1/PA2/PA3 đều "khúc za"	proposed	
-Zong of the Zee	Khúc Za Biển Cả	vat-pham	Trường ca về biển do thuyền trưởng viết (quality "The Zong of the Zee", bỏ "The"). Theo PA-Z: PA1 "Khúc Za Biển Cả" / PA2 "Khúc Za Zee" / PA3 "Khúc Za Bể Khơi"	proposed	
-zonar	zô-na	vat-pham	"sonar" chèn z: máy dò bằng tiếng vang của tàu ngầm. Dựng lại bằng z ("sô-na" → "zô-na"), ghi CHOI-CHU. Theo PA-Z: PA1/PA2/PA3 đều "zô-na"	proposed	
+Zong of the Zee	Khúc Za Biển Cả	vat-pham	Trường ca về biển do thuyền trưởng viết (quality "The Zong of the Zee", bỏ "The"). Theo PA-Z: PA1 "Khúc Za Biển Cả" / PA2 "Khúc Za Zee" / PA3 "Khúc Za Bể Cả"	proposed	
+zonar	máy zò âm	vat-pham	Dạng chèn z của sonar (máy dò âm), thiết bị của tàu ngầm. Dựng lại bằng "máy zò âm" và ghi CHOI-CHU. Cả ba phương án PA-Z dùng cùng cách chơi chữ.	proposed	
 Old Zailors	Lão Thủy Thủ	phe	Nhóm thủy thủ già ngồi thiền giữa lòng một thành dưới nước. Theo PA-Z: PA1/PA2 "Lão Thủy Thủ" (viết hoa vì là tên nhóm) / PA3 "Lão Dân Đi Bể"	proposed	
 Sunless Sea	Sunless Sea	giao-dien	Tên trò chơi, tiền tố một số quality. Giữ nguyên	approved	
 Souls	Linh Hồn	vat-pham	Hàng hoá linh hồn (Crate of Human Souls → Thùng Linh Hồn Người). Chỉ áp khi viết hoa là hàng hoá	approved	

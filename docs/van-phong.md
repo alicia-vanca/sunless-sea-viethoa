@@ -16,12 +16,15 @@ Bản dịch thử ở khao-sat.md mục 9 (ghi chú `POC`) không ràng buộc,
 | PA-NGOI | Người kể gọi thuyền trưởng là gì | PA2: "bạn" tiết chế, lược chủ ngữ khi câu vẫn rõ | 2 |
 | PA-XUNGHO | Quý tộc, quan chức gọi thuyền trưởng là gì | PA2: "thuyền trưởng", tự xưng "tôi"/"ta" theo vị thế | 3 |
 | PA-Z | Xử lý `zee`, `zailor`, `zubmarine` | PA1: dịch thường (biển, thủy thủ, tàu ngầm) | 5 |
+| Neath | Tên thế giới ngầm và cư dân | PA1, Cõi Ngầm và dân Cõi Ngầm | 4.1, glossary |
+| Echo | Đồng tiền và tên đầy đủ của Chợ | PA1, Tiếng Vọng và Chợ Tiếng Vọng | glossary |
+| Drownie | Tên dân dưới nước và ba bài hát | PA1, Người Đuối | glossary |
+| First Officer | Chức danh sĩ quan đứng thứ hai, gồm cả First Mate | PA1, Đại Phó | 4.1, glossary |
 | DANHXUNG (xin duyệt) | Chữ các bậc của quality *Addressed as* (token `[q:Addressed as]`) | `Bà`, `Ông`, `Công dân`, `Ngài`, `Phu nhân`, `Thuyền trưởng`, `(lầm bầm)` | 3 |
 | VIETHOA-Q (xin duyệt) | Viết hoa tên quality | Viết hoa mọi âm tiết của từ chính, kể cả tên dài (như tên riêng, mục 4.3) | 4.3, 6 |
 
 Hai dòng "xin duyệt" là quyết định đã có đề xuất duy nhất nhưng ảnh hưởng rộng, cần người dùng gật đầu.
-Mọi điểm khác trong tài liệu là quyết định đã chốt, có lý do một dòng. Cho tới khi người dùng chốt,
-agent dịch theo phương án khuyên.
+Các dòng cùng nhóm trong glossary dùng chung một lựa chọn. Bản dịch thử dùng phương án khuyên ở mỗi dòng.
 
 ---
 
@@ -114,6 +117,7 @@ Người kể nói với người chơi ở ngôi thứ hai, thì hiện tại, 
 |---|---|---|---|
 | Người kể → thuyền trưởng | – | theo PA-NGOI (khuyên "bạn" tiết chế) | mục 2 |
 | Thủy thủ, sĩ quan → thuyền trưởng | tôi; số đông: chúng tôi, thủy thủ thô: bọn tôi | Thuyền trưởng | "Cap'n", "Skipper" cũng là "Thuyền trưởng", độ suồng sã thể hiện bằng tiểu từ |
+| Trẻ em → thuyền trưởng | em, số đông dùng bọn em | thuyền trưởng | Ví dụ Slivvy. Giữ tật nói lắp theo mục 8 |
 | Dân thường, chủ quán, con buôn → thuyền trưởng | tôi | thuyền trưởng; kẻ khúm núm, nịnh: ngài | |
 | Quý tộc, quan chức (Bộ Hải Quân, quan cai trị) → thuyền trưởng | **PA-XUNGHO** | **PA-XUNGHO** | xem dưới |
 | Kẻ thù thô lỗ (cướp biển, côn đồ, lính đánh thuê) → thuyền trưởng | tao; số đông: bọn tao | mày | |
@@ -186,7 +190,7 @@ dạng `TERM? en => vi`.
 | 8 | **Thuật ngữ thế giới** (cõi, tiền tệ, thế lực vũ trụ), kể cả từ bịa ghép từ từ có nghĩa | Dịch nghĩa phần có nghĩa thành từ Việt ngắn, viết hoa như tên riêng. **Ngoại lệ: Unterzee giữ nguyên** (tên bịa mang dáng ngoại, mang luôn nét lạ chữ z – mục 5). **Neath** chưa chốt ở đây: glossary đưa thành PA lên G2 | Surface → Mặt Đất |
 | 9 | **Tên tàu** | **Giữ nguyên**, thêm "tàu" phía trước khi câu cần | tàu Nocturne |
 | 10 | **Tên tác phẩm** (sách, bài hát, vở kịch) | Dịch nghĩa, viết hoa chữ đầu và tên riêng bên trong (kiểu tên sách Việt); giữ `<i>` nếu gốc có | – |
-| 11 | **Chức danh, vị trí trên tàu** | Dịch nghĩa; viết hoa khi gốc viết hoa (dùng như tên, tên quality), viết thường khi là danh từ thường | First Officer → Phó Thuyền Trưởng (tạm); the surgeon → bác sĩ tàu |
+| 11 | **Chức danh, vị trí trên tàu** | Dịch nghĩa; viết hoa khi gốc viết hoa (dùng như tên, tên quality), viết thường khi là danh từ thường | First Officer → Đại Phó (PA1 chờ duyệt); the surgeon → bác sĩ tàu |
 | 12 | **Tên trùng từ thường** (chỉ số, tài nguyên, thực thể) | Xem 4.4 | Iron, Hearts, Pages, Veils, Mirrors |
 
 **Tước hiệu đi với tên người giữ nguyên:** Mr → ông, Mrs → bà, Miss → cô, Madame → bà,
@@ -200,7 +204,7 @@ không phải tên dịch nghĩa, nên không áp luật viết hoa mọi âm ti
 Dịch nghĩa khi **cả hai** đúng:
 
 1. Người đọc tiếng Anh hiểu ngay nghĩa của tên, và nghĩa đó góp vào không khí hay gợi ý về nơi chốn;
-2. Bản Việt ngắn (khoảng ≤ 4 âm tiết cho địa danh, ≤ 24 ký tự nếu là tên quality) và nghe như một địa danh thật.
+2. Bản Việt ngắn, nghe tự nhiên khi gọi tên. Địa danh nên gói trong bốn âm tiết. Tên quality theo giới hạn ở mục 6.
 
 Không đạt điều kiện nào → giữ nguyên. Từ ghép bịa nghĩa mờ (kiểu một từ tiếng Anh hiếm hoặc giả Latin)
 → giữ nguyên. Trường hợp nước đôi: chọn giữ nguyên, ghi `TERM?` để điều phối quyết.
@@ -260,7 +264,7 @@ Trường hợp gốc đã có tên trùng, glossary ghi cách phân biệt.
 Bản gốc viết "zee" thay "sea", "zailor" thay "sailor", "zubmarine" thay "submarine" và các từ ghép
 (zee-beast, zeewater, zailing, zeeworthy...). Đọc lên vẫn như từ thường; cái lạ nằm ở mặt chữ.
 
-**Đã chốt, áp cho mọi phương án**
+**Quy ước chung**
 
 - **Unterzee giữ nguyên** "Unterzee" (tên riêng, khoảng 126 lần): tên bịa mang dáng ngoại, giữ luôn nét lạ chữ z
   ở mọi phương án dưới đây (ngoại lệ của mục 4.1 bước 8). Tên DLC Zubmariner và tên quality có chữ z theo glossary.
@@ -268,7 +272,7 @@ Bản gốc viết "zee" thay "sea", "zailor" thay "sailor", "zubmarine" thay "s
   riêng của một nhân vật hay món đồ: xử lý như chơi chữ ở mục 8, chèn z vào từ Việt tương ứng nếu vẫn đọc ra
   (zzoup: "xúp" → "zzúp"; ztory/ztories: "chuyện" → "zhuyện", số nhiều không đổi dạng, Zee-Ztory → "Zhuyện Biển"
   theo PA đang áp; zouls/zzouls: "linh hồn" → "linh zồn"/"linh zzồn"), ghi `CHOI-CHU`;
-  glossary chốt từng dạng (kể cả zider, zong, zonar).
+  các cách chơi chữ hiếm này là ngoại lệ của quy tắc chính tả ở mục 1. Xem từng dạng trong nhóm PA-Z của glossary, kể cả zider, zong và zonar (máy zò âm).
 
 **PA-Z – chờ chốt ở G2**
 
@@ -407,7 +411,7 @@ Reviewer trừ điểm "Tự nhiên" khi gặp các lỗi sau.
 | Dấu thời "đã/đang/sẽ" dày đặc | Bạn đã đi đến bến và đã thấy một con tàu đang neo. | Bạn ra bến, thấy một con tàu đang neo. |
 | Mệnh đề quan hệ dịch sát "cái mà, người mà" | Con cá mà bạn đã bắt thì đang nhìn bạn. | Con cá bạn vừa bắt đang nhìn bạn. |
 | "Có thể" cho mọi "can" | Bạn có thể nghe thấy tiếng hát. | Văng vẳng tiếng hát. |
-| Từ hành chính | Bạn tiến hành kiểm tra hầm hàng. | Bạn xuống xem hầm hàng. |
+| Từ hành chính | Bạn tiến hành kiểm tra khoang hàng. | Bạn xuống xem khoang hàng. |
 | Thán từ dịch sát | "Ồ, thật vậy sao?" | "Thật thế à?" |
 | "Những/các" thừa | Những thủy thủ của bạn mệt mỏi. | Thủy thủ mệt lả. |
 | Mở đầu câu bằng "Tuy nhiên", "Ngoài ra" liên tục | Tuy nhiên, biển lặng. Tuy nhiên, có gì đó sai. | Biển lặng. Nhưng có gì đó không ổn. |
@@ -435,7 +439,7 @@ Dùng kèm rubric quy-trinh.md mục 4.
 - [ ] Tên riêng đúng glossary; tên mới theo thủ tục 4.1 và có `TERM?`; viết hoa, sở hữu cách, số nhiều đúng 4.3.
 - [ ] Iron/Hearts/Pages/Veils/Mirrors: bản glossary khi là chỉ số, nghĩa thường khi không phải (4.4).
 - [ ] zee/zailor/zubmarine theo phương án đang áp (mục 5).
-- [ ] Nút lựa chọn mở đầu bằng động từ (trừ ngoại lệ); Teaser ≤ 70; tên quality thanh bên ≤ 24 và duy nhất (mục 6).
+- [ ] Nút lựa chọn mở đầu bằng động từ (trừ ngoại lệ); Teaser ≤ 70; tên quality duy nhất và đúng giới hạn từng nhóm ở mục 6.
 - [ ] Nháy thẳng, ` - `, `...`, số như gốc; token, thẻ, `\r\n`, dạng `N|chữ~N|chữ` giữ chính xác (mục 7).
 - [ ] Chơi chữ, thơ, câu đố giữ hiệu ứng; câu đố khớp đáp án ở mọi nhánh; đổi nghĩa có `CHOI-CHU` (mục 8).
 - [ ] Không lỗi trong danh sách tránh (mục 9).
