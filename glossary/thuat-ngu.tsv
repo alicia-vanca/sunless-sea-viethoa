@@ -504,3 +504,14 @@ Eyeless Skull	Sọ Không Mắt	vat-pham	Chiếc sọ nhiễm bức xạ irrigo 
 Forgetful Archaeologist	Nhà Khảo Cổ Đãng Trí	nhan-vat	Người đổi sọ lấy Bí Mật. Gọi thuyền trưởng là ngài như khi tiếp một người lạ.	approved	
 Panther	Báo Đen	sinh-vat	Tên gọi tắt của Parabolan Panther. Chỉ áp khi chỉ con vật đồng hành này.	approved	
 Parabolan Panther	Báo Đen Parabola	sinh-vat	Con báo có thể đi cùng Ảo Thuật Gia vào Khu Phố Lãng Quên.	approved	
+Torpedo Tubes	Ống Phóng Ngư Lôi	chi-so	Chỉ số quyết định hiệu quả của thiết bị phóng ngư lôi.	approved	
+Harpoons	Lao Móc	chi-so	Dấu hiệu tàu có trang bị lao móc. Khi nói về dụng cụ săn bắt, viết thường.	approved	
+Cannons	Đại Bác	chi-so	Dấu hiệu tàu có trang bị đại bác. Trong câu kể có thể dùng pháo.	approved	
+Cargo Security	An Toàn Hàng Hóa	chi-so	Mức bảo vệ khoang hàng, khác với khả năng giấu hàng lậu.	approved	
+Obscure Energies	Năng Lượng U Ám	chi-so	Năng lượng màn đêm dùng để vận hành khí cụ trên tàu.	approved	
+Unclear Device	Thiết Bị Mờ Ám	vat-pham	Thiết bị dùng một lần xóa ánh sáng của cả hai bên. Mờ ám gợi cả bóng tối lẫn lai lịch đáng ngờ.	approved	
+Pneumatic Delivery	Chuyển Phát bằng Khí Nén	chi-so	Chuyển vật hoặc chuột bằng khí nén, không phải lực đẩy của tàu.	approved	
+Contraband Concealment	Mức Che Giấu Hàng Lậu	chi-so	Khả năng qua mắt viên chức thuế vụ.	approved	
+Suppression	Chống Nổ	chi-so	Chỉ áp khi nói về thiết bị ngăn động cơ nổ lúc chạy hết công suất.	approved	
+Full Power	Hết Công Suất	giao-dien	Tên chế độ tăng tốc của động cơ. Trong câu nói về tốc độ, viết thường như hướng dẫn 19.	approved	
+A Doctor Aboard	Bác Sĩ trên Tàu	chi-so	Dấu hiệu có người hành nghề y trên tàu.	approved	

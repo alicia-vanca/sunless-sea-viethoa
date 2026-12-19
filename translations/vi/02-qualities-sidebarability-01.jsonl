@@ -1,0 +1,18 @@
+{"key": "qualities/root:107143/Description", "hash": "06f16085d2d8", "vi": "Chỉ số này quyết định hiệu quả của thiết bị phóng ngư lôi. Chỉ khi nâng cấp thiết bị, bạn mới có được chỉ số này.", "status": "final", "note": ""}
+{"key": "qualities/root:107143/Name", "hash": "c4816511ef0b", "vi": "Ống Phóng Ngư Lôi", "status": "final", "note": ""}
+{"key": "qualities/root:108912/Description", "hash": "760a9b657220", "vi": "Dấu hiệu cho biết tàu đã trang bị Lao Móc.", "status": "final", "note": ""}
+{"key": "qualities/root:108912/Name", "hash": "15fb45c67175", "vi": "Lao Móc", "status": "final", "note": ""}
+{"key": "qualities/root:108917/Description", "hash": "69cfe9b44528", "vi": "Dấu hiệu cho biết tàu đã trang bị Đại Bác.", "status": "final", "note": ""}
+{"key": "qualities/root:108917/Name", "hash": "cc5bfe5c3a75", "vi": "Đại Bác", "status": "final", "note": ""}
+{"key": "qualities/root:109344/Description", "hash": "61cea27fba48", "vi": "Khoang Hàng được bảo vệ đến đâu?", "status": "final", "note": ""}
+{"key": "qualities/root:109344/Name", "hash": "a1b8fb8101ea", "vi": "An Toàn Hàng Hóa", "status": "final", "note": ""}
+{"key": "qualities/root:110433/Description", "hash": "ba82521c9c54", "vi": "Các khí cụ trên tàu hoạt động nhờ năng lượng của màn đêm. Bạn có thể dùng Thiết Bị Mờ Ám.", "status": "final", "note": ""}
+{"key": "qualities/root:110433/Name", "hash": "5a85c1ea7f23", "vi": "Năng Lượng U Ám", "status": "final", "note": ""}
+{"key": "qualities/root:110533/Description", "hash": "76c08e1b0311", "vi": "Kỹ thuật khí nén đem lại cho tàu nhiều cái lợi.", "status": "final", "note": ""}
+{"key": "qualities/root:110533/Name", "hash": "98314adbc50b", "vi": "Chuyển Phát bằng Khí Nén", "status": "final", "note": ""}
+{"key": "qualities/root:110629/Description", "hash": "6ee68b045fe9", "vi": "Đám viên chức thuế vụ phải mất bao công mới tìm ra hàng lậu của bạn?", "status": "final", "note": ""}
+{"key": "qualities/root:110629/Name", "hash": "04ffbb309ebb", "vi": "Mức Che Giấu Hàng Lậu", "status": "final", "note": ""}
+{"key": "qualities/root:115754/Description", "hash": "eab966f84dcc", "vi": "Giữ cho động cơ tàu khỏi nổ khi chạy ở chế độ Hết Công Suất.", "status": "final", "note": ""}
+{"key": "qualities/root:115754/Name", "hash": "c3b592c0810a", "vi": "Chống Nổ", "status": "final", "note": ""}
+{"key": "qualities/root:116058/Description", "hash": "062fc5cdfeb6", "vi": "Chuyện thuốc thang đã có người trong nghề lo liệu. Biết đâu người ấy còn có cả bằng cấp.", "status": "final", "note": ""}
+{"key": "qualities/root:116058/Name", "hash": "a5d9a80ce030", "vi": "Bác Sĩ trên Tàu", "status": "final", "note": ""}
