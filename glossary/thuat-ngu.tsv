@@ -648,3 +648,75 @@ Island of Lost Postmen	Đảo Những Người Đưa Thư Lạc Lối	dia-danh	C
 Turtle	Rùa	sinh-vat	Viết hoa khi chỉ con Rùa khổng lồ đội Chelonate. Khi chỉ loài rùa, viết thường.	approved	
 Little London	London Nhỏ	dia-danh	Biệt danh Cảng Carnelian.	approved	
 City of Remembrance	Thành Phố Tưởng Niệm	dia-danh	Biệt danh Scrimshander.	approved	
+Objective	Mục Tiêu	co-che	Tiền tố tên nhiệm vụ. Dùng Đích riêng ở 109635 để vừa cả tên Dân Thuộc Địa Mộ.	approved	
+Swallowing Isles	Quần Đảo Nuốt Chửng	dia-danh	Quần đảo có Học Viện Rừng Đước.	approved	
+Iron & Misery Company	Công Ty Sắt và Khổ Đau	phe		approved	
+Funging Station	Trạm Hái Nấm	dia-danh	Trạm khai thác nấm của Công Ty Sắt và Khổ Đau.	approved	
+Memoirs	Hồi Ký	co-che	Tiền tố các mục hồi ký của thuyền trưởng.	approved	
+Elegant Townhouse	Nhà Phố Thanh Lịch	dia-danh		approved	
+Zeeside Mansion	Dinh Thự Bên Bờ Biển	dia-danh		approved	
+Street-Urchin	Trẻ Bụi Đời	nhan-vat		approved	
+Fallen Priest	Linh Mục Sa Ngã	nhan-vat		approved	
+Natural Philosopher	Nhà Khoa Học Tự Nhiên	nhan-vat	Nghề cũ của thuyền trưởng, nghiên cứu thế giới tự nhiên.	approved	
+Struggling Poet	Thi Sĩ Hàn Vi	nhan-vat		approved	
+Weary Soldier	Người Lính Mỏi Mệt	nhan-vat		approved	
+Cache of Curiosities	Hòm Của Lạ	vat-pham		approved	
+Unprepossessing Mass	Khối Khó Coi	vat-pham		approved	
+Acquaintance	Người Quen	co-che	Tiền tố tình trạng quen biết. Trong câu dùng quen, biết hay chỗ quen biết tùy mạch kể.	approved	
+Learning About	Tìm Hiểu	co-che	Tiền tố các mục tìm hiểu về sĩ quan và nhân vật.	approved	
+Viceroy	Phó Vương	chuc-danh	Chức danh người cai quản thuộc địa thay mặt thuyền trưởng.	approved	
+The Gods of the Zee	Các Vị Thần Biển	khai-niem		approved	
+Uncovering Mysteries	Giải Mã Bí Ẩn	co-che		approved	
+Last Tour	Chuyến Du Ngoạn Cuối Cùng	khai-niem	Hành trình chở khách từ Venderbight.	approved	
+Shepherd's Wash	Vịnh Mục Đồng	dia-danh		approved	
+South	Phương Nam	dia-danh	Chỉ áp khi là tên miền, viết hoa. Hướng nam trên hải đồ viết thường.	approved	
+the Replete	Người No Nê	phe	Cư dân Lục Địa Cổ ở Lối Adam.	approved	
+Horizon's Aspect	Diện Mạo Chân Trời	dia-danh		approved	
+Bishop of St Fiacre	Giám Mục Nhà Thờ Thánh Fiacre	nhan-vat		approved	
+Gracious Widow	Góa Phụ Nhã Nhặn	nhan-vat		approved	
+Menaces	Hiểm Họa	co-che	Tiền tố các trạng thái bất lợi.	approved	
+Benthic College	Học Viện Benthic	dia-danh		approved	
+Kingdom	Vương Quốc	co-che	Hoài bão lập quốc tại Aestival và các chỉ số liên quan.	approved	
+Wheel of Mists	Bánh Lái Sương Mù	vat-pham	Tên hình xăm cho thuyền trưởng.	approved	
+Unflinching Eye	Con Mắt Không Chớp	vat-pham	Tên hình xăm cho thuyền trưởng.	approved	
+The Gambit	Nước Thí Quân	vat-pham	Tên hình xăm cho thuyền trưởng.	approved	
+Dauntless Hand	Bàn Tay Quả Cảm	vat-pham	Tên hình xăm cho thuyền trưởng.	approved	
+The Splendour	Ánh Huy Hoàng	vat-pham	Tên hình xăm cho thuyền trưởng.	approved	
+Sisters' Adversary	Kình Địch của các Nữ Tu	nhan-vat	Kẻ đối địch với các nữ tu ở Đá Tu Viện.	approved	
+Heartmetal	Tâm Kim	vat-pham	Kim loại dùng tại Trạm III. Viết thường trong lời kể nếu dùng như chất liệu.	approved	
+Rose Garden	Vườn Hồng	dia-danh		approved	
+Wicket	Cổng Nhỏ	dia-danh		approved	
+Naples	Naples	dia-danh		approved	
+Heir	Người Thừa Kế	co-che	Chỉ áp khi chỉ người thừa kế. Khi là danh hiệu của dòng Cladery, giữ tên đầy đủ.	approved	
+Mute Exiles	Kẻ Lưu Vong Câm	phe	Những người đày mình trong im lặng tại Codex.	approved	
+Stone Pigs	Lợn Đá	sinh-vat		approved	
+the Daughter	Cô Con Gái	nhan-vat	Danh hiệu gọi tắt người con gái trong danh sách sĩ quan.	approved	
+Principles' End	Tàn Cuộc Nguyên Lý	co-che	Gợi cả hồi kết của Nguyên Lý và tàn cuộc cờ.	approved	
+Venturer	Thương Gia	nhan-vat	Gọi tắt Thương Gia Mạo Hiểm.	approved	
+Merchant Venturer	Thương Gia Mạo Hiểm	nhan-vat		approved	
+Lorn-Fluke Core	Lõi Lorn-Fluke	vat-pham		approved	
+Journal	Nhật Ký	giao-dien	Thẻ trong giao diện, viết thường khi chỉ một cuốn nhật ký bất kỳ.	approved	
+Supremacy	Bá Quyền	co-che	Chỉ áp cho thế lực và ảnh hưởng của một phe.	approved	
+Fruit of an Eternal Tree	Quả Cây Bất Tử	co-che		approved	
+Willing Guest	Khách Tự Nguyện	co-che		approved	
+Eldest's End	Cái Chết của Kẻ Già Nhất	co-che	Mục 114906 yêu cầu kể lại cái chết này cho Vua Đáy Biển.	approved	
+Miracle of Science	Kỳ Tích Khoa Học	co-che		approved	
+Sky-Light	Ánh Trời	co-che		approved	
+Legend's Heart	Tim Huyền Thoại	co-che		approved	
+Lilac	Bà Áo Tím	nhan-vat	Cách gọi rút gọn Quý Bà Áo Tím Hoa Cà trong tên trạng thái 115739.	approved	
+Doom	Tai Kiếp	co-che	Tiền tố tên tai kiếp. Trong lời kể dịch tùy ngữ cảnh.	approved	
+Sea of Lilies	Biển Hoa Huệ	dia-danh		approved	
+Population	Dân Số	co-che	Chỉ số của thuộc địa tại Aestival.	approved	
+Estate	Cơ Nghiệp	co-che	Chỉ số phát triển thuộc địa tại Aestival. Gia sản thông thường dịch theo ngữ cảnh.	approved	
+Bureau	Nha Mật Vụ	phe	Khi chỉ cơ quan tình báo.	approved	
+King's Claw	Vuốt Vua	nhan-vat	Danh hiệu của Isery.	approved	
+Widower	Người Góa Vợ	nhan-vat		approved	
+At Last	Sau Cùng	co-che	Tiền tố ở cuối hành trình về Phương Đông.	approved	
+Pillared City	Thành Muôn Cột	dia-danh		approved	
+Salt's Song	Khúc Ca Muối	khai-niem	Khúc ca của vị thần mang tên Muối.	approved	
+the Poet	Thi Sĩ	nhan-vat	Gọi tắt Thi Sĩ Hải Tặc khi nhắc đến nữ sĩ quan này.	approved	
+the Glory	Vinh Quang	sinh-vat	Tên sinh vật khổng lồ trong câu chuyện của Sử Gia Khắc Xương.	approved	
+Cavia	Cavia	phe		approved	
+Murinia	Murinia	phe		approved	
+His Complexity	Đức Phức Tạp	nhan-vat	Cách tôn xưng có ý giễu nhại.	approved	
+Sacks and Snow	Bao Tải và Tuyết	co-che	Tuyến truyện Ngài Bao Tải và Đứa Trẻ Tuyết.	approved	
