@@ -98,7 +98,7 @@
 {"key": "qualities/root:110233/Name", "hash": "58d1ec08991e", "vi": "Nến Ma Trơi", "status": "final", "note": ""}
 {"key": "qualities/root:110435/Description", "hash": "d3f16cd9008a", "vi": "Họ làm thứ này trên các mái nhà, còn vì sao thì chẳng chịu nói. [Vật phẩm dùng một lần, xóa hết Độ Rọi của cả hai bên khi giao chiến.]", "status": "final", "note": ""}
 {"key": "qualities/root:110435/Name", "hash": "10a03dcad222", "vi": "Thiết Bị Mờ Ám", "status": "final", "note": ""}
-{"key": "qualities/root:110531/Description", "hash": "aecae37b6831", "vi": "Nơi Nào Cần Chuột, Khí Nén Đưa Chuột Đến Tận Nơi. [Khi giao chiến, có thể dùng máy này phóng thợ phụ Rattus Faber đến giúp sửa tàu cho nhanh.]", "status": "final", "note": ""}
+{"key": "qualities/root:110531/Description", "hash": "aecae37b6831", "vi": "Nơi Nào Cần Chuột, Khí Nén Đưa Chuột Đến Tận Nơi. [Khi giao chiến, có thể dùng máy này phóng Phụ Tá Rattus Faber đến giúp sửa tàu cho nhanh.]", "status": "final", "note": ""}
 {"key": "qualities/root:110531/Name", "hash": "d7ce60e95269", "vi": "Máy Phóng Chuột Xưởng Tàu Caminus", "status": "final", "note": ""}
 {"key": "qualities/root:110547/Description", "hash": "87a1fd0f1d64", "vi": "Màu: máu cũ trên tuyết. Vị: ớt bột, nấm, mỉa mai. Cách nấu: giấu kín như bưng.", "status": "final", "note": "CHOI-CHU: giữ vị mỉa mai của món xúp, bỏ âm gợi vị sắt của máu."}
 {"key": "qualities/root:110547/Name", "hash": "d25b72b38301", "vi": "Zzúp", "status": "final", "note": "CHOI-CHU: giữ hai chữ z trong tên món xúp."}
@@ -198,7 +198,7 @@
 {"key": "qualities/root:117233/Description", "hash": "46aba88b8358", "vi": "Cái chết, bày sẵn cho bạn xem xét tận tường.", "status": "final", "note": ""}
 {"key": "qualities/root:117233/Name", "hash": "22d50295a898", "vi": "Tủ Giải Phẫu", "status": "final", "note": ""}
 {"key": "qualities/root:118495/Description", "hash": "26098b492dc1", "vi": "Một huyền thoại. Một ẩn số. Nàng có hẹn ở Polythreme.", "status": "final", "note": ""}
-{"key": "qualities/root:118495/LevelDescriptionText", "hash": "eb329fa7b205", "vi": "1|Nghệ thuật bị khước từ~10|Sức mạnh của thi ca~20|Quyền uy được lập lại~25|Đã thắng một trận đấu tay đôi~30|Thợ May đắc thắng", "status": "final", "note": ""}
+{"key": "qualities/root:118495/LevelDescriptionText", "hash": "eb329fa7b205", "vi": "1|Nghệ thuật bị khước từ~10|Sức mạnh của thi ca~20|Quyền uy được lập lại~25|Bạn đã thắng trận đấu tay đôi~30|Thợ May đắc thắng", "status": "final", "note": ""}
 {"key": "qualities/root:118495/Name", "hash": "1ad1eba61d33", "vi": "Thi Sĩ Hải Tặc", "status": "final", "note": ""}
 {"key": "qualities/root:118651/Description", "hash": "782c5fd74073", "vi": "Trang bị rồi dùng tượng khi ra biển để thách đấu Thi Sĩ Hải Tặc.", "status": "final", "note": ""}
 {"key": "qualities/root:118651/Name", "hash": "aa98376cc818", "vi": "Tượng Ushabti Tạc Tay", "status": "final", "note": ""}
