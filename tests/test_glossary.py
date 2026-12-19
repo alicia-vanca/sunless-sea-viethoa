@@ -46,7 +46,7 @@ def test_matching_ignores_case():
 
 def test_matching_respects_word_boundaries():
     assert ens("Londonderry and Newlondon", [term("London")]) == []
-    assert ens("Seaside, Seas", [term("Sea")]) == []
+    assert ens("Seaside, Seamen", [term("Sea")]) == []
     assert ens("Seaside, Sea-faring", [term("Sea")]) == ["Sea"]  # chỉ "Sea-faring" có biên từ
     assert ens("a Sea.", [term("Sea")]) == ["Sea"]
     assert ens("(Sea)", [term("Sea")]) == ["Sea"]
@@ -75,9 +75,37 @@ def test_term_with_punctuation_and_regex_metacharacters():
 
 
 def test_apostrophe_is_a_word_boundary():
-    # Dạng sở hữu/số nhiều là việc của plan sau; ở đây "Captain" chỉ khớp vì dấu ' là ranh giới từ.
     assert ens("the Captain's log", [term("Captain")]) == ["Captain"]
-    assert ens("the Captains", [term("Captain")]) == []
+    assert ens("the Captainship", [term("Captain")]) == []
+
+
+@pytest.mark.parametrize("src", [
+    "two Snuffers", "a Snuffer's mask", "a Snuffer\u2019s mask", "the Snuffers' guild", "SNUFFERS", "a snuffer's mask",
+])
+def test_possessive_and_plural_forms_match(src):
+    assert ens(src, [term("Snuffer")]) == ["Snuffer"]
+
+
+@pytest.mark.parametrize("src", ["Snufferss", "Snuffering", "Snufferx", "Snuffer_s"])
+def test_only_s_and_apostrophe_s_extend_a_term(src):
+    assert ens(src, [term("Snuffer")]) == []
+
+
+def test_possessive_and_plural_of_a_multi_word_term():
+    assert ens("inside Hunter's Keep's gate", [term("Hunter's Keep")]) == ["Hunter's Keep"]
+    assert ens("three Hunter's Keeps", [term("Hunter's Keep")]) == ["Hunter's Keep"]
+
+
+def test_suffix_does_not_make_a_short_term_swallow_a_longer_one():
+    terms = [term("Snuffer"), term("Snuffers Guild")]
+    assert ens("The Snuffers Guild and a Snuffer.", terms) == ["Snuffers Guild", "Snuffer"]
+
+
+def test_phrase_matches_across_a_line_break_or_extra_spaces():
+    assert ens("Back to Fallen\r\nLondon.", [term("Fallen London")]) == ["Fallen London"]
+    assert ens("Back to Fallen   London.", [term("Fallen London")]) == ["Fallen London"]
+    assert ens("Fallen\n\nLondon", [term("Fallen London")]) == ["Fallen London"]
+    assert ens("FallenLondon", [term("Fallen London")]) == []
 
 
 def test_unicode_letters_count_as_word_characters():

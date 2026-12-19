@@ -45,13 +45,22 @@ def load_glossary(path: Path) -> list[Term]:
     return terms
 
 
+def _squash(text: str) -> str:
+    """Mỗi chuỗi khoảng trắng (kể cả xuống dòng) thành một dấu cách."""
+    return " ".join(text.split())
+
+
 @lru_cache(maxsize=None)
 def _matcher(en: str) -> tuple[str, re.Pattern]:
-    """`(en viết thường, regex)`: regex khớp nguyên cụm `en`, không phân biệt hoa thường; chỉ đòi
-    ranh giới từ ở đầu/cuối cụm khi ký tự đó là ký tự chữ."""
+    """`(en viết thường, regex)`: regex khớp nguyên cụm `en`, không phân biệt hoa thường; khoảng trắng
+    giữa các từ của cụm khớp mọi chuỗi khoảng trắng (cụm bị ngắt dòng vẫn khớp). Chỉ đòi ranh giới từ
+    ở đầu/cuối cụm khi ký tự đó là ký tự chữ; cuối cụm chữ còn nhận thêm `s` (số nhiều) hoặc `'s`/`’s`
+    (sở hữu): `Snuffer` khớp `Snuffers`, `Snuffer's`."""
+    en = en.strip()
     head = r"(?<!\w)" if re.match(r"\w", en[0]) else ""
-    tail = r"(?!\w)" if re.match(r"\w", en[-1]) else ""
-    return en.lower(), re.compile(head + re.escape(en) + tail, re.IGNORECASE)
+    tail = r"(?:['’]?s)?(?!\w)" if re.match(r"\w", en[-1]) else ""
+    body = r"\s+".join(re.escape(word) for word in en.split())
+    return _squash(en).lower(), re.compile(head + body + tail, re.IGNORECASE)
 
 
 def terms_in(src: str, terms: list[Term]) -> list[Term]:
@@ -59,11 +68,12 @@ def terms_in(src: str, terms: list[Term]) -> list[Term]:
 
     Cụm dài khớp trước; một chỗ khớp nằm trọn trong chỗ đã khớp của cụm dài hơn thì bị bỏ
     (vd. "London" trong "Fallen London"), nhưng "London" đứng riêng ở chỗ khác vẫn tính.
+    Xem `_matcher` về dạng số nhiều/sở hữu và cụm bị ngắt dòng.
     """
     taken: list[tuple[int, int]] = []
     found: list[tuple[int, Term]] = []
-    lowered = src.lower()
-    for term in sorted((t for t in terms if t.en), key=lambda t: -len(t.en)):
+    lowered = _squash(src.lower())
+    for term in sorted((t for t in terms if t.en.strip()), key=lambda t: -len(t.en)):
         en_lower, pattern = _matcher(term.en)
         if en_lower not in lowered:  # lọc nhanh: glossary có hàng trăm cụm, hầu hết không có trong câu
             continue
