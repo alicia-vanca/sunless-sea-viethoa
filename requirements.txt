@@ -1,0 +1,4 @@
+UnityPy
+TypeTreeGeneratorAPI
+fonttools
+dnfile

@@ -1,0 +1,24 @@
+# Môi trường Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Kết quả build (addon, font đã vá) – sinh lại bằng tools
+build/*
+!build/.gitkeep
+
+# Dữ liệu gốc của game và mã dịch ngược: KHÔNG đưa vào repo (bản quyền Failbetter)
+work/
+extracted/
+decomp/
+*.assets
+*.resS
+*.dll
+
+# Báo cáo sinh tự động từ các script khảo sát
+reports/
+
+# Font tải về (đưa vào theo giấy phép riêng nếu cần)
+fonts/*.ttf
+fonts/*.otf
