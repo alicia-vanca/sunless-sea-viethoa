@@ -173,7 +173,8 @@ def test_row_without_english_rejected(tmp_path):
         load_glossary(path)
 
 
-def test_repo_glossary_file_is_header_only():
-    assert REPO_TSV.read_text(encoding="utf-8").splitlines() == [HEADER]
+def test_repo_glossary_file_has_the_agreed_header_and_loads():
+    # Chỉ kiểm tiêu đề và khả năng đọc; nội dung thuật ngữ sẽ được plan sau bổ sung.
     assert not REPO_TSV.read_bytes().startswith(b"\xef\xbb\xbf")
-    assert load_glossary(REPO_TSV) == []
+    assert REPO_TSV.read_text(encoding="utf-8").splitlines()[0] == HEADER
+    assert all(isinstance(t, Term) for t in load_glossary(REPO_TSV))
