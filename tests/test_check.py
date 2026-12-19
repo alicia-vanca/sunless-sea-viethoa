@@ -551,3 +551,132 @@ def test_real_data_identity_translation_only_reports_untranslated():
     issues = check_all(units, store, [])
     assert {i.code for i in issues} <= {"UNTRANSLATED"}
     assert quality_name_map(units, store)  # có tên quality thật
+
+
+# ---------------------------------------------------------------- vòng sửa sau review (R6, R7, R8, glossary)
+
+def twins():
+    return unit("qualities/root:1/Name", "Twin"), unit("qualities/root:2/Name", "Twin")
+
+
+def test_twin_qualities_translated_differently_are_ambiguous():
+    t1, t2 = twins()
+    store = {t1.key: entry(t1, "Song sinh"), t2.key: entry(t2, "Cặp đôi")}
+    issue = only(check_all({t1.key: t1, t2.key: t2}, store, []), "AMBIGUOUS_QUALITY_NAME")
+    assert issue.level == "error" and issue.key == t1.key and t2.key in issue.msg
+
+
+def test_twin_qualities_with_only_one_translated_are_ambiguous():
+    t1, t2 = twins()
+    for translated in (t1, t2):
+        issues = check_all({t1.key: t1, t2.key: t2}, {translated.key: entry(translated, "Song sinh")}, [])
+        assert codes(issues) == ["AMBIGUOUS_QUALITY_NAME"]
+        assert issues[0].key == t1.key  # khoá đầu tiên của nhóm
+
+
+def test_twin_qualities_translated_alike_or_not_at_all_are_fine():
+    t1, t2 = twins()
+    units = {t1.key: t1, t2.key: t2}
+    assert check_all(units, {}, []) == []
+    assert check_all(units, {t1.key: entry(t1, "Song sinh", "draft"), t2.key: entry(t2, "Song sinh", "final")}, []) == []
+
+
+def test_twin_with_stale_translation_counts_as_untranslated_for_ambiguity():
+    t1, t2 = twins()
+    store = {t1.key: entry(t1, "Song sinh"), t2.key: Entry(t2.key, "000000000000", "Song sinh", "draft")}
+    assert sorted(codes(check_all({t1.key: t1, t2.key: t2}, store, []))) == ["AMBIGUOUS_QUALITY_NAME", "STALE"]
+
+
+def test_ambiguous_group_of_three_is_one_issue_listing_all_keys():
+    group = [unit(f"qualities/root:{n}/Name", "Twin") for n in (1, 2, 3)]
+    store = {group[0].key: entry(group[0], "A"), group[1].key: entry(group[1], "A"), group[2].key: entry(group[2], "B")}
+    issues = check_all({u.key: u for u in group}, store, [])
+    amb = only(issues, "AMBIGUOUS_QUALITY_NAME")
+    assert all(u.key in amb.msg for u in group)
+
+
+def test_ambiguous_quality_name_respects_only_scope():
+    t1, t2 = twins()
+    other = unit("qualities/root:3/Name", "Elsewhere")
+    units = {u.key: u for u in (t1, t2, other)}
+    store = {t1.key: entry(t1, "Song sinh")}
+    assert [(i.code, i.key) for i in check_all(units, store, [], only={t2.key})] == [("AMBIGUOUS_QUALITY_NAME", t2.key)]
+    assert check_all(units, store, [], only={other.key}) == []
+
+
+def test_same_source_outside_quality_names_is_never_ambiguous():
+    a, b = unit("events/root:1/Name", "Twin"), unit("events/root:2/Name", "Twin")
+    store = {a.key: entry(a, "Một"), b.key: entry(b, "Hai")}
+    assert codes(check_all({a.key: a, b.key: b}, store, [])) == ["INCONSISTENT_TM"]
+
+
+def test_stale_entry_reports_only_stale():
+    u = unit("events/root:1/Description", "Take [q:Fuel] <b>now</b> {x}.\r\n")
+    for vi in ("Lấy.", "", u.src):
+        issues = check_entry(u, Entry(u.key, "000000000000", vi, "draft"), [term("Take", "Lấy")], {})
+        assert codes(issues) == ["STALE"]
+
+
+def test_stale_teaser_is_not_checked_for_length():
+    u = unit("events/root:1/Teaser", "Short.")
+    assert codes(check_entry(u, Entry(u.key, "000000000000", "ă" * 99, "draft"), [], {})) == ["STALE"]
+
+
+def test_keep_marker_in_note_skips_untranslated_only():
+    u = unit("events/root:1/Name", "Llewellyn")
+    for note in ("GIU-NGUYEN", "tên riêng, GIU-NGUYEN theo quy ước"):
+        assert check_entry(u, Entry(u.key, u.hash, "Llewellyn", "draft", note), [], {}) == []
+    assert codes(check_entry(u, Entry(u.key, u.hash, "Llewellyn", "draft", "tên riêng"), [], {})) == ["UNTRANSLATED"]
+    assert codes(check_entry(u, Entry(u.key, u.hash, "Llewellyn", "draft", "giu-nguyen"), [], {})) == ["UNTRANSLATED"]
+
+
+def test_keep_marker_still_runs_every_other_check():
+    u = unit("events/root:1/Description", "Sir Hector of the Isles <i>{x}</i>")
+    kept = check_entry(u, Entry(u.key, u.hash, u.src, "draft", "GIU-NGUYEN"), [], {})
+    assert codes(kept) == ["ENGLISH_LEFTOVER"]
+    broken = check_entry(u, Entry(u.key, u.hash, "Sir Hector of the Isles", "draft", "GIU-NGUYEN"), [], {})
+    assert {"TAG_MISMATCH", "PLACEHOLDER_MISMATCH"} <= set(codes(broken))
+    assert codes(check_entry(u, Entry(u.key, u.hash, " ", "draft", "GIU-NGUYEN"), [], {})) == ["EMPTY"]
+
+
+def test_proposed_longer_term_does_not_mask_approved_shorter_term():
+    terms = [term("Fallen London", "Luân Đôn Sa Ngã", "proposed"), term("London", "Luân Đôn")]
+    issues = check_vi("Welcome to Fallen London.", "Chào mừng đến thành phố.", terms)
+    assert codes(issues) == ["GLOSSARY_MISS"] and "'London'" in issues[0].msg
+    assert check_vi("Welcome to Fallen London.", "Chào mừng đến Luân Đôn.", terms) == []
+    u = unit("events/root:1/Description", "Welcome to Fallen London.")
+    assert codes(check_all({u.key: u}, {u.key: entry(u, "Chào mừng đến thành phố.")}, terms)) == ["GLOSSARY_MISS"]
+
+
+def test_glossary_ignores_terms_that_only_occur_inside_tokens_and_tags():
+    terms = [term("Fuel", "Nhiên liệu", cam=("xăng",))]
+    assert check_vi("Take [q:Fuel] now.", "Lấy [q:Fuel] ngay.", terms) == []
+    assert check_vi("<color=Fuel>Go</color> {Fuel}", "<color=Fuel>Đi</color> {Fuel}", terms) == []
+
+
+def test_glossary_does_not_count_vi_text_inside_tokens_and_tags():
+    terms = [term("Fuel", "Nhiên liệu")]
+    issues = check_vi("Take Fuel [q:Fuel].", "Lấy [q:Nhiên liệu].", terms, {"Fuel": "Nhiên liệu"})
+    assert codes(issues) == ["GLOSSARY_MISS"]
+    src, vi = "Take Fuel <Nhiên liệu>now</Nhiên liệu>.", "Lấy <Nhiên liệu>ngay</Nhiên liệu>."
+    assert codes(check_vi(src, vi, terms)) == ["GLOSSARY_MISS"]
+
+
+def test_forbidden_term_ignores_text_inside_tokens_tags_and_placeholders():
+    terms = [term("Captain", "Thuyền trưởng", cam=("đội trưởng",))]
+    assert check_vi("The Captain waits [d:đội trưởng].", "Thuyền trưởng đợi [d:đội trưởng].", terms) == []
+    assert check_vi("The Captain waits <n=đội trưởng>.", "Thuyền trưởng đợi <n=đội trưởng>.", terms) == []
+    assert check_vi("The Captain waits {đội trưởng}.", "Thuyền trưởng đợi {đội trưởng}.", terms) == []
+    assert codes(check_vi("The Captain waits.", "Thuyền trưởng đợi đội trưởng.", terms)) == ["FORBIDDEN_TERM"]
+
+
+@pytest.mark.game
+def test_real_twin_qualities_are_ambiguous_unless_translated_alike():
+    from units import load_all_units
+    units = load_all_units()
+    k1, k2 = "qualities/root:126758/Name", "qualities/root:126773/Name"
+    assert units[k1].src == units[k2].src
+    one = {k1: entry(units[k1], "Dịch một nửa")}
+    assert [(i.code, i.key) for i in check_all(units, one, [])] == [("AMBIGUOUS_QUALITY_NAME", k1)]
+    both = {k: entry(units[k], "Cùng một tên") for k in (k1, k2)}
+    assert check_all(units, both, []) == []

@@ -1,13 +1,18 @@
 """Kiểm tra bản dịch (`translations/vi`) so với chữ gốc của game và glossary.
 
 Mỗi vấn đề là một `Issue(key, level, code, msg)`; `level` là "error" (chặn build/duyệt) hoặc
-"warn" (nên xem lại). `check_entry` kiểm một mục; `check_all` thêm các kiểm tra toàn cục
-(trùng tên quality sau dịch, cùng câu gốc nhưng dịch khác nhau) và mã `UNKNOWN_KEY`.
+"warn" (nên xem lại). `check_entry` kiểm một mục; `check_all` thêm `UNKNOWN_KEY` và các kiểm tra
+toàn cục: trùng tên quality sau dịch, quality chung tên gốc mà dịch khác nhau, cùng câu gốc nhưng
+dịch khác nhau.
 
 Mọi thông báo chỉ nêu khoá, token, thẻ, thuật ngữ – không chép câu gốc ra đầu ra.
 
 CLI: `python tools/check.py [--batch <file.jsonl>] [--json]`, thoát mã 1 nếu có `error`
 hoặc không đọc được dữ liệu vào.
+
+Quy ước: mục có hash cũ (`STALE`) chỉ báo `STALE`; mục có `GIU-NGUYEN` trong `note` được phép
+giống hệt câu gốc; chỉ thuật ngữ `approved` được dùng để kiểm, và chỉ trên phần chữ nằm ngoài
+token, thẻ, placeholder.
 """
 import argparse
 import json
@@ -33,6 +38,7 @@ WARN = "warn"
 TEASER_MAX = 70
 ENGLISH_WORDS = ("the", "and", "you", "your", "of", "to", "with", "is", "are")
 ENGLISH_MIN_HITS = 2
+KEEP_MARKER = "GIU-NGUYEN"  # dấu trong `note`: giữ nguyên chữ gốc (tên riêng...), bỏ qua UNTRANSLATED
 LISTED_KEYS = 6  # số khoá tối đa liệt kê trong một thông báo toàn cục
 
 _TOKEN = re.compile(r"\[(qb|q|d):([^\]]*)\]")
@@ -104,9 +110,21 @@ def _listed(keys: Iterable[str]) -> str:
 
 # ---------------------------------------------------------------- kiểm từng mục
 
+def _approved(terms: Iterable[Term]) -> list[Term]:
+    return [term for term in terms if term.trang_thai == "approved"]
+
+
 def check_entry(unit: Unit, entry: Entry, terms: list[Term], name_map: dict[str, str]) -> list[Issue]:
-    """Kiểm một mục dịch so với `unit` (cùng khoá). Mục trống hoặc chưa dịch dừng sớm: các kiểm tra
-    còn lại (token, thẻ, thuật ngữ…) sẽ chỉ lặp lại cùng một nguyên nhân."""
+    """Kiểm một mục dịch so với `unit` (cùng khoá).
+
+    Mục stale (hash cũ) chỉ báo `STALE`: bản dịch ứng với câu gốc cũ nên so sánh với câu gốc mới
+    chẳng có nghĩa. Mục trống hoặc chưa dịch dừng sớm vì các kiểm tra còn lại chỉ lặp lại cùng
+    một nguyên nhân. `terms` được lọc lấy thuật ngữ `approved` trước khi dò trong câu gốc.
+    """
+    return _check_entry(unit, entry, _approved(terms), name_map)
+
+
+def _check_entry(unit: Unit, entry: Entry, approved: list[Term], name_map: dict[str, str]) -> list[Issue]:
     issues: list[Issue] = []
 
     def add(level: str, code: str, msg: str) -> None:
@@ -115,11 +133,12 @@ def check_entry(unit: Unit, entry: Entry, terms: list[Term], name_map: dict[str,
     src, vi = unit.src, entry.vi
     if entry.hash != unit.hash:
         add(WARN, "STALE", f"hash {entry.hash} khác hash hiện tại {unit.hash}: câu gốc đã đổi, cần soát lại")
+        return issues
     if not vi.strip():
         add(ERROR, "EMPTY", "bản dịch trống")
         return issues
-    if vi == src and any(ch.isalpha() for ch in _prose(src)):
-        add(ERROR, "UNTRANSLATED", "bản dịch giống hệt câu gốc")
+    if vi == src and any(ch.isalpha() for ch in _prose(src)) and KEEP_MARKER not in entry.note:
+        add(ERROR, "UNTRANSLATED", f"bản dịch giống hệt câu gốc (nếu cố ý giữ nguyên, ghi {KEEP_MARKER} vào note)")
         return issues
 
     tags_src, tags_vi = Counter(_TAG.findall(src)), Counter(_TAG.findall(vi))
@@ -135,17 +154,15 @@ def check_entry(unit: Unit, entry: Entry, terms: list[Term], name_map: dict[str,
     if holders_src != holders_vi:
         add(ERROR, "PLACEHOLDER_MISMATCH", "placeholder {…} không khớp: " + _delta(holders_src, holders_vi))
 
-    folded = _fold(vi)
-    for term in terms_in(src, terms):
-        if term.trang_thai != "approved":
-            continue
+    folded = _fold(_prose(vi))
+    for term in terms_in(_prose(src), approved):
         if term.vi and _fold(term.vi) not in folded:
             add(WARN, "GLOSSARY_MISS", f"thiếu thuật ngữ '{term.vi}' (en: '{term.en}')")
         for banned in term.cam:
             if _has_word(folded, _fold(banned)):
                 add(ERROR, "FORBIDDEN_TERM", f"dùng từ cấm '{banned}' (thuật ngữ '{term.en}' → '{term.vi}')")
 
-    english = [m.group(0).lower() for m in _ENGLISH.finditer(_prose(vi))]  # tên token/thẻ vốn là tiếng Anh
+    english = [m.group(0).lower() for m in _ENGLISH.finditer(_prose(vi))]
     if len(english) >= ENGLISH_MIN_HITS:
         add(WARN, "ENGLISH_LEFTOVER", "còn từ tiếng Anh: " + ", ".join(sorted(set(english))))
 
@@ -169,7 +186,9 @@ def quality_name_map(units: dict[str, Unit], store: dict[str, Entry],
                      statuses: frozenset[str] = DEFAULT_STATUSES) -> dict[str, str]:
     """Tên quality Anh → Việt, từ các mục `qualities/root:<Id>/Name` có hash khớp và status thuộc `statuses`.
 
-    Hai quality gốc trùng tên Anh (có thật trong dữ liệu game) dùng bản dịch của quality đứng trước.
+    Vài quality gốc có chung một tên Anh (có thật trong dữ liệu game). Khi `check_all` không báo
+    `AMBIGUOUS_QUALITY_NAME`, mọi quality trong nhóm đó cùng một bản dịch (hoặc đều chưa dịch)
+    nên tên Anh ứng với đúng một tên Việt; nếu không, map giữ bản dịch của quality đứng trước.
     """
     names: dict[str, str] = {}
     for key, unit in units.items():
@@ -191,7 +210,7 @@ def _duplicate_quality_names(units: dict[str, Unit], store: dict[str, Entry],
     """Quality trùng tên sau dịch (game dùng `SingleOrDefault`). Quality chưa dịch giữ tên Anh.
 
     Nhóm trùng mà mọi thành viên vốn cùng tên gốc là lỗi của dữ liệu gốc chứ không do bản dịch
-    gây ra nên bỏ qua.
+    gây ra nên bỏ qua ở đây; việc dịch chúng khác nhau do `AMBIGUOUS_QUALITY_NAME` bắt.
     """
     groups: dict[str, list[Unit]] = defaultdict(list)
     for key, unit in units.items():
@@ -207,6 +226,30 @@ def _duplicate_quality_names(units: dict[str, Unit], store: dict[str, Entry],
         if scope:
             issues.append(Issue(scope[0], ERROR, "DUP_QUALITY_NAME",
                                 f"{len(keys)} quality cùng tên '{name}' sau khi dịch: {_listed(keys)}"))
+    return issues
+
+
+def _ambiguous_quality_names(units: dict[str, Unit], store: dict[str, Entry],
+                             only: Collection[str] | None) -> list[Issue]:
+    """Quality chung một tên Anh phải cùng một tên Việt, hoặc không quality nào được dịch.
+
+    Token `[q:Tên]` chỉ có tên nên không phân biệt được các quality đó; bản dịch khác nhau (hoặc
+    chỉ một phần được dịch, kể cả bản dịch stale hay trống coi như chưa dịch) làm `name_map` mơ hồ.
+    """
+    groups: dict[str, list[Unit]] = defaultdict(list)
+    for key, unit in units.items():
+        if _QUALITY_NAME_KEY.fullmatch(key):
+            groups[unit.src].append(unit)
+    issues = []
+    for members in sorted((g for g in groups.values() if len(g) > 1), key=lambda g: min(u.key for u in g)):
+        if len({_current_vi(u, store.get(u.key)) for u in members}) < 2:
+            continue
+        keys = sorted(u.key for u in members)
+        scope = _in_scope(keys, only)
+        if scope:
+            issues.append(Issue(scope[0], ERROR, "AMBIGUOUS_QUALITY_NAME",
+                                f"{len(keys)} quality cùng tên gốc phải cùng một bản dịch hoặc đều chưa dịch: "
+                                f"{_listed(keys)}"))
     return issues
 
 
@@ -237,14 +280,16 @@ def check_all(units: dict[str, Unit], store: dict[str, Entry], terms: list[Term]
     (gắn vào khoá đầu tiên của nhóm nằm trong `only`).
     """
     name_map = quality_name_map(units, store)
+    approved = _approved(terms)
     issues: list[Issue] = []
     for key in sorted(_in_scope(store, only)):
         unit = units.get(key)
         if unit is None:
             issues.append(Issue(key, ERROR, "UNKNOWN_KEY", "khoá không có trong dữ liệu game"))
         else:
-            issues.extend(check_entry(unit, store[key], terms, name_map))
+            issues.extend(_check_entry(unit, store[key], approved, name_map))
     issues.extend(_duplicate_quality_names(units, store, only))
+    issues.extend(_ambiguous_quality_names(units, store, only))
     issues.extend(_inconsistent_tm(units, store, only))
     return issues
 
