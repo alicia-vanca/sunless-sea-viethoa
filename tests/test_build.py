@@ -686,3 +686,66 @@ def test_real_tokens_already_invalid_in_source_do_not_block_translation(tmp_path
     store = store_of(base, {key: "Dịch thử: " + units[key].src for key in bad})
     rep = build_addon(base, store, tmp_path)
     assert rep.dropped_token == [] and rep.applied == len(set(bad))
+
+@pytest.mark.parametrize(("qid", "source"), [(102029, "Hull"), (102025, "Terror"), (111067, "Almost Safe"), (432, "Luck")])
+def test_runtime_quality_name_is_retained_in_payload_and_references(tmp_path, qid, source):
+    from check import check_all
+
+    base = {"qualities.json": [{"Id": qid, "Name": source, "Description": "Text",
+                                "LevelDescriptionText": "1|Level"}],
+            "events.json": [{"Id": 1, "Description": f"Text [q:{source}] [qb:{source}]",
+                             "QualitiesAffected": [{"QualityName": source}]}]}
+    prefix = f"qualities/root:{qid}/"
+    translated = f"Dịch [q:{source}] [qb:{source}]"
+    store = store_of(base, {prefix + "Name": "Tên hiển thị", prefix + "Description": "Mô tả",
+                            prefix + "LevelDescriptionText": "1|Bậc",
+                            "events/root:1/Description": translated})
+    original = copy.deepcopy((base, store))
+    assert check_all(units_of(base), store, []) == []
+    report = build_addon(base, store, tmp_path)
+    assert report.retained_runtime_names == [prefix + "Name"]
+    assert report.applied == 3
+    assert read(tmp_path, "entities/qualities.json") == [
+        {"Id": qid, "Name": source, "Description": "Mô tả", "LevelDescriptionText": "1|Bậc"}]
+    ev = read(tmp_path, "entities/events.json")[0]
+    assert ev["Description"] == translated
+    assert ev["QualitiesAffected"][0]["QualityName"] == source
+    assert (base, store) == original
+
+
+def test_runtime_name_collision_checks_effective_names(tmp_path):
+    from check import check_all
+
+    base = {"qualities.json": [{"Id": 102029, "Name": "Hull"}, {"Id": 22, "Name": "Other"}]}
+    name = "qualities/root:102029/Name"
+    other = "qualities/root:22/Name"
+    store = store_of(base, {name: "Tên", other: "Tên"})
+    assert not check_all(units_of(base), store, [])
+    assert build_addon(base, store, tmp_path).applied == 1
+    store = store_of(base, {name: "Tên", other: "Hull"})
+    assert "DUP_QUALITY_NAME" in {i.code for i in check_all(units_of(base), store, [])}
+    with pytest.raises(ValueError):
+        build_addon(base, store, tmp_path)
+
+
+def test_localized_ui_label_is_invalid_as_a_runtime_token(tmp_path):
+    from check import check_all
+
+    base = {"qualities.json": [{"Id": 102029, "Name": "Hull"}],
+            "events.json": [{"Id": 1, "Description": "Text [q:Hull] [qb:Hull]"}]}
+    key = "events/root:1/Description"
+    store = store_of(base, {"qualities/root:102029/Name": "Thân tàu", key: "Chữ [q:Thân tàu] [qb:Thân tàu]"})
+    assert "TOKEN_MISMATCH" in {i.code for i in check_all(units_of(base), store, []) if i.key == key}
+    report = build_addon(base, store, tmp_path)
+    assert report.dropped_token == [key]
+    assert report.applied == 0
+    assert written(tmp_path) == []
+
+
+@pytest.mark.parametrize(("qid", "source"), [(102029, "Another"), (987, "Hull")])
+def test_runtime_name_rule_requires_matching_id_and_source(tmp_path, qid, source):
+    base = {"qualities.json": [{"Id": qid, "Name": source}]}
+    store = store_of(base, {f"qualities/root:{qid}/Name": "Tên"})
+    report = build_addon(base, store, tmp_path)
+    assert report.retained_runtime_names == []
+    assert read(tmp_path, "entities/qualities.json") == [{"Id": qid, "Name": "Tên"}]

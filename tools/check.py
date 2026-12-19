@@ -30,6 +30,7 @@ from pathlib import Path
 from typing import Collection, Iterable, Mapping
 
 from glossary import Term, load_glossary, terms_in
+from runtime_names import retains_runtime_name
 from store import STATUSES, Entry, load_file, load_store
 from units import Unit, load_all_units
 
@@ -252,6 +253,13 @@ def current_vi(unit: Unit, entry: Entry | None, statuses: Collection[str] = DEFA
     return entry.vi
 
 
+def _quality_rename(unit: Unit, entry: Entry | None, statuses: Collection[str] = DEFAULT_STATUSES) -> str | None:
+    """Tên dịch có thể dùng làm định danh quality trong JSON của addon."""
+    if retains_runtime_name(unit):
+        return None
+    return current_vi(unit, entry, statuses)
+
+
 def quality_name_units(units: dict[str, Unit]) -> list[Unit]:
     """Mục tên của từng quality (`qualities/root:<Id>/Name`), theo thứ tự của `units`."""
     return [unit for key, unit in units.items() if _QUALITY_NAME_KEY.fullmatch(key)]
@@ -277,7 +285,7 @@ def group_translations(members: Iterable[Unit], store: dict[str, Entry],
 
     Nhóm đổi tên được khi tập này đúng một chuỗi; từ hai phần tử trở lên (kể cả `None`) là mơ hồ.
     """
-    return {current_vi(unit, store.get(unit.key), statuses) for unit in members}
+    return {_quality_rename(unit, store.get(unit.key), statuses) for unit in members}
 
 
 def quality_name_map(units: dict[str, Unit], store: dict[str, Entry],
@@ -290,9 +298,13 @@ def quality_name_map(units: dict[str, Unit], store: dict[str, Entry],
     """
     names: dict[str, str] = {}
     for unit in quality_name_units(units):
-        vi = current_vi(unit, store.get(unit.key), statuses)
+        vi = _quality_rename(unit, store.get(unit.key), statuses)
         if vi is not None:
             names.setdefault(unit.src, vi)
+    # Không viết lại tham chiếu nếu một thành viên cùng tên phải giữ tên gốc.
+    for unit in quality_name_units(units):
+        if retains_runtime_name(unit):
+            names.pop(unit.src, None)
     return names
 
 
@@ -306,7 +318,7 @@ def _unbuildable_names(units: dict[str, Unit], store: dict[str, Entry]) -> dict[
     after_build = {built.get(unit.src, unit.src) for unit in quality_name_units(units)}
     pending: dict[str, list[str]] = {}
     for unit in quality_name_units(units):
-        vi = current_vi(unit, store.get(unit.key))
+        vi = _quality_rename(unit, store.get(unit.key))
         if vi is not None and vi not in after_build:
             pending.setdefault(vi, []).append(unit.key)
     return pending
@@ -327,7 +339,7 @@ def _duplicate_quality_names(units: dict[str, Unit], store: dict[str, Entry],
     """
     groups: dict[str, list[Unit]] = defaultdict(list)
     for unit in quality_name_units(units):
-        vi = current_vi(unit, store.get(unit.key))
+        vi = _quality_rename(unit, store.get(unit.key))
         groups[unit.src if vi is None else vi].append(unit)
     issues = []
     for name, members in sorted(groups.items(), key=lambda item: min(u.key for u in item[1])):
@@ -353,7 +365,7 @@ def _quality_name_collisions(units: dict[str, Unit], store: dict[str, Entry],
     translated: dict[str, list[Unit]] = defaultdict(list)
     for unit in quality_name_units(units):
         by_src[unit.src].append(unit)
-        vi = current_vi(unit, store.get(unit.key))
+        vi = _quality_rename(unit, store.get(unit.key))
         if vi is not None and vi != unit.src:
             translated[vi].append(unit)
     issues = []

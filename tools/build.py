@@ -34,6 +34,7 @@ from pathlib import Path
 from check import (BUILD_STATUSES, group_translations, listed, player_init_name_problem, quality_name_map,
                    shared_name_groups, token_counts)
 from common import CONTENT_FILES, NAME_KEYED, iter_content_files, load_json
+from runtime_names import retains_runtime_name
 from store import STATUSES, Entry, load_store
 from units import Unit, iter_string_slots, iter_units, merge_units
 
@@ -54,6 +55,7 @@ class BuildReport:
 
     - `emitted`: số object root xuất ra, theo tên file (file nào trong `base` cũng có mặt, kể cả 0);
     - `applied`: số mục dịch được áp (một mục áp cho mọi bản sao nhúng);
+    - `retained_runtime_names`: khoá Name đủ điều kiện dịch nhưng game cần tra bằng tên gốc;
     - `stale`: mục có hash cũ (câu gốc đã đổi);
     - `skipped_status`: mục còn khớp hash nhưng status không thuộc `statuses`;
     - `dropped_token`: khoá mục bị loại vì có token tới quality không tồn tại sau build;
@@ -67,6 +69,7 @@ class BuildReport:
     skipped_status: int
     dropped_token: list[str]
     skipped_group: list[str] = field(default_factory=list)
+    retained_runtime_names: list[str] = field(default_factory=list)
 
 
 # ---------------------------------------------------------------- chọn mục dịch
@@ -243,6 +246,7 @@ def build_addon(base: dict[str, list], store: dict[str, Entry], out_dir: Path,
     stale = skipped_status = 0
     dropped_token: list[str] = []
     skipped_group: list[str] = []
+    retained_runtime_names: list[str] = []
     applicable: dict[str, str] = {}
     for key in sorted(store):
         entry, unit = store[key], units.get(key)
@@ -256,6 +260,8 @@ def build_addon(base: dict[str, list], store: dict[str, Entry], out_dir: Path,
             continue
         elif problem := player_init_name_problem(unit, entry.vi):
             raise ValueError(f"{key}: {problem}")
+        elif retains_runtime_name(unit):
+            retained_runtime_names.append(key)
         elif key in blocked_keys:
             skipped_group.append(key)
         elif valid_names is not None and _foreign_tokens(unit, entry.vi, name_map, valid_names):
@@ -268,7 +274,7 @@ def build_addon(base: dict[str, list], store: dict[str, Entry], out_dir: Path,
     return BuildReport(
         emitted={name: len(objects) for name, objects in emitted.items()},
         applied=len(applicable), stale=stale, skipped_status=skipped_status,
-        dropped_token=dropped_token, skipped_group=skipped_group)
+        dropped_token=dropped_token, skipped_group=skipped_group, retained_runtime_names=retained_runtime_names)
 
 
 # ---------------------------------------------------------------- CLI
@@ -280,6 +286,8 @@ def _print_report(report: BuildReport, statuses: frozenset[str]) -> None:
     print(f"Tổng: {sum(report.emitted.values())} object; áp {report.applied} mục dịch "
           f"(status: {', '.join(s for s in STATUSES if s in statuses)})")
     print(f"Bỏ qua: {report.stale} STALE (hash cũ), {report.skipped_status} chưa đủ status")
+    if report.retained_runtime_names:
+        print(f"Giữ {len(report.retained_runtime_names)} tên gốc để game tra cứu: {listed(report.retained_runtime_names)}")
     if report.skipped_group:
         print(f"Cảnh báo: {len(report.skipped_group)} tên quality chung tên gốc chưa cùng một bản dịch "
               f"nên chưa đổi tên: {listed(report.skipped_group)}")

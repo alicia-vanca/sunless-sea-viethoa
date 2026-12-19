@@ -30,3 +30,16 @@ Số mục và từ dưới đây tính lũy kế từ sau G2. Cột câu trùng
 ## Kiểm tra trong game
 
 Ở bản thử đến lô 12, đã đối chiếu 1.734 mục đã duyệt với bản cài và mở bản lưu ở Tháp Thợ Săn. Ở độ phân giải 1920 × 1080, sáu chức vụ, tiêu đề nhóm trong nhật ký, mô tả Hoài Bão và Dặn Dò Thuyền Trưởng đều hiện đủ dấu, không tràn khung. Một số nhãn cố định như tên thẻ vẫn còn tiếng Anh. Bốn tệp lưu và thiết lập giữ nguyên mã băm sau lần thử này.
+
+### Tạo thuyền trưởng ở lô 22
+
+Cảnh mở đầu vẫn hiện khi game không tìm được thuộc tính để áp hiệu ứng vào vùng biển. Nhật ký lần thử đầu có lỗi `NullReferenceException` tại `QEffectOnEnter.ApplyQEffects` ngay sau khi vào Southern Archipelago. Cùng thao tác tạo ván mới trên dữ liệu gốc và bản đã sửa đều đi qua vùng này mà không báo lỗi. Cả ba lần chạy trực tiếp đều có cảnh báo khởi tạo dịch vụ Steam.
+
+| Mã | Tên tra cứu | Bản dịch trong kho | Nơi sử dụng ở bản 3.0.0.31 |
+| ---: | --- | --- | --- |
+| 102029 | Hull | Thân Tàu | Đối tượng 30414, 30452, 32322 trong `resources.assets` và mã thiết lập Witherweed |
+| 102025 | Terror | Kinh Hãi | Đối tượng 30316, 32272, 32491 |
+| 111067 | Almost Safe | Gần Như An Toàn | Đối tượng 30283, 30442 |
+| 432 | Luck | Vận May | Biểu tượng thử thách và cả hai thông báo kết quả may rủi |
+
+Addon giữ tên tra cứu khi khớp cả mã lẫn tên gốc, kể cả trong tham chiếu. Mô tả và các bậc vẫn được dịch. Bản lô 22 có 3.062 mục đã duyệt, gồm 3.058 mục được áp dụng và bốn tên trên chờ lớp giao diện. Đối chiếu 1.291 đối tượng xuất ra và mã băm của cả mười tệp cài đều khớp. Có 59 mục không làm đổi nội dung gốc, trong đó tám mục thuộc đối tượng không cần xuất.
