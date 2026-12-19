@@ -4,8 +4,8 @@ Mirrors	Gương	chi-so	Chỉ số quan sát, phát hiện, ngắm bắn. Chỉ �
 Veils	Mạng Che	chi-so	Chỉ số lén lút, tốc độ, lừa gạt. Chỉ áp khi là tên chỉ số; nghĩa thường "mạng che mặt" dịch tự nhiên. Giữ hình ảnh tấm mạng (4.4), 2 âm tiết	approved	
 Pages	Trang Sách	chi-so	Chỉ số tri thức huyền bí, đổi Mảnh Tri Thức thành Bí Mật. Chỉ áp khi là tên chỉ số; nghĩa thường "trang" dịch tự nhiên. "Trang" đơn lẻ quá mơ hồ nên lấy cả hình ảnh trang sách	approved	
 Hearts	Trái Tim	chi-so	Chỉ số truyền cảm hứng, chữa lành, chống Kinh Hãi. Chỉ áp khi là tên chỉ số; nghĩa thường "trái tim/tấm lòng" dịch tự nhiên. "Tim" đơn lẻ dễ lẫn nên dùng 2 âm tiết	approved	
-Terror	Kinh Hãi	chi-so	Nỗi sợ biển đen tích lũy (thang 0–100, cấp Serene…Crazed). Chỉ áp khi là tên chỉ số; nghĩa thường dịch "nỗi kinh hoàng, sợ hãi" tùy câu. Giữ bản POC, gọn và đúng sắc thái	approved	
-Hunger	Cơn Đói	chi-so	Độ đói của thủy thủ đoàn khi hết Lương Thực. Chỉ áp khi là tên chỉ số; câu thường dịch "đói" tự nhiên. Danh từ hoá để đứng được làm tên thanh bên	approved	
+Terror	Kinh Hãi	chi-so	Nỗi sợ biển đen tích lũy (thang 0–100, cấp Serene…Crazed). Chỉ áp khi là tên chỉ số; nghĩa thường dịch "nỗi kinh hoàng, sợ hãi" tùy câu. Giữ bản POC, gọn và đúng sắc thái. Các mức của Kinh Hãi là Serene → Thanh thản, Wary → Dè chừng, Nervous → Bồn chồn, Fearful → Sợ hãi, Haunted → Ám ảnh, Crazed → Điên loạn. Giữ thứ tự mã gốc trong chuỗi dữ liệu.	approved	
+Hunger	Cơn Đói	chi-so	Độ đói của thủy thủ đoàn khi hết Lương Thực. Chỉ áp khi là tên chỉ số; câu thường dịch "đói" tự nhiên. Danh từ hoá để đứng được làm tên thanh bên. Các mức của Cơn Đói theo thứ tự tăng dần là Replete → No nê, Fed → Đủ no, Peckish → Hơi đói, Ravenous → Đói cồn cào, Desperate → Tuyệt vọng. Giữ thứ tự mã gốc trong chuỗi dữ liệu.	approved	
 Fuel	Nhiên Liệu	chi-so	Than đốt máy tàu; hết thì tàu trôi. Chỉ áp khi là tên tài nguyên; "fuel" thường cũng dịch "nhiên liệu", chữ "than" vẫn dùng được khi gốc nói coal	approved	
 Supplies	Lương Thực	chi-so	Lương ăn và đồ dùng cho thủy thủ đoàn, chống Cơn Đói. Chỉ áp khi là tên tài nguyên. Chọn "Lương Thực" vì trong game nó chủ yếu được ăn; "vật tư" nghe hành chính	approved	
 Hull	Thân Tàu	chi-so	Độ bền thân tàu (máu của tàu). Chỉ áp khi là tên chỉ số; "the hull" thường dịch "thân tàu/vỏ tàu" viết thường	approved	
@@ -18,8 +18,8 @@ Crew	Thủy Thủ Đoàn	chi-so	Số thủy thủ trên tàu. Chỉ áp khi là 
 Quarters	Khoang Ngủ	chi-so	Sức chứa chỗ ngủ cho thủy thủ. Chỉ áp khi là tên chỉ số; "quarters" thường dịch tự nhiên	approved	
 Oxygen	Dưỡng Khí	chi-so	Lượng khí thở khi tàu lặn (DLC Zubmariner). Từ cổ hợp không khí thế kỷ 19 hơn "ô-xy"	approved	
 Last Gasp	Hơi Thở Cuối	chi-so	Trạng thái sắp ngạt khi cạn Dưỡng Khí. Ngắn, giữ hình ảnh	approved	
-Echo	Tiếng Vọng	chi-so	Đồng tiền của Chợ và của London (nhiều nhất là "Echoes"). PA1 "Tiếng Vọng" (theo van-phong 4.1 bước 8, giữ hình ảnh tiền là tiếng vọng) / PA2 giữ "Echo" (gọn, người chơi quen, hợp với Echo Bazaar). Echo Bazaar theo cùng phương án	proposed	
-Echoes	Tiếng Vọng	chi-so	Dạng số nhiều -es của Echo (terms_in không tự nhận); cùng bản Việt và cùng phương án với Echo	proposed	
+Echo	Tiếng Vọng	chi-so	Đồng tiền của Chợ và London. Giữ hình ảnh tiếng vọng trong cả tên tiền lẫn tên Chợ Tiếng Vọng. Chỉ áp khi là đơn vị tiền tệ.	approved	
+Echoes	Tiếng Vọng	chi-so	Số nhiều của Echo, cùng dùng Tiếng Vọng khi chỉ tiền của London.	approved	
 Secret	Bí Mật	chi-so	Đơn vị tri thức dùng để bàn với sĩ quan, nâng chỉ số. Chỉ áp khi là tên tài nguyên; "secret" thường dịch tự nhiên	approved	
 Fragment	Mảnh Tri Thức	chi-so	Mẩu tri thức nhặt khi khám phá, gom đủ thành Bí Mật. Chỉ áp khi là tên tài nguyên; "Mảnh" đơn lẻ quá mơ hồ	approved	
 Gleam	Tia Sáng	co-che	Loại kết thúc tương đối hạnh phúc (Endings: Gleam). Chọn hình ảnh tia sáng hy vọng, ngắn. Chỉ áp khi là tên quality/loại kết thúc (viết hoa); "gleam" thường (ánh lấp lánh) dịch tự nhiên	approved	
@@ -43,9 +43,9 @@ Sunless Sea: DLC Zubmariner	Sunless Sea: Zubmariner	giao-dien	Quality đánh d�
 Under the Unterzee	Dưới Lòng Unterzee	giao-dien	Quality cho quyền vào phần mở rộng Zubmariner. Dịch phần chung, giữ Unterzee	approved	
 Key of Dreams	Chìa Khóa Giấc Mơ	vat-pham	Món đồ chưa ai có ("sắp ra mắt"). Dịch nghĩa, ngắn	approved	
 Outlandish Artefact	Cổ Vật Kỳ Dị	vat-pham	Đồ cổ lạ mang về bảo tàng; mô tả gốc mỉa chuyện chiếm đoạt thuộc địa	approved	
-Drownie Love-song	Tình Ca Người Đuối	vat-pham	Bài hát học từ dân Drownie. Theo phương án của Drownie (PA1 "Tình Ca Người Đuối" / PA2 "Tình Ca Drownie")	proposed	
-Drownie Song in Counterpoint	Khúc Đối Âm Người Đuối	vat-pham	Bài hát Drownie về cô độc và thuộc về. Theo phương án của Drownie (PA1 / PA2 "Khúc Đối Âm Drownie"); ≤ 24 ký tự	proposed	
-Drownie Hymn	Thánh Ca Người Đuối	vat-pham	Bài thánh ca Drownie từ đáy sâu. Theo phương án của Drownie (PA1 / PA2 "Thánh Ca Drownie")	proposed	
+Drownie Love-song	Tình Ca Người Đuối	vat-pham	Tình ca học từ Người Đuối, dùng thống nhất với Drownie.	approved	
+Drownie Song in Counterpoint	Khúc Đối Âm Người Đuối	vat-pham	Bài hát của Người Đuối về nỗi cô độc và tình gắn bó. Tên có 22 ký tự.	approved	
+Drownie Hymn	Thánh Ca Người Đuối	vat-pham	Thánh ca của Người Đuối vọng lên từ đáy sâu.	approved	
 Peculiar Noises	Tiếng Động Lạ	co-che	Quality nội bộ đếm tiếng động bất thường trên tàu	approved	
 Everything is Probably Perfectly All Right	Chắc Hẳn Mọi Sự Đều Ổn	co-che	Quality an ủi mỉa mai ("chắc là không có gì phải lo"). Rút gọn để ≤ 24 ký tự, giữ giọng tỉnh bơ	approved	
 Invictus Token	Thẻ Bất Khuất	co-che	Đánh dấu chế độ Unforgiving (không lưu tự do). "Invictus" = bất khuất, theo bài thơ được trích	approved	
@@ -75,11 +75,11 @@ Favour	Ân Huệ	co-che	Ân huệ của một phe, tiền tố quality "Favours:
 Network	Mạng Lưới	co-che	Mạng lưới tình báo/quen biết ở một cảng (tối đa 7), tiền tố "Networks: ...". Chỉ áp khi là cơ chế	approved	
 Captain	Thuyền Trưởng	chuc-danh	Người chơi. Viết thường trong câu kể ("thuyền trưởng X"), hoa ở đầu câu và khi hô gọi; "Cap'n", "Skipper" cũng là thuyền trưởng (van-phong 3). Chỉ áp khi là danh xưng/chức danh của thuyền trưởng	approved	
 Officer	Sĩ Quan	chuc-danh	Thành viên chủ chốt của tàu, mỗi người giữ một vị trí và tăng chỉ số. Viết hoa khi gốc hoa (Officers bàn Bí Mật). Chỉ áp khi viết hoa là vị trí trên tàu; viết thường là danh từ thường	approved	
-First Officer	Đại Phó	chuc-danh	Vị trí sĩ quan số hai trên tàu (quality well-known). PA1 "Đại Phó" (thuật ngữ hàng hải Việt chuẩn, ngắn) / PA2 "Phó Thuyền Trưởng" (dễ hiểu với người không quen nghề biển)	proposed	
-First Mate	Đại Phó	chuc-danh	Cùng nghĩa với First Officer (người dưới quyền thuyền trưởng), cũng gọi riêng một nhân vật ở Zubmariner. Đi theo phương án của First Officer	proposed	
+First Officer	Thuyền Phó	chuc-danh	Sĩ quan đứng thứ hai trên tàu (quality 102769). Nhãn Thuyền Phó vừa một dòng dưới chân dung sĩ quan. Trong lời kể, khi dùng như danh từ chung, viết "thuyền phó".	approved	Đại Phó|Phó Thuyền Trưởng
+First Mate	Thuyền Phó	chuc-danh	Đồng nghĩa với First Officer, kể cả khi nói đến chức danh của nhân vật trong Zubmariner.	approved	Đại Phó|Phó Thuyền Trưởng
 Chief Engineer	Máy Trưởng	chuc-danh	Sĩ quan phụ trách động cơ. "Máy trưởng" là chức danh hàng hải Việt đúng nghĩa	approved	
-Gunnery Officer	Sĩ Quan Pháo Thủ	chuc-danh	Sĩ quan phụ trách súng pháo	approved	
-Surgeon	Bác Sĩ Tàu	chuc-danh	Sĩ quan y tế trên tàu (van-phong 4.1 bước 11). Khác "Doctor" đứng trước tên (bác sĩ X)	approved	
+Gunnery Officer	Pháo Thủ	chuc-danh	Sĩ quan phụ trách súng pháo (quality 102775). Cùng cách gọi với Gunner. Danh hiệu riêng của từng nhân vật vẫn theo mục tương ứng.	approved	Sĩ Quan Pháo Thủ
+Surgeon	Bác Sĩ	chuc-danh	Sĩ quan phụ trách y tế trên tàu (quality 102772). Dùng Bác Sĩ trên giao diện và bác sĩ trong câu kể.	approved	Bác Sĩ Tàu
 Cook	Đầu Bếp	chuc-danh	Vị trí đầu bếp của tàu. Chỉ áp khi là tên vị trí/sĩ quan; động từ "cook" dịch tự nhiên	approved	
 Mascot	Linh Vật	chuc-danh	Vị trí "sĩ quan" là con vật hay vật nuôi mang may mắn	approved	
 Navigator	Hoa Tiêu	chuc-danh	Người dẫn đường; còn là tên gọi tắt của Sigil-Ridden Navigator. Chỉ áp khi viết hoa là chức danh/danh hiệu	approved	
@@ -149,7 +149,7 @@ Light-Ship	Tàu Hải Đăng	dia-danh	Tàu đèn neo xa nhà (area). Lightship =
 Godfall	Godfall	dia-danh	Nơi mảng trần rơi xuống. Từ ghép bịa, dịch ra không giống địa danh; nước đôi nên giữ	approved	
 Uttershroom	Uttershroom	dia-danh	Lõi nấm khổng lồ của vùng biển bào tử. Từ ghép bịa, giữ	approved	
 Mangrove College	Học Viện Rừng Đước	dia-danh	Nơi trú của người hiền và kẻ ác giữa rừng đước	approved	
-Sea of Voices	Biển Muôn Giọng	dia-danh	Vùng biển quanh Polythreme, nơi tiếng nói không chịu chìm (area 100370). Dịch nghĩa, ngắn; "Sea" ở đây là tên riêng, không theo PA-Z	approved	
+Sea of Voices	Biển Muôn Giọng	dia-danh	Vùng biển quanh Polythreme, nơi tiếng nói không chịu chìm (area 100370). Dịch nghĩa, ngắn; "Sea" ở đây là tên riêng	approved	
 Void's Approach	Lối Vào Hư Không	dia-danh	Vùng biển tối phía bắc có Mt Nomad và Avid Horizon. X là danh từ thường nên dịch cả (4.3)	approved	
 Salt Steppes	Thảo Nguyên Muối	dia-danh	Vùng của Hãn Quốc (Trái Tim Khả Hãn nằm ở đây). Dịch nghĩa, khớp Muối/Sư Tử Muối	approved	
 Wreck of the Nocturne	Xác Tàu Nocturne	dia-danh	Xác tàu Nocturne phủ mạng nhện (area The Wreck of the Nocturne). Tên tàu giữ	approved	
@@ -204,8 +204,8 @@ Flit	Flit	dia-danh	Vương quốc mái nhà của trẻ bụi đời London. Nư
 Dead Letter Office	Phòng Thư Chết	phe	Cơ quan xử lý thư không người nhận (liên quan Nuncio). Dịch nghĩa	approved	
 Brass Embassy	Sứ Quán Đồng Thau	phe	Sứ quán của Địa Ngục ở London	approved	
 Hell	Địa Ngục	dia-danh	Xứ của quỷ, láng giềng London. Viết hoa khi là nơi chốn. Chỉ áp khi viết hoa là nơi chốn; câu chửi "hell" dịch tự nhiên	approved	
-Neath	Cõi Ngầm	khai-niem	Cả thế giới ngầm dưới lòng đất (từ "beneath"). PA1 "Cõi Ngầm" (dịch nghĩa theo 4.1 bước 8, rõ, có màu huyền bí) / PA2 giữ "Neath" (gọn, giữ âm hưởng gốc). Tránh "Hạ Giới" (nghĩa cõi trần, sai)	proposed	
-Neathers	dân Cõi Ngầm	phe	Dân sống ở Cõi Ngầm. Theo phương án của Neath (PA1 "dân Cõi Ngầm" / PA2 "dân Neath")	proposed	
+Neath	Cõi Ngầm	khai-niem	Thế giới ngầm dưới lòng đất, tên rút từ "beneath". Cõi Ngầm chỉ cả thế giới ấy, gồm cả London và biển ngầm.	approved	
+Neathers	dân Cõi Ngầm	phe	Cư dân sống ở Neath. Viết thường "dân" ở giữa câu.	approved	
 Admiralty	Bộ Hải Quân	phe	Cơ quan hải quân London, thuê thuyền trưởng do thám và mua Báo Cáo Cảng (van-phong 4.1 bước 7)	approved	Bộ Đô Đốc
 Royal Navy	Hải Quân Hoàng Gia	phe	Hải quân của Nữ Hoàng	approved	
 Khanate	Hãn Quốc	phe	Đế quốc đối địch London, đóng ở Trái Tim Khả Hãn (van-phong 4.1 bước 7)	approved	
@@ -215,7 +215,7 @@ College of Mortality	Học Viện Tử Vong	phe	Cơ quan của Giáo Quốc ban 
 Seven Against Nidah	Bộ Bảy Chống Nidah	phe	Bảy người từng tìm cách đánh Nidah để chia sẻ sự bất tử (gợi "Bảy tướng đánh Thebes"). Gọi tắt "the Seven" (viết hoa giữa câu) → "Bộ Bảy"; không lập dòng riêng vì "seven" là số đếm thường	approved	
 Ministry of Public Decency	Bộ Thuần Phong Mỹ Tục	phe	Cơ quan kiểm duyệt của London, đốt sách. Dùng thành ngữ Việt đúng nghĩa	approved	
 Great Game	Ván Cờ Lớn	khai-niem	Cuộc chiến gián điệp giữa London và Hãn Quốc	approved	
-Drownie	Người Đuối	phe	Dân chết đuối mà vẫn sống dưới nước, nói lí nhí, thờ Vua Đáy Biển. PA1 "Người Đuối" (dịch nghĩa theo 4.1 bước 7, giữ vẻ thân mật của đuôi -ie) / PA2 giữ "Drownie". Số nhiều Drownies dùng cùng bản	proposed	
+Drownie	Người Đuối	phe	Những người chết đuối mà vẫn sống dưới nước, thờ Vua Đáy Biển. Dạng số nhiều Drownies cũng dùng Người Đuối.	approved	
 Fathomking	Vua Đáy Biển	nhan-vat	Vị vua chết đuối của dân Drownie, có yêu cầu về Hài Cốt Người Cha. Dịch nghĩa (fathom = sải nước sâu)	approved	
 Snuffer	Kẻ Tắt Nến	phe	Loài ăn nến, đội lốt người ("snuffer" = dụng cụ tắt nến). Dịch nghĩa, giữ hình ảnh	approved	
 Rubbery Man	Người Cao Su	phe	Sinh vật mềm như cao su, hiền, có xúc tu. Dịch nghĩa	approved	
@@ -253,7 +253,7 @@ Parabola	Parabola	dia-danh	Cõi trong gương của thế giới Fallen London. 
 Fingerking	Fingerking	sinh-vat	Sinh vật cai trị thế giới trong gương. Từ ghép bịa, nước đôi, giữ	approved	
 Rattus Faber	Rattus Faber	sinh-vat	Chuột thợ thủ công biết nói. Tên Latin, giữ	approved	
 Bazaar	Chợ	phe	Thực thể buôn bán đã kéo London xuống lòng đất. Viết hoa "Chợ" khi chỉ Bazaar; chợ thường viết thường. Chỉ áp khi viết hoa chỉ thực thể ấy	approved	
-Echo Bazaar	Chợ Tiếng Vọng	phe	Tên đầy đủ của Chợ. Theo phương án của Echo (PA1 "Chợ Tiếng Vọng" / PA2 "Chợ Echo")	proposed	
+Echo Bazaar	Chợ Tiếng Vọng	phe	Tên đầy đủ của Chợ. Echo dùng cùng cách dịch với đồng tiền Tiếng Vọng.	approved	
 Masters of the Bazaar	Chủ Nhân Chợ	phe	Những kẻ điều hành Chợ, tên "Mr + từ thường" (van-phong 4.1 bước 2); "the Masters" viết hoa → "các Chủ Nhân"	approved	
 Mr Iron	Ngài Sắt	nhan-vat	Một Chủ Nhân Chợ. Mr + từ thường → Ngài + nghĩa, khớp chỉ số Sắt	approved	
 Mrs Plenty	Bà Sung Túc	nhan-vat	Chủ hiệu cung ứng cho tàu ở London. Mrs + từ thường → Bà + nghĩa	approved	
@@ -292,8 +292,8 @@ Bandaged Poissonnier	Đầu Bếp Cá Quấn Băng	nhan-vat	Đầu bếp ngườ
 Brisk Campaigner	Nhà Vận Động Nhanh Nhảu	nhan-vat	Sĩ quan nữ, người vận động cho các lý tưởng, tháo vát	approved	
 Indomitable Campaigner	Nhà Vận Động Bất Khuất	nhan-vat	Dạng phát triển của Brisk Campaigner	approved	
 Magician	Ảo Thuật Gia	nhan-vat	Danh từ gốc của Genial/Urbane Magician (nghệ sĩ ảo thuật sân khấu). Chỉ áp khi viết hoa là danh hiệu	approved	
-Genial Magician	Ảo Thuật Gia Hiền Hòa	nhan-vat	Sĩ quan ảo thuật gia dễ mến	approved	
-Urbane Magician	Ảo Thuật Gia Lịch Lãm	nhan-vat	Dạng khác của ảo thuật gia, lịch lãm	approved	
+Genial Magician	Ảo Thuật Gia Hiền Hòa	nhan-vat	Sĩ quan ảo thuật gia dễ mến. Xưng tôi, gọi thuyền trưởng hoặc bạn tôi, lời kể dùng ông ta.	approved	
+Urbane Magician	Ảo Thuật Gia Lịch Lãm	nhan-vat	Dạng khác của ảo thuật gia, lịch lãm. Giữ lối xưng tôi, gọi thuyền trưởng và lời kể ông ta ngay cả khi thân phận đổi khác.	approved	
 Nacreous Outcast	Kẻ Lạc Loài Xà Cừ	nhan-vat	Kẻ bị ruồng bỏ, da óng ánh xà cừ	approved	
 Mechanic	Thợ Cơ Khí	nhan-vat	Danh từ gốc của Tireless Mechanic; khác Engineer (Thợ Máy). Chỉ áp khi viết hoa là danh hiệu	approved	
 Tireless Mechanic	Thợ Cơ Khí Không Mỏi	nhan-vat	Sĩ quan thợ cơ khí làm không biết mệt	approved	
@@ -321,7 +321,7 @@ Merciless Modiste	Thợ May Tàn Nhẫn	nhan-vat	Sĩ quan thợ may thời trang
 Acolyte	Môn Đồ	nhan-vat	Danh từ gốc của Austere Acolyte; trung tính giới. Chỉ áp khi viết hoa là danh hiệu	approved	
 Austere Acolyte	Môn Đồ Khắc Khổ	nhan-vat	Nữ môn đồ khéo tay mổ xẻ	approved	
 Diplomat	Nhà Ngoại Giao	nhan-vat	Danh từ gốc của các danh hiệu "... Diplomat". Chỉ áp khi viết hoa là danh hiệu	approved	
-Hands-On Diplomat	Nhà Ngoại Giao Xắn Tay	nhan-vat	Nhà ngoại giao nữ thực tế của Đế Quốc Bàn Tay. "Xắn tay" giữ nghĩa hands-on và chữ "Tay" của Bàn Tay	approved	
+Hands-On Diplomat	Nhà Ngoại Giao Xắn Tay	nhan-vat	Nhà ngoại giao nữ thực tế của Đế Quốc Bàn Tay. "Xắn tay" giữ nghĩa hands-on và chữ "Tay" của Bàn Tay. Xưng tôi, gọi thuyền trưởng, lời kể dùng bà ta.	approved	
 Voracious Diplomat	Nhà Ngoại Giao Phàm Ăn	nhan-vat	Nhà ngoại giao tham ăn	approved	
 Scholar	Học Giả	nhan-vat	Danh từ gốc của Alarming Scholar. Chỉ áp khi viết hoa là danh hiệu	approved	
 Alarming Scholar	Học Giả Đáng Ngại	nhan-vat	Học giả có những sở thích đáng ngại	approved	
@@ -344,7 +344,7 @@ Gnomic Gallivant	Lãng Tử Châm Ngôn	nhan-vat	Kẻ rong chơi hay nói kiểu
 Unctuous Fellow	Gã Xun Xoe	nhan-vat	Kẻ khúm núm dầu mỡ	approved	
 Avuncular Broker	Tay Môi Giới Hiền Hậu	nhan-vat	Người môi giới có vẻ như ông chú tốt bụng	approved	
 Boisterous Pirate	Hải Tặc Ồn Ào	nhan-vat	Một hải tặc ồn ã	approved	
-Blind Helmsman	Người Lái Tàu Mù	nhan-vat	Người lái tàu bị mù	approved	
+Blind Helmsman	Người Lái Tàu Mù	nhan-vat	Người lái tàu bị mù. Khi chỉ quán rượu ở London, viết "quán Người Lái Tàu Mù".	approved	
 Hempen Man	Người Dây Thừng	nhan-vat	Kẻ bằng dây gai, cầm đầu đám Nerveless ở Nook, đòi giết the Maw. "Hempen" gợi dây thừng treo cổ	approved	
 Haruspex	Thầy Bói	nhan-vat	Người xem điềm bằng nội tạng, ở Gant Pole. Chỉ áp khi viết hoa là danh hiệu	approved	
 Fading Haruspex	Thầy Bói Phai Mờ	nhan-vat	Thầy bói đang mờ dần	approved	
@@ -353,7 +353,7 @@ Fair King	Vua Mỹ Lệ	nhan-vat	Vị vua tiên ở Triều Đình Wildweald. "F
 Wildweald Court	Triều Đình Wildweald	phe	Triều đình tiên của Vua Mỹ Lệ. Wildweald là từ ghép cổ, giữ	approved	
 Dark-Spectacled Admiral	Đô Đốc Đeo Kính Đen	nhan-vat	Vị đô đốc giao việc ở Bộ Hải Quân	approved	
 Maybe's Daughter	Con Gái Maybe	nhan-vat	Con gái của người tên Maybe (đi tìm mẹ ở Whither). Coi Maybe là tên người, giữ (4.3); cùng cách xử lý với Nobody's Daughter (Con Gái Nobody) để cặp tên song song	approved	
-Nobody's Daughter	Con Gái Nobody	nhan-vat	Người tình bí ẩn có thể gặp (quality 115757); tên song song với Maybe's Daughter, coi Nobody là tên người như Maybe (4.3). Nếu G2 muốn giữ chơi chữ thì đổi cả cặp cùng lúc	approved	
+Nobody's Daughter	Con Gái Nobody	nhan-vat	Người tình bí ẩn có thể gặp (quality 115757); tên song song với Maybe's Daughter, coi Nobody là tên người như Maybe (4.3).	approved	
 Your Father's Bones	Hài Cốt Người Cha	khai-niem	Hoài Bão tìm hài cốt cha thuyền trưởng, tiền tố quality "Your Father's Bones: ...". Bỏ "your"	approved	
 Mihir	Mihir	nhan-vat	Vị thần ở Varchas (Temple of Mihir). Tên ngoại lai, giữ	approved	
 Isery	Isery	nhan-vat	Nhân vật quyền thế ở Varchas, ngôi thứ ba "they". Giữ; không gán giới tính	approved	
@@ -361,54 +361,54 @@ Rosina	Rosina	nhan-vat	Thành viên Bộ Bảy Chống Nidah. Giữ	approved
 Lorenzo	Lorenzo	nhan-vat	Nhà thám hiểm từ Mặt Đất, từng là người Dẫn Đường của Bộ Bảy Chống Nidah; nay đã biến đổi (mọc cánh). Giữ tên	approved	
 Batuk	Batuk	nhan-vat	Thành viên Bộ Bảy, giờ thờ ơ. Giữ	approved	
 Mariam	Mariam	nhan-vat	Người tập hợp lại Bộ Bảy Chống Nidah, giữ tượng các thành viên cũ, cùng thuyền trưởng bày mưu vượt Lục Địa Cổ. Giữ tên	approved	
-Penstock	Penstock	nhan-vat	Người quản lý đất đai ở London, trông Dinh thự. Giữ (van-phong 4.1)	approved	
+Penstock	Penstock	nhan-vat	Người quản lý đất đai ở London, trông Dinh thự. Giữ (van-phong 4.1). Xưng tôi, gọi thuyền trưởng, lời kể dùng ông ta.	approved	
 Zaira	Zaira	nhan-vat	Người bảo trợ trên Đảo Mèo. Giữ	approved	
 Barnabas	Barnabas	nhan-vat	Vệ sĩ Người Đất Sét đeo mặt nạ của Nữ Phiêu Lưu Duyên Dáng: to lớn, lừ đừ, câm, gương mặt trơn không nét; đi kèm thuyền trưởng và cùng thoát khỏi Hầm mộ. Ngôi thứ ba: "gã" hoặc "Barnabas" (gốc dùng "he"); gần như không nói. Giữ tên	approved	
 Phoebe	Phoebe	nhan-vat	Một trong các chị em (Phoebe the Arsoniste → Phoebe Kẻ Phóng Hỏa). Giữ	approved	
 Lytton	Lytton	nhan-vat	Chồng mất tích của Nhà Từ Thiện Dữ Dằn. Giữ	approved	
 Arnold	Arnold	nhan-vat	Phụ tá của Nữ Thám Tử ở Nook. Giữ	approved	
 Huffam	Huffam	nhan-vat	Ông John Huffam ở London, sưu tầm chuyện kể. Giữ	approved	
-Slivvy	Slivvy	nhan-vat	Cậu bé pháp sư nói lắp ở Flit. Giữ	approved	
+Slivvy	Slivvy	nhan-vat	Cậu bé pháp sư nói lắp ở Flit. Giữ. Xưng em hoặc bọn em, gọi thuyền trưởng. Lời kể dùng cậu bé hoặc cậu ta. Nói lắp bằng cách lặp âm đầu.	approved	
 Conodont	Conodont	nhan-vat	Đối thủ chơi Snaplamprey. Tên khoa học, giữ	approved	
 Fortas Kettle	Fortas Kettle	vat-pham	Tên một con tàu (DLC Zubmariner). Tên tàu giữ nguyên	approved	
-zee	biển	khai-niem	Biển ngầm, viết lệch từ "sea" (≈ 980 lần). Theo PA-Z: PA1 "biển" (khuyên) / PA2 "Zee" làm tên riêng (biển Zee, ra Zee) / PA3 "bể" (từ văn chương cổ: ra bể, giữa bể, nước bể). Viết hoa khi gốc hoa	proposed	
-zailor	thủy thủ	khai-niem	Thủy thủ, viết lệch từ "sailor" (≈ 490 lần). Theo PA-Z: PA1/PA2 "thủy thủ" / PA3 "dân đi bể"	proposed	
-zubmarine	tàu ngầm	khai-niem	Tàu ngầm (DLC Zubmariner). Một dòng chung cho từ thường và quality well-known 126002: khi là tên quality (Name "Zubmarine") viết hoa "Tàu Ngầm" (PA3: "Tàu Lặn"); trong câu viết thường. Theo PA-Z: PA1/PA2 "tàu ngầm" / PA3 "tàu lặn"	proposed	
-zub	tàu ngầm	khai-niem	Gọi tắt của zubmarine, cùng bản Việt (giọng thân mật có thể chỉ "tàu"). Theo PA-Z: PA1/PA2 "tàu ngầm" / PA3 "tàu lặn"	proposed	
-zail	đi biển	khai-niem	Động từ "sail" viết lệch: ra khơi, vượt biển. Theo PA-Z: PA1/PA2 "đi biển, giong buồm" / PA3 "đi bể"	proposed	
-zailing	đi biển	khai-niem	Dạng -ing của zail (việc đi biển, chuyến hải hành); dạng khác của zail. Theo PA-Z: PA1/PA2 "đi biển" / PA3 "đi bể"	proposed	
-zailed	đi biển	khai-niem	Dạng quá khứ của zail (đã ra khơi); dạng khác của zail. Theo PA-Z: PA1/PA2 "đi biển" / PA3 "đi bể"	proposed	
+zee	biển	khai-niem	Lối viết lệch của sea, dùng cho biển trong Cõi Ngầm. Viết hoa theo vị trí trong câu. Giữ nguyên tên riêng Unterzee.	approved	
+zailor	thủy thủ	khai-niem	Lối viết lệch của sailor. Dùng cùng một từ cho thủy thủ trên biển ngầm và thủy thủ thông thường.	approved	
+zubmarine	tàu ngầm	khai-niem	Tàu ngầm trong Zubmariner. Viết Tàu Ngầm khi là tên quality 126002, viết thường khi là danh từ chung.	approved	
+zub	tàu ngầm	khai-niem	Dạng rút gọn của zubmarine. Có thể gọi tắt là "tàu" khi ngữ cảnh đã rõ.	approved	
+zail	đi biển	khai-niem	Động từ sail viết lệch. Tùy ngữ cảnh có thể dùng "ra khơi", "vượt biển" hoặc "giong buồm".	approved	
+zailing	đi biển	khai-niem	Dạng tiếp diễn hoặc danh động từ của zail. Tùy câu dùng "đi biển" hoặc "chuyến hải hành".	approved	
+zailed	đi biển	khai-niem	Dạng quá khứ của zail. Thêm "đã" khi câu cần làm rõ thời điểm.	approved	
 Zubmariner	Zubmariner	giao-dien	Tên DLC, giữ nguyên (van-phong 5). Chỉ chỗ hiếm "zubmariners" chỉ người mới dịch "thủy thủ tàu ngầm"	approved	
-zeeman	thủy thủ	khai-niem	Người đi biển (seaman); dạng khác của zailor. Theo PA-Z: PA1/PA2 "thủy thủ" / PA3 "dân đi bể"	proposed	
-zeewater	nước biển	khai-niem	Nước biển. Theo PA-Z: PA1 "nước biển" / PA2 "nước Zee" / PA3 "nước bể"	proposed	
-Zeeweed	rong biển	khai-niem	Rong biển. Theo PA-Z: PA1 "rong biển" / PA2 "rong Zee" / PA3 "rong bể"	proposed	
-Zeeside	bờ biển	khai-niem	Bờ biển, miền ven biển. Theo PA-Z: PA1 "bờ biển" / PA2 "bờ Zee" / PA3 "bờ bể"	proposed	
-zeefaring	đi biển	khai-niem	Tính từ seafaring: quen đi biển, sống nghề biển; dạng khác của zail. Theo PA-Z: PA1/PA2 "đi biển" / PA3 "đi bể"	proposed	
-Zeegoer	người đi biển	khai-niem	Người đi biển (seagoer). Theo PA-Z: PA1/PA2 "người đi biển" / PA3 "người đi bể"	proposed	
-zeeworthy	đủ sức đi biển	khai-niem	Seaworthy: tàu đủ sức ra khơi. Theo PA-Z: PA1/PA2 "đủ sức đi biển" / PA3 "đủ sức đi bể"	proposed	
-zailorly	ra dáng thủy thủ	khai-niem	Sailorly: kiểu thủy thủ, ra dáng dân biển. Theo PA-Z: PA1/PA2 "ra dáng thủy thủ" / PA3 "ra dáng dân đi bể"	proposed	
-zeefloor	đáy biển	khai-niem	Đáy biển (cùng nghĩa zee-floor). Theo PA-Z: PA1 "đáy biển" / PA2 "đáy Zee" / PA3 "đáy bể"	proposed	
-zee-floor	đáy biển	khai-niem	Đáy biển; dạng gạch nối của zeefloor. Theo PA-Z: PA1 "đáy biển" / PA2 "đáy Zee" / PA3 "đáy bể"	proposed	
-zee-bed	lòng biển	khai-niem	Lòng biển, đáy biển (seabed). Theo PA-Z: PA1 "lòng biển" / PA2 "lòng Zee" / PA3 "lòng bể"	proposed	
-zubmersible	tàu lặn	khai-niem	Submersible: phương tiện lặn; "tàu lặn" để khác tàu ngầm. Theo PA-Z: PA1/PA2 "tàu lặn" / PA3 cũng "tàu lặn" (trùng zubmarine, chấp nhận vì chỉ gặp 1 lần)	proposed	
-zeem	zường như	khai-niem	Chơi chữ một lần: "seem" bị chèn z (nhân vật vừa học chữ z). Dựng lại bằng cách chèn z vào từ Việt tương ứng ("dường như" → "zường như"), ghi CHOI-CHU (van-phong 5, 8); không phụ thuộc PA-Z	approved	
-zeep	zâu thẳm	khai-niem	Chơi chữ một lần: "deep" bị chèn z trong cụm "the zeep zee". Dựng lại bằng chữ z ("sâu thẳm" → "zâu thẳm"), ghi CHOI-CHU; không phụ thuộc PA-Z	approved	
-zee-captain	thuyền trưởng	khai-niem	Thuyền trưởng đi biển (sea-captain); thường chỉ cần "thuyền trưởng", thêm "đi biển" khi cần phân biệt. Theo PA-Z: PA1/PA2 "thuyền trưởng (đi biển)" / PA3 "thuyền trưởng (đi bể)"	proposed	
-zee-bat	dơi biển	sinh-vat	Loài dơi sống ngoài biển, hay được thả đi dò đường. Theo PA-Z: PA1 "dơi biển" / PA2 "dơi Zee" / PA3 "dơi bể"	proposed	
-zee-beast	thủy quái	sinh-vat	Quái vật biển (ví dụ van-phong 5). Theo PA-Z: PA1 "thủy quái" / PA2 "quái vật Zee" / PA3 "quái vật bể"	proposed	
-zee-monster	quái vật biển	sinh-vat	Quái vật biển; gần nghĩa zee-beast nhưng giữ chữ "quái vật" của gốc. Theo PA-Z: PA1 "quái vật biển" / PA2 "quái vật Zee" / PA3 "quái vật bể"	proposed	
-Zee-Ztory	Zhuyện Biển	vat-pham	Món chuyện kể về biển (Huffam thu mua). Gốc chèn z cả vào "story", dựng lại theo van-phong 5 (ztory → "zhuyện"), ghi CHOI-CHU. Theo PA-Z: PA1 "Zhuyện Biển" / PA2 "Zhuyện Zee" / PA3 "Zhuyện Bể"	proposed	
-Zee-Ztories	Zhuyện Biển	vat-pham	Số nhiều bất quy tắc của Zee-Ztory, cùng bản Việt (tiếng Việt không đổi dạng). Theo PA-Z như Zee-Ztory	proposed	
-ztory	zhuyện	khai-niem	"story" chèn z (cả dạng "ztorys"): chuyện kể. Dựng lại theo van-phong 5 ("chuyện" → "zhuyện"), ghi CHOI-CHU. Theo PA-Z: PA1/PA2/PA3 đều "zhuyện" (trò đùa riêng, không đổi theo phương án)	proposed	
-ztories	zhuyện	khai-niem	Số nhiều bất quy tắc của ztory, cùng bản Việt. Theo PA-Z: PA1/PA2/PA3 đều "zhuyện"	proposed	
-Zzoup	Zzúp	vat-pham	Món xúp kỳ quặc (quality). Chèn z theo van-phong 5 (zzoup → "zzúp", giữ hai chữ z như gốc), ghi CHOI-CHU; không phụ thuộc PA-Z	approved	
-zoul	linh zồn	khai-niem	"soul" chèn z, nhân vật đeo mặt nạ thèm mua linh hồn ("zouls", "Zouls"; dòng số ít nhận luôn dạng -s). Dựng lại bằng z ("linh hồn" → "linh zồn"), ghi CHOI-CHU. Theo PA-Z: PA1/PA2/PA3 đều "linh zồn"	proposed	
-zzouls	linh zzồn	khai-niem	Dạng kéo dài của zouls (hai chữ z). Theo PA-Z: PA1/PA2/PA3 đều "linh zzồn", ghi CHOI-CHU	proposed	
-zider	rượu záo	vat-pham	"cider" chèn z (rượu táo Đảo Thịt Cừu; câu gốc tự sửa lại "Cider!"). Dựng lại bằng z ("rượu táo" → "rượu záo") rồi câu sau sửa thành "rượu táo", ghi CHOI-CHU. Theo PA-Z: PA1/PA2/PA3 đều "rượu záo"	proposed	
-zong	khúc za	khai-niem	"song" chèn z (bài ca, trường ca). Dựng lại bằng z ("khúc ca" → "khúc za"), ghi CHOI-CHU. Theo PA-Z: PA1/PA2/PA3 đều "khúc za"	proposed	
-Zong of the Zee	Khúc Za Biển Cả	vat-pham	Trường ca về biển do thuyền trưởng viết (quality "The Zong of the Zee", bỏ "The"). Theo PA-Z: PA1 "Khúc Za Biển Cả" / PA2 "Khúc Za Zee" / PA3 "Khúc Za Bể Cả"	proposed	
-zonar	máy zò âm	vat-pham	Dạng chèn z của sonar (máy dò âm), thiết bị của tàu ngầm. Dựng lại bằng "máy zò âm" và ghi CHOI-CHU. Cả ba phương án PA-Z dùng cùng cách chơi chữ.	proposed	
-Old Zailors	Lão Thủy Thủ	phe	Nhóm thủy thủ già ngồi thiền giữa lòng một thành dưới nước. Theo PA-Z: PA1/PA2 "Lão Thủy Thủ" (viết hoa vì là tên nhóm) / PA3 "Lão Dân Đi Bể"	proposed	
+zeeman	thủy thủ	khai-niem	Cùng nghĩa với zailor, chỉ người đi biển.	approved	
+zeewater	nước biển	khai-niem	Nước của biển ngầm. Dịch theo nghĩa của seawater.	approved	
+Zeeweed	rong biển	khai-niem	Rong mọc dưới biển ngầm, tương ứng seaweed.	approved	
+Zeeside	bờ biển	khai-niem	Bờ biển hoặc miền ven biển, tùy ngữ cảnh.	approved	
+zeefaring	đi biển	khai-niem	Tính từ cùng gốc với zail. Dùng "quen đi biển" hoặc "sống bằng nghề biển" theo câu.	approved	
+Zeegoer	người đi biển	khai-niem	Người thường đi biển. Phân biệt với thủy thủ làm việc trên tàu.	approved	
+zeeworthy	đủ sức đi biển	khai-niem	Dùng để nhận xét tàu có đủ sức ra khơi hay không.	approved	
+zailorly	ra dáng thủy thủ	khai-niem	Dáng vẻ, điệu bộ hoặc cách ăn nói của một thủy thủ.	approved	
+zeefloor	đáy biển	khai-niem	Đáy biển. Dạng liền của zee-floor.	approved	
+zee-floor	đáy biển	khai-niem	Đáy biển. Dạng có gạch nối của zeefloor.	approved	
+zee-bed	lòng biển	khai-niem	Lòng biển, gần nghĩa zeefloor. Dịch theo hình ảnh trong câu.	approved	
+zubmersible	tàu lặn	khai-niem	Phương tiện có thể lặn. Hướng dẫn phân biệt tàu lặn với dạng tàu ngầm sau khi chuyển đổi.	approved	
+zeem	zường như	khai-niem	Chơi chữ một lần: "seem" bị chèn z (nhân vật vừa học chữ z). Dựng lại bằng cách chèn z vào từ Việt tương ứng ("dường như" → "zường như"), ghi CHOI-CHU (van-phong 5, 8)	approved	
+zeep	zâu thẳm	khai-niem	Chơi chữ một lần: "deep" bị chèn z trong cụm "the zeep zee". Dựng lại bằng chữ z ("sâu thẳm" → "zâu thẳm"), ghi CHOI-CHU	approved	
+zee-captain	thuyền trưởng	khai-niem	Cùng chức danh với Captain. Dùng "thuyền trưởng" trong lời kể, thêm "đi biển" khi cần phân biệt.	approved	
+zee-bat	dơi biển	sinh-vat	Loài dơi được thả đi dò các địa điểm chưa khám phá ngoài biển.	approved	
+zee-beast	thủy quái	sinh-vat	Cách gọi gọn quái vật biển trong lời kể và hướng dẫn đi biển.	approved	
+zee-monster	quái vật biển	sinh-vat	Gần nghĩa zee-beast, giữ sắc thái "quái vật" của monster.	approved	
+Zee-Ztory	Zhuyện Biển	vat-pham	Chuyện biển mà Huffam thu mua. Giữ lối chơi chữ của ztory bằng "Zhuyện" và ghi CHOI-CHU.	approved	
+Zee-Ztories	Zhuyện Biển	vat-pham	Dạng số nhiều của Zee-Ztory. Giữ nguyên Zhuyện Biển.	approved	
+ztory	zhuyện	khai-niem	Từ story chèn z. Dùng "zhuyện" khi câu cố ý đùa về chính tả và ghi CHOI-CHU.	approved	
+ztories	zhuyện	khai-niem	Số nhiều của ztory. Dùng cùng lối chơi chữ "zhuyện".	approved	
+Zzoup	Zzúp	vat-pham	Món xúp kỳ quặc (quality). Chèn z theo van-phong 5 (zzoup → "zzúp", giữ hai chữ z như gốc), ghi CHOI-CHU	approved	
+zoul	linh zồn	khai-niem	Linh hồn trong lời người đeo mặt nạ. Thay phụ âm đầu của "hồn" bằng z và ghi CHOI-CHU.	approved	
+zzouls	linh zzồn	khai-niem	Dạng nhấn mạnh của zouls. Giữ hai chữ z và ghi CHOI-CHU.	approved	
+zider	rượu záo	vat-pham	Rượu táo của Đảo Thịt Cừu. Giữ trò đùa viết lệch rồi tự sửa "rượu záo" thành "rượu táo" và ghi CHOI-CHU.	approved	
+zong	khúc za	khai-niem	Dạng chơi chữ của song. Dùng "khúc za" thay "khúc ca" và ghi CHOI-CHU.	approved	
+Zong of the Zee	Khúc Za Biển Cả	vat-pham	Trường ca về biển do thuyền trưởng viết. Dùng "Khúc Za" để giữ cách chơi chữ của zong.	approved	
+zonar	máy zò âm	vat-pham	Máy dò âm của tàu ngầm. Dùng "máy zò âm" khi gốc chèn z và ghi CHOI-CHU.	approved	
+Old Zailors	Lão Thủy Thủ	phe	Tên nhóm thủy thủ già ngồi thiền ở một thành dưới nước. Viết hoa như tên riêng.	approved	
 Sunless Sea	Sunless Sea	giao-dien	Tên trò chơi, tiền tố một số quality. Giữ nguyên	approved	
 Souls	Linh Hồn	vat-pham	Hàng hoá linh hồn (Crate of Human Souls → Thùng Linh Hồn Người). Chỉ áp khi viết hoa là hàng hoá	approved	
 Romantic Literature	Văn Chương Lãng Mạn	vat-pham	Sách truyện tình, hàng bị Bộ Thuần Phong Mỹ Tục để ý	approved	
@@ -442,3 +442,65 @@ Long-Box	Rương Dài	vat-pham	Rương dài (Soothe & Cooper Long-Box) giữ th�
 Long-Boxes	Rương Dài	vat-pham	Số nhiều bất quy tắc (-es) của Long-Box, cùng bản Việt	approved	
 Empire	Đế Quốc	phe	Viết hoa "the Empire": thường là Đế Quốc Bàn Tay, có khi là đế quốc của Nữ Hoàng; đọc ngữ cảnh. Chỉ áp khi viết hoa; "empire" chung chung dịch "đế quốc" viết thường	approved	
 Caminus Yards	Xưởng Tàu Caminus	dia-danh	Xưởng tàu (cửa hàng mua tàu). Dịch phần chung, giữ tên	approved	
+prow light	đèn mũi tàu	vat-pham	Đèn ở mũi tàu. Cũng dùng cho prow-lamp khi nhắc đến công dụng chiếu sáng.	approved	
+log book	sổ hải trình	giao-dien	Sổ hiển thị nhật trình ngay dưới biểu tượng ngọn đèn. Phân biệt với mục tiêu trong Nhật ký hành trình.	approved	
+firing solution	đường ngắm	co-che	Đường ngắm mà thủy thủ đoàn phải chỉnh trước khi bắn pháo.	approved	
+deck gun	pháo boong	vat-pham	Khẩu pháo trên boong. Deck ở đây chỉ vị trí.	approved	
+Sonar	máy dò âm	giao-dien	Tiêu đề hướng dẫn 34 dùng "Máy dò âm". Trong câu viết "máy dò âm". Khi gốc chơi chữ zonar, dùng "máy zò âm".	approved	
+zee-cliffs	vách đá ven biển	dia-danh	Vách đá ven biển nơi khai thác than. Danh từ chung, viết thường trong câu.	approved	
+Abyss of Graves	Vực Mồ Mả	dia-danh	Tên vực ở bậc 4 của Lễ Vực Thẳm.	approved	
+Abyss of Pyres	Vực Giàn Thiêu	dia-danh	Tên vực ở bậc 2 của Lễ Vực Thẳm.	approved	
+Abyss of Pomegranates	Vực Thạch Lựu	dia-danh	Tên vực ở bậc 3 của Lễ Vực Thẳm.	approved	
+Abyss of Scriptures	Vực Kinh Sách	dia-danh	Tên vực ở bậc 1 của Lễ Vực Thẳm. Scriptures chỉ kinh sách nói chung.	approved	
+Shore Leave	Lên Bờ Nghỉ Ngơi	co-che	Lựa chọn lên bờ để giảm Kinh Hãi. Dùng cụm động từ như tên lựa chọn.	approved	
+false-star	vì sao giả	khai-niem	Đốm sáng trên vòm hang, trông như sao trên trời.	approved	
+glim-lamp	đèn glim	vat-pham	Loại đèn dùng glim. Phân biệt tên loại đèn với vị trí đèn mũi tàu.	approved	
+zee-wrack	rong biển trôi dạt	khai-niem	Rong biển trôi theo sóng. Đảo trật tự từ cho hợp cảnh, phân biệt với thành Wrack.	approved	
+St Erasmus	Thánh Erasmus	nhan-vat	Giữ tên vị thánh trong tiếng hô của thủy thủ khi thấy chớp xanh.	approved	
+Observation Dome	Vòm Quan Sát	dia-danh	Vòm quan sát trên tàu ngầm. Viết hoa khi dùng như tên khoang.	approved	
+Ironclad Will	Di Chúc Sắt Đá	vat-pham	Di chúc cho phép để lại gia bảo cho người kế nghiệp.	approved	
+Heirloom	Gia Bảo	vat-pham	Kỷ vật để lại cho người kế nghiệp theo Di Chúc Sắt Đá.	approved	
+Unforgiving	Khắc Nghiệt	giao-dien	Tên chế độ chơi chỉ có ô tự động lưu. Chỉ áp khi là tên chế độ.	approved	
+Merciful	Khoan Dung	giao-dien	Tên chế độ chơi cho phép lưu chủ động. Chỉ áp khi là tên chế độ.	approved	
+Gaston's Lampery	Gaston's Lampery	dia-danh	Tên cơ sở của Gaston ở London. Giữ nguyên tên vì chưa rõ chức năng của cơ sở.	approved	
+Southern Archipelago	Quần Đảo Phương Nam	dia-danh	Quần đảo ở phía nam được nhắc đến khi tuyển thủy thủ.	approved	
+Admiralty's Survey Office	Phòng Khảo Sát Bộ Hải Quân	dia-danh	Nơi Bộ Hải Quân thu mua tin tức từ các thuyền trưởng.	approved	
+University	Viện Đại Học	dia-danh	Tên trường ở London, nơi tiếp nhận Bí Mật và mẫu vật. Chỉ áp khi chỉ trường này.	approved	
+Maritime Liaison	Liên Lạc Viên Hàng Hải	nhan-vat	Người tiếp nhận mẫu vật ở Viện Đại Học. Xưng tôi, gọi thuyền trưởng. Lời kể giữ sự lưỡng lự về giới tính.	approved	
+Drydock	Ụ Khô	dia-danh	Nơi đưa tàu lên cạn để sửa. Viết hoa trong tên địa điểm, viết thường khi nói về ụ tàu nói chung.	approved	
+Tomb-Colonist	dân Thuộc Địa Mộ	phe	Người quấn băng chuyển đến Thuộc Địa Mộ. Tên quality viết Dân Thuộc Địa Mộ. Khi đếm, dùng "một người dân Thuộc Địa Mộ".	approved	
+Special Constables	Cảnh Binh Đặc Biệt	phe	Đội cảnh binh mặc đồng phục đen, đeo phù hiệu Bộ Thuần Phong Mỹ Tục.	approved	
+Veiled Lady	Quý Bà Che Mạng	nhan-vat	Người đàn bà che mạng trong xe ngựa đen. Ra lệnh cụt lủn, lời kể dùng bà ta.	approved	
+Mercies	những Kẻ Nhân Từ	phe	Biệt danh mỉa mai của hai người quấn băng trên xe ngựa. Người lên tiếng xưng tôi, gọi thuyền trưởng.	approved	
+Power	Thế Lực	khai-niem	Chỉ áp khi viết hoa để chỉ thế lực mà người đàn bà vận váy vàng phụng sự.	approved	
+Backmost Stairs	Cầu Thang Hậu	dia-danh	Lối bí mật trên các mái nhà ở Flit do Slivvy chỉ đường.	approved	
+St Cyriac's College	Học Viện Thánh Cyriac	dia-danh	Học viện cùng Bộ Thuần Phong Mỹ Tục hiệu đính kinh sách.	approved	
+Church	Giáo Hội	phe	Chỉ áp khi viết hoa để chỉ tổ chức tôn giáo. Công trình dùng "nhà thờ".	approved	
+Midnighter	Tu Sĩ Nửa Đêm	chuc-danh	Tu sĩ phụng sự Thánh Joshua. Xưng chúng tôi, gọi thuyền trưởng, lời kể dùng vị Tu Sĩ Nửa Đêm.	approved	
+irrigo	irrigo	khai-niem	Tên một màu có thể khiến người ta quên. Giữ nguyên chính tả và viết thường trong câu.	approved	
+Shrine of St Joshua	Miếu Thờ Thánh Joshua	dia-danh	Miếu thờ thường xuyên dời chỗ. Dùng Miếu Thờ khi gọi tắt tên riêng.	approved	
+Stolen River	Sông Bị Đánh Cắp	dia-danh	Con sông dưới chân dãy bậc dẫn đến miếu Thánh Joshua.	approved	
+Supplies for the Work	Đồ Tiếp Tế cho Đại Sự	vat-pham	Món hàng đem giao ở lò vôi. Phân biệt với tài nguyên Lương Thực nhận lại sau khi giao.	approved	
+Burning-Eyed Student	Sinh Viên Mắt Rực Lửa	nhan-vat	Sinh viên đón hàng ở lò vôi. Xưng chúng tôi, gọi thuyền trưởng, lời kể dùng cô ta.	approved	
+Watchmaker's Hill	Đồi Thợ Đồng Hồ	dia-danh	Đồi cạnh các lò vôi bỏ hoang ở London.	approved	
+the Day	Ngày Ấy	khai-niem	Chỉ áp khi Day viết hoa trong lời những người vô chính phủ về ngày họ chờ đợi.	approved	
+Scrimshaw Chronicler	Sử Gia Khắc Xương	nhan-vat	Người khắc xương và kể chuyện. Xưng tôi, gọi thuyền trưởng, lời kể dùng anh ta.	approved	
+Bone-Chronicler	Sử Gia Xương Cốt	nhan-vat	Nghệ danh của Sử Gia Khắc Xương khi lên sân khấu xem bói.	approved	
+Medusa's Head	Đầu Medusa	dia-danh	Tên quán rượu. Trong câu dùng "quán Đầu Medusa".	approved	
+Rose-Market	Phiên Chợ Hoa Hồng	dia-danh	Phiên chợ nhóm họp trên Bến Roser, khác với thực thể Chợ.	approved	
+Roser's Wharf	Bến Roser	dia-danh	Bến ở London nơi họp Phiên Chợ Hoa Hồng. Giữ nguyên Roser trong tên bến.	approved	
+Blemmigan Gallivanter	Blemmigan Lãng Tử	sinh-vat	Con Blemmigan có bộ ria vẽ bằng mực, có thể nhận lên tàu.	approved	
+Forgotten Quarter	Khu Phố Lãng Quên	dia-danh	Khu phố trong London Sa Ngã, nơi diễn ra câu chuyện của Ảo Thuật Gia.	approved	
+the Quarter	Khu Phố	dia-danh	Tên rút gọn của Forgotten Quarter. Chỉ áp khi câu đang nhắc lại địa danh này.	approved	
+Prisoner's Honey	Mật Ong Tù Nhân	vat-pham	Mật ong đưa cả thể xác lẫn tâm trí người nằm mơ đến nơi khác.	approved	
+Rosers	Người Hoa Hồng	phe	Dân tộc phụng sự Parabola, từng mở con đường hoa hồng.	approved	
+Mirror-Marches	Vùng Biên Gương	dia-danh	Miền giáp ranh ở rìa Parabola, sau những tấm gương.	approved	
+caravanserai	lữ quán	dia-danh	Lữ quán ở rìa Khu Phố. Dùng như danh từ chung.	approved	
+Satisfied Magician	Ảo Thuật Gia Mãn Nguyện	nhan-vat	Dạng Ảo Thuật Gia đã thỏa nguyện. Xưng tôi, gọi thuyền trưởng, lời kể dùng ông ta.	approved	
+Castle of Forests	Lâu Đài Rừng	dia-danh	Nơi xuất xứ của chiếc lá xanh ánh bạc mà Ảo Thuật Gia Lịch Lãm đem về.	approved	
+dream-serpent	rắn mộng	sinh-vat	Loài rắn trong mơ có thể chiếm thân xác người.	approved	
+sea-pheasant	gà lôi biển	sinh-vat	Tên gọi dùng để đánh lạc hướng thủy thủ về món ăn.	approved	
+Eyeless Skull	Sọ Không Mắt	vat-pham	Chiếc sọ nhiễm bức xạ irrigo có thể làm giảm chỉ số.	approved	
+Forgetful Archaeologist	Nhà Khảo Cổ Đãng Trí	nhan-vat	Người đổi sọ lấy Bí Mật. Gọi thuyền trưởng là ngài như khi tiếp một người lạ.	approved	
+Panther	Báo Đen	sinh-vat	Tên gọi tắt của Parabolan Panther. Chỉ áp khi chỉ con vật đồng hành này.	approved	
+Parabolan Panther	Báo Đen Parabola	sinh-vat	Con báo có thể đi cùng Ảo Thuật Gia vào Khu Phố Lãng Quên.	approved	
