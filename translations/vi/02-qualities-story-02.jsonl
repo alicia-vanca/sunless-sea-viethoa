@@ -78,7 +78,7 @@
 {"key": "qualities/root:126884/LevelDescriptionText", "hash": "757b5c41f095", "vi": "1|Có người nhờ bạn chuyển lời đến Gaider's Mourn~2|Bạn đã chuyển lời", "status": "final", "note": ""}
 {"key": "qualities/root:126884/Name", "hash": "47d34a311a0c", "vi": "Gant Pole: Lời Nhắn của Người Chết", "status": "final", "note": ""}
 {"key": "qualities/root:127206/Description", "hash": "d2667bec6158", "vi": "Ông ta rất mực bận tâm đến chuyện tâm linh.", "status": "final", "note": ""}
-{"key": "qualities/root:127206/Name", "hash": "44ed9cf54d9c", "vi": "Low Barnet: Mục Sư Rong Ruổi", "status": "final", "note": "Rút danh hiệu trong nhãn. Trong lời kể dùng Mục Sư Lang Thang."}
+{"key": "qualities/root:127206/Name", "hash": "44ed9cf54d9c", "vi": "Low Barnet: Mục Sư Rong Ruổi", "status": "final", "note": ""}
 {"key": "qualities/root:127207/ChangeDescriptionText", "hash": "99df941b0fb3", "vi": "25|Mục Sư muốn tìm hiểu thêm về quả chuông ở Low Barnet.~20|Bạn đã đưa một Mục Sư Lang Thang đến Low Barnet.~10|Bạn đã đón một Mục Sư Lang Thang lên tàu.~100|Quả chuông ở Low Barnet đã nuốt chửng Mục Sư.~30|Mục Sư đã sẵn sàng rời Low Barnet.~40|Bạn đã đưa Mục Sư đến Đá Tu Viện.~50|Bạn đã đưa Mục Sư đến Đảo Mục Đồng~35|Mục Sư muốn đến Đá Tu Viện.~45|Mục Sư muốn đến Đảo Mục Đồng", "status": "final", "note": ""}
 {"key": "qualities/root:127207/Description", "hash": "157b98edd7ad", "vi": "Bạn đang giúp một Nhà Thần Học Tham Lam.", "status": "final", "note": ""}
 {"key": "qualities/root:127207/LevelDescriptionText", "hash": "93bfe1b1daad", "vi": "10|Đang đưa một Mục Sư Lang Thang đến Low Barnet~20|Bạn đã đưa một Mục Sư Lang Thang đến Low Barnet~30|Mục Sư Lang Thang đã sẵn sàng rời Low Barnet~40|Bạn đã đưa Mục Sư đến Đá Tu Viện~50|Bạn đã đưa Mục Sư đến Đảo Mục Đồng~100|Quả chuông ở Low Barnet đã nuốt chửng Mục Sư~35|Đang đưa một Mục Sư Lang Thang đến Đá Tu Viện~45|Đang đưa một Mục Sư Lang Thang đến Đảo Mục Đồng~25|Mục Sư muốn tìm hiểu thêm về quả chuông ở Low Barnet", "status": "final", "note": ""}
@@ -110,7 +110,7 @@
 {"key": "qualities/root:127270/Description", "hash": "8cf020c1eb22", "vi": "Từ chính con tàu bạn đẩy vào chỗ chết. Dâng nó ở Wrack, có lẽ bạn sẽ được nếm rong tơ duyên - nếm vị tình yêu. ", "status": "final", "note": ""}
 {"key": "qualities/root:127270/Name", "hash": "393580d52b38", "vi": "Wrack: Phế Liệu", "status": "final", "note": ""}
 {"key": "qualities/root:127271/ChangeDescriptionText", "hash": "8defb3f3cc31", "vi": "1|Thành phố lâm cảnh túng thiếu.~17|Thành phố đang phồn thịnh!", "status": "final", "note": ""}
-{"key": "qualities/root:127271/Description", "hash": "2dd00330dcab", "vi": "Dân phá tàu sống nhờ những con tàu họ đánh đắm. Họ sống ra sao?", "status": "final", "note": ""}
+{"key": "qualities/root:127271/Description", "hash": "2dd00330dcab", "vi": "Bọn Phá Tàu sống nhờ những con tàu chúng đánh đắm. Dạo này chúng sống ra sao?", "status": "final", "note": ""}
 {"key": "qualities/root:127271/LevelDescriptionText", "hash": "0f09a187218c", "vi": "17|Thành Phố Khoái Lạc\t~10|Thành Phố Chật Vật~13|Thành Phố Cầm Cự~1|Thành Phố Túng Thiếu", "status": "final", "note": ""}
 {"key": "qualities/root:127271/Name", "hash": "3397b810afb7", "vi": "Wrack: Tình Cảnh Đô Thành", "status": "final", "note": ""}
 {"key": "qualities/root:127272/ChangeDescriptionText", "hash": "b703870fc473", "vi": "5|Vua Mỹ Lệ chẳng dễ gì chịu nhường tấm gương.~10|Bạn có thể nói chuyện với Bourdain trên tàu.~15|Bạn đã chiêu mộ Bourdain.", "status": "final", "note": ""}
@@ -166,7 +166,7 @@
 {"key": "qualities/root:127575/Name", "hash": "8418e7ff2f42", "vi": "Anthe: Tin Mật Nở Hoa", "status": "final", "note": "CHOI-CHU: gợi cả tin tình báo lẫn sự nở hoa ở Anthe."}
 {"key": "qualities/root:127591/ChangeDescriptionText", "hash": "bc6633aa3338", "vi": "1|Bạn có một lá thư quan trọng cần chuyển.~2|Chẳng bao giờ có ai biết đâu. Phải không?~3|Lúc bạn nhận thư thì thư đã bóc rồi.", "status": "final", "note": ""}
 {"key": "qualities/root:127591/Description", "hash": "c94b90e0121b", "vi": "Bạn có một tin quan trọng cần chuyển. [Xem thư trong hành trang để biết nơi nhận.]", "status": "final", "note": ""}
-{"key": "qualities/root:127591/LevelDescriptionText", "hash": "fc6dcfcc12b0", "vi": "1|Bạn có một lá thư quan trọng cần chuyển.~2|Bạn đã lén đọc thư.~3|Rõ ràng có người đã bóc thư.", "status": "final", "note": ""}
+{"key": "qualities/root:127591/LevelDescriptionText", "hash": "fc6dcfcc12b0", "vi": "1|Bạn có một lá thư quan trọng cần chuyển.~2|Bạn đã lén đọc thư.~3|Rõ là thư đã bị bóc.", "status": "final", "note": ""}
 {"key": "qualities/root:127591/Name", "hash": "df9fc0401406", "vi": "Undercrow: Chuyển Thư", "status": "final", "note": ""}
 {"key": "qualities/root:127605/ChangeDescriptionText", "hash": "a73f580d545d", "vi": "1|Bạn đang dự Điệu Vũ Lặng Thinh!~2|Bạn đang dự Giờ Ta Soi Bóng!~3|Bạn đang dự Lễ Cầu Vồng!", "status": "final", "note": ""}
 {"key": "qualities/root:127605/Description", "hash": "17c1394aa500", "vi": "Đêm nay mở hội gì?", "status": "final", "note": ""}
@@ -187,14 +187,14 @@
 {"key": "qualities/root:127622/Name", "hash": "4d89efd36330", "vi": "Wrack: Thị Kiến từ Cốc", "status": "final", "note": ""}
 {"key": "qualities/root:127653/Description", "hash": "ad74154b35b6", "vi": "Trông giống một bộ lễ phục ban ngày vừa trút bỏ hơn là một cái xác. Dẫu sao, người anh em của Lorenzo ở Cảng Demeaux hẳn cũng muốn biết tin.", "status": "final", "note": ""}
 {"key": "qualities/root:127653/Name", "hash": "bfa954ec902a", "vi": "Undercrow: Vỏ Xác Lorenzo", "status": "final", "note": ""}
-{"key": "qualities/root:127661/ChangeDescriptionText", "hash": "9d9aa909bf75", "vi": "1|Sọ người thì thầm~11|Xương khua lách cách~31|Bóng tối chập chờn~41|Chuyện đến hồi kết~51|Tim lỡ nhịp~61|Đế quốc sụp đổ~21|Xác thịt rã rời~71|Ánh sáng lụi dần~81|Tình yêu chết~91|Giấc mơ nói dối~100|Ký ức gạt người", "status": "final", "note": ""}
+{"key": "qualities/root:127661/ChangeDescriptionText", "hash": "9d9aa909bf75", "vi": "1|Sọ người thì thầm~11|Xương khua lách cách~31|Bóng chập chờn~41|Chuyện đến hồi kết~51|Tim lỡ nhịp~61|Đế quốc sụp đổ~21|Xác thịt rã rời~71|Ánh sáng lụi dần~81|Tình yêu chết~91|Giấc mơ nói dối~100|Ký ức gạt người", "status": "final", "note": ""}
 {"key": "qualities/root:127661/LevelDescriptionText", "hash": "bc4fe16b785f", "vi": "1|Quanh bạn là tàn tích của biết bao câu chuyện", "status": "final", "note": ""}
 {"key": "qualities/root:127661/Name", "hash": "3255cb7732c9", "vi": "Lại Một Ngày: Xương Tàn và Chuyện Rợn", "status": "final", "note": ""}
 {"key": "qualities/root:127691/Description", "hash": "7c18863bd1f6", "vi": "Kỷ vật từ một trong những ca cắt bỏ của Người Thừa Kế Cladery.", "status": "final", "note": ""}
 {"key": "qualities/root:127691/Name", "hash": "19f61d5fa971", "vi": "Kỷ Vật Cladery", "status": "final", "note": ""}
 {"key": "qualities/root:127692/Description", "hash": "0470e2f858b5", "vi": "Bạn từng gặp cha của Người Thừa Kế Cladery.", "status": "final", "note": ""}
 {"key": "qualities/root:127692/Name", "hash": "779886b713e2", "vi": "Quen Cha Người Thừa Kế Cladery", "status": "final", "note": ""}
-{"key": "qualities/root:127693/Description", "hash": "2da5a3ab0504", "vi": "Bạn đã để Người Thừa Kế Cladery biến một người đưa thư thành người không còn đưa thư nữa.", "status": "final", "note": ""}
+{"key": "qualities/root:127693/Description", "hash": "2da5a3ab0504", "vi": "Bạn đã để Người Thừa Kế Cladery biến một phu trạm thành kẻ chẳng còn là phu trạm nữa.", "status": "final", "note": ""}
 {"key": "qualities/root:127693/Name", "hash": "50ed31987f57", "vi": "Cladery Chữa Trị: Nuncio", "status": "final", "note": ""}
 {"key": "qualities/root:127702/ChangeDescriptionText", "hash": "8ba23482ab73", "vi": "1|Dân Nook sẽ ghi công bạn đã dẹp yên những cơn chấn động và tìm ra lũ trẻ.~2|Bạn đã dẹp yên những cơn chấn động của Hàm Ngoác, cứu lũ trẻ và mặc cho Số Phận định đoạt lũ thủ phạm. Dân Nook sẽ coi bạn như người nhà.", "status": "final", "note": ""}
 {"key": "qualities/root:127702/Description", "hash": "b246f76ad480", "vi": "Bạn đã giúp dân Nook một việc lớn. Họ đỡ chướng mắt khi thấy bạn hơn khi thấy những kẻ miệng sủi bọt khác. ", "status": "final", "note": ""}
@@ -321,7 +321,7 @@
 {"key": "qualities/root:128495/Name", "hash": "6395b84f9582", "vi": "Nook: Ký Ức của Quái Thú", "status": "final", "note": ""}
 {"key": "qualities/root:128505/ChangeDescriptionText", "hash": "e82de8e407fe", "vi": "1|Trên đường đến Gant Pole, Khách Hành Hương Lạc Lối yên vị trên giường tàu, lòng thoáng chút mãn nguyện", "status": "final", "note": ""}
 {"key": "qualities/root:128505/Description", "hash": "e399bb9da899", "vi": "Bà ta có lý do để đến Scrimshander. Và có lý do để đi Gant Pole. Bà ta gần như chắc chắn là thế. ", "status": "final", "note": ""}
-{"key": "qualities/root:128505/Name", "hash": "5124f93e26fd", "vi": "Scrimshander: Kẻ Hành Hương", "status": "final", "note": ""}
+{"key": "qualities/root:128505/Name", "hash": "5124f93e26fd", "vi": "Scrimshander: Khách Lạc Lối", "status": "final", "note": ""}
 {"key": "qualities/root:128524/Description", "hash": "8e93efe29663", "vi": "Chẳng cần ai giảng giải. Về tàu ngầm, bạn là người sành sỏi.", "status": "final", "note": ""}
 {"key": "qualities/root:128524/Name", "hash": "6702dd0e8dd0", "vi": "Am Tường Tàu Ngầm", "status": "final", "note": ""}
 {"key": "qualities/root:128548/Description", "hash": "aed42e28e135", "vi": "Một mảnh cắt ra từ Chợ, thuộc về bạn theo đúng luật.", "status": "final", "note": ""}

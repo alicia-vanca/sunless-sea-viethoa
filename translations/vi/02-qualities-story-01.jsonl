@@ -36,7 +36,7 @@
 {"key": "qualities/root:109921/Description", "hash": "aca285b88f66", "vi": "Lắng nghe.", "status": "final", "note": ""}
 {"key": "qualities/root:109921/Name", "hash": "c3989179556d", "vi": "Sunless Sea: Lời Khuyên cho Hoa Tiêu", "status": "final", "note": ""}
 {"key": "qualities/root:109947/Description", "hash": "bbe111d6e7a6", "vi": "Bạn đã gửi gắm số phận mình cho lũ chuột.", "status": "final", "note": ""}
-{"key": "qualities/root:109947/LevelDescriptionText", "hash": "b2d498dc13ee", "vi": "1|Bạn chọn giúp loài chuột~3|Bạn đã giảng hòa cho chuột và chuột lang~2|Bạn không giảng hòa được cho chuột và chuột lang~4|Tình hình trên Đảo Pigmote đã đổi khác", "status": "final", "note": ""}
+{"key": "qualities/root:109947/LevelDescriptionText", "hash": "b2d498dc13ee", "vi": "1|Bạn chọn giúp loài chuột~3|Bạn đã giảng hòa cho chuột và chuột lang~2|Bạn không thể giảng hòa cho chuột và chuột lang~4|Tình thế trên Đảo Pigmote đã đổi thay", "status": "final", "note": ""}
 {"key": "qualities/root:109947/Name", "hash": "7397af843aef", "vi": "Hồi Ký: Sắp Thành Chuột", "status": "final", "note": ""}
 {"key": "qualities/root:109950/Description", "hash": "90a7ac18b6d2", "vi": "Anh em ruột với Người Giữ Gương Chính Phía Tây, mê rượu và mê cả những chàng trai mắt huyền.", "status": "final", "note": ""}
 {"key": "qualities/root:109950/Name", "hash": "c2a568c2059f", "vi": "Varchas: Tay Thắp Đèn Trễ Giờ", "status": "final", "note": ""}
@@ -150,7 +150,7 @@
 {"key": "qualities/root:112812/Description", "hash": "756c2c8b62d3", "vi": "\"Mang cho ta chút đá lửa để làm quân Vuốt mới,\" Nguyên Lý nói", "status": "final", "note": "CHOI-CHU: Paw thiếu một chữ so với Pawn, dùng Vuốt gần vần với Tốt."}
 {"key": "qualities/root:112812/Name", "hash": "db3b98d4cff7", "vi": "Tàn Cuộc Nguyên Lý: Chút Đá Lửa", "status": "final", "note": ""}
 {"key": "qualities/root:112813/Description", "hash": "9c2874e5bd58", "vi": "\"Mang cho ta một Tượng Thần Tỉnh Giấc để làm quân Tượng mới,\" Nguyên Lý nói", "status": "final", "note": ""}
-{"key": "qualities/root:112813/Name", "hash": "d7061d426415", "vi": "Tàn Cuộc Nguyên Lý: Tượng Thức", "status": "final", "note": "Rút tên quân cờ cho vừa nhãn. Mô tả ghi đủ Tượng Thần Tỉnh Giấc."}
+{"key": "qualities/root:112813/Name", "hash": "d7061d426415", "vi": "Tàn Cuộc Nguyên Lý: Tượng Thức", "status": "final", "note": ""}
 {"key": "qualities/root:112814/Description", "hash": "280607441c96", "vi": "\"Và mang cho ta một Lõi Fluke. Để làm quân Ruột Thịt của ta.\"", "status": "final", "note": "CHOI-CHU: Kin thiếu một chữ so với King, giữ nghĩa thân tộc và gọi là quân để gợi bàn cờ."}
 {"key": "qualities/root:112814/Name", "hash": "e3db8ec17be4", "vi": "Tàn Cuộc Nguyên Lý: Lõi Fluke", "status": "final", "note": ""}
 {"key": "qualities/root:113081/ChangeDescriptionText", "hash": "23b02ea88a77", "vi": "1|Chuông Tháp thứ nhất đã ngân.~2|Chuông Tháp thứ hai đã ngân.~3|Chuông Tháp thứ ba đã ngân.~4|Chuông Tháp thứ tư đã ngân.~5|Chuông Tháp thứ năm đã ngân: chiều xuống.~6|Đêm rồi, dẫu ở Varchas chẳng có bóng tối. Đến giờ ngủ.~7|Đã hết hạn lưu lại Varchas. Đến lúc đi rồi. Hẹn lần sau.", "status": "final", "note": ""}
@@ -186,7 +186,7 @@
 {"key": "qualities/root:113638/Name", "hash": "d4f7f0488df0", "vi": "Hồi Ký: Cơn Say Biển", "status": "final", "note": ""}
 {"key": "qualities/root:114105/Description", "hash": "718531342fbf", "vi": "Bạn có gián điệp ở Trái Tim Khả Hãn.", "status": "final", "note": ""}
 {"key": "qualities/root:114105/LevelDescriptionText", "hash": "05ffd54b5900", "vi": "1|Một kẻ đưa tin nhát gan~6|Tai mắt trong các cung điện~3|Vài tay gián điệp~2|Những đầu mối thận trọng~5|Lợi thế nhà nghề~7|Một mạng lưới bậc thầy~4|Một mạng lưới ra trò", "status": "final", "note": ""}
-{"key": "qualities/root:114105/Name", "hash": "d347f04e1cb7", "vi": "Mạng Lưới: Tim Khả Hãn", "status": "final", "note": "Rút Trái Tim Khả Hãn trong nhãn. Giữ đủ địa danh ở mô tả."}
+{"key": "qualities/root:114105/Name", "hash": "d347f04e1cb7", "vi": "Mạng Lưới: Tim Khả Hãn", "status": "final", "note": ""}
 {"key": "qualities/root:114125/Description", "hash": "292427a476ba", "vi": "KÌA HỖN MANG ĐẾ QUỐC ĐÁNG KHIẾP CỦA NGƯƠI ĐÃ PHỤC HƯNG ÁNH SÁNG LỤI TÀN TRƯỚC LỜI NGƯƠI XÓA SẠCH MUÔN LOÀI", "status": "final", "note": ""}
 {"key": "qualities/root:114125/Name", "hash": "afaad05b7e11", "vi": "Bá Quyền: Vô Chính Phủ", "status": "final", "note": ""}
 {"key": "qualities/root:114126/Description", "hash": "f6440bd37a9f", "vi": "Thế lực Hãn Quốc ngày một lớn.", "status": "final", "note": ""}
@@ -249,7 +249,7 @@
 {"key": "qualities/root:115585/Description", "hash": "80a3b66a4507", "vi": "Bạn đã gieo blemmigan ở Bóng Khả Hãn.", "status": "final", "note": ""}
 {"key": "qualities/root:115585/Name", "hash": "bb3526c65b3e", "vi": "Gieo Giống: Bóng Khả Hãn", "status": "final", "note": ""}
 {"key": "qualities/root:115586/Description", "hash": "4fb1502d413b", "vi": "Bạn đã gieo blemmigan ở Trái Tim Khả Hãn.", "status": "final", "note": ""}
-{"key": "qualities/root:115586/Name", "hash": "8e0c82174945", "vi": "Gieo Giống: Tim Khả Hãn", "status": "final", "note": "Rút Trái Tim Khả Hãn trong nhãn. Giữ đủ địa danh ở mô tả."}
+{"key": "qualities/root:115586/Name", "hash": "8e0c82174945", "vi": "Gieo Giống: Tim Khả Hãn", "status": "final", "note": ""}
 {"key": "qualities/root:115587/Description", "hash": "7d7157369356", "vi": "Bạn đã gieo blemmigan ở Cảng Carnelian.", "status": "final", "note": ""}
 {"key": "qualities/root:115587/Name", "hash": "c87ff0e745c9", "vi": "Gieo Giống: Cảng Carnelian", "status": "final", "note": ""}
 {"key": "qualities/root:115588/Description", "hash": "7f43795bb906", "vi": "Bạn đã gieo blemmigan ở Chelonate.", "status": "final", "note": ""}
@@ -348,7 +348,7 @@
 {"key": "qualities/root:124236/Name", "hash": "c4b92247a24c", "vi": "Hồi Ký: Hơn Cả Cái Chết", "status": "final", "note": ""}
 {"key": "qualities/root:124538/ChangeDescriptionText", "hash": "5604e7a362d3", "vi": "0|Phiên Chợ Hoa Hồng đã tạm tan.~1|Phiên Chợ Hoa Hồng tấp nập trên Bến Roser. Hôm nay sẽ có ai đến?", "status": "final", "note": ""}
 {"key": "qualities/root:124538/Description", "hash": "c4f2f9c5e296", "vi": "Trên Bến Roser, phiên chợ dành cho giới sưu tầm và những kẻ lập dị đông nghịt người.", "status": "final", "note": ""}
-{"key": "qualities/root:124538/Name", "hash": "cf21168eb8e8", "vi": "Ngày: Phiên Chợ Hoa Hồng", "status": "final", "note": "Rút tiền tố Lại Một Ngày để giữ tên phiên chợ trong nhãn."}
+{"key": "qualities/root:124538/Name", "hash": "cf21168eb8e8", "vi": "Ngày: Phiên Chợ Hoa Hồng", "status": "final", "note": ""}
 {"key": "qualities/root:124601/Description", "hash": "750697247e78", "vi": "Bạn đang chơi phiên bản mới của Đảo Thịt Cừu", "status": "final", "note": ""}
 {"key": "qualities/root:124601/Name", "hash": "fc789c44f39e", "vi": "Đảo Thịt Cừu Mới", "status": "final", "note": ""}
 {"key": "qualities/root:124602/Description", "hash": "96ae7dc5a07e", "vi": "Tay Đấm có việc mới giao cho bạn.", "status": "final", "note": ""}
@@ -383,7 +383,7 @@
 {"key": "qualities/root:125664/ChangeDescriptionText", "hash": "429deaa35581", "vi": "1|Bạn đã nhận chở Người Học Việc Bền Bỉ tới Hốc Tinh Thể Lớn.", "status": "final", "note": ""}
 {"key": "qualities/root:125664/Description", "hash": "333af3ed4f1e", "vi": "Thầy anh ta đã đi rất xa để theo đuổi một điếu xì gà.", "status": "final", "note": ""}
 {"key": "qualities/root:125664/LevelDescriptionText", "hash": "3b077ffcc8d8", "vi": "1|Một chàng trai chán chường trên đường tới Hốc Tinh Thể Lớn~2|Một chàng trai đang bình phục trên đường tới Hốc Tinh Thể Lớn", "status": "final", "note": ""}
-{"key": "qualities/root:125664/Name", "hash": "bf717f1831fa", "vi": "Cổng Hồng: Học Việc Bền Bỉ", "status": "final", "note": "Lược chữ Người trong nhãn. Lời kể giữ đủ Người Học Việc Bền Bỉ."}
+{"key": "qualities/root:125664/Name", "hash": "bf717f1831fa", "vi": "Cổng Hồng: Học Việc Bền Bỉ", "status": "final", "note": ""}
 {"key": "qualities/root:125665/Description", "hash": "8f9f80adb3cb", "vi": "Với ông ta, mỗi giây trong từng phút, từng giờ, từng ngày, từng tuần, từng tháng, từng năm đều là cực hình.", "status": "final", "note": ""}
 {"key": "qualities/root:125665/LevelDescriptionText", "hash": "47d5d153508d", "vi": "1|Ông ta chẳng đợi mãi đâu~16|Ông ta không thể đợi thêm nữa", "status": "final", "note": ""}
 {"key": "qualities/root:125665/Name", "hash": "4e5894671084", "vi": "Cổng Hồng: Chủ Tiệm Thuốc Lá Sốt Ruột", "status": "final", "note": ""}

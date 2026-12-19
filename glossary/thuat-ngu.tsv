@@ -568,7 +568,7 @@ Scorpion	Bọ Cạp	vat-pham	Tên mẫu pháo đuôi tàu, không áp cho con v�
 D__nation	Ch__ Tiệt	vat-pham	Tên khí cụ. Giữ hai dấu gạch dưới che tiếng rủa.	approved	
 Chequered Character	Gã Đen Trắng	nhan-vat	Hành khách tới Nguyên Lý San Hô. Đen trắng gợi lai lịch lẫn bàn cờ.	approved	
 Another Day	Lại Một Ngày	co-che	Tiền tố tên sự kiện hoặc trạng thái theo ngày, không bắt buộc trong câu thường. Riêng tên phiên chợ 124538 rút tiền tố thành Ngày.	approved	
-Wakeful Idol	Tượng Thần Tỉnh Giấc	vat-pham		approved	
+Wakeful Idol	Tượng Thần Tỉnh Giấc	vat-pham	Riêng nhãn 112813 dùng Tượng Thức. Mô tả ghi đủ tên.	approved	
 Unstamped Crate of Human Souls	Thùng Hồn Người Chưa Đóng Dấu	vat-pham		approved	
 Sapphires	Lam Ngọc	vat-pham		approved	
 Laconic General	Nữ Tướng Kiệm Lời	nhan-vat	Người đặt tên Bờ Biển Carnelian.	approved	
@@ -866,7 +866,7 @@ Moth Mask	Mặt Nạ Bướm Đêm	vat-pham	Mặt nạ ở Visage.	approved
 Mask of the Risen Sun	Mặt Nạ Mặt Trời Lên	vat-pham	Mặt nạ ở Visage.	approved	
 Sacred Mysteries	Huyền Nhiệm Thiêng Liêng	khai-niem	Nghi thức ở Visage.	approved	
 Mysteries	Huyền Nhiệm	khai-niem	Nghi thức ở Visage.	approved	
-Anarchists	Phái Vô Chính Phủ	phe		approved	
+Anarchists	Phái Vô Chính Phủ	phe	Riêng nhãn ngắn 114125 dùng Vô Chính Phủ.	approved	
 Sovereign Island	Đảo Đế Vương	dia-danh		approved	
 Hearthsake Island	Đảo Hearthsake	dia-danh		approved	
 Ash Isthmus	Eo Đất Tro	dia-danh		approved	
@@ -945,7 +945,7 @@ Rite of Hearths	Lễ Bếp Lửa	khai-niem		approved
 Rite of Feasting	Lễ Yến Tiệc	khai-niem		approved	
 Rite of Solace	Lễ An Ủi	khai-niem		approved	
 Her Ladyship	Quý Bà	nhan-vat	Danh xưng của Quý Bà Áo Đen.	approved	
-Lost Pilgrim	Khách Hành Hương Lạc Lối	nhan-vat		approved	
+Lost Pilgrim	Khách Hành Hương Lạc Lối	nhan-vat	Riêng nhãn 128505 dùng Khách Lạc Lối. Thông báo ghi đủ danh hiệu.	approved	
 Unsettled Salvager	Nữ Thợ Trục Vớt Bất An	nhan-vat		approved	
 Royal Bethlehem	Khách Sạn Bethlehem Hoàng Gia	dia-danh	Nơi chăm nom Nữ Thợ Trục Vớt Bất An.	approved	
 Severe Chemist	Nhà Hóa Học Nghiêm Nghị	nhan-vat		approved	
