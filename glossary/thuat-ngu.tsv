@@ -287,7 +287,7 @@ Haunted Doctor	Bác Sĩ Bị Ám	nhan-vat	Sĩ quan bác sĩ bị hồn ma đeo b
 Determined Doctor	Bác Sĩ Quả Quyết	nhan-vat	Một bác sĩ có thể nhận làm sĩ quan XUNG-HO: Bác Sĩ Quả Quyết xưng tôi, gọi thuyền trưởng, lời kể dùng ông ta.	approved	
 Sigil-Ridden Navigator	Hoa Tiêu Nhiễm Ấn Chú	nhan-vat	Hoa tiêu bị các ấn chú bám như bệnh (gọi tắt "the Navigator"). "Nhiễm" giữ nghĩa "-ridden" XUNG-HO: Hoa Tiêu Nhiễm Ấn Chú xưng tôi, gọi thuyền trưởng, lời kể dùng anh ta.	approved	
 Sigil-Eaten Navigator	Hoa Tiêu Bị Ấn Chú Gặm	nhan-vat	Hoa tiêu khi ấn chú đã ăn sâu (giai đoạn sau của Sigil-Ridden Navigator) XUNG-HO: Hoa Tiêu Bị Ấn Chú Gặm xưng tôi, gọi thuyền trưởng, lời kể dùng anh ta.	approved	
-Sly Navigator	Hoa Tiêu Ranh Mãnh	nhan-vat	Một hoa tiêu có thể thuê	approved	
+Sly Navigator	Hoa Tiêu Ranh Mãnh	nhan-vat	Một hoa tiêu có thể thuê XUNG-HO: Hoa Tiêu Ranh Mãnh gọi thuyền trưởng, kể anh ta.	approved	
 Bandaged Poissonnier	Đầu Bếp Cá Quấn Băng	nhan-vat	Đầu bếp người Thuộc Địa Mộ, quấn băng (poissonnier = đầu bếp món cá). Tên quality gốc có khoảng trắng thừa ở cuối, glossary đã bỏ XUNG-HO: Đầu Bếp Cá Quấn Băng xưng tôi, gọi thuyền trưởng, lời kể dùng ông ta.	approved	
 Brisk Campaigner	Nhà Vận Động Nhanh Nhảu	nhan-vat	Sĩ quan nữ, người vận động cho các lý tưởng, tháo vát XUNG-HO: Nhà Vận Động Nhanh Nhảu xưng tôi, gọi thuyền trưởng, lời kể dùng bà ta.	approved	
 Indomitable Campaigner	Nhà Vận Động Bất Khuất	nhan-vat	Dạng phát triển của Brisk Campaigner XUNG-HO: Nhà Vận Động Bất Khuất xưng tôi, gọi thuyền trưởng, lời kể dùng bà ta.	approved	
@@ -1083,3 +1083,20 @@ Royal Marines	lính thủy đánh bộ Hoàng Gia	phe		approved
 Geode	Hốc Tinh Thể	dia-danh	Chỉ khối tinh thể ở căn cứ hải quân Trạm V.	approved	
 Bright-Eyed Sequencer	Tín Đồ Trình Tự Mắt Sáng	nhan-vat		approved	
 Sequencer	Tín Đồ Trình Tự	phe		approved	
+Riddlefisher	Người Câu Đố	nhan-vat	Câu vừa gợi việc thả cần vừa gợi câu đố.	approved	
+Game of Truths	Cuộc Chơi Sự Thật	khai-niem		approved	
+Helpful Riddlefisher	Người Câu Đố Tốt Bụng	nhan-vat	XUNG-HO: Người Câu Đố Tốt Bụng xưng chúng tôi, kể cô ta.	approved	
+Irridescence	kỳ Óng Ánh	khai-niem	Trong câu đố ở Frostfound. Giữ cách viết gốc trong cột tiếng Anh.	approved	
+Plucky Researcher	Nhà Nghiên Cứu Gan Góc	nhan-vat	XUNG-HO: Nhà Nghiên Cứu Gan Góc xưng tôi, kể anh ta.	approved	
+Almost Never Remembered	Hầu Như Chẳng Bao Giờ Được Nhớ Đến	khai-niem	Nghĩa của ấn chú trên vách băng ở Frostfound.	approved	
+the Limpet	Quán Ốc Bám	dia-danh	Gọi tắt Quán Ốc Bám Chính Hiệu.	approved	
+Loitering Docker	Phu Bến Tàu Lảng Vảng	nhan-vat	XUNG-HO: Phu Bến Tàu Lảng Vảng xưng tôi, gọi thuyền trưởng.	approved	
+River	Sông	dia-danh	Chỉ dòng sông ngăn hai cõi sống chết khi viết hoa.	approved	
+Shivering Corsair	Hải Tặc Run Rẩy	nhan-vat	XUNG-HO: Hải Tặc Run Rẩy xưng tôi.	approved	
+King with the Hundred Hearts	Vua Trăm Tim	nhan-vat		approved	
+Alcaeus-class	lớp Alcaeus	vat-pham		approved	
+BAPTISM IN GLASS	THÁNH TẨY TRONG THỦY TINH	khai-niem	Tên một bài thơ của Thi Sĩ Hải Tặc.	approved	
+REMEMBER POLYTHREME	HÃY NHỚ POLYTHREME	khai-niem	Tên một bài thơ của Thi Sĩ Hải Tặc.	approved	
+THE SCREAM OF CLAY	TIẾNG THÉT CỦA ĐẤT SÉT	khai-niem	Tên một bài thơ của Thi Sĩ Hải Tặc.	approved	
+Gleaming Marauder	Tay Cướp Sáng Lóa	nhan-vat	XUNG-HO: Tay Cướp Sáng Lóa gọi thuyền trưởng, kể hắn.	approved	
+The Law Come Back to London	Luật Pháp Trở Về London	khai-niem	Tên khúc hát ở Gaider’s Mourn.	approved	
