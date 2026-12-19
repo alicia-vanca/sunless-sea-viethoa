@@ -910,7 +910,7 @@ Nerveline	Sợi Thần Kinh	vat-pham		approved
 Anxious University Student	Sinh Viên Viện Đại Học Hay Lo	nhan-vat		approved	
 Drownie Postman	Bưu Tá Người Đuối	nhan-vat		approved	
 haruspicy	bói ruột	khai-niem		approved	
-Sixth Witness	Nhân Chứng Thứ Sáu	nhan-vat		approved	
+Sixth Witness	Nhân Chứng Thứ Sáu	nhan-vat	XUNG-HO: Nhân Chứng Thứ Sáu xưng tôi, gọi thuyền trưởng, lời kể dùng bà ta.	approved	
 Seventh Witness	Nhân Chứng Thứ Bảy	nhan-vat		approved	
 Redolent Fleshmerchant	Tay Buôn Thịt Nức Hương	nhan-vat	XUNG-HO: Tay Buôn Thịt Nức Hương nói đớt, kéo âm th ở cuối tiếng thịt.	approved	
 Triskelegant	Triskelegant	sinh-vat	Tên riêng của một trong các thủy quái.	approved	
@@ -1129,3 +1129,16 @@ Cream	Váng Kem	khai-niem	Chỉ dùng trong ảo giác bàn cờ ở Cảng Ceci
 shapeling	tạo vật đổi hình	sinh-vat		approved	
 Shining Mind	Tâm Trí Ngời Sáng	nhan-vat	Trí tuệ của rạn san hô ở Cảng Cecil.	approved	
 Unfinished Court	Sân Chưa Thành	dia-danh		approved	
+The Inky Blotter	Giấy Thấm Hoen Mực	dia-danh	Quán rượu của bưu tá ở Nuncio.	approved	
+Blunt Thomas	Thomas Bộc Trực	nhan-vat		approved	
+Regulations	Điều Lệ	khai-niem	Điều lệ của bưu cục ở Nuncio.	approved	
+Hairless Postwoman	Bà Bưu Tá Trụi Tóc	nhan-vat		approved	
+the Traveller	Lữ Khách	nhan-vat		approved	
+the Kingeater	Kẻ Ăn Vua	nhan-vat		approved	
+the Deconstruction	miền Tan Rã	dia-danh		approved	
+Flourishing-of-Years	Tuế Nguyệt Đơm Hoa	dia-danh	Tên pho tượng đá ở cảng Visage.	approved	
+the Unfinished	Người Chưa Hoàn Thiện	phe		approved	
+the Whistling Eye	Con Mắt Huýt Sáo	dia-danh	Tên quán ở Polythreme.	approved	
+Unfinished Man	Người Chưa Hoàn Thiện	phe		approved	
+Clay Broker	Tay Môi Giới Đất Sét	nhan-vat	XUNG-HO: Tay Môi Giới Đất Sét gọi thuyền trưởng, lời kể dùng ông ta.	approved	
+House of the Keel	Nhà Sống Tàu	phe	Dòng tộc thờ Quý Bà Áo Đen. Sống tàu là thanh dọc dưới đáy tàu.	approved	
