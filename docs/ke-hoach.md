@@ -26,8 +26,8 @@ Thứ tự: 01 → 02 → 03; plan 04 chạy song song với 03 sau khi có kế
 ## Giai đoạn 0: thử nghiệm trong game (1–2 ngày)
 
 - [x] Addon với 1 event đã dịch: hiện trong game, các nhánh và event con chạy bình thường. (khao-sat.md mục 9)
-- [ ] 1 quality đổi tên kèm token đã viết lại: đổi tên theo Id đạt; token `[q:…]` chưa quan sát được trong game, kiểm lại ở batch thử plan 02.
-- [ ] 1 tutorial đổi tiêu đề và nội dung: đã có trong addon thử nhưng tutorial này đã xem nên không hiện lại; kiểm ở batch thử plan 02.
+- [ ] Đã kiểm tra tên quality theo Id trong game. Cần quan sát một câu có token `[q:…]` sau khi đổi tên. Lô thử không chứa token này.
+- [x] Đã xem tiêu đề và nội dung tiếng Việt của hai hướng dẫn Nhật ký hành trình và Sĩ quan trên tàu trong game.
 - [x] Chữ tiếng Việt khi **chưa** thay font: Unity có lấy font hệ thống không. (Có; đọc được, nét chữ có dấu hơi khác.)
 - [ ] Thay font Droid Serif bằng Noto Serif trong `resources.assets`: game chạy, hiển thị đủ dấu.
 - [ ] BepInEx 5 chạy được trên Unity 6000.3.
@@ -36,14 +36,15 @@ Thứ tự: 01 → 02 → 03; plan 04 chạy song song với 03 sau khi có kế
 
 - [x] `extract`: JSON gốc → `work/units/*.jsonl` (khoá, câu gốc, hash, context).
 - [x] `build`: file dịch + JSON gốc → `build\addon\zz_VietHoa\…` (nguyên object, thay trường chữ, viết lại token).
-- [x] `check`: `<i>`, token `[q:]`/`[d:]`, `\r\n`, tên quality trùng, không chạm `Name` của repo S3. (Còn thiếu: định dạng `N|chữ~N|chữ`.)
+- [x] `check`: `<i>`, token `[q:]`/`[d:]`, `\r\n`, tên quality trùng, kiểm tra định dạng `N|chữ~N|chữ` và bảo toàn định danh nội bộ của repo S3.
 - [ ] `diff`: khi game cập nhật, so hash câu gốc để biết câu nào mới hoặc đã đổi.
 - [x] `install`/`uninstall`: chép và gỡ addon (vá font thuộc plan 04).
 
 ## Giai đoạn 2: thuật ngữ và văn phong
 
-- [ ] Bảng thuật ngữ: Neath, zailor, Echoes, Terror, Hunger, Fallen London, tên cảng, phe phái, chức danh sĩ quan.
-- [ ] Văn phong: giọng thời Victoria, cách xưng hô (thuyền trưởng, ngài), cách giữ chơi chữ.
+- [x] Đã duyệt [bảng thuật ngữ](../glossary/thuat-ngu.tsv) với 505 mục ở mốc G2.
+- [x] Đã chốt [văn phong](van-phong.md), ngôi kể, cách xưng hô và cách giữ chơi chữ.
+- [x] Đã chốt 391 mục trong [bản dịch thử](../translations/vi/thu-01.jsonl) và [kiểm tra trong game](khao-sat.md#10-kiểm-tra-bản-dịch-đã-duyệt).
 
 ## Giai đoạn 3: dịch
 

@@ -120,6 +120,25 @@ Quyết định rút ra:
 - Bổ sung kiểm tra định dạng `LevelDescriptionText`/`ChangeDescriptionText` (`N|chữ~N|chữ`) vào `check` trước plan 03.
 - Câu hỏi mở: save có lưu sẵn chữ (tên quality, event đang mở) hay không; nếu có, gỡ addon có thể để lại chữ Việt trong save. Kiểm ở G5.
 
+## 10. Kiểm tra bản dịch đã duyệt
+
+Bản thử gồm 34 hướng dẫn, 63 quality và hai cây sự kiện ở London. Công cụ đã áp dụng và đọc lại
+đủ 391 mục trong 99 đối tượng. Đã đối chiếu 26 cảnh báo khớp thuật ngữ với ngữ cảnh, không có lỗi chặn.
+
+| Hạng mục | Kết quả trên bản Steam v3.0.0.31 ở 1536 × 960 |
+|---|---|
+| Thẻ sĩ quan | Thuyền Phó, Pháo Thủ và Bác Sĩ đều nằm gọn một dòng dưới chân dung. |
+| Hướng dẫn | Nhật ký hành trình và Sĩ quan trên tàu hiện đủ tiêu đề, nội dung và dấu tiếng Việt. Nhật ký và sổ hải trình nằm ở hai vị trí riêng. |
+| Truyện | Đã mở cảng London, chọn vào Khu Phố Lãng Quên và xem kết quả Khu vườn nhung. |
+| Dữ liệu người chơi | Chạy trên bản sao ở London. Sau khi thoát, cả năm tệp lưu và thiết lập gốc đều khớp SHA-256 với bản sao lưu. |
+
+Cột sĩ quan dự bị còn hiện “Máy Trưởngs”. Khi dịch giao diện, cần kiểm tra hậu tố số nhiều
+ở tiêu đề nhóm, các nút và thông báo ghép câu còn tiếng Anh. Lô thử không có câu dùng token
+`[q:…]` hoặc `[qb:…]`. Cần xác nhận cách thay token trong game ở lô có các câu đó.
+
+Cả ba lượt đã tải được nhân vật. Ở lượt cuối, trò chơi ghi nhận sự cố sau khi hệ thống nhập liệu
+đã tắt. Dấu vết đầu tiên nằm trong `UIAutomationCore`. Chưa xác định nguyên nhân.
+
 ## Nguồn tham khảo
 
 - Failbetter: [Modding Sunless Sea – a demo](https://www.failbettergames.com/news/modding-sunless-sea-a-demo)
