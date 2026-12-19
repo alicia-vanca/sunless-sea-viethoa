@@ -280,7 +280,7 @@ Delightful Adventuress	Nữ Phiêu Lưu Duyên Dáng	nhan-vat	Sĩ quan nữ phi�
 Presbyterate Adventuress	Nữ Phiêu Lưu Giáo Quốc	nhan-vat	Nữ phiêu lưu người Giáo Quốc XUNG-HO: Nữ Phiêu Lưu Giáo Quốc xưng tôi, gọi thuyền trưởng, lời kể dùng cô ta.	approved	
 Cladery Heir	Người Thừa Kế Cladery	nhan-vat	Sĩ quan thuộc dòng họ Cladery, mê mổ xẻ. Cladery là tên họ, giữ	approved	
 Pirate-Poet	Thi Sĩ Hải Tặc	nhan-vat	Sĩ quan thi sĩ kiêm hải tặc (quality "The Pirate-Poet", bỏ "The"). Theo ví dụ van-phong 4.1 bước 3	approved	
-Snow Child	Đứa Trẻ Tuyết	nhan-vat	Đứa trẻ bằng tuyết do Ngài Bao Tải tạo ra (quality "The Snow Child", bỏ "The")	approved	
+Snow Child	Đứa Trẻ Tuyết	nhan-vat	Đứa trẻ bằng tuyết do Ngài Bao Tải tạo ra (quality "The Snow Child", bỏ "The") XUNG-HO: Đứa Trẻ Tuyết xưng em, gọi thuyền trưởng, lời kể dùng nó.	approved	
 Sacks and Snow: The Snow Child's Name	Bao Tải và Tuyết: Tên Đứa Trẻ Tuyết	nhan-vat	Quality dùng làm token hiển thị tên do người chơi đặt cho Đứa Trẻ Tuyết; giữ dấu hai chấm, không dài hơn gốc	approved	
 Monkey Foundling	Con Nuôi Bầy Khỉ	nhan-vat	Cô bé bị bỏ rơi được loài khỉ nuôi lớn (Đế Quốc Bàn Tay). Dịch theo nghĩa, ngắn XUNG-HO: Con Nuôi Bầy Khỉ xưng em, gọi thuyền trưởng, lời kể dùng cô bé.	approved	
 Haunted Doctor	Bác Sĩ Bị Ám	nhan-vat	Sĩ quan bác sĩ bị hồn ma đeo bám. Ví dụ van-phong 4.1; "Bị" viết hoa trong tên (4.3) XUNG-HO: Bác Sĩ Bị Ám xưng tôi, gọi thuyền trưởng, lời kể dùng ông ta.	approved	
@@ -1113,3 +1113,19 @@ Causes for Concern	Những Mối Đáng Lo	khai-niem	Tên danh sách theo dõi n
 jillypaper	giấy sứa	vat-pham		approved	
 Tittering Artificer	Thợ Chế Tác Cười Rúc Rích	nhan-vat	XUNG-HO: Thợ Chế Tác Cười Rúc Rích xưng tôi, gọi thuyền trưởng, kể: bà ta.	approved	
 Wild-Eyed Prophet-Namer	Người Đặt Tên Tiên Tri Mắt Cuồng	nhan-vat		approved	
+House of the Amber Sky	Nhà Trời Hổ Phách	dia-danh	Nơi không mái ở Irem, nằm dưới sao giả.	approved	
+Year of the Blemmigan	Năm Blemmigan	khai-niem		approved	
+Effusive Official	Viên Quan Vồn Vã	nhan-vat	XUNG-HO: Viên Quan Vồn Vã xưng chúng tôi khi nói thay Hãn Quốc, gọi thuyền trưởng, lời kể dùng ông ta.	approved	
+Yellow Chamber	Phòng Vàng	dia-danh		approved	
+Masked Functionary	Viên Chức Đeo Mặt Nạ	nhan-vat		approved	
+Steel Chamber	Phòng Thép	dia-danh		approved	
+Grey Chamber	Phòng Xám	dia-danh		approved	
+White Chamber	Phòng Trắng	dia-danh		approved	
+Porter	Người Gác Cổng	nhan-vat	Người canh lối vào Thành Vua Đáy Biển. XUNG-HO: Người Gác Cổng gọi thuyền trưởng, lời kể dùng bà ta.	approved	
+Valves of Pearl	Cánh Van Ngọc Trai	dia-danh		approved	
+Feast	Bữa Tiệc	khai-niem	Bữa tiệc của Người Đuối, chỉ dùng khi gọi đích danh.	approved	
+Myceligaean Mother	Mẹ Myceligaea	nhan-vat		approved	
+Cream	Váng Kem	khai-niem	Chỉ dùng trong ảo giác bàn cờ ở Cảng Cecil, tên quân hậu nghe chệch đi.	approved	
+shapeling	tạo vật đổi hình	sinh-vat		approved	
+Shining Mind	Tâm Trí Ngời Sáng	nhan-vat	Trí tuệ của rạn san hô ở Cảng Cecil.	approved	
+Unfinished Court	Sân Chưa Thành	dia-danh		approved	
