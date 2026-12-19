@@ -57,7 +57,7 @@ Maenad-class Frigate	Khinh Hạm Lớp Maenad	vat-pham	Xương sống của Hả
 Leucothea-class Steam-Yacht	Du Thuyền Lớp Leucothea	vat-pham	Du thuyền hơi nước cho ngoại giao, buôn bán, do thám. Bỏ "hơi nước" để ≤ 24 ký tự	approved	
 Eschatologue-class Dreadnaught	Chiến Hạm Eschatologue	vat-pham	Thiết giáp hạm mạnh nhất, đủ sức chống thủy quái. Bỏ chữ "Lớp" để ≤ 24 ký tự	approved	
 Cladery Heart	Trái Tim Cladery	vat-pham	Con tàu sống The Cladery Heart (quality 127975, bỏ "The"): đập, lang thang, hôi. Cladery là tên dòng họ, giữ nguyên	approved	
-Port Report	Báo Cáo Cảng	vat-pham	Báo cáo về các cảng, nộp cho Bộ Hải Quân lấy tiền. Dịch nghĩa, ngắn	approved	
+Port Report	Báo Cáo Cảng	vat-pham	Báo cáo về các cảng, nộp cho Bộ Hải Quân lấy tiền. Dịch nghĩa, ngắn Chỉ rút thành BC trước tên địa danh nếu cả cụm vượt trần tên. Đã áp dụng cho 110317, 110472, 116122 và 126190.	approved	
 Strategic Information	Thông Tin Chiến Lược	vat-pham	Tin tình báo Bộ Hải Quân thu mua	approved	
 Vital Intelligence	Tin Tình Báo Sống Còn	vat-pham	Tin tình báo quý; gốc chơi chữ "vitality and intelligence", không giữ được ở tên, xử lý ở mô tả nếu cần	approved	
 Recent News	Tin Mới	vat-pham	Tin tức từ London, thuộc địa xa thèm có. Chỉ áp khi viết hoa là tên quality	approved	
@@ -744,3 +744,70 @@ Banded Prince	Hoàng Tử Vằn	nhan-vat	Vị hoàng tử hổ ở Bờ Biển C
 the Guide	Người Dẫn Lối	nhan-vat	Vai trò dẫn đường của Bộ Bảy Chống Nidah.	approved	
 the Soldier	Chiến Binh	nhan-vat		approved	
 Arik	Arik	nhan-vat		approved	
+Extraordinary Implication	Hàm Ý Phi Thường	vat-pham		approved	
+Ambiguous Eolith	Đá Ghè Khả Nghi	vat-pham	Mảnh đá có thể do sinh vật có trí khôn hoặc chính biển ghè nên.	approved	
+Unread Log	Nhật Ký Tàu Chưa Đọc	vat-pham		approved	
+Revelatory Chart	Hải Đồ Khải Thị	vat-pham		approved	
+Long-Buried Treasure	Kho Báu Chôn Đã Lâu	vat-pham		approved	
+Captivating Treasure	Báu Vật Mê Hồn	vat-pham		approved	
+Key of Histories	Chìa Khóa Sử Biên Niên	vat-pham		approved	
+Brimstone Buzzings	Tiếng Vo Ve Lưu Huỳnh	vat-pham		approved	
+Brimstone Convention	Hội Nghị Lưu Huỳnh	phe	Chính phủ lưu vong của Địa Ngục.	approved	
+Pewter Horsehead	Đầu Ngựa Thiếc	vat-pham	Tín vật của Hãn Quốc.	approved	
+Whalebone Token	Thẻ Xương Cá Voi	vat-pham	Tín vật của thợ săn Chelonate.	approved	
+Mirror-Charm	Bùa Gương	vat-pham		approved	
+Blue Scintillack	Scintillack Xanh Lam	vat-pham	Màu xanh lam apocyan, khác xanh lục viric.	approved	
+apocyan	apocyan	khai-niem	Một trong bảy sắc màu ở Cõi Ngầm. Giữ tên gốc, viết thường trong lời kể.	approved	
+Smith's Anguish	Nỗi Đau Người Thợ Rèn	vat-pham		approved	
+Moves in the Great Game	Nước Đi trong Ván Cờ Lớn	vat-pham	Tin có thể chia sẻ với Đô Đốc hoặc Nhà Ngoại Giao.	approved	
+Vision of the Surface	Cảnh Tượng Mặt Đất	vat-pham		approved	
+Torpedo Components	Linh Kiện Ngư Lôi	vat-pham		approved	
+Torpedo Salvo	Loạt Ngư Lôi	co-che	Tên đòn bắn một loạt ngư lôi.	approved	
+Nephrite Ring	Nhẫn Ngọc Bích	vat-pham		approved	
+violant	violant	khai-niem	Một trong bảy sắc màu ở Cõi Ngầm. Giữ tên gốc, viết thường trong lời kể.	approved	
+Rattus Faber Assistant	Phụ Tá Rattus Faber	nhan-vat	Chuột thợ sửa chữa tàu khi giao chiến.	approved	
+Baseborn & Fowlingpiece	Baseborn & Fowlingpiece	phe	Hãng giữ di chúc thuyền trưởng, giữ nguyên tên riêng.	approved	
+Neathbow	Cầu Vồng Cõi Ngầm	vat-pham	Sách trẻ em nói về bảy sắc màu chỉ có ở Cõi Ngầm.	approved	
+Curator	Người Quản Thủ	nhan-vat	Người sưu tầm bảy sắc màu ở Venderbight.	approved	
+gant	gant	khai-niem	Một trong bảy sắc màu ở Cõi Ngầm. Giữ tên gốc, viết thường trong lời kể.	approved	
+peligin	peligin	khai-niem	Một trong bảy sắc màu ở Cõi Ngầm. Giữ tên gốc, viết thường trong lời kể.	approved	
+cosmogone	cosmogone	khai-niem	Một trong bảy sắc màu ở Cõi Ngầm. Giữ tên gốc, viết thường trong lời kể.	approved	
+Ray-Drenched Cinder	Than Hồng Đẫm Tia Sáng	vat-pham		approved	
+Weeping Scar	Vết Sẹo Rỉ Lệ	co-che		approved	
+Hunter's Eye	Mắt Thợ Săn	co-che		approved	
+Keeper-Moth	Bướm Đêm Giữ Ký Ức	sinh-vat	Bướm đêm mang ký ức trên cánh.	approved	
+Searing Enigma	Bí Ẩn Bỏng Rát	vat-pham		approved	
+Apocyan Chess-Piece	Quân Cờ Apocyan	vat-pham		approved	
+Pulse of the Principles	Mạch Đập Nguyên Lý	dia-danh	Nơi đặt quân cờ san hô của Nguyên Lý.	approved	
+Horizon Codex	Cổ Thư Chân Trời	vat-pham	Tên cổ thư, khác với đảo Codex.	approved	
+Red Honey	Mật Đỏ	vat-pham	Mật đỏ bị cấm ở London.	approved	
+Cage-Gardens	Vườn Lồng	dia-danh		approved	
+Boke of Sharpes	Sách Nghề Đoạt Mạng	vat-pham	Cuốn sách chỉ dẫn cách giết người.	approved	
+A Travelling Light	Ánh Sáng Lữ Hành	vat-pham		approved	
+High Wilderness	Hoang Vực Trên Cao	dia-danh	Vùng cao xa xôi của những vì sao.	approved	
+A Dream of Red	Giấc Mơ Đỏ	vat-pham		approved	
+Crimson Book	Sách Đỏ Thẫm	vat-pham		approved	
+Manual of Miracles	Cẩm Nang Phép Lạ	vat-pham		approved	
+Diplomatic Agent	Đặc Vụ Ngoại Giao	nhan-vat	Người của Nhà Ngoại Giao, dùng để củng cố mạng lưới gián điệp.	approved	
+Monkey Emperor	Hoàng Đế Khỉ	nhan-vat	Hoàng đế của Đế Quốc Bàn Tay.	approved	
+Cannibal Pirates	Hải Tặc Ăn Thịt Người	phe		approved	
+Sticks of Dynamite	Thỏi Đinamít	vat-pham		approved	
+Hesperidean Apple	Táo Hesperides	vat-pham		approved	
+Uttershroom Sporule	Bào Tử Uttershroom	vat-pham		approved	
+Mountain-sherd	Mảnh Núi	vat-pham		approved	
+Dead Post	Thư Chết	vat-pham		approved	
+Deliverable Post	Thư Gửi Được	vat-pham		approved	
+Dread Surmise	Phỏng Đoán Rợn Người	vat-pham		approved	
+Star-Shell	Vỏ Sao	vat-pham		approved	
+Intriguing Snippet	Mẩu Tin Gợi Tò Mò	vat-pham		approved	
+Vengeance of Jonah	Mối Thù Jonah	dia-danh	Tên quán ăn tại Venderbight.	approved	
+knot-oracle	tiên tri thắt nút	sinh-vat	Loài nhiều mắt ăn thịt người ở Wisdom. Không chỉ địa danh Knot.	approved	
+Whisper-Locked Puzzle-Box	Hộp Đố Khóa Lời Thì Thầm	vat-pham	Đọc đúng câu thì khóa hộp sẽ mở.	approved	
+Wounding Truth	Sự Thật Cứa Lòng	khai-niem		approved	
+Underwater Cigar	Xì Gà Dưới Nước	vat-pham		approved	
+White Mollyflower	Hoa Molly Trắng	vat-pham		approved	
+A Song of Broken Hulls	Khúc Ca Thân Tàu Vỡ	vat-pham		approved	
+Phosphorescent Nodule	Hạch Lân Quang	vat-pham		approved	
+City of Memory	Thành Phố Ký Ức	dia-danh	Một biệt danh của Scrimshander. Tên gọi khác là Thành Phố Tưởng Niệm.	approved	
+Anthean Romance	Truyện Tình Anthe	vat-pham	Truyện tình do dân Anthe nhuận sắc.	approved	
+Lady Black	Quý Bà Áo Đen	nhan-vat	Thực thể ở vực thẳm dưới biển.	approved	
