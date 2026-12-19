@@ -4,6 +4,9 @@ Mỗi chuỗi chữ (trường thuộc TEXT_KEYS) có một khoá ổn định, 
 object gần nhất có `Id` (hoặc `Name` nếu không có `Id`). Các bản sao nhúng của cùng một
 object (vd. `MoveToArea`, `Deck`) cho cùng một khoá nên chỉ dịch một lần; `iter_string_slots`
 liệt kê mọi vị trí để `build` áp bản dịch cho cả các bản sao.
+
+Không trích `Name` ở mọi cấp của file `NAME_KEYED` (định danh nội bộ, R14) và `Name` bắt đầu bằng `_`;
+khoá chủ của object không có `Id` vẫn dùng `@Name`.
 """
 import hashlib
 from dataclasses import dataclass
@@ -51,29 +54,29 @@ def _prefix(obj: dict, container: str, stem: str) -> str | None:
     return None if owner is None else f"{stem}/{owner}"
 
 
-def _is_translatable(file_name: str, field: str, value, is_root: bool) -> bool:
+def _is_translatable(file_name: str, field: str, value) -> bool:
     if field not in TEXT_KEYS or not isinstance(value, str) or not value.strip():
         return False
     if field == "Name":
-        if is_root and file_name in NAME_KEYED:
-            return False
-        if value.startswith("_"):
+        # Name ở mọi cấp của file NAME_KEYED là định danh nội bộ (R14), không phải chữ hiện cho người chơi;
+        # nó vẫn dùng làm khoá chủ (`@Name`) qua `_owner`.
+        if file_name in NAME_KEYED or value.startswith("_"):
             return False
     return True
 
 
-def _walk(file_name, node, container, parent_prefix, context, stem, is_root, assign):
+def _walk(file_name, node, container, parent_prefix, context, stem, assign):
     if isinstance(node, list):
         for item in node:
-            yield from _walk(file_name, item, container, parent_prefix, context, stem, False, assign)
+            yield from _walk(file_name, item, container, parent_prefix, context, stem, assign)
         return
     if not isinstance(node, dict):
         return
     prefix = _prefix(node, container, stem) or parent_prefix
     for field, value in node.items():
         if isinstance(value, (dict, list)):
-            yield from _walk(file_name, value, field, prefix, context, stem, False, assign)
-        elif _is_translatable(file_name, field, value, is_root):
+            yield from _walk(file_name, value, field, prefix, context, stem, assign)
+        elif _is_translatable(file_name, field, value):
             yield assign(f"{prefix}/{field}", value), node, field, context
 
 
@@ -98,7 +101,7 @@ def _slots(file_name: str, data: list):
         if owner is None:
             raise ValueError(f"{file_name}: object gốc không có Id lẫn Name: {str(root)[:80]}")
         prefix = f"{stem}/{owner}"
-        yield from _walk(file_name, root, ROOT_CONTAINER, prefix, prefix, stem, True, assign)
+        yield from _walk(file_name, root, ROOT_CONTAINER, prefix, prefix, stem, assign)
 
 
 def iter_units(file_name: str, data: list) -> Iterator[Unit]:

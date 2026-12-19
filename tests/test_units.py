@@ -82,9 +82,25 @@ def test_keeps_root_name_of_other_files():
     assert keys_of("Tutorials.json", data) == ["Tutorials/root:3/Name", "Tutorials/root:3/Description"]
 
 
-def test_nested_name_in_name_keyed_file_is_kept():
+def test_nested_name_in_name_keyed_file_is_skipped_but_still_owns_the_key():
+    # R14: Name ở mọi cấp của file NAME_KEYED là định danh nội bộ; khoá chủ vẫn dùng @Name
     data = [{"Name": "Bay", "Spawns": [{"Name": "Bats", "Description": "Squeak."}]}]
-    assert keys_of("Tiles.json", data) == ["Tiles/Spawns:@Bats/Name", "Tiles/Spawns:@Bats/Description"]
+    assert keys_of("Tiles.json", data) == ["Tiles/Spawns:@Bats/Description"]
+    assert [k for k, _, _ in iter_string_slots("Tiles.json", data)] == ["Tiles/Spawns:@Bats/Description"]
+
+
+def test_nested_name_is_skipped_at_every_depth_in_name_keyed_files():
+    data = [{"Name": "Group", "Tiles": [{"Name": "T1", "HumanName": "Tile One",
+                                         "TerrainData": [{"Name": "Shoal", "Teaser": "Shallow."}]}]}]
+    assert keys_of("TileRules.json", data) == ["TileRules/TerrainData:@Shoal/Teaser"]
+
+
+def test_nested_name_in_name_free_files_and_tutorials_is_kept():
+    data = [{"Id": 3, "Name": "Step", "Steps": [{"Id": 4, "Name": "Sub step", "Description": "Read me."}]}]
+    assert keys_of("Tutorials.json", data) == [
+        "Tutorials/root:3/Name", "Tutorials/Steps:4/Name", "Tutorials/Steps:4/Description"]
+    events = [{"Id": 1, "Name": "Evt", "ChildBranches": [{"Id": 10, "Name": "Branch"}]}]
+    assert keys_of("events.json", events) == ["events/root:1/Name", "events/ChildBranches:10/Name"]
 
 
 def test_skips_internal_and_empty():
@@ -182,7 +198,7 @@ def test_real_data_keys_unique_and_complete():
     for units in per_file.values():
         for u in units:
             assert src_by_key.setdefault(u.key, u.src) == u.src, u.key
-    assert len(src_by_key) >= 28000
+    assert len(src_by_key) >= 27500  # 27.785 sau R14 (bỏ 1.019 `Name` lồng trong file NAME_KEYED)
     assert [k for k in src_by_key if "~" in k] == ["Tiles/SpawnPoints:@GenericBats/Description~2"]
 
 
@@ -203,6 +219,23 @@ def test_write_units_rejects_conflicting_src_across_files(tmp_path):
     write_units("areas.json", [{"Id": 5, "Name": "Port A"}], tmp_path, seen)
     with pytest.raises(ValueError):
         write_units("events.json", [{"Id": 1, "MoveToArea": {"Id": 5, "Name": "Port B"}}], tmp_path, seen)
+
+
+@pytest.mark.game
+def test_real_name_keyed_files_offer_no_name_units_at_any_depth():
+    from common import NAME_KEYED
+    seen_files = set()
+    for _, name, path in iter_content_files():
+        if name not in NAME_KEYED:
+            continue
+        seen_files.add(name)
+        data = load_json(path)
+        assert [u.key for u in iter_units(name, data) if u.field == "Name"] == [], name
+        assert [k for k, _, f in iter_string_slots(name, data) if f == "Name"] == [], name
+    assert seen_files == NAME_KEYED
+    # Tutorials.json không thuộc NAME_KEYED: giữ Name
+    tutorials = next(path for _, name, path in iter_content_files() if name == "Tutorials.json")
+    assert any(u.field == "Name" for u in iter_units("Tutorials.json", load_json(tutorials)))
 
 
 @pytest.mark.game
@@ -275,4 +308,4 @@ def test_real_load_all_units_matches_per_file_merge():
         for unit in iter_units(name, load_json(path)):
             expected.setdefault(unit.key, unit)
     assert load_all_units() == expected
-    assert len(expected) >= 28000
+    assert len(expected) >= 27500
