@@ -25,20 +25,20 @@ Thứ tự: 01 → 02 → 03; plan 04 chạy song song với 03 sau khi có kế
 
 ## Giai đoạn 0: thử nghiệm trong game (1–2 ngày)
 
-- [ ] Addon với 1 event đã dịch: hiện trong game, các nhánh và event con chạy bình thường.
-- [ ] 1 quality đổi tên kèm token đã viết lại: logic `ChangeByAdvanced` vẫn đúng, `[q:Addressed as]` hiển thị đúng.
-- [ ] 1 tutorial đổi tiêu đề và nội dung.
-- [ ] Chữ tiếng Việt khi **chưa** thay font: Unity có lấy font hệ thống không.
+- [x] Addon với 1 event đã dịch: hiện trong game, các nhánh và event con chạy bình thường. (khao-sat.md mục 9)
+- [ ] 1 quality đổi tên kèm token đã viết lại: đổi tên theo Id đạt; token `[q:…]` chưa quan sát được trong game, kiểm lại ở batch thử plan 02.
+- [ ] 1 tutorial đổi tiêu đề và nội dung: đã có trong addon thử nhưng tutorial này đã xem nên không hiện lại; kiểm ở batch thử plan 02.
+- [x] Chữ tiếng Việt khi **chưa** thay font: Unity có lấy font hệ thống không. (Có; đọc được, nét chữ có dấu hơi khác.)
 - [ ] Thay font Droid Serif bằng Noto Serif trong `resources.assets`: game chạy, hiển thị đủ dấu.
 - [ ] BepInEx 5 chạy được trên Unity 6000.3.
 
 ## Giai đoạn 1: công cụ (3–5 ngày)
 
-- [ ] `extract`: JSON gốc → file dịch (Id, đường dẫn trường, hash câu gốc, câu gốc, câu dịch).
-- [ ] `build`: file dịch + JSON gốc → `build\addon\zz_VietHoa\…` (nguyên object, thay trường chữ, viết lại token).
-- [ ] `check`: `<i>`, token `[q:]`/`[d:]`, `\r\n`, tên quality trùng, không chạm `Name` của repo S3.
+- [x] `extract`: JSON gốc → `work/units/*.jsonl` (khoá, câu gốc, hash, context).
+- [x] `build`: file dịch + JSON gốc → `build\addon\zz_VietHoa\…` (nguyên object, thay trường chữ, viết lại token).
+- [x] `check`: `<i>`, token `[q:]`/`[d:]`, `\r\n`, tên quality trùng, không chạm `Name` của repo S3. (Còn thiếu: định dạng `N|chữ~N|chữ`.)
 - [ ] `diff`: khi game cập nhật, so hash câu gốc để biết câu nào mới hoặc đã đổi.
-- [ ] `install`/`uninstall`: chép addon, vá và khôi phục font.
+- [x] `install`/`uninstall`: chép và gỡ addon (vá font thuộc plan 04).
 
 ## Giai đoạn 2: thuật ngữ và văn phong
 

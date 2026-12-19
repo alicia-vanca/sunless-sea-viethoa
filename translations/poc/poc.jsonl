@@ -1,0 +1,46 @@
+{"key": "Tutorials/root:1/Description", "hash": "275348d5f357", "vi": "Mục tiêu và tiến trình câu chuyện nằm ở bên phải. Rê chuột lên biểu tượng hoặc bấm vào tiêu đề mục để xem chi tiết.", "status": "reviewed", "note": "POC"}
+{"key": "Tutorials/root:1/Name", "hash": "2d8a484c5f80", "vi": "Nhật ký của bạn!", "status": "reviewed", "note": "POC"}
+{"key": "areas/root:100321/Name", "hash": "88b37db3c8b1", "vi": "London Sa Ngã", "status": "reviewed", "note": "POC"}
+{"key": "areas/root:102002/Name", "hash": "9bbf0bf86ca1", "vi": "Thành Thợ Săn", "status": "reviewed", "note": "POC"}
+{"key": "events/ChildBranches:123072/Description", "hash": "31a626815999", "vi": "Ở đây chẳng có gì nguy hiểm. Cứ thả lỏng mà vui đi. [Lựa chọn này sẽ giảm Kinh Hãi của bạn. Bạn có thể gặp rắc rối, hoặc một mối tình.]", "status": "reviewed", "note": "POC"}
+{"key": "events/ChildBranches:123072/Name", "hash": "4fb26c26a5fa", "vi": "Chè chén ở Bến Wolfstack", "status": "reviewed", "note": "POC"}
+{"key": "events/ChildBranches:123073/Description", "hash": "58b47fb74a04", "vi": "Những thủy thủ biết điều đang tìm một chuyến đi an toàn tới các thuộc địa lăng mộ, hoặc ít ra là một chuyến tỉnh táo tới Quần đảo Phương Nam. Bạn sẽ phải mời rượu, rải tiền phí thuê. Hãy tìm những kẻ liều mạng.", "status": "reviewed", "note": "POC"}
+{"key": "events/ChildBranches:123073/Name", "hash": "e747b0561bc7", "vi": "Thuê thêm thủy thủ", "status": "reviewed", "note": "POC"}
+{"key": "events/ChildBranches:123076/Description", "hash": "56299ee2ea83", "vi": "Dành chút thời gian ở nhà.", "status": "reviewed", "note": "POC"}
+{"key": "events/ChildBranches:123076/Name", "hash": "e775fa6f4934", "vi": "Về chỗ trọ", "status": "reviewed", "note": "POC"}
+{"key": "events/ChildBranches:124090/Description", "hash": "dcbde89d989e", "vi": "Hẳn họ đã nghe thấy tàu bạn cập bến. Việc gì phải trốn?", "status": "reviewed", "note": "POC"}
+{"key": "events/ChildBranches:124090/Name", "hash": "8b51ce7e8670", "vi": "Ra mắt chủ nhân dinh thự", "status": "reviewed", "note": "POC"}
+{"key": "events/ChildBranches:127669/Description", "hash": "11f2ee460bb3", "vi": "Dẫn theo vài thủy thủ vạm vỡ, phòng khi có chuyện. Nhưng khu vườn yên ả như ánh trăng.", "status": "reviewed", "note": "POC"}
+{"key": "events/ChildBranches:127669/Name", "hash": "69492f81917b", "vi": "Dạo trong vườn", "status": "reviewed", "note": "POC"}
+{"key": "events/ChildBranches:127704/Description", "hash": "60f74603f8ae", "vi": "Cynthia là chị cả: u sầu, trầm tư, đôi khi kịch tính.", "status": "reviewed", "note": "POC"}
+{"key": "events/ChildBranches:127704/Name", "hash": "50c33746ee17", "vi": "Dùng bữa trưa với các tiểu thư: Cynthia", "status": "reviewed", "note": "POC"}
+{"key": "events/ChildBranches:127714/Description", "hash": "2c00402bfc9f", "vi": "Lucy, cô em giữa, tươi tắn, hiếu động, hay cười khúc khích.", "status": "reviewed", "note": "POC"}
+{"key": "events/ChildBranches:127714/Name", "hash": "bd466249aaae", "vi": "Dùng bữa trưa với các tiểu thư: Lucy", "status": "reviewed", "note": "POC"}
+{"key": "events/ChildBranches:127715/Description", "hash": "f5ff68915c78", "vi": "Phoebe nói khẽ, hay quan sát, khó đoán.", "status": "reviewed", "note": "POC"}
+{"key": "events/ChildBranches:127715/Name", "hash": "e65e3789a1a7", "vi": "Dùng bữa trưa với các tiểu thư: Phoebe", "status": "reviewed", "note": "POC"}
+{"key": "events/DefaultEvent:141881/Description", "hash": "097508bdc46b", "vi": "Bạn tỉnh dậy trong phòng sau của Tiệm Đèn Gaston, đầu đau như búa bổ. Bạn có uống gì đó, nhưng ngoài chuyện ấy thì mọi thứ hơi mù mờ. Các đốt ngón tay rớm máu (máu của bạn, chắc vậy), áo cũng dính máu nốt (có lẽ không phải của bạn, trừ phi máu bạn nhớt và xanh lè). Bạn từng có những đêm vui chơi khá hơn thế. \"Một mẻ rượu khó chiều,\" Gaston nói, giọng bí hiểm.", "status": "reviewed", "note": "POC"}
+{"key": "events/DefaultEvent:141881/Name", "hash": "f5f78b0a20ea", "vi": "Một đêm kỳ quặc", "status": "reviewed", "note": "POC"}
+{"key": "events/DefaultEvent:141881/Teaser", "hash": "aefb2b21a13a", "vi": "Bạn tỉnh dậy trong phòng sau của Tiệm Đèn Gaston, đầu đau búa bổ...", "status": "reviewed", "note": "POC"}
+{"key": "events/DefaultEvent:141882/Description", "hash": "e5df219aad22", "vi": "Một đám thủy thủ có vẻ hăm hở uống sạch số bia bạn mua rồi tan biến. Còn lại mỗi một gã thủy thủ lác mắt, u sầu, muốn biết liệu hắn có được mang con khỉ ngâm giấm của mình lên tàu không. \"Tôi sẽ lót chai bằng rơm,\" hắn hứa.", "status": "reviewed", "note": "POC"}
+{"key": "events/DefaultEvent:141882/Name", "hash": "4ee045529b96", "vi": "Chẳng được mấy", "status": "reviewed", "note": "POC"}
+{"key": "events/DefaultEvent:141882/Teaser", "hash": "41658804328b", "vi": "Một đám thủy thủ hăm hở uống sạch số bia bạn mua rồi tan biến...", "status": "reviewed", "note": "POC"}
+{"key": "events/RareSuccessEvent:149160/Description", "hash": "717e57125186", "vi": "Những bài ca đi biển, đồ ăn ngon, và hơi ấm bên lò sưởi quán rượu. Và còn gì đó nữa...", "status": "reviewed", "note": "POC"}
+{"key": "events/RareSuccessEvent:149160/Name", "hash": "ce5cdaef7b82", "vi": "Một đêm tuyệt diệu", "status": "reviewed", "note": "POC"}
+{"key": "events/RareSuccessEvent:149160/Teaser", "hash": "f5060c1611d0", "vi": "Những bài ca đi biển, đồ ăn ngon, và hơi ấm lò sưởi quán rượu...", "status": "reviewed", "note": "POC"}
+{"key": "events/SuccessEvent:144869/Description", "hash": "657c8bbaa628", "vi": "Những chuyện phóng đại của bạn được đón nhận nồng nhiệt. Đàn ông đàn bà mặt đầy sẹo, dày dạn sương gió, lục tục lên tàu tìm chỗ mắc võng.", "status": "reviewed", "note": "POC"}
+{"key": "events/SuccessEvent:144869/Name", "hash": "af6324c71b57", "vi": "Vớ bở", "status": "reviewed", "note": "POC"}
+{"key": "events/SuccessEvent:144869/Teaser", "hash": "fff46c797bf3", "vi": "Những chuyện phóng đại của bạn được đón nhận nồng nhiệt...", "status": "reviewed", "note": "POC"}
+{"key": "events/SuccessEvent:148624/Description", "hash": "4468a047e328", "vi": "Những bài ca đi biển, bạn bè tử tế, và hơi ấm bên lò sưởi quán rượu.", "status": "reviewed", "note": "POC"}
+{"key": "events/SuccessEvent:148624/Name", "hash": "cb6043ec1a82", "vi": "Một đêm vui vẻ", "status": "reviewed", "note": "POC"}
+{"key": "events/SuccessEvent:148624/Teaser", "hash": "f05ddf4eafb5", "vi": "Những bài ca đi biển, bạn bè tử tế, và hơi ấm lò sưởi quán rượu...", "status": "reviewed", "note": "POC"}
+{"key": "events/root:141880/Description", "hash": "615356c3183d", "vi": "Thành phố vĩ đại nhất trên Biển Ngầm. Đừng bao giờ quên điều đó.", "status": "reviewed", "note": "POC"}
+{"key": "events/root:141880/Name", "hash": "1203a4c68907", "vi": "London!", "status": "reviewed", "note": "POC GIU-NGUYEN"}
+{"key": "events/root:141880/Teaser", "hash": "14b89a3dcd24", "vi": "Thành phố vĩ đại nhất trên Biển Ngầm...", "status": "reviewed", "note": "POC"}
+{"key": "events/root:143373/Description", "hash": "2d5360ebcd5d", "vi": "Một mỏm đá tối sẫm chìm trong sương, giống hệt cả trăm hòn đảo khác trên Biển Ngầm. Nhưng nơi đây có một dinh thự lộng lẫy, cửa sổ rực sáng. Những bãi cỏ xanh mướt đến khó tin dưới thứ ánh sáng của sao giả. Lối đi rải sỏi cào phẳng phiu.\r\n\r\nBạn đứng trên bến khi sóng khẽ đẩy vào mạn tàu. Một làn gió ấm áp bất ngờ mang theo thoảng hương oải hương.", "status": "reviewed", "note": "POC"}
+{"key": "events/root:143373/Name", "hash": "9bbf0bf86ca1", "vi": "Thành Thợ Săn", "status": "reviewed", "note": "POC"}
+{"key": "events/root:143373/Teaser", "hash": "79c615387e1b", "vi": "Một mỏm đá tối sẫm chìm trong sương, giống cả trăm đảo khác...", "status": "reviewed", "note": "POC"}
+{"key": "qualities/root:102025/Description", "hash": "272bf29e02ec", "vi": "Nỗi sợ biển Zee đen ngòm mênh mông, và những thứ nằm bên kia. [Giảm chỉ số này bằng cách lên bờ nghỉ ngơi, nhất là ở London. Khi trở về London sau thời gian lênh đênh, Kinh Hãi của bạn luôn giảm xuống 50.]", "status": "reviewed", "note": "POC"}
+{"key": "qualities/root:102025/Name", "hash": "799316349768", "vi": "Kinh Hãi", "status": "reviewed", "note": "POC"}
+{"key": "qualities/root:102969/Description", "hash": "389b612663c0", "vi": "Họ gọi bạn thế nào?", "status": "reviewed", "note": "POC"}
+{"key": "qualities/root:102969/LevelDescriptionText", "hash": "ec423e54d361", "vi": "1|Thưa bà~2|Thưa ông~3|Công dân~4|thưa ngài~5|thưa phu nhân~6|Thuyền trưởng~100|(lầm bầm)", "status": "reviewed", "note": "POC"}
+{"key": "qualities/root:102969/Name", "hash": "e3e14975c523", "vi": "Danh xưng", "status": "reviewed", "note": "POC"}

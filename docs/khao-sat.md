@@ -93,7 +93,32 @@ Dịch thẳng trường `Teaser`. (`TeaserMax` nằm trong `Failbetter.Core.dll
 
 - `Failbetter.Core.dll` chưa dịch ngược: cách tra `[q:Tên]` theo tên, `TeaserMax`, `FormatStoryletText` mới chỉ suy ra từ chuỗi và tên hàm.
 - BepInEx 5 trên Unity 6000.3.
-- Unity có tự lấy font hệ thống khi font thiếu ký tự hay không.
+- ~~Unity có tự lấy font hệ thống khi font thiếu ký tự hay không.~~ Có (xem mục 9).
+
+## 9. Kết quả thử nghiệm trong game (2026-12-19)
+
+Addon thử gồm 46 mục (`translations/poc/poc.jsonl`, ghi chú `POC`, sẽ dịch lại sau G2):
+tutorial 1, quality Terror (102025) và Addressed as (102969), area Fallen London và Hunter's Keep,
+event cảng Hunter's Keep (143373) và một phần event cảng London (141880).
+Build ra 77 object; cài bằng `tools/install.py`; chơi trên save có sẵn (đã sao lưu và khôi phục nguyên trạng sau thử).
+
+| Câu hỏi | Kết quả |
+|---|---|
+| (a) Event đã dịch hiện đúng, lựa chọn chạy | **Đạt.** Bảng cảng Hunter's Keep hiện tiêu đề, mô tả, các lựa chọn tiếng Việt; bấm lựa chọn chạy bình thường, phần kết quả chưa dịch vẫn hiện tiếng Anh (event dịch dở không lỗi). |
+| (b) Chữ có dấu khi chưa thay font | **Đọc được.** Unity tự lấy font hệ thống cho ký tự Droid Serif/Trajan Pro thiếu, nên dấu hiển thị đủ nhưng nét chữ có dấu hơi khác phần còn lại. Thay font vẫn nên làm để chữ đồng đều (plan 04), không còn là việc chặn. |
+| (b) Tên quality đổi theo Id | **Đạt.** Thông báo thay đổi chỉ số hiện "… x Kinh Hãi". |
+| (b) Thanh Terror bên trái | Tooltip "Terror: 0." là chữ viết cứng trong code, không lấy từ tên quality → thuộc plan 04. Khung câu "You now have … x …" cũng viết cứng. |
+| (c) Token `[q:Danh xưng]` trong logic | **Chưa quan sát được trong game** (không gặp event dùng token trong lúc thử). Game nạp dữ liệu có 153 event đã viết lại token mà không lỗi; tính đúng của việc viết lại có test trên dữ liệu thật. Kiểm lại ở batch thử của plan 02. |
+| (d) Tên area hiện ở đâu | Tên area **không** dùng cho nhãn hải đồ: hải đồ vẫn ghi "FALLEN LONDON", nhãn trên biển "Hunter's Keep", "Wolfstack Docks", "Low Barnet" vẫn tiếng Anh. Tiêu đề bảng cảng lấy từ `Name` của event cảng. Nhãn bản đồ đến từ dữ liệu khác (nhiều khả năng `Tiles.json`) → cần xác định ở plan 04 trước khi dịch nhóm geography. |
+| (e) Save cũ | **Đạt.** Save tạo trước khi cài nạp bình thường. |
+| (f) Gỡ addon | **Đạt.** Gỡ xong, game về tiếng Anh. |
+
+Quyết định rút ra:
+- Giữ hướng đổi tên quality kèm viết lại token (R6, R10, R12); xác nhận lại token trong game ở batch thử.
+- Font: chuyển từ "bắt buộc trước khi phát hành thử" sang "cải thiện chất lượng" trong plan 04.
+- Chưa dịch chuỗi `Name` lồng trong `Tiles.json` cho đến khi plan 04 xác định nhãn nào hiển thị.
+- Bổ sung kiểm tra định dạng `LevelDescriptionText`/`ChangeDescriptionText` (`N|chữ~N|chữ`) vào `check` trước plan 03.
+- Câu hỏi mở: save có lưu sẵn chữ (tên quality, event đang mở) hay không; nếu có, gỡ addon có thể để lại chữ Việt trong save. Kiểm ở G5.
 
 ## Nguồn tham khảo
 
