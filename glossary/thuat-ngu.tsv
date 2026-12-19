@@ -410,7 +410,7 @@ Zong of the Zee	Khúc Za Biển Cả	vat-pham	Trường ca về biển do thuy�
 zonar	máy zò âm	vat-pham	Máy dò âm của tàu ngầm. Dùng "máy zò âm" khi gốc chèn z và ghi CHOI-CHU.	approved	
 Old Zailors	Lão Thủy Thủ	phe	Tên nhóm thủy thủ già ngồi thiền ở một thành dưới nước. Viết hoa như tên riêng.	approved	
 Sunless Sea	Sunless Sea	giao-dien	Tên trò chơi, tiền tố một số quality. Giữ nguyên	approved	
-Souls	Linh Hồn	vat-pham	Hàng hoá linh hồn (Crate of Human Souls → Thùng Linh Hồn Người). Chỉ áp khi viết hoa là hàng hoá	approved	
+Souls	Linh Hồn	vat-pham	Hàng hoá linh hồn (Crate of Human Souls → Thùng Linh Hồn Người). Chỉ áp khi viết hoa là hàng hoá Trong hai tên thùng hàng chưa đóng dấu (109679, 112904), dùng Hồn để giữ đủ loại hàng và tình trạng hải quan.	approved	
 Romantic Literature	Văn Chương Lãng Mạn	vat-pham	Sách truyện tình, hàng bị Bộ Thuần Phong Mỹ Tục để ý	approved	
 Sunlight	Ánh Mặt Trời	vat-pham	Ánh nắng thật đóng hộp, hàng quý và nguy hiểm ở Cõi Ngầm. Chỉ áp khi viết hoa là hàng hoá	approved	
 Mirrorcatch Box	Hộp Bẫy Gương	vat-pham	Hộp gương để bẫy ánh sáng (Sunlight-Filled Mirrorcatch Box → Hộp Bẫy Gương Đầy Nắng)	approved	
@@ -441,7 +441,7 @@ Rubbery Lumps	Cục Cao Su	vat-pham	Món ăn/hàng của Người Cao Su	approve
 Long-Box	Rương Dài	vat-pham	Rương dài (Soothe & Cooper Long-Box) giữ thứ quý giữa các đời thuyền trưởng	approved	
 Long-Boxes	Rương Dài	vat-pham	Số nhiều bất quy tắc (-es) của Long-Box, cùng bản Việt	approved	
 Empire	Đế Quốc	phe	Viết hoa "the Empire": thường là Đế Quốc Bàn Tay, có khi là đế quốc của Nữ Hoàng; đọc ngữ cảnh. Chỉ áp khi viết hoa; "empire" chung chung dịch "đế quốc" viết thường	approved	
-Caminus Yards	Xưởng Tàu Caminus	dia-danh	Xưởng tàu (cửa hàng mua tàu). Dịch phần chung, giữ tên	approved	
+Caminus Yards	Xưởng Tàu Caminus	dia-danh	Xưởng tàu (cửa hàng mua tàu). Dịch phần chung, giữ tên Tên thiết bị quá dài dùng Xưởng Caminus ở 107146, 112705 và 115840 để giữ tên mẫu, tiếng rủa bị che và loại khí cụ trong giới hạn tên.	approved	
 prow light	đèn mũi tàu	vat-pham	Đèn ở mũi tàu. Cũng dùng cho prow-lamp khi nhắc đến công dụng chiếu sáng.	approved	
 log book	sổ hải trình	giao-dien	Sổ hiển thị nhật trình ngay dưới biểu tượng ngọn đèn. Phân biệt với mục tiêu trong Nhật ký hành trình.	approved	
 firing solution	đường ngắm	co-che	Đường ngắm mà thủy thủ đoàn phải chỉnh trước khi bắn pháo.	approved	
@@ -516,3 +516,88 @@ Suppression	Chống Nổ	chi-so	Chỉ áp khi nói về thiết bị ngăn độ
 Full Power	Hết Công Suất	giao-dien	Tên chế độ tăng tốc của động cơ. Trong câu nói về tốc độ, viết thường như hướng dẫn 19.	approved	
 A Doctor Aboard	Bác Sĩ trên Tàu	chi-so	Dấu hiệu có người hành nghề y trên tàu.	approved	
 Luck	Vận May	chi-so	Tên chỉ số gắn với hình ảnh lá bài. Trong lời kể có thể dùng may mắn hoặc vận may.	approved	
+Spider-Silk	Lụa Tơ Nhện	vat-pham	Hàng đóng theo súc.	approved	
+Heaven	Thiên Đường	dia-danh	Đối với Địa Ngục trong lời quảng cáo cà phê.	approved	
+Parabola-Linen	Vải Lanh Parabola	vat-pham	Vải dệt từ lanh mọc bên những dòng sông trong mơ.	approved	
+Mushroom Wine	Rượu Nấm	vat-pham	Rượu ủ từ nấm. Trong câu kể viết thường.	approved	
+Greyfields	Greyfields	dia-danh	Tên riêng của trại nấm.	approved	
+Leadbeater & Stainrod	Leadbeater & Stainrod	phe	Hãng chế tạo động cơ và vũ khí. Viết tắt L&S theo gốc.	approved	
+Winnower	Rẽ Sóng	vat-pham	Tên mẫu ngư lôi đi với khẩu hiệu rẽ sóng biển xanh.	approved	
+Torpedo	Ngư Lôi	vat-pham	Viết hoa khi là tên đòn đánh, viết thường trong câu kể.	approved	
+Devilbone Dice	Xúc Xắc Xương Quỷ	vat-pham		approved	
+Soothe & Cooper	Soothe & Cooper	phe	Hãng đóng rương. Trên nhãn vật phẩm 24 ký tự cho phép viết Soothe&Cooper, tên in trên rương vẫn đủ khoảng trắng.	approved	
+Cotterell & Hathersage	Cotterell & Hathersage	phe	Hãng vũ khí, viết tắt C&H theo gốc.	approved	
+Reproach	Quở Mắng	vat-pham	Tên khí cụ của Cotterell & Hathersage, không áp cho động từ thường.	approved	
+Admiralty Special	Mẫu Bộ Hải Quân	vat-pham	Mẫu dành riêng cho Bộ Hải Quân.	approved	
+Hellthrasher	Roi Quỷ	vat-pham	Tên mẫu pháo của Xưởng Tàu Caminus.	approved	
+Montaigne Projector	Máy Chiếu Montaigne	vat-pham		approved	
+Judgement Resonator	Máy Cộng Hưởng Phán Quan	vat-pham	Khí cụ không hạn chế khả năng ẩn mình.	approved	
+Seaworm	Giun Bể	vat-pham	Tên một loại ngư lôi nhỏ.	approved	
+Pneumatic Dynamite Torpedo-Gun	Pháo Ngư Lôi Đinamít Khí Nén	vat-pham		approved	
+Caminus Yards 'Bandersnatch'	Xưởng Caminus 'Bandersnatch'	vat-pham	Ưu tiên giữ nguyên tên mẫu trong giới hạn 28 ký tự.	approved	
+Speculative Consonator	Máy Hòa Âm Giả Định	vat-pham		approved	
+Speculative Consonance	Hòa Âm Giả Định	khai-niem	Phân biệt nguyên lý hòa âm với chiếc máy.	approved	
+Flensing	Xẻ Thịt	co-che	Kiểu tấn công bằng vũ khí xẻ thịt. Viết thường khi là động từ.	approved	
+Torpedo Nets	Lưới Chắn Ngư Lôi	vat-pham		approved	
+Denunciation	Lên Án	vat-pham	Tên mẫu vũ khí.	approved	
+Shining Knight	Hiệp Sĩ Chói Ngời	vat-pham		approved	
+Stampshod	Stampshod	phe	Tên riêng của nhà chế tạo.	approved	
+Heart-Ender	Xé Tim	vat-pham	Tên súng đi với khẩu hiệu yêu thương.	approved	
+Steeple-Engine	Động Cơ Kiểu Tháp	vat-pham		approved	
+Watchful Curio	Tượng Nhỏ Dõi Nhìn	vat-pham		approved	
+Brilliant Souls	Linh Hồn Rực Rỡ	vat-pham	Linh hồn thượng hạng. Khi tên quá dài có thể rút Linh Hồn thành Hồn nếu vẫn rõ nghĩa.	approved	
+Unstamped Crate of Brilliant Souls	Thùng Hồn Rực Rỡ Chưa Đóng Dấu	vat-pham	Linh hồn thượng hạng. Khi tên quá dài có thể rút Linh Hồn thành Hồn nếu vẫn rõ nghĩa.	approved	
+Imperial Customs	Hải Quan Đế Quốc	phe	Cơ quan đóng dấu lên các kiện hàng được bán công khai.	approved	
+Concealed Compartment	Ngăn Bí Mật	vat-pham	Ngăn để giấu hàng lậu, khác với ngăn có khóa.	approved	
+The Serpentine	Động Cơ Xà Vương	vat-pham	Động cơ có vua rắn ở bên trong.	approved	
+Compulsion	Bắt Ép	vat-pham	Chỉ áp cho tên động cơ của Xưởng Tàu Caminus.	approved	
+Serpent-Trap	Bẫy Rắn	vat-pham		approved	
+dream-snake	rắn mộng	sinh-vat	Cùng cách gọi với dream-serpent.	approved	
+viric	viric	khai-niem	Một sắc màu ở Cõi Ngầm, giữ tên gốc.	approved	
+Foxfire Candles	Nến Ma Trơi	vat-pham		approved	
+Illumination	Độ Rọi	chi-so	Thanh vàng bên chân dung trong giao chiến. Chỉ áp khi là chỉ số.	approved	
+Pneumatic Ratsender	Máy Phóng Chuột	vat-pham	Chuyển chuột thợ đến nơi cần sửa chữa bằng khí nén.	approved	
+Fulgent Impeller	Máy Đẩy Rực Rỡ	vat-pham	Máy đẩy chạy rất nóng.	approved	
+Whithern Optical	Kính Quang Học Whither	vat-pham		approved	
+Docile Blemmigan	Blemmigan Ngoan Ngoãn	vat-pham		approved	
+Secure Compartment	Ngăn Khóa Chắc	vat-pham	Khóa để tránh mất hàng và để hàng khỏi thoát ra ngoài.	approved	
+Shady Sort	Kẻ Mờ Ám	nhan-vat	Nữ hành khách ít lời, có việc ở Rừng Cướp Biển.	approved	
+Unmakers	những Kẻ Phá Dỡ	phe	Nhóm đập đá trên sườn Sư Tử Muối.	approved	
+Discouragement	Nhụt Chí	vat-pham	Tên khí cụ dùng để ngăn tàu đuổi theo.	approved	
+Scorpion	Bọ Cạp	vat-pham	Tên mẫu pháo đuôi tàu, không áp cho con vật thông thường.	approved	
+D__nation	Ch__ Tiệt	vat-pham	Tên khí cụ. Giữ hai dấu gạch dưới che tiếng rủa.	approved	
+Chequered Character	Gã Đen Trắng	nhan-vat	Hành khách tới Nguyên Lý San Hô. Đen trắng gợi lai lịch lẫn bàn cờ.	approved	
+Another Day	Lại Một Ngày	co-che	Tiền tố tên sự kiện hoặc trạng thái theo ngày, không bắt buộc trong câu thường.	approved	
+Wakeful Idol	Tượng Thần Tỉnh Giấc	vat-pham		approved	
+Unstamped Crate of Human Souls	Thùng Hồn Người Chưa Đóng Dấu	vat-pham		approved	
+Sapphires	Lam Ngọc	vat-pham		approved	
+Laconic General	Nữ Tướng Kiệm Lời	nhan-vat	Người đặt tên Bờ Biển Carnelian.	approved	
+Primordial Shrieks	Tiếng Thét Hồng Hoang	vat-pham		approved	
+Flare	Pháo Sáng	vat-pham	Vật phẩm giúp ngắm bắn nhanh hơn.	approved	
+Gift for the Pirate-King	Quà Biếu Vua Hải Tặc	vat-pham		approved	
+Revenue Men	viên chức thuế vụ	phe	Viên chức kiểm duyệt sách và thu thuế.	approved	
+Hydrogen	Khí Hyđrô	vat-pham	Khí dùng cho khí cầu.	approved	
+Icarus in Black	Icarus Áo Đen	vat-pham	Khí cụ dùng thợ săn làm đạn.	approved	
+Monster-Hunter	Thợ Săn Quái Vật	nhan-vat	Danh xưng thợ chuyên săn quái vật biển.	approved	
+Doomed Monster-Hunter	Thợ Săn Quái Vật Tận Số	nhan-vat	Chỉ người đi đến cái chết gần như đã định.	approved	
+That Which Makes Light in the Deeps	Kẻ Thắp Sáng Vực Sâu	sinh-vat		approved	
+Feasts of the Zee	Bữa Tiệc Biển	khai-niem		approved	
+Majesty	Uy Nghi	vat-pham	Tên mẫu pháo, không áp cho lời tôn xưng vua chúa.	approved	
+Seal of the Red Science	Ấn Khoa Học Đỏ	vat-pham		approved	
+star-spore	bào tử sao	sinh-vat	Sinh vật trú trong khối sắt thiên thạch.	approved	
+Avid Suppressor	Bộ Hãm Háu Ăn	vat-pham	Khí cụ nuốt khí thải, ngăn động cơ nổ.	approved	
+Milebreaker	Máy Bẻ Dặm	vat-pham	Máy giảm mức tiêu hao nhiên liệu.	approved	
+WE ARE CLAY	CHÚNG TÔI LÀ ĐẤT SÉT	vat-pham	Ba thợ đốt lò Người Đất Sét. Giữ lời viết HOA.	approved	
+Parabox	Hộp Nghịch Lý	vat-pham	Tên chơi chữ ghép chiếc hộp với nghịch lý.	approved	
+Figurehead	Tượng Mũi Tàu	vat-pham		approved	
+Harlot-Fry	Rắn Kỹ Nữ Non	sinh-vat	Rắn con răng sắc như dao cạo.	approved	
+Dawn's Law	Luật Bình Minh	vat-pham		approved	
+Banner of Coming Glory	Cờ Vinh Quang Mai Sau	vat-pham		approved	
+Whispering Trophy-Case	Tủ Chiến Tích Thì Thầm	vat-pham		approved	
+Drowned Man	Kẻ Chết Đuối	nhan-vat	Thực thể được thờ tại Nhà Nguyện Ánh Sáng. Phân biệt loài Người Đuối.	approved	
+Monstrous Almanac	Niên Giám Quái Vật	vat-pham		approved	
+treasure-ink	mực báu	vat-pham		approved	
+Serene Aquarium	Bể Cá Tĩnh Lặng	vat-pham		approved	
+Signs of the South	Ấn Phương Nam	khai-niem	Các dấu khắc trên bàn thờ Đá.	approved	
+Anatomical Cabinet	Tủ Giải Phẫu	vat-pham		approved	
+Ushabti	Tượng Ushabti	vat-pham	Tượng dùng để thách đấu Thi Sĩ Hải Tặc.	approved	
