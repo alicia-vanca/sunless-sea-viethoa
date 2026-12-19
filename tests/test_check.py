@@ -1,0 +1,553 @@
+"""Test `tools/check.py` bằng Unit/Entry/Term tự dựng (không dùng chữ gốc của game)."""
+import json
+
+import pytest
+
+import check
+from check import Issue, check_all, check_entry, quality_name_map
+from glossary import Term
+from store import Entry, save_batch
+from units import Unit, unit_hash
+
+
+def unit(key, src):
+    field = key.rsplit("/", 1)[-1].split("~")[0]
+    return Unit(key=key, file="events.json", field=field, src=src, hash=unit_hash(src),
+                context=key.rsplit("/", 1)[0])
+
+
+def entry(u, vi, status="draft"):
+    return Entry(u.key, u.hash, vi, status)
+
+
+def term(en, vi, trang_thai="approved", cam=()):
+    return Term(en, vi, "danh từ", "", trang_thai, tuple(cam))
+
+
+def codes(issues):
+    return [i.code for i in issues]
+
+
+def only(issues, code):
+    found = [i for i in issues if i.code == code]
+    assert len(found) == 1, issues
+    return found[0]
+
+
+def check_vi(src, vi, terms=(), name_map=None, key="events/root:1/Description"):
+    u = unit(key, src)
+    return check_entry(u, entry(u, vi), list(terms), name_map or {})
+
+
+# ---------------------------------------------------------------- từng mã lỗi
+
+def test_clean_translation_has_no_issues():
+    assert check_vi("The sea is [q:Fuel] wide.\r\n<i>Go.</i> {x}", "Biển rộng [q:Fuel].\r\n<i>Đi.</i> {x}") == []
+
+
+def test_issue_is_a_plain_dataclass():
+    issue = Issue("k", "error", "EMPTY", "msg")
+    assert (issue.key, issue.level, issue.code, issue.msg) == ("k", "error", "EMPTY", "msg")
+
+
+def test_token_renamed_by_name_map_is_ok():
+    u = unit("events/root:1/Description", "You are [q:Addressed as].")
+    e = Entry(u.key, u.hash, "Bạn là [q:Danh xưng].", "draft")
+    assert codes(check_entry(u, e, [], {"Addressed as": "Danh xưng"})) == []
+
+
+def test_token_dropped_is_error():
+    u = unit("events/root:1/Description", "You are [q:Addressed as].")
+    e = Entry(u.key, u.hash, "Bạn là thuyền trưởng.", "draft")
+    issues = check_entry(u, e, [], {})
+    assert "TOKEN_MISMATCH" in codes(issues)
+    assert only(issues, "TOKEN_MISMATCH").level == "error"
+
+
+def test_token_not_renamed_when_name_map_says_so_is_error():
+    # name_map đổi tên nhưng bản dịch giữ tên cũ
+    issues = check_vi("You are [q:Addressed as].", "Bạn là [q:Addressed as].", name_map={"Addressed as": "Danh xưng"})
+    assert "TOKEN_MISMATCH" in codes(issues)
+
+
+def test_unmapped_token_name_must_stay_unchanged():
+    assert check_vi("Take [q:Fuel].", "Lấy [q:Fuel].", name_map={"Other": "Khác"}) == []
+    assert "TOKEN_MISMATCH" in codes(check_vi("Take [q:Fuel].", "Lấy [q:Nhiên liệu].", name_map={"Other": "Khác"}))
+
+
+def test_qb_token_is_mapped_too_and_kind_matters():
+    assert check_vi("Has [qb:Fuel].", "Có [qb:Nhiên liệu].", name_map={"Fuel": "Nhiên liệu"}) == []
+    assert "TOKEN_MISMATCH" in codes(check_vi("Has [qb:Fuel].", "Có [q:Nhiên liệu].", name_map={"Fuel": "Nhiên liệu"}))
+
+
+def test_d_token_is_compared_verbatim_not_mapped():
+    assert check_vi("At [d:Fuel].", "Tại [d:Fuel].", name_map={"Fuel": "Nhiên liệu"}) == []
+    assert "TOKEN_MISMATCH" in codes(check_vi("At [d:Fuel].", "Tại [d:Nhiên liệu].", name_map={"Fuel": "Nhiên liệu"}))
+
+
+def test_token_multiset_counts_repeats_and_ignores_order():
+    assert check_vi("[q:A] and [q:B] and [q:A].", "[q:B] rồi [q:A] rồi [q:A].") == []
+    assert "TOKEN_MISMATCH" in codes(check_vi("[q:A] and [q:A].", "[q:A] thôi."))
+    assert "TOKEN_MISMATCH" in codes(check_vi("[q:A].", "[q:A] và [q:A]."))
+
+
+def test_plain_brackets_are_not_tokens():
+    assert check_vi("Hear [a rumour] now.", "Nghe [tin đồn] đi.") == []
+
+
+def test_stale_hash_warns():
+    u = unit("events/root:1/Name", "New text")
+    issues = check_entry(u, Entry(u.key, "000000000000", "Chữ", "reviewed"), [], {})
+    assert "STALE" in codes(issues)
+    assert only(issues, "STALE").level == "warn"
+
+
+def test_matching_hash_is_not_stale():
+    assert "STALE" not in codes(check_vi("Some text", "Một ít chữ"))
+
+
+def test_empty_is_error_and_stops_other_content_checks():
+    u = unit("events/root:1/Description", "Take [q:Fuel] <b>now</b>.\r\n")
+    for vi in ("", "  \r\n\t"):
+        issues = check_entry(u, entry(u, vi), [], {})
+        assert codes(issues) == ["EMPTY"]
+        assert issues[0].level == "error"
+
+
+def test_untranslated_is_error_when_src_has_letters():
+    issues = check_vi("The sea.", "The sea.")
+    assert codes(issues) == ["UNTRANSLATED"]
+    assert issues[0].level == "error"
+
+
+def test_same_text_without_letters_is_not_untranslated():
+    assert check_vi("123 ... {x}", "123 ... {x}") == []  # chữ trong placeholder không tính
+    assert check_vi("<i>[q:Fuel]</i>", "<i>[q:Fuel]</i>") == []  # chỉ thẻ + token: không có gì để dịch
+    assert codes(check_vi("<i>Fuel</i>", "<i>Fuel</i>")) == ["UNTRANSLATED"]
+
+
+def test_unicode_letters_count_as_letters():
+    assert codes(check_vi("Ångström", "Ångström")) == ["UNTRANSLATED"]
+
+
+def test_tag_mismatch_is_error():
+    issues = check_vi("<i>Stay.</i>", "Ở lại.")
+    assert only(issues, "TAG_MISMATCH").level == "error"
+    assert "TAG_MISMATCH" in codes(check_vi("<i>Stay.</i>", "<i>Ở lại.<i>"))
+    assert "TAG_MISMATCH" in codes(check_vi("Stay.", "<b>Ở lại.</b>"))
+
+
+def test_tag_multiset_ignores_order_but_counts():
+    assert check_vi("<b>A</b> <i>B</i>", "<i>Bê</i> <b>A</b>") == []
+    assert "TAG_MISMATCH" in codes(check_vi("<i>A</i> <i>B</i>", "<i>Á</i> Bê"))
+
+
+def test_tag_with_attributes_compared_verbatim():
+    assert check_vi("<color=#fff>Bright</color>", "<color=#fff>Sáng</color>") == []
+    assert "TAG_MISMATCH" in codes(check_vi("<color=#fff>Bright</color>", "<color=#000>Sáng</color>"))
+
+
+def test_newline_mismatch_is_error():
+    issues = check_vi("One.\r\nTwo.", "Một. Hai.")
+    assert only(issues, "NEWLINE_MISMATCH").level == "error"
+    assert "NEWLINE_MISMATCH" in codes(check_vi("One.\nTwo.", "Một.\n\nHai."))
+
+
+def test_newline_count_matches_regardless_of_crlf_or_lf():
+    assert check_vi("One.\r\nTwo.", "Một.\nHai.") == []
+
+
+def test_placeholder_mismatch_is_error():
+    issues = check_vi("Deals {x} damage.", "Gây sát thương.")
+    assert only(issues, "PLACEHOLDER_MISMATCH").level == "error"
+    assert "PLACEHOLDER_MISMATCH" in codes(check_vi("Deals {x} damage.", "Gây {y} sát thương."))
+    assert "PLACEHOLDER_MISMATCH" in codes(check_vi("{x} and {y}", "{x} và {x}"))
+    assert check_vi("{x} and {y}", "{y} và {x}") == []
+
+
+def test_glossary_miss_warns_for_approved_term_only():
+    terms = [term("Zee", "Biển Zee")]
+    issues = check_vi("The Zee is wide.", "Biển rộng lắm.", terms)
+    assert only(issues, "GLOSSARY_MISS").level == "warn"
+    assert check_vi("The Zee is wide.", "Biển Zee rộng lắm.", terms) == []
+
+
+def test_glossary_miss_ignores_proposed_terms_and_terms_absent_from_src():
+    assert check_vi("The Zee is wide.", "Biển rộng lắm.", [term("Zee", "Biển Zee", "proposed")]) == []
+    assert check_vi("The sea is wide.", "Biển rộng lắm.", [term("Zee", "Biển Zee")]) == []
+
+
+def test_glossary_miss_is_case_and_unicode_form_insensitive():
+    import unicodedata
+    terms = [term("Zee", "biển Zee")]
+    assert check_vi("The Zee is wide.", "Biển Zee rộng lắm.", terms) == []
+    nfd = unicodedata.normalize("NFD", "Biển Zee rộng lắm.")
+    assert check_vi("The Zee is wide.", nfd, terms) == []
+
+
+def test_glossary_miss_reports_each_missing_term():
+    terms = [term("Zee", "Biển Zee"), term("Captain", "Thuyền trưởng")]
+    issues = check_vi("Captain of the Zee.", "Người cầm lái ngoài khơi.", terms)
+    assert codes(issues).count("GLOSSARY_MISS") == 2
+
+
+def test_forbidden_term_is_error():
+    terms = [term("Captain", "Thuyền trưởng", cam=("đội trưởng", "cơ trưởng"))]
+    issues = check_vi("The Captain speaks.", "Thuyền trưởng nói, đội trưởng lặng thinh.", terms)
+    assert only(issues, "FORBIDDEN_TERM").level == "error"
+    assert codes(check_vi("The Captain speaks.", "Thuyền trưởng nói.", terms)) == []
+
+
+def test_forbidden_term_needs_term_matched_in_src_and_approved():
+    cam = ("đội trưởng",)
+    assert check_vi("The sea speaks.", "Đội trưởng nói.", [term("Captain", "Thuyền trưởng", cam=cam)]) == []
+    assert "FORBIDDEN_TERM" not in codes(
+        check_vi("The Captain speaks.", "Đội trưởng nói.", [term("Captain", "Thuyền trưởng", "proposed", cam)]))
+
+
+def test_forbidden_term_is_case_insensitive_and_respects_word_boundaries():
+    terms = [term("Captain", "Thuyền trưởng", cam=("đội",))]
+    assert "FORBIDDEN_TERM" in codes(check_vi("The Captain speaks.", "Thuyền trưởng và Đội nói.", terms))
+    assert "FORBIDDEN_TERM" not in codes(check_vi("The Captain speaks.", "Thuyền trưởng nói đội_hình.", terms))
+
+
+def test_english_leftover_needs_two_listed_words():
+    issues = check_vi("Hello there.", "Bạn is going to the sea.")
+    assert only(issues, "ENGLISH_LEFTOVER").level == "warn"
+    assert "ENGLISH_LEFTOVER" not in codes(check_vi("Hello there.", "Chào bạn of Zee."))
+    assert "ENGLISH_LEFTOVER" in codes(check_vi("Hello there.", "THE sea AND you"))
+
+
+def test_english_leftover_uses_word_boundaries():
+    assert check_vi("Hello there.", "Lý thuyết theory, tower, island, bandit, tomorrow.") == []
+
+
+def test_english_leftover_ignores_tokens_tags_and_placeholders():
+    src = "Hello [q:Sum of the Parts] <the=1>there{the}."
+    assert check_vi(src, "Chào [q:Sum of the Parts] <the=1>bạn{the}.") == []
+
+
+def test_teaser_long_warns_over_70_characters():
+    key = "events/root:1/Teaser"
+    u = unit(key, "A teaser.")
+    assert codes(check_entry(u, entry(u, "ă" * 71), [], {})) == ["TEASER_LONG"]
+    assert only(check_entry(u, entry(u, "ă" * 71), [], {}), "TEASER_LONG").level == "warn"
+    assert check_entry(u, entry(u, "ă" * 70), [], {}) == []
+
+
+def test_teaser_length_counts_composed_characters():
+    import unicodedata
+    u = unit("events/root:1/Teaser", "A teaser.")
+    decomposed = unicodedata.normalize("NFD", "ế" * 70)
+    assert len(decomposed) > 70
+    assert check_entry(u, entry(u, decomposed), [], {}) == []
+
+
+def test_other_fields_may_exceed_70_characters():
+    assert check_vi("A description.", "ă" * 200) == []
+
+
+# ---------------------------------------------------------------- check_all (toàn cục)
+
+def test_unknown_key_is_error():
+    u = unit("events/root:1/Name", "Start")
+    issues = check_all({u.key: u}, {"events/root:99/Name": Entry("events/root:99/Name", "h", "Khác", "draft")}, [])
+    assert codes(issues) == ["UNKNOWN_KEY"]
+    assert issues[0].level == "error" and issues[0].key == "events/root:99/Name"
+
+
+def test_check_all_runs_check_entry_on_known_keys_in_key_order():
+    a, b = unit("events/root:1/Name", "Start"), unit("events/root:2/Name", "Next")
+    store = {b.key: entry(b, ""), a.key: entry(a, "")}
+    issues = check_all({a.key: a, b.key: b}, store, [])
+    assert [(i.key, i.code) for i in issues] == [(a.key, "EMPTY"), (b.key, "EMPTY")]
+
+
+def test_check_all_on_clean_store_is_empty():
+    a = unit("events/root:1/Name", "Start")
+    assert check_all({a.key: a}, {a.key: entry(a, "Khởi đầu")}, []) == []
+
+
+def test_untranslated_units_are_not_reported_as_missing():
+    a, b = unit("events/root:1/Name", "Start"), unit("events/root:2/Name", "Next")
+    assert check_all({a.key: a, b.key: b}, {a.key: entry(a, "Khởi đầu")}, []) == []
+
+
+def quality_world():
+    q = unit("qualities/root:900/Name", "Addressed as")
+    ev = unit("events/root:1/Description", "You are [q:Addressed as].")
+    return q, ev
+
+
+def test_check_all_renames_tokens_using_quality_translations_from_the_store():
+    q, ev = quality_world()
+    store = {q.key: entry(q, "Danh xưng"), ev.key: entry(ev, "Bạn là [q:Danh xưng].")}
+    assert check_all({q.key: q, ev.key: ev}, store, []) == []
+
+
+def test_check_all_requires_old_token_name_when_quality_is_untranslated():
+    q, ev = quality_world()
+    store = {ev.key: entry(ev, "Bạn là [q:Danh xưng].")}
+    assert codes(check_all({q.key: q, ev.key: ev}, store, [])) == ["TOKEN_MISMATCH"]
+
+
+def test_duplicate_quality_names_after_translation():
+    q1, q2 = unit("qualities/root:1/Name", "Secrets"), unit("qualities/root:2/Name", "Whispers")
+    store = {q1.key: entry(q1, "Bí mật"), q2.key: entry(q2, "Bí mật")}
+    issues = check_all({q1.key: q1, q2.key: q2}, store, [])
+    assert codes(issues) == ["DUP_QUALITY_NAME"]
+    assert issues[0].level == "error"
+    assert issues[0].key == q1.key and q2.key in issues[0].msg
+
+
+def test_translated_name_colliding_with_untranslated_english_name_is_duplicate():
+    q1, q2 = unit("qualities/root:1/Name", "Secrets"), unit("qualities/root:2/Name", "Whispers")
+    issues = check_all({q1.key: q1, q2.key: q2}, {q1.key: entry(q1, "Whispers")}, [])
+    assert "DUP_QUALITY_NAME" in codes(issues)
+
+
+def test_distinct_quality_names_are_fine():
+    q1, q2 = unit("qualities/root:1/Name", "Secrets"), unit("qualities/root:2/Name", "Whispers")
+    store = {q1.key: entry(q1, "Bí mật"), q2.key: entry(q2, "Lời thì thầm")}
+    assert check_all({q1.key: q1, q2.key: q2}, store, []) == []
+
+
+def test_source_duplicates_that_translation_did_not_create_are_ignored():
+    # dữ liệu gốc đã có hai quality trùng tên (có thật trong game): không phải lỗi của bản dịch
+    q1, q2 = unit("qualities/root:1/Name", "Twin"), unit("qualities/root:2/Name", "Twin")
+    assert check_all({q1.key: q1, q2.key: q2}, {}, []) == []
+    store = {q1.key: entry(q1, "Song sinh"), q2.key: entry(q2, "Song sinh")}
+    assert check_all({q1.key: q1, q2.key: q2}, store, []) == []
+
+
+def test_stale_quality_translation_does_not_count_for_duplicates_or_name_map():
+    q1, q2 = unit("qualities/root:1/Name", "Secrets"), unit("qualities/root:2/Name", "Whispers")
+    stale = Entry(q1.key, "000000000000", "Whispers", "draft")
+    units = {q1.key: q1, q2.key: q2}
+    assert codes(check_all(units, {q1.key: stale}, [])) == ["STALE"]
+    assert quality_name_map(units, {q1.key: stale}) == {}
+
+
+def test_non_quality_names_are_not_checked_for_duplicates():
+    a, b = unit("events/root:1/Name", "One"), unit("events/root:2/Name", "Two")
+    store = {a.key: entry(a, "Cùng tên"), b.key: entry(b, "Cùng tên")}
+    assert check_all({a.key: a, b.key: b}, store, []) == []
+
+
+def test_inconsistent_tm_warns_once_per_source():
+    a, b, c = (unit(f"events/root:{n}/Description", "Same line.") for n in (1, 2, 3))
+    store = {a.key: entry(a, "Cùng một dòng."), b.key: entry(b, "Một dòng giống nhau."), c.key: entry(c, "Cùng một dòng.")}
+    issues = check_all({u.key: u for u in (a, b, c)}, store, [])
+    assert codes(issues) == ["INCONSISTENT_TM"]
+    assert issues[0].level == "warn" and issues[0].key == a.key
+    assert b.key in issues[0].msg and c.key in issues[0].msg
+
+
+def test_consistent_tm_and_different_sources_are_fine():
+    a, b, c = unit("events/root:1/Description", "Same."), unit("events/root:2/Description", "Same."), \
+        unit("events/root:3/Description", "Other.")
+    store = {a.key: entry(a, "Giống."), b.key: entry(b, "Giống."), c.key: entry(c, "Khác.")}
+    assert check_all({u.key: u for u in (a, b, c)}, store, []) == []
+
+
+def test_inconsistent_tm_ignores_stale_and_empty_entries():
+    a, b, c = (unit(f"events/root:{n}/Description", "Same line.") for n in (1, 2, 3))
+    store = {a.key: entry(a, "Cùng một dòng."), b.key: Entry(b.key, "000000000000", "Bản cũ.", "draft"),
+             c.key: entry(c, "")}
+    assert sorted(codes(check_all({u.key: u for u in (a, b, c)}, store, []))) == ["EMPTY", "STALE"]
+
+
+def test_check_all_passes_terms_to_entries():
+    a = unit("events/root:1/Description", "The Zee is wide.")
+    issues = check_all({a.key: a}, {a.key: entry(a, "Biển rộng.")}, [term("Zee", "Biển Zee")])
+    assert codes(issues) == ["GLOSSARY_MISS"]
+
+
+def test_check_all_only_limits_per_entry_issues():
+    a, b = unit("events/root:1/Name", "Start"), unit("events/root:2/Name", "Next")
+    store = {a.key: entry(a, ""), b.key: entry(b, "")}
+    issues = check_all({a.key: a, b.key: b}, store, [], only={b.key})
+    assert [(i.key, i.code) for i in issues] == [(b.key, "EMPTY")]
+
+
+def test_check_all_only_keeps_global_issues_that_involve_the_selection():
+    q1, q2, q3 = (unit(f"qualities/root:{n}/Name", s) for n, s in ((1, "A"), (2, "B"), (3, "C")))
+    d1, d2 = unit("events/root:1/Description", "Same."), unit("events/root:2/Description", "Same.")
+    units = {u.key: u for u in (q1, q2, q3, d1, d2)}
+    store = {q1.key: entry(q1, "Trùng"), q2.key: entry(q2, "Trùng"), q3.key: entry(q3, "Riêng"),
+             d1.key: entry(d1, "Một."), d2.key: entry(d2, "Hai.")}
+    assert sorted(codes(check_all(units, store, []))) == ["DUP_QUALITY_NAME", "INCONSISTENT_TM"]
+    issues = check_all(units, store, [], only={q2.key, q3.key})
+    assert [(i.code, i.key) for i in issues] == [("DUP_QUALITY_NAME", q2.key)]  # khoá đầu trong phần được chọn
+    assert codes(check_all(units, store, [], only={q3.key})) == []
+    assert [(i.code, i.key) for i in check_all(units, store, [], only={d2.key})] == [("INCONSISTENT_TM", d2.key)]
+
+
+# ---------------------------------------------------------------- quality_name_map
+
+def test_quality_name_map_uses_matching_hash_and_default_statuses():
+    q1, q2, q3 = (unit(f"qualities/root:{n}/Name", s) for n, s in ((1, "Secrets"), (2, "Whispers"), (3, "Echoes")))
+    units = {u.key: u for u in (q1, q2, q3)}
+    store = {q1.key: entry(q1, "Bí mật", "draft"), q2.key: entry(q2, "Thì thầm", "final")}
+    assert quality_name_map(units, store) == {"Secrets": "Bí mật", "Whispers": "Thì thầm"}
+
+
+def test_quality_name_map_filters_by_statuses():
+    q1, q2 = unit("qualities/root:1/Name", "Secrets"), unit("qualities/root:2/Name", "Whispers")
+    units = {q1.key: q1, q2.key: q2}
+    store = {q1.key: entry(q1, "Bí mật", "draft"), q2.key: entry(q2, "Thì thầm", "reviewed")}
+    assert quality_name_map(units, store, frozenset({"reviewed", "final"})) == {"Whispers": "Thì thầm"}
+    assert quality_name_map(units, store, frozenset()) == {}
+
+
+def test_quality_name_map_ignores_other_keys_stale_empty_and_unknown_entries():
+    q = unit("qualities/root:1/Name", "Secrets")
+    desc = unit("qualities/root:1/Description", "Hush.")
+    ev = unit("events/root:1/Name", "Start")
+    units = {u.key: u for u in (q, desc, ev)}
+    store = {desc.key: entry(desc, "Suỵt."), ev.key: entry(ev, "Khởi đầu"),
+             "qualities/root:9/Name": Entry("qualities/root:9/Name", "h", "Lạ", "draft")}
+    assert quality_name_map(units, store) == {}
+    store[q.key] = entry(q, "   ")
+    assert quality_name_map(units, store) == {}
+    store[q.key] = entry(q, "Bí mật")
+    assert quality_name_map(units, store) == {"Secrets": "Bí mật"}
+
+
+# ---------------------------------------------------------------- CLI
+
+@pytest.fixture
+def cli(tmp_path, monkeypatch):
+    """Dựng thư mục dịch + glossary rỗng + units giả rồi trỏ `check` vào đó."""
+    root = tmp_path / "translations" / "vi"
+    root.mkdir(parents=True)
+    glossary = tmp_path / "thuat-ngu.tsv"
+    glossary.write_text("en\tvi\tloai\tghi_chu\ttrang_thai\tcam\n", encoding="utf-8")
+    q, ev, other = quality_world() + (unit("events/root:2/Name", "Next"),)
+    units = {u.key: u for u in (q, ev, other)}
+    monkeypatch.setattr(check, "load_all_units", lambda: units)
+    monkeypatch.setattr(check, "STORE_ROOT", root)
+    monkeypatch.setattr(check, "GLOSSARY_PATH", glossary)
+
+    class Env:
+        pass
+    env = Env()
+    env.root, env.glossary, env.units, env.q, env.ev, env.other = root, glossary, units, q, ev, other
+    env.tmp = tmp_path
+    return env
+
+
+def test_cli_exit_0_and_only_a_summary_when_clean(cli, capsys):
+    save_batch(cli.root / "a.jsonl", [entry(cli.q, "Danh xưng"), entry(cli.ev, "Bạn là [q:Danh xưng].")])
+    assert check.main([]) == 0
+    assert capsys.readouterr().out.strip() == "Tổng: 0 lỗi, 0 cảnh báo"
+
+
+def test_cli_exit_1_on_error_and_prints_issue_line(cli, capsys):
+    save_batch(cli.root / "a.jsonl", [entry(cli.other, "")])
+    assert check.main([]) == 1
+    out = capsys.readouterr().out
+    assert "EMPTY" in out and cli.other.key in out and "error" in out
+
+
+def test_cli_exit_0_when_only_warnings(cli, capsys):
+    save_batch(cli.root / "a.jsonl", [Entry(cli.other.key, "000000000000", "Kế tiếp", "draft")])
+    assert check.main([]) == 0
+    assert "STALE" in capsys.readouterr().out
+
+
+def test_cli_json_prints_a_list_of_issues(cli, capsys):
+    save_batch(cli.root / "a.jsonl", [entry(cli.other, ""), Entry(cli.ev.key, "000000000000", "Bạn là [q:Addressed as].", "draft")])
+    assert check.main(["--json"]) == 1
+    data = json.loads(capsys.readouterr().out)
+    assert {(d["key"], d["level"], d["code"]) for d in data} == {
+        (cli.other.key, "error", "EMPTY"), (cli.ev.key, "warn", "STALE")}
+    assert all(set(d) == {"key", "level", "code", "msg"} for d in data)
+
+
+def test_cli_json_is_an_empty_list_when_clean(cli, capsys):
+    save_batch(cli.root / "a.jsonl", [entry(cli.other, "Kế tiếp")])
+    assert check.main(["--json"]) == 0
+    assert json.loads(capsys.readouterr().out) == []
+
+
+def test_cli_missing_store_root_is_an_error_exit(cli, capsys, monkeypatch):
+    monkeypatch.setattr(check, "STORE_ROOT", cli.tmp / "missing")
+    assert check.main([]) == 1
+    captured = capsys.readouterr()
+    assert "missing" in captured.err and captured.out == ""
+
+
+def test_cli_missing_batch_file_is_an_error_exit(cli, capsys):
+    assert check.main(["--batch", str(cli.tmp / "nope.jsonl")]) == 1
+    assert "nope.jsonl" in capsys.readouterr().err
+
+
+def test_cli_malformed_store_is_an_error_exit_not_an_issue(cli, capsys):
+    (cli.root / "a.jsonl").write_text('{"key": "k", "hash": "h", "vi": "x", "status": "weird"}\n', encoding="utf-8")
+    assert check.main(["--json"]) == 1
+    captured = capsys.readouterr()
+    assert "a.jsonl:1" in captured.err and captured.out == ""
+
+
+def test_cli_missing_glossary_is_an_error_exit(cli, capsys):
+    cli.glossary.unlink()
+    assert check.main([]) == 1
+    assert "thuat-ngu.tsv" in capsys.readouterr().err
+
+
+def test_cli_without_game_units_is_an_error_exit(cli, capsys, monkeypatch):
+    monkeypatch.setattr(check, "load_all_units", lambda: {})
+    assert check.main([]) == 1
+    assert capsys.readouterr().err
+
+
+def test_cli_batch_checks_only_batch_entries(cli, capsys):
+    save_batch(cli.root / "a.jsonl", [entry(cli.other, "")])  # lỗi nằm ngoài batch
+    batch = cli.tmp / "batch.jsonl"
+    save_batch(batch, [entry(cli.q, "Danh xưng")])
+    assert check.main(["--batch", str(batch), "--json"]) == 0
+    assert json.loads(capsys.readouterr().out) == []
+    assert check.main(["--json"]) == 1  # không có --batch thì lỗi hiện ra
+
+
+def test_cli_batch_uses_whole_store_for_name_map(cli, capsys):
+    save_batch(cli.root / "a.jsonl", [entry(cli.q, "Danh xưng")])  # đổi tên quality đã nằm trong store
+    batch = cli.tmp / "batch.jsonl"
+    save_batch(batch, [entry(cli.ev, "Bạn là [q:Danh xưng].")])
+    assert check.main(["--batch", str(batch), "--json"]) == 0
+    assert json.loads(capsys.readouterr().out) == []
+
+
+def test_cli_batch_entries_count_toward_name_map_too(cli, capsys):
+    batch = cli.tmp / "batch.jsonl"
+    save_batch(batch, [entry(cli.q, "Danh xưng"), entry(cli.ev, "Bạn là [q:Danh xưng].")])
+    assert check.main(["--batch", str(batch), "--json"]) == 0
+    assert json.loads(capsys.readouterr().out) == []
+
+
+def test_cli_batch_global_checks_see_the_whole_store(cli, capsys):
+    q2 = unit("qualities/root:901/Name", "Whispers")
+    cli.units[q2.key] = q2
+    save_batch(cli.root / "a.jsonl", [entry(cli.q, "Bí mật")])
+    batch = cli.tmp / "batch.jsonl"
+    save_batch(batch, [entry(q2, "Bí mật")])
+    assert check.main(["--batch", str(batch), "--json"]) == 1
+    assert [d["code"] for d in json.loads(capsys.readouterr().out)] == ["DUP_QUALITY_NAME"]
+
+
+def test_cli_batch_inside_the_store_is_not_a_duplicate(cli, capsys):
+    save_batch(cli.root / "a.jsonl", [entry(cli.other, "Kế tiếp")])
+    assert check.main(["--batch", str(cli.root / "a.jsonl"), "--json"]) == 0
+
+
+# ---------------------------------------------------------------- dữ liệu thật
+
+@pytest.mark.game
+def test_real_data_identity_translation_only_reports_untranslated():
+    from units import load_all_units
+    units = load_all_units()
+    store = {k: Entry(k, u.hash, u.src, "draft") for k, u in units.items()}
+    issues = check_all(units, store, [])
+    assert {i.code for i in issues} <= {"UNTRANSLATED"}
+    assert quality_name_map(units, store)  # có tên quality thật

@@ -76,6 +76,19 @@ def load_store(root: Path) -> dict[str, Entry]:
     return entries
 
 
+def load_file(path: Path) -> dict[str, Entry]:
+    """Đọc một file `.jsonl` thành `{key: Entry}`; khoá trùng trong file → ValueError."""
+    path = Path(path)
+    entries: dict[str, Entry] = {}
+    first_line: dict[str, int] = {}
+    for line_no, entry in _read_file(path):
+        if entry.key in entries:
+            raise ValueError(f"khoá '{entry.key}' trùng: {path}:{first_line[entry.key]} và {path}:{line_no}")
+        entries[entry.key] = entry
+        first_line[entry.key] = line_no
+    return entries
+
+
 def save_batch(path: Path, entries: list[Entry]) -> None:
     """Ghi `entries` ra `path`: sắp theo `key`, một JSON một dòng, UTF-8 không BOM, kết thúc bằng "\\n".
 

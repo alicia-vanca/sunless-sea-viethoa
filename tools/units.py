@@ -8,9 +8,9 @@ liệt kê mọi vị trí để `build` áp bản dịch cho cả các bản sa
 import hashlib
 from dataclasses import dataclass
 from pathlib import Path
-from typing import Iterator
+from typing import Iterable, Iterator
 
-from common import NAME_KEYED, TEXT_KEYS
+from common import NAME_KEYED, TEXT_KEYS, iter_content_files, load_json
 
 ROOT_CONTAINER = "root"
 AREA_CONTAINER = "MoveToArea"
@@ -116,3 +116,23 @@ def iter_string_slots(file_name: str, data: list) -> Iterator[tuple[str, dict, s
     """Mọi vị trí chuỗi cần dịch (khoá, object chứa, tên trường), kể cả bản sao nhúng."""
     for key, holder, field, _ in _slots(file_name, data):
         yield key, holder, field
+
+
+def merge_units(per_file: Iterable[Iterable[Unit]]) -> dict[str, Unit]:
+    """Gộp các mục dịch của nhiều file thành `{khoá: Unit}`, file nào đến trước giữ khoá.
+
+    Bản sao nhúng (vd. area trong events.json) trùng khoá với areas.json và phải cùng câu gốc;
+    cùng khoá mà khác câu gốc giữa hai file là dữ liệu bất thường nên báo `ValueError` nêu tên khoá.
+    """
+    merged: dict[str, Unit] = {}
+    for units in per_file:
+        for unit in units:
+            first = merged.setdefault(unit.key, unit)
+            if first.src != unit.src:
+                raise ValueError(f"{unit.key}: khác câu gốc giữa {first.file} và {unit.file}")
+    return merged
+
+
+def load_all_units() -> dict[str, Unit]:
+    """Đọc mọi file nội dung của game (theo thứ tự `CONTENT_FILES`) và gộp bằng `merge_units`."""
+    return merge_units(iter_units(name, load_json(path)) for _, name, path in iter_content_files())

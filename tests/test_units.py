@@ -2,9 +2,10 @@ import json
 
 import pytest
 
+import units as units_module
 from common import iter_content_files, load_json
 from extract import write_units
-from units import Unit, iter_string_slots, iter_units, unit_hash
+from units import Unit, iter_string_slots, iter_units, load_all_units, merge_units, unit_hash
 
 
 def keys_of(file_name, data):
@@ -214,3 +215,64 @@ def test_real_data_slots_agree_with_units():
             slot_keys.add(key)
             assert holder[field] == src_by_key[key], key
         assert slot_keys == set(src_by_key), name
+
+
+def make_unit(key, src, file_name):
+    return Unit(key=key, file=file_name, field=key.rsplit("/", 1)[-1], src=src,
+                hash=unit_hash(src), context=key.rsplit("/", 1)[0])
+
+
+def test_merge_units_first_file_wins_and_keeps_order():
+    first = make_unit("areas/root:5/Name", "Port A", "areas.json")
+    copy = make_unit("areas/root:5/Name", "Port A", "events.json")
+    other = make_unit("events/root:1/Name", "Start", "events.json")
+    merged = merge_units([[first], [copy, other]])
+    assert list(merged) == ["areas/root:5/Name", "events/root:1/Name"]
+    assert merged["areas/root:5/Name"] is first
+
+
+def test_merge_units_rejects_conflicting_src_naming_the_key():
+    first = make_unit("areas/root:5/Name", "Port A", "areas.json")
+    clash = make_unit("areas/root:5/Name", "Port B", "events.json")
+    with pytest.raises(ValueError, match="areas/root:5/Name"):
+        merge_units([[first], [clash]])
+
+
+def test_merge_units_accepts_lazy_iterables_and_empty_input():
+    assert merge_units([]) == {}
+    lazy = (iter([make_unit(f"events/root:{n}/Name", f"N{n}", "events.json")]) for n in range(3))
+    assert list(merge_units(lazy)) == [f"events/root:{n}/Name" for n in range(3)]
+
+
+def test_load_all_units_merges_content_files_in_order(monkeypatch, tmp_path):
+    areas = tmp_path / "areas.json"
+    events = tmp_path / "events.json"
+    areas.write_text(json.dumps([{"Id": 5, "Name": "Port A"}]), encoding="utf-8")
+    events.write_text(json.dumps([{"Id": 1, "Name": "Start", "MoveToArea": {"Id": 5, "Name": "Port A"}}]),
+                      encoding="utf-8")
+    monkeypatch.setattr(units_module, "iter_content_files", lambda: iter([
+        ("entities", "areas.json", areas), ("entities", "events.json", events)]))
+    merged = load_all_units()
+    assert list(merged) == ["areas/root:5/Name", "events/root:1/Name"]
+    assert merged["areas/root:5/Name"].file == "areas.json"  # areas.json đứng trước nên giữ khoá
+
+
+def test_load_all_units_rejects_conflicting_copies(monkeypatch, tmp_path):
+    areas = tmp_path / "areas.json"
+    events = tmp_path / "events.json"
+    areas.write_text(json.dumps([{"Id": 5, "Name": "Port A"}]), encoding="utf-8")
+    events.write_text(json.dumps([{"Id": 1, "MoveToArea": {"Id": 5, "Name": "Port B"}}]), encoding="utf-8")
+    monkeypatch.setattr(units_module, "iter_content_files", lambda: iter([
+        ("entities", "areas.json", areas), ("entities", "events.json", events)]))
+    with pytest.raises(ValueError, match="areas/root:5/Name"):
+        load_all_units()
+
+
+@pytest.mark.game
+def test_real_load_all_units_matches_per_file_merge():
+    expected = {}
+    for _, name, path in iter_content_files():
+        for unit in iter_units(name, load_json(path)):
+            expected.setdefault(unit.key, unit)
+    assert load_all_units() == expected
+    assert len(expected) >= 28000

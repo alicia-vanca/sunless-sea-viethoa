@@ -2,7 +2,7 @@ import json
 
 import pytest
 
-from store import Entry, load_store, save_batch
+from store import Entry, load_file, load_store, save_batch
 
 
 def write_lines(path, *lines, encoding="utf-8"):
@@ -159,3 +159,19 @@ def test_failed_save_leaves_existing_file_and_no_temp_file(tmp_path):
 def test_successful_save_leaves_no_temp_file(tmp_path):
     save_batch(tmp_path / "a.jsonl", [Entry("k", "h", "x", "draft")])
     assert [p.name for p in tmp_path.iterdir()] == ["a.jsonl"]
+
+
+def test_load_file_reads_one_file_only(tmp_path):
+    save_batch(tmp_path / "a.jsonl", [Entry("k1", "h", "một", "draft")])
+    save_batch(tmp_path / "b.jsonl", [Entry("k2", "h", "hai", "final", "ghi chú")])
+    assert load_file(tmp_path / "b.jsonl") == {"k2": Entry("k2", "h", "hai", "final", "ghi chú")}
+
+
+def test_load_file_rejects_duplicate_key_and_bad_lines(tmp_path):
+    line = json.dumps({"key": "k", "hash": "h", "vi": "x", "status": "draft"})
+    write_lines(tmp_path / "dup.jsonl", line, line)
+    with pytest.raises(ValueError, match=r"dup\.jsonl"):
+        load_file(tmp_path / "dup.jsonl")
+    write_lines(tmp_path / "bad.jsonl", json.dumps({"key": "k", "hash": "h", "vi": "x", "status": "nope"}))
+    with pytest.raises(ValueError, match=r"bad\.jsonl:1"):
+        load_file(tmp_path / "bad.jsonl")
