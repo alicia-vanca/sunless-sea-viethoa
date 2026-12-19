@@ -120,7 +120,7 @@ Featherhaven	Cảng Lông Vũ	dia-danh	Nơi hôi mùi máu và phân dơi. Từ 
 Irem	Irem	dia-danh	Thành phố huyền thoại không ai nói thật về nó. Tên cổ, giữ nguyên; tính từ Iremi → "Irem"	approved	
 Iremi	Irem	dia-danh	Tính từ/dân của Irem (dạng khác của Irem): "Iremi craft" → "đồ thủ công Irem"	approved	
 Khan's Glory	Vinh Quang Khả Hãn	dia-danh	Một trong ba thành của Hãn Quốc, cô lập trang nghiêm. Dịch cả cụm như Khan's Heart	approved	
-Khan's Heart	Trái Tim Khả Hãn	dia-danh	Kinh đô Hãn Quốc, đối thủ của London. Y trước X, không "của" (4.3)	approved	
+Khan's Heart	Trái Tim Khả Hãn	dia-danh	Kinh đô Hãn Quốc, đối thủ của London. Y trước X, không "của" (4.3) Riêng hai nhãn 114105 và 115586 dùng Tim Khả Hãn. Mô tả giữ nguyên tên đầy đủ.	approved	
 Khan's Shadow	Bóng Khả Hãn	dia-danh	Thành phố từng bơi đi, nơi nổi loạn chống Hãn Quốc	approved	
 Kingeater's Castle	Lâu Đài Kẻ Ăn Vua	dia-danh	Phế thành có hàng cột vang tiếng vọng. Nghĩa rõ, rợn, dịch cả cụm (5 âm tiết, chấp nhận)	approved	
 Mount Palmerston	Núi Palmerston	dia-danh	Núi lửa đầy diêm sinh. Dịch phần chung, giữ tên	approved	
@@ -307,7 +307,7 @@ Cannoneer	Tay Pháo	nhan-vat	Gọi tắt của Irrepressible Cannoneer (sĩ quan
 Irrepressible Cannoneer	Tay Pháo Bất Trị	nhan-vat	Sĩ quan pháo không ai kìm được	approved	
 Incomparable Aurelian	Aurelian Vô Song	nhan-vat	Nghệ sĩ trình diễn có con bướm đêm trong ngực (DLC Zubmariner). Aurelian là tên riêng, giữ; dịch phần tính từ, đặt sau tên	approved	
 Visionary	Người Mơ Mộng	nhan-vat	Danh từ gốc của Sprightly Visionary. Chỉ áp khi viết hoa là danh hiệu	approved	
-Sprightly Visionary	Người Mơ Mộng Hoạt Bát	nhan-vat	Sĩ quan đầy ý tưởng lớn (DLC Zubmariner)	approved	
+Sprightly Visionary	Người Mơ Mộng Hoạt Bát	nhan-vat	Sĩ quan đầy ý tưởng lớn (DLC Zubmariner) Trong lời kể gọi ông ta. Người Mơ Mộng Hoạt Bát là một ông lão.	approved	
 Philanthropist	Nhà Từ Thiện	nhan-vat	Danh từ gốc của Fierce Philanthropist. Chỉ áp khi viết hoa là danh hiệu	approved	
 Fierce Philanthropist	Nhà Từ Thiện Dữ Dằn	nhan-vat	Bà chủ việc làm ăn mờ ám nhưng có lời, đang tìm chồng là Lytton XUNG-HO: Nhà Từ Thiện Dữ Dằn tự xưng tôi, gọi thuyền trưởng là thuyền trưởng, kể: bà ta	approved	
 Exquisite Seneschal	Tổng Quản Thanh Lịch	nhan-vat	Quan tổng quản khỉ của Đế Quốc Bàn Tay	approved	
@@ -326,7 +326,7 @@ Voracious Diplomat	Nhà Ngoại Giao Phàm Ăn	nhan-vat	Nhà ngoại giao tham �
 Scholar	Học Giả	nhan-vat	Danh từ gốc của Alarming Scholar. Chỉ áp khi viết hoa là danh hiệu	approved	
 Alarming Scholar	Học Giả Đáng Ngại	nhan-vat	Học giả có những sở thích đáng ngại	approved	
 Apprentice	Người Học Việc	nhan-vat	Danh từ gốc của Dogged Apprentice. Chỉ áp khi viết hoa là danh hiệu	approved	
-Dogged Apprentice	Người Học Việc Bền Bỉ	nhan-vat	Người học việc lì lợm (DLC Zubmariner)	approved	
+Dogged Apprentice	Người Học Việc Bền Bỉ	nhan-vat	Người học việc lì lợm (DLC Zubmariner) Nhãn 125664 lược chữ Người để vừa khung.	approved	
 Melliferous Sister	Nữ Tu Mật Ngọt	nhan-vat	Nữ tu trông coi Lưỡi Mật (melliferous = sinh mật)	approved	
 Imperious Sister	Nữ Tu Hống Hách	nhan-vat	Một nữ tu Đá Tu Viện	approved	
 Scarred Sister	Cô Em Út Mang Sẹo	nhan-vat	Em út trong ba chị em ở Tháp Thợ Săn (109616). Khi tới Đá Tu Viện, cô mới ngỏ ý xin vào tu viện (152492). XUNG-HO: Cô Em Út Mang Sẹo xưng tôi, gọi thuyền trưởng, lời kể dùng cô ta.	approved	
@@ -567,7 +567,7 @@ Discouragement	Nhụt Chí	vat-pham	Tên khí cụ dùng để ngăn tàu đuổ
 Scorpion	Bọ Cạp	vat-pham	Tên mẫu pháo đuôi tàu, không áp cho con vật thông thường.	approved	
 D__nation	Ch__ Tiệt	vat-pham	Tên khí cụ. Giữ hai dấu gạch dưới che tiếng rủa.	approved	
 Chequered Character	Gã Đen Trắng	nhan-vat	Hành khách tới Nguyên Lý San Hô. Đen trắng gợi lai lịch lẫn bàn cờ.	approved	
-Another Day	Lại Một Ngày	co-che	Tiền tố tên sự kiện hoặc trạng thái theo ngày, không bắt buộc trong câu thường.	approved	
+Another Day	Lại Một Ngày	co-che	Tiền tố tên sự kiện hoặc trạng thái theo ngày, không bắt buộc trong câu thường. Riêng tên phiên chợ 124538 rút tiền tố thành Ngày.	approved	
 Wakeful Idol	Tượng Thần Tỉnh Giấc	vat-pham		approved	
 Unstamped Crate of Human Souls	Thùng Hồn Người Chưa Đóng Dấu	vat-pham		approved	
 Sapphires	Lam Ngọc	vat-pham		approved	
@@ -604,7 +604,7 @@ Ushabti	Tượng Ushabti	vat-pham	Tượng dùng để thách đấu Thi Sĩ H�
 Stymphalos-class Steam Launch	Xuồng Hơi Nước Lớp Stymphalos	vat-pham	Loại xuồng hơi nước rất nhỏ. Tên 29 ký tự, bằng độ dài gốc.	approved	
 Elegiac Cockatoo	Vẹt Mào Ngâm Bi Ca	sinh-vat		approved	
 Wretched Mog	Mèo Khốn Kiếp	sinh-vat		approved	
-the Principles	Nguyên Lý	khai-niem	Tên gọi tắt của Nguyên Lý San Hô ở Cảng Cecil khi nói về thực thể này.	approved	
+the Principles	Nguyên Lý	khai-niem	Tên gọi tắt của Nguyên Lý San Hô ở Cảng Cecil khi nói về thực thể này. XUNG-HO: Nguyên Lý tự xưng ta, gọi thuyền trưởng là ngươi, kể: Nguyên Lý	approved	
 Ascetic Monkey	Khỉ Khổ Hạnh	sinh-vat		approved	
 Parabolan Kitten	Mèo Con Parabola	sinh-vat		approved	
 Comatose Ferret	Chồn Sương Hôn Mê	sinh-vat		approved	
@@ -818,3 +818,85 @@ Avaricious Lorn-Fluke	Lorn-Fluke Tham Lam	sinh-vat		approved
 Sorrow Spiders	Nhện Sầu	sinh-vat	Cách viết rời trong tên mục do thám ở Rạn Cứu Thế, cùng một loài với sorrow-spider.	approved	
 Festival of Silk	Hội Tơ Lụa	khai-niem	Lễ hội cảm tạ láng giềng ở Rạn Cứu Thế.	approved	
 Chelonate's champions	đoàn kịch Chelonate	phe	Những diễn viên đại diện cho Chelonate tại hí trường Scrimshander.	approved	
+Absentee Aunt	Bà Dì Biệt Tăm	nhan-vat		approved	
+Eccentric Burglar	Tên Trộm Lập Dị	nhan-vat		approved	
+Deranged Medium	Đồng Cốt Loạn Trí	nhan-vat		approved	
+Disgruntled Naval Officer	Sĩ Quan Hải Quân Bất Mãn	nhan-vat		approved	
+Masked Clay Man	Người Đất Sét Đeo Mặt Nạ	nhan-vat		approved	
+Enterprising Astronomer	Nhà Thiên Văn Dám Nghĩ Dám Làm	nhan-vat		approved	
+Zero Summer	Zero Summer	khai-niem	Tên riêng của tác phẩm hoặc nền tảng.	approved	
+StoryNexus	StoryNexus	khai-niem	Tên riêng của tác phẩm hoặc nền tảng.	approved	
+Eye	Con Mắt	khai-niem	Con Mắt trong cơn ác mộng, không áp khi chỉ bộ phận cơ thể.	approved	
+Antiquarian	Người Chơi Đồ Cổ	nhan-vat	Khi dùng như một danh hiệu.	approved	
+Heartmetal Smith	Thợ Rèn Tâm Kim	nhan-vat		approved	
+Tardy Lamp-Lighter	Tay Thắp Đèn Trễ Giờ	nhan-vat		approved	
+Keeper of the Western Principal Mirror	Người Giữ Gương Chính Phía Tây	nhan-vat		approved	
+Hospital	Bệnh Viện	dia-danh	Địa điểm trong câu chuyện Varchas.	approved	
+Guard-House	Đồn Gác	dia-danh	Địa điểm trong câu chuyện Varchas.	approved	
+Jewel-Turbaned Youth	Chàng Trai Khăn Nạm Ngọc	nhan-vat		approved	
+Mirrored City	Thành Gương	dia-danh	Tên gọi của Varchas.	approved	
+Dour-Faced Nurse	Y Tá Mặt Lạnh	nhan-vat		approved	
+Agnihotri	Agnihotri	nhan-vat		approved	
+Avernus	Avernus	dia-danh		approved	
+White-and-Golds	Áo Trắng Viền Vàng	phe	Đội tuần phòng của Hãn Quốc.	approved	
+Leopard Clan	Thị Tộc Báo	phe		approved	
+Propagation	Gieo Giống	co-che	Các mục gieo blemmigan trên khắp biển.	approved	
+Broker	Tay Môi Giới	nhan-vat	Cách gọi người môi giới ở Lối Adam.	approved	
+Citadel	Thành Trì	dia-danh	Tên tòa thành trong mê cung đường hầm.	approved	
+Starved Men	Người Đói Khát	phe		approved	
+Excise	Sở Thuế Vụ	phe		approved	
+Grand Sanatorium	Đại Dưỡng Đường	dia-danh		approved	
+Emergence	Thoát Kén	khai-niem		approved	
+Chapel	Nhà Nguyện	dia-danh	Gọi tắt Nhà Nguyện Ánh Sáng.	approved	
+Parliament of Flies	Nghị Viện Ruồi	phe	Tên một phiên chợ ở Cộng Hòa Sắt.	approved	
+Calvary Doctrine	Giáo Thuyết Đồi Sọ	phe	Tên một phiên chợ ở Cộng Hòa Sắt.	approved	
+Gesundheit Conspiracy	Âm Mưu Gesundheit	phe	Tên một phiên chợ ở Cộng Hòa Sắt.	approved	
+Expulsus	Expulsus	phe	Tên một phiên chợ ở Cộng Hòa Sắt.	approved	
+Night	Màn Đêm	vat-pham	Quân cờ của Nguyên Lý, gợi quân Mã.	approved	
+Root	Rễ	vat-pham	Quân cờ của Nguyên Lý, tương ứng quân Xe.	approved	
+Paw	Vuốt	vat-pham	Quân cờ của Nguyên Lý, gợi quân Tốt.	approved	
+Bishop	Tượng	vat-pham	Quân Tượng trên bàn cờ. Chức sắc trong giáo hội là giám mục.	approved	
+Kin	Ruột Thịt	vat-pham	Quân cờ của Nguyên Lý, gợi quân Vua.	approved	
+Lady of the Cages	Phu Nhân Lồng Son	nhan-vat		approved	
+Lady of the Gardens	Phu Nhân Vườn Hoa	nhan-vat		approved	
+Bat Mask	Mặt Nạ Dơi	vat-pham	Mặt nạ ở Visage.	approved	
+Frog Mask	Mặt Nạ Ếch	vat-pham	Mặt nạ ở Visage.	approved	
+Locust Mask	Mặt Nạ Châu Chấu	vat-pham	Mặt nạ ở Visage.	approved	
+Moth Mask	Mặt Nạ Bướm Đêm	vat-pham	Mặt nạ ở Visage.	approved	
+Mask of the Risen Sun	Mặt Nạ Mặt Trời Lên	vat-pham	Mặt nạ ở Visage.	approved	
+Sacred Mysteries	Huyền Nhiệm Thiêng Liêng	khai-niem	Nghi thức ở Visage.	approved	
+Mysteries	Huyền Nhiệm	khai-niem	Nghi thức ở Visage.	approved	
+Anarchists	Phái Vô Chính Phủ	phe		approved	
+Sovereign Island	Đảo Đế Vương	dia-danh		approved	
+Hearthsake Island	Đảo Hearthsake	dia-danh		approved	
+Ash Isthmus	Eo Đất Tro	dia-danh		approved	
+Fountainhead Island	Đảo Đầu Nguồn	dia-danh		approved	
+Spirifage	Rút Hồn	khai-niem		approved	
+Empire of Souls	Đế Quốc Linh Hồn	dia-danh		approved	
+Vault of the First Emperor	Hầm Mộ Hoàng Đế Đầu Tiên	dia-danh		approved	
+Vault	Hầm Mộ	dia-danh	Tên gọi tắt hầm mộ ở Đế Quốc Bàn Tay.	approved	
+Wildweald	Wildweald	dia-danh		approved	
+Towers of Hanoi	Tháp Hà Nội	khai-niem		approved	
+Treasure Valley	Thung Lũng Báu	dia-danh		approved	
+The Flying Monkey	Khỉ Bay	vat-pham	Tên khí cầu.	approved	
+Centre-stone	Đá Tâm Điểm	vat-pham	Trong câu chuyện ở Nuncio.	approved	
+the Pull	Sức Hút	khai-niem	Trong câu chuyện ở Nuncio.	approved	
+Flaming Letters	Lá Thư Bốc Cháy	vat-pham	Trong câu chuyện ở Nuncio.	approved	
+Postman	Phu Trạm	chuc-danh	Dùng khi nói về phu trạm tại Nuncio.	approved	
+Tree of a Single Day	Cây Một Ngày	dia-danh		approved	
+Red Table	Bàn Đỏ	dia-danh		approved	
+Impeller	Máy Đẩy	vat-pham	Động cơ trong truyện của Thợ Cơ Khí Không Mỏi.	approved	
+Calendar Council	Hội Đồng Lịch	phe		approved	
+Commodore	Đề Đốc	chuc-danh	Ở Hốc Tinh Thể Lớn.	approved	
+Artefact	Cổ Vật	vat-pham	Dạng gọi tắt Cổ Vật Kỳ Dị.	approved	
+Waswood	Rừng Xưa	dia-danh		approved	
+Luscious Flavour	Vị Ngọt Ngào	co-che	Hương vị ở Cổng Hồng.	approved	
+Robust Flavour	Vị Đậm Đà	co-che	Hương vị ở Cổng Hồng.	approved	
+Mirror Marches	Miền Biên Gương	dia-danh		approved	
+Needle of Fortas	Kim Fortas	vat-pham		approved	
+Silent Reel	Điệu Vũ Lặng Thinh	khai-niem	Một trong ba lễ hội ở Chốn Ẩn Náu.	approved	
+Hour of Our Reflection	Giờ Ta Soi Bóng	khai-niem	Một trong ba lễ hội ở Chốn Ẩn Náu.	approved	
+Rainbowing	Lễ Cầu Vồng	khai-niem	Một trong ba lễ hội ở Chốn Ẩn Náu.	approved	
+animescence	bệnh cháy hồn	khai-niem	Căn bệnh ở Lục Địa Cổ khiến linh hồn cháy âm ỉ và nung nóng nội tạng.	approved	
+Composer	Nhà Soạn Nhạc	nhan-vat	Tại Wrack.	approved	
+Crypt	Hầm Mộ	dia-danh	Hầm mộ ở Dahut.	approved	
