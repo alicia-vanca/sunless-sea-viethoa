@@ -281,8 +281,10 @@ def quality_world():
 
 def test_check_all_renames_tokens_using_quality_translations_from_the_store():
     q, ev = quality_world()
-    store = {q.key: entry(q, "Danh xưng"), ev.key: entry(ev, "Bạn là [q:Danh xưng].")}
+    store = {q.key: entry(q, "Danh xưng", "reviewed"), ev.key: entry(ev, "Bạn là [q:Danh xưng].")}
     assert check_all({q.key: q, ev.key: ev}, store, []) == []
+    draft = {q.key: entry(q, "Danh xưng", "draft"), ev.key: entry(ev, "Bạn là [q:Danh xưng].")}
+    assert codes(check_all({q.key: q, ev.key: ev}, draft, [])) == ["TOKEN_NOT_BUILDABLE"]  # không phải TOKEN_MISMATCH
 
 
 def test_check_all_requires_old_token_name_when_quality_is_untranslated():
@@ -318,6 +320,50 @@ def test_source_duplicates_that_translation_did_not_create_are_ignored():
     assert check_all({q1.key: q1, q2.key: q2}, {}, []) == []
     store = {q1.key: entry(q1, "Song sinh"), q2.key: entry(q2, "Song sinh")}
     assert check_all({q1.key: q1, q2.key: q2}, store, []) == []
+
+
+def collision_world():
+    a, b = unit("qualities/root:1/Name", "Fuel"), unit("qualities/root:2/Name", "Supplies")
+    return a, b, {a.key: a, b.key: b}
+
+
+@pytest.mark.parametrize("status_b", ["draft", "reviewed", "final"])
+def test_quality_translated_to_another_quality_english_name_is_a_collision(status_b):
+    # S1/S2: A "Fuel" -> "Supplies" trùng tên gốc của B "Supplies" (B đã/chưa dịch, status nào cũng báo)
+    a, b, units = collision_world()
+    issues = check_all(units, {a.key: entry(a, "Supplies"), b.key: entry(b, "Đồ tiếp tế", status_b)}, [])
+    found = only(issues, "QUALITY_NAME_COLLISION")
+    assert found.level == "error" and found.key == a.key and b.key in found.msg
+    assert "DUP_QUALITY_NAME" not in codes(issues)  # B đã dịch nên không trùng sau dịch: chỉ va tên gốc
+
+
+def test_collision_with_untranslated_quality_reports_both_codes():
+    a, b, units = collision_world()
+    assert sorted(codes(check_all(units, {a.key: entry(a, "Supplies")}, []))) == [
+        "DUP_QUALITY_NAME", "QUALITY_NAME_COLLISION"]
+
+
+def test_collision_ignores_stale_untranslated_and_non_quality_entries():
+    a, b, units = collision_world()
+    assert codes(check_all(units, {a.key: Entry(a.key, "000000000000", "Supplies", "draft")}, [])) == ["STALE"]
+    ev, other = unit("events/root:1/Name", "Fuel"), unit("events/root:2/Name", "Supplies")
+    assert check_all({ev.key: ev, other.key: other}, {ev.key: entry(ev, "Supplies")}, []) == []
+
+
+def test_collision_exempts_twins_sharing_the_same_english_name():
+    t1, t2 = twins()
+    # dịch cả hai thành chính tên Anh (GIU-NGUYEN) không va gì: các quality cùng tên gốc là cùng một nhóm
+    store = {t.key: Entry(t.key, t.hash, "Twin", "draft", "GIU-NGUYEN") for t in (t1, t2)}
+    assert check_all({t1.key: t1, t2.key: t2}, store, []) == []
+
+
+def test_collision_respects_only_scope():
+    a, b, units = collision_world()
+    c = unit("qualities/root:3/Name", "Elsewhere")
+    units[c.key] = c
+    store = {a.key: entry(a, "Supplies")}
+    assert "QUALITY_NAME_COLLISION" in codes(check_all(units, store, [], only={b.key}))
+    assert "QUALITY_NAME_COLLISION" not in codes(check_all(units, store, [], only={c.key}))
 
 
 def test_stale_quality_translation_does_not_count_for_duplicates_or_name_map():
@@ -381,6 +427,119 @@ def test_check_all_only_keeps_global_issues_that_involve_the_selection():
     assert [(i.code, i.key) for i in issues] == [("DUP_QUALITY_NAME", q2.key)]  # khoá đầu trong phần được chọn
     assert codes(check_all(units, store, [], only={q3.key})) == []
     assert [(i.code, i.key) for i in check_all(units, store, [], only={d2.key})] == [("INCONSISTENT_TM", d2.key)]
+
+
+# ---------------------------------------------------------------- LEVEL_FORMAT (N|chữ~N|chữ)
+
+LEVEL_SRC = "1|Barely afloat~2|Steady on the swell~10|Soaring"
+
+
+def check_level(field, vi, src=LEVEL_SRC):
+    return check_vi(src, vi, key=f"qualities/root:5/{field}")
+
+
+@pytest.mark.parametrize("field", ["LevelDescriptionText", "ChangeDescriptionText"])
+def test_level_format_accepts_same_numbers_in_same_order(field):
+    assert check_level(field, "1|Chênh vênh~2|Vững vàng trên sóng~10|Bay bổng") == []
+
+
+@pytest.mark.parametrize("field", ["LevelDescriptionText", "ChangeDescriptionText"])
+@pytest.mark.parametrize("vi", [
+    "1|Chênh vênh~2|Vững vàng",                                   # thiếu đoạn
+    "1|Chênh vênh~2|Vững vàng~10|Bay bổng~11|Thừa",                # thừa đoạn
+    "1|Chênh vênh~3|Vững vàng~10|Bay bổng",                       # đổi số
+    "2|Vững vàng~1|Chênh vênh~10|Bay bổng",                       # đổi thứ tự
+    "1|Chênh vênh~2|Vững vàng~10|",                               # đoạn trống
+    "1|Chênh vênh~2|   ~10|Bay bổng",                             # đoạn toàn khoảng trắng
+    "1|Chênh vênh~2 Vững vàng~10|Bay bổng",                       # thiếu '|'
+    "1|Chênh vênh, 2|Vững vàng, 10|Bay bổng",                     # sai dấu ngăn cách
+    "Chênh vênh~Vững vàng~Bay bổng",                              # mất số
+    "1|Chênh vênh~a|Vững vàng~10|Bay bổng",                       # số không phải chữ số
+])
+def test_level_format_rejects_broken_structure(field, vi):
+    issues = check_level(field, vi)
+    assert "LEVEL_FORMAT" in codes(issues)
+    assert only(issues, "LEVEL_FORMAT").level == "error"
+
+
+def test_level_format_only_applies_to_the_two_level_fields():
+    assert check_vi("1|Plain~2|Text", "Chữ thường.", key="qualities/root:5/Description") == []
+
+
+def test_level_format_allows_empty_vi_segment_only_if_src_segment_is_empty():
+    src = "0|~1|Something"
+    assert check_level("ChangeDescriptionText", "0|~1|Một thứ", src=src) == []
+    assert "LEVEL_FORMAT" in codes(check_level("ChangeDescriptionText", "0|~1|", src=src))
+
+
+def test_level_format_reports_the_mismatch_without_quoting_text():
+    found = only(check_level("LevelDescriptionText", "1|Chênh vênh~3|Vững vàng~10|Bay bổng"), "LEVEL_FORMAT")
+    assert "Chênh" not in found.msg and "Barely" not in found.msg
+    assert "1" in found.msg and "3" in found.msg
+
+
+# ---------------------------------------------------------------- TOKEN_NOT_BUILDABLE (build sẽ bỏ mục)
+
+def buildable_world():
+    q, ev = quality_world()
+    return q, ev, {q.key: q, ev.key: ev}
+
+
+@pytest.mark.parametrize("kind", ["q", "qb"])
+def test_token_to_a_draft_quality_name_warns_not_buildable(kind):
+    q = unit("qualities/root:900/Name", "Addressed as")
+    ev = unit("events/root:1/Description", f"You are [{kind}:Addressed as].")
+    store = {q.key: entry(q, "Danh xưng", "draft"), ev.key: entry(ev, f"Bạn là [{kind}:Danh xưng].", "reviewed")}
+    issues = check_all({q.key: q, ev.key: ev}, store, [])
+    found = only(issues, "TOKEN_NOT_BUILDABLE")
+    assert issues == [found] and found.level == "warn" and found.key == ev.key
+    assert f"[{kind}:Danh xưng]" in found.msg and q.key in found.msg
+
+
+def test_token_to_a_reviewed_or_final_quality_name_is_buildable():
+    q, ev, units = buildable_world()
+    for status in ("reviewed", "final"):
+        store = {q.key: entry(q, "Danh xưng", status), ev.key: entry(ev, "Bạn là [q:Danh xưng].", "draft")}
+        assert check_all(units, store, []) == []
+
+
+def test_token_not_buildable_ignores_names_that_are_not_pending_translations():
+    q, ev, units = buildable_world()
+    # tên gốc còn dùng (quality chưa dịch) hoặc token không phải quality nào: không phải việc của cảnh báo này
+    assert check_all(units, {ev.key: entry(ev, "Bạn là [q:Addressed as].")}, []) == []
+    lone = unit("events/root:2/Description", "Look [q:Typo].")
+    assert check_all({lone.key: lone}, {lone.key: entry(lone, "Nhìn [q:Typo].")}, []) == []
+
+
+def test_token_not_buildable_respects_only_scope_and_d_tokens():
+    q, ev, units = buildable_world()
+    d = unit("events/root:3/Description", "At [d:Addressed as].")
+    units[d.key] = d
+    store = {q.key: entry(q, "Danh xưng", "draft"), ev.key: entry(ev, "Bạn là [q:Danh xưng]."),
+             d.key: entry(d, "Tại [d:Addressed as].")}
+    assert [i.code for i in check_all(units, store, [])] == ["TOKEN_NOT_BUILDABLE"]
+    assert check_all(units, store, [], only={d.key}) == []
+
+
+# ---------------------------------------------------------------- BAD_QUALITY_NAME
+
+@pytest.mark.parametrize("vi", ["Danh [xưng]", "Danh xưng]", "[Danh xưng", " Danh xưng", "Danh xưng ", "Danh xưng\n", "\tDanh xưng"])
+def test_translated_quality_name_with_brackets_or_edge_whitespace_is_an_error(vi):
+    q = unit("qualities/root:900/Name", "Addressed as")
+    issues = check_all({q.key: q}, {q.key: entry(q, vi)}, [])
+    found = only(issues, "BAD_QUALITY_NAME")
+    assert found.level == "error" and found.key == q.key
+
+
+def test_bad_quality_name_applies_to_quality_names_only():
+    q = unit("qualities/root:900/Name", "Addressed as")
+    desc = unit("qualities/root:900/Description", "How you are greeted.")
+    ev = unit("events/root:1/Name", "Start")
+    units = {u.key: u for u in (q, desc, ev)}
+    store = {q.key: entry(q, "Danh xưng"), desc.key: entry(desc, "Cách người ta [chào] bạn."),
+             ev.key: entry(ev, "[Khởi đầu] ")}
+    assert check_all(units, store, []) == []
+    assert codes(check_entry(q, entry(q, "A [b]"), [], {})) == ["BAD_QUALITY_NAME"]  # cả khi gọi check_entry
 
 
 # ---------------------------------------------------------------- quality_name_map
@@ -480,7 +639,7 @@ def cli(tmp_path, monkeypatch):
 
 
 def test_cli_exit_0_and_only_a_summary_when_clean(cli, capsys):
-    save_batch(cli.root / "a.jsonl", [entry(cli.q, "Danh xưng"), entry(cli.ev, "Bạn là [q:Danh xưng].")])
+    save_batch(cli.root / "a.jsonl", [entry(cli.q, "Danh xưng", "reviewed"), entry(cli.ev, "Bạn là [q:Danh xưng].")])
     assert check.main([]) == 0
     assert capsys.readouterr().out.strip() == "Tổng: 0 lỗi, 0 cảnh báo"
 
@@ -554,7 +713,7 @@ def test_cli_batch_checks_only_batch_entries(cli, capsys):
 
 
 def test_cli_batch_uses_whole_store_for_name_map(cli, capsys):
-    save_batch(cli.root / "a.jsonl", [entry(cli.q, "Danh xưng")])  # đổi tên quality đã nằm trong store
+    save_batch(cli.root / "a.jsonl", [entry(cli.q, "Danh xưng", "reviewed")])  # đổi tên quality đã nằm trong store
     batch = cli.tmp / "batch.jsonl"
     save_batch(batch, [entry(cli.ev, "Bạn là [q:Danh xưng].")])
     assert check.main(["--batch", str(batch), "--json"]) == 0
@@ -563,7 +722,7 @@ def test_cli_batch_uses_whole_store_for_name_map(cli, capsys):
 
 def test_cli_batch_entries_count_toward_name_map_too(cli, capsys):
     batch = cli.tmp / "batch.jsonl"
-    save_batch(batch, [entry(cli.q, "Danh xưng"), entry(cli.ev, "Bạn là [q:Danh xưng].")])
+    save_batch(batch, [entry(cli.q, "Danh xưng", "reviewed"), entry(cli.ev, "Bạn là [q:Danh xưng].")])
     assert check.main(["--batch", str(batch), "--json"]) == 0
     assert json.loads(capsys.readouterr().out) == []
 

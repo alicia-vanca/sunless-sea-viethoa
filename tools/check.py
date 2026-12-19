@@ -2,8 +2,11 @@
 
 Mỗi vấn đề là một `Issue(key, level, code, msg)`; `level` là "error" (chặn build/duyệt) hoặc
 "warn" (nên xem lại). `check_entry` kiểm một mục; `check_all` thêm `UNKNOWN_KEY` và các kiểm tra
-toàn cục: trùng tên quality sau dịch, quality chung tên gốc mà dịch khác nhau, cùng câu gốc nhưng
-dịch khác nhau.
+toàn cục: trùng tên quality sau dịch (`DUP_QUALITY_NAME`), quality dịch thành tên gốc của quality
+khác (`QUALITY_NAME_COLLISION`), quality chung tên gốc mà dịch khác nhau, cùng câu gốc nhưng dịch
+khác nhau. Kiểm từng mục còn có `BAD_QUALITY_NAME` (tên quality chứa `[`/`]` hoặc thừa khoảng trắng
+đầu/cuối), `LEVEL_FORMAT` (`LevelDescriptionText`/`ChangeDescriptionText` phải giữ dạng `N|chữ~N|chữ…`)
+và cảnh báo `TOKEN_NOT_BUILDABLE` (token trỏ tới tên quality chưa reviewed/final, `build` sẽ bỏ mục).
 
 Mọi thông báo chỉ nêu khoá, token, thẻ, thuật ngữ – không chép câu gốc ra đầu ra.
 
@@ -22,7 +25,7 @@ import unicodedata
 from collections import Counter, defaultdict
 from dataclasses import asdict, dataclass
 from pathlib import Path
-from typing import Collection, Iterable
+from typing import Collection, Iterable, Mapping
 
 from glossary import Term, load_glossary, terms_in
 from store import STATUSES, Entry, load_file, load_store
@@ -46,8 +49,11 @@ _TAG = re.compile(r"<[^<>]*>")
 _PLACEHOLDER = re.compile(r"\{[^{}]*\}")
 _ENGLISH = re.compile(r"(?<!\w)(?:" + "|".join(ENGLISH_WORDS) + r")(?!\w)", re.IGNORECASE)
 _QUALITY_NAME_KEY = re.compile(r"qualities/root:[^/]+/Name")
+LEVEL_FIELDS = frozenset({"LevelDescriptionText", "ChangeDescriptionText"})  # dạng `N|chữ~N|chữ…`
+_LEVEL_NUMBER = re.compile(r"\d+")
 
 DEFAULT_STATUSES = frozenset(STATUSES)
+BUILD_STATUSES = frozenset({"reviewed", "final"})  # status mà `build` áp mặc định (draft chỉ để xem thử)
 
 
 @dataclass
@@ -102,6 +108,34 @@ def _show_token(token: tuple[str, str]) -> str:
     return f"[{token[0]}:{token[1]}]"
 
 
+def _level_segments(text: str) -> list[tuple[str, str]] | None:
+    """Tách `N|chữ~N|chữ…` thành `[(N, chữ)]`; None nếu có đoạn không có `|` hoặc `N` không toàn chữ số."""
+    segments = []
+    for part in text.split("~"):
+        number, bar, body = part.partition("|")
+        if not bar or not _LEVEL_NUMBER.fullmatch(number):
+            return None
+        segments.append((number, body))
+    return segments
+
+
+def _level_format_problem(src: str, vi: str) -> str | None:
+    """Lý do `vi` không giữ cấu trúc `N|chữ~N|chữ…` của `src`, hoặc None nếu ổn (hoặc `src` không có cấu trúc)."""
+    expected = _level_segments(src)
+    if expected is None:
+        return None
+    actual = _level_segments(vi)
+    if actual is None:
+        return "không đúng dạng N|chữ~N|chữ (mỗi đoạn là số, dấu |, rồi chữ; các đoạn cách nhau bằng ~)"
+    numbers_src, numbers_vi = [n for n, _ in expected], [n for n, _ in actual]
+    if numbers_src != numbers_vi:
+        return f"dãy số cấp khác câu gốc: gốc {'~'.join(numbers_src)}, dịch {'~'.join(numbers_vi)}"
+    blank = [n for (n, body_src), (_, body_vi) in zip(expected, actual) if body_src.strip() and not body_vi.strip()]
+    if blank:
+        return "đoạn trống ở cấp " + ", ".join(blank)
+    return None
+
+
 def listed(keys: Iterable[str]) -> str:
     """Tối đa `LISTED_KEYS` khoá đầu, kèm `… (+N)` nếu còn nữa."""
     keys = list(keys)
@@ -115,17 +149,21 @@ def _approved(terms: Iterable[Term]) -> list[Term]:
     return [term for term in terms if term.trang_thai == "approved"]
 
 
-def check_entry(unit: Unit, entry: Entry, terms: list[Term], name_map: dict[str, str]) -> list[Issue]:
+def check_entry(unit: Unit, entry: Entry, terms: list[Term], name_map: dict[str, str],
+                draft_names: Mapping[str, list[str]] | None = None) -> list[Issue]:
     """Kiểm một mục dịch so với `unit` (cùng khoá).
 
     Mục stale (hash cũ) chỉ báo `STALE`: bản dịch ứng với câu gốc cũ nên so sánh với câu gốc mới
     chẳng có nghĩa. Mục trống hoặc chưa dịch dừng sớm vì các kiểm tra còn lại chỉ lặp lại cùng
     một nguyên nhân. `terms` được lọc lấy thuật ngữ `approved` trước khi dò trong câu gốc.
+    `draft_names` (tên quality dịch → khoá Name) là các tên quality đã dịch nhưng chưa đủ status để
+    build (xem `_unbuildable_names`); None coi như không có.
     """
-    return _check_entry(unit, entry, _approved(terms), name_map)
+    return _check_entry(unit, entry, _approved(terms), name_map, draft_names or {})
 
 
-def _check_entry(unit: Unit, entry: Entry, approved: list[Term], name_map: dict[str, str]) -> list[Issue]:
+def _check_entry(unit: Unit, entry: Entry, approved: list[Term], name_map: dict[str, str],
+                 draft_names: Mapping[str, list[str]]) -> list[Issue]:
     issues: list[Issue] = []
 
     def add(level: str, code: str, msg: str) -> None:
@@ -154,6 +192,19 @@ def _check_entry(unit: Unit, entry: Entry, approved: list[Term], name_map: dict[
     holders_src, holders_vi = Counter(_PLACEHOLDER.findall(src)), Counter(_PLACEHOLDER.findall(vi))
     if holders_src != holders_vi:
         add(ERROR, "PLACEHOLDER_MISMATCH", "placeholder {…} không khớp: " + _delta(holders_src, holders_vi))
+    if unit.field in LEVEL_FIELDS:
+        problem = _level_format_problem(src, vi)
+        if problem:
+            add(ERROR, "LEVEL_FORMAT", problem)
+    if _QUALITY_NAME_KEY.fullmatch(unit.key) and (re.search(r"[\[\]]", vi) or vi != vi.strip()):
+        add(ERROR, "BAD_QUALITY_NAME",
+            "tên quality không được chứa '[' hoặc ']' và không được có khoảng trắng ở đầu/cuối "
+            "(token [q:Tên] không tra được tên đó)")
+    pending = sorted(token for token in token_counts(vi, {}) if token[0] != "d" and token[1] in draft_names)
+    if pending:
+        add(WARN, "TOKEN_NOT_BUILDABLE",
+            "build sẽ bỏ qua mục này vì token trỏ tới tên quality chưa reviewed/final: "
+            + ", ".join(f"{_show_token(token)} (duyệt {listed(draft_names[token[1]])})" for token in pending))
 
     folded = _fold(_prose(vi))
     for term in terms_in(_prose(src), approved):
@@ -227,6 +278,22 @@ def quality_name_map(units: dict[str, Unit], store: dict[str, Entry],
     return names
 
 
+def _unbuildable_names(units: dict[str, Unit], store: dict[str, Entry]) -> dict[str, list[str]]:
+    """Tên quality đã dịch (mọi status) mà sau build chưa là tên của quality nào: `{tên dịch: [khoá Name]}`.
+
+    Nguyên nhân là Name chưa reviewed/final nên `build` chưa đổi tên; câu dịch dùng `[q:<tên đó>]` sẽ
+    bị loại (`dropped_token`) cho tới khi quality được duyệt.
+    """
+    built = quality_name_map(units, store, BUILD_STATUSES)
+    after_build = {built.get(unit.src, unit.src) for unit in quality_name_units(units)}
+    pending: dict[str, list[str]] = {}
+    for unit in quality_name_units(units):
+        vi = current_vi(unit, store.get(unit.key))
+        if vi is not None and vi not in after_build:
+            pending.setdefault(vi, []).append(unit.key)
+    return pending
+
+
 # ---------------------------------------------------------------- kiểm tra toàn cục
 
 def _in_scope(keys: Iterable[str], only: Collection[str] | None) -> list[str]:
@@ -253,6 +320,35 @@ def _duplicate_quality_names(units: dict[str, Unit], store: dict[str, Entry],
         if scope:
             issues.append(Issue(scope[0], ERROR, "DUP_QUALITY_NAME",
                                 f"{len(keys)} quality cùng tên '{name}' sau khi dịch: {listed(keys)}"))
+    return issues
+
+
+def _quality_name_collisions(units: dict[str, Unit], store: dict[str, Entry],
+                             only: Collection[str] | None) -> list[Issue]:
+    """Quality dịch thành đúng tên gốc của một quality *khác* (mọi status, hash còn khớp).
+
+    Token `[q:Tên]` chỉ có tên: khi A đổi thành tên gốc của B, `[q:Tên]` trong bản dịch hay trong
+    logic có thể hiểu thành A hoặc B tuỳ lúc build đã đổi tên B chưa. Quality đã chung tên gốc với
+    nhau (dữ liệu game có thật) không tính là va nhau.
+    """
+    by_src: dict[str, list[Unit]] = defaultdict(list)
+    translated: dict[str, list[Unit]] = defaultdict(list)
+    for unit in quality_name_units(units):
+        by_src[unit.src].append(unit)
+        vi = current_vi(unit, store.get(unit.key))
+        if vi is not None and vi != unit.src:
+            translated[vi].append(unit)
+    issues = []
+    for name, sources in sorted(translated.items(), key=lambda item: min(u.key for u in item[1])):
+        victims = by_src.get(name, [])
+        if not victims:
+            continue
+        keys = sorted(u.key for u in sources + victims)
+        scope = _in_scope(keys, only)
+        if scope:
+            issues.append(Issue(scope[0], ERROR, "QUALITY_NAME_COLLISION",
+                                f"dịch thành '{name}' trùng tên gốc của quality khác: "
+                                f"{listed(sorted(u.key for u in victims))} (dịch ở {listed(sorted(u.key for u in sources))})"))
     return issues
 
 
@@ -303,6 +399,7 @@ def check_all(units: dict[str, Unit], store: dict[str, Entry], terms: list[Term]
     (gắn vào khoá đầu tiên của nhóm nằm trong `only`).
     """
     name_map = quality_name_map(units, store)
+    draft_names = _unbuildable_names(units, store)
     approved = _approved(terms)
     issues: list[Issue] = []
     for key in sorted(_in_scope(store, only)):
@@ -310,8 +407,9 @@ def check_all(units: dict[str, Unit], store: dict[str, Entry], terms: list[Term]
         if unit is None:
             issues.append(Issue(key, ERROR, "UNKNOWN_KEY", "khoá không có trong dữ liệu game"))
         else:
-            issues.extend(_check_entry(unit, store[key], approved, name_map))
+            issues.extend(_check_entry(unit, store[key], approved, name_map, draft_names))
     issues.extend(_duplicate_quality_names(units, store, only))
+    issues.extend(_quality_name_collisions(units, store, only))
     issues.extend(_ambiguous_quality_names(units, store, only))
     issues.extend(_inconsistent_tm(units, store, only))
     return issues

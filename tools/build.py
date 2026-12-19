@@ -3,18 +3,20 @@
 Game nạp `addon/<thư mục>/<nhóm>/<file>.json`, đặt object của addon lên trước rồi giữ object đầu
 tiên gặp theo khoá (`Id`, hoặc `Name` với các file trong `NAME_KEYED`): object của addon thay cả
 object gốc, không gộp từng trường. Vì vậy mỗi object root được xuất **nguyên vẹn** (mọi trường,
-đúng thứ tự khoá, kể cả nhánh/event con chưa dịch), và `Name` root của file `NAME_KEYED` – chính
-là khoá tra cứu – không bao giờ được đổi.
+đúng thứ tự khoá, kể cả nhánh/event con chưa dịch), và `Name` ở mọi cấp của file `NAME_KEYED` –
+gốc là khoá tra cứu, lồng bên trong là định danh nội bộ – không bao giờ được đổi.
 
 Thuật toán `build_addon`:
 1. Chọn mục dịch dùng được: hash khớp câu gốc hiện tại, status thuộc `statuses`, không trống.
    Mục có token `[q:X]`/`[qb:X]` mà `X` không phải tên quality sau build và cũng không có sẵn trong
    token của câu gốc (so như `check`: multiset, tên của câu gốc đi qua bảng đổi tên) thì loại
    (`dropped_token`). Token vốn đã sai trong câu gốc mà bản dịch giữ nguyên vẫn được áp.
-2. Áp `vi` vào mọi vị trí chuỗi có cùng khoá (kể cả bản sao nhúng) của bản sao object gốc.
-3. Đổi tên quality: thay `[q:EN]`/`[qb:EN]` thành `[q:VI]`/`[qb:VI]` trong mọi chuỗi, và trường
-   `QualityName` bằng đúng `EN` thành `VI`. Quality chung một tên gốc chỉ đổi tên khi mọi thành viên
-   có cùng một bản dịch dùng được (token chỉ có tên nên không phân biệt được chúng).
+2. Đổi tên quality trên bản sao còn nguyên chữ gốc: thay `[q:EN]`/`[qb:EN]` thành `[q:VI]`/`[qb:VI]`
+   trong mọi chuỗi, và trường `QualityName` bằng đúng `EN` thành `VI`. Quality chung một tên gốc chỉ
+   đổi tên khi mọi thành viên có cùng một bản dịch dùng được (token chỉ có tên nên không phân biệt
+   được chúng). Từ chối build (`ValueError`) nếu hai quality khác tên gốc có cùng tên sau build.
+3. *Sau đó* áp `vi` vào mọi vị trí chuỗi có cùng khoá (kể cả bản sao nhúng): chuỗi đã dịch không bị
+   viết lại tên quality lần nữa (token của nó đã mang tên sau build, như `check` đã kiểm).
 4. Chỉ xuất object root có chuỗi bị đổi; xoá `zz_VietHoa` cũ rồi mới ghi.
 
 CLI: `python tools/build.py [--include-draft]` → `build/addon/zz_VietHoa/<nhóm>/<file>.json`.
@@ -29,7 +31,7 @@ from collections import Counter
 from dataclasses import dataclass, field
 from pathlib import Path
 
-from check import group_translations, listed, quality_name_map, shared_name_groups, token_counts
+from check import BUILD_STATUSES, group_translations, listed, quality_name_map, shared_name_groups, token_counts
 from common import CONTENT_FILES, NAME_KEYED, iter_content_files, load_json
 from store import STATUSES, Entry, load_store
 from units import Unit, iter_string_slots, iter_units, merge_units
@@ -39,7 +41,6 @@ STORE_ROOT = REPO_DIR / "translations" / "vi"
 OUT_DIR = REPO_DIR / "build" / "addon"
 ADDON_NAME = "zz_VietHoa"
 
-BUILD_STATUSES = frozenset({"reviewed", "final"})
 QUALITIES_FILE = "qualities.json"
 
 _QUALITY_TOKEN = re.compile(r"\[(qb|q):([^\]]+)\]")
@@ -92,6 +93,28 @@ def _quality_names_after_build(base: dict[str, list], name_map: dict[str, str]) 
     return {name_map.get(q["Name"], q["Name"]) for q in qualities if isinstance(q.get("Name"), str)}
 
 
+def _assert_unique_quality_names(base: dict[str, list], name_map: dict[str, str]) -> None:
+    """Từ chối build nếu hai quality khác tên gốc có cùng tên sau build (game dùng `SingleOrDefault`).
+
+    Nhóm trùng mà mọi thành viên vốn cùng một tên gốc (dữ liệu game có thật) thì bỏ qua. `check` báo
+    `QUALITY_NAME_COLLISION` / `DUP_QUALITY_NAME` ở bước duyệt; đây là chốt chặn cuối của build, vì
+    build chỉ đổi tên quality ở status đủ điều kiện nên có thể trùng dù `check` (mọi status) xanh.
+    """
+    qualities = base.get(QUALITIES_FILE)
+    if qualities is None:
+        return
+    groups: dict[str, list[tuple[str, str]]] = {}
+    for quality in qualities:
+        name = quality.get("Name")
+        if isinstance(name, str):
+            groups.setdefault(name_map.get(name, name), []).append((name, f"qualities/root:{quality.get('Id')}/Name"))
+    clashes = [(final, members) for final, members in groups.items()
+               if len({original for original, _ in members}) > 1]
+    if clashes:
+        detail = "; ".join(f"'{final}' ← {listed(sorted({key for _, key in members}))}" for final, members in clashes)
+        raise ValueError(f"tên quality trùng nhau sau build (game dùng SingleOrDefault): {detail}")
+
+
 def _foreign_tokens(unit: Unit, vi: str, name_map: dict[str, str], valid_names: set[str]) -> Counter:
     """Token `q`/`qb` của `vi` trỏ tới tên không phải quality sau build và không có sẵn trong câu gốc.
 
@@ -130,29 +153,53 @@ def _rename_in_place(root, name_map: dict[str, str]) -> None:
                 stack.append(value)
 
 
+def _name_values(node) -> list[str]:
+    """Mọi giá trị chuỗi của trường `Name` ở mọi cấp dưới `node`, theo thứ tự duyệt."""
+    found: list[str] = []
+    stack = [node]
+    while stack:
+        current = stack.pop()
+        for key, value in (enumerate(current) if isinstance(current, list) else current.items()):
+            if isinstance(value, (dict, list)):
+                stack.append(value)
+            elif key == "Name" and isinstance(value, str):
+                found.append(value)
+    return found
+
+
 def _emit_file(file_name: str, data: list, applicable: dict[str, str], name_map: dict[str, str]) -> list:
     """Các object root của `data` đổi sau khi áp `applicable` (khoá → vi) và đổi tên quality; không đụng `data`.
 
     Vị trí chuỗi phải lấy trên cả file một lượt (khoá hậu tố `~2` phụ thuộc thứ tự duyệt cả file)
-    và lấy ra hết trước khi sửa, để khoá tính theo câu gốc.
+    và lấy ra hết trước khi sửa, để khoá tính theo câu gốc. Viết lại tên quality chạy trên bản sao
+    còn nguyên chữ gốc, *rồi mới* áp `vi`: chuỗi đã dịch giữ đúng như `check` đã kiểm (token của nó
+    đã mang tên quality sau build), không bị viết lại lần nữa.
     """
     work = copy.deepcopy(data)
-    for key, holder, field_name in list(iter_string_slots(file_name, work)):
+    slots = list(iter_string_slots(file_name, work))
+    if name_map:
+        _rename_in_place(work, name_map)
+    for key, holder, field_name in slots:
         vi = applicable.get(key)
         if vi is not None:
             holder[field_name] = _fit_newlines(holder[field_name], vi)
-    if name_map:
-        _rename_in_place(work, name_map)
     changed = [(new, old) for new, old in zip(work, data) if new != old]
     if file_name in NAME_KEYED:
         for index, (new, old) in enumerate(changed):
-            if new.get("Name") != old.get("Name"):
+            if _name_values(new) != _name_values(old):
                 raise AssertionError(
-                    f"{file_name}: Name của object root thứ {index + 1} bị đổi nhưng Name là khoá tra cứu của game")
+                    f"{file_name}: Name (ở một cấp nào đó) của object root thứ {index + 1} bị đổi "
+                    "nhưng Name trong file NAME_KEYED là định danh nội bộ của game")
     return [new for new, _ in changed]
 
 
 def _write_addon(out_dir: Path, subfolder: dict[str, str], emitted: dict[str, list]) -> None:
+    """Xoá `out_dir/zz_VietHoa` cũ rồi ghi các file đã tính xong.
+
+    Không có tính nguyên tử: một OSError sau khi đã xoá bản cũ (ổ đầy, file bị khoá...) có thể để lại
+    `build/addon` ghi dở, không còn bản build cũ. Việc cài vào game là bước riêng (`install.py`), nên
+    không có gì hỏng ở thư mục game; chỉ cần build lại.
+    """
     addon = Path(out_dir) / ADDON_NAME
     if addon.exists():
         shutil.rmtree(addon)
@@ -174,7 +221,8 @@ def build_addon(base: dict[str, list], store: dict[str, Entry], out_dir: Path,
     sau khi mọi thứ đã tính xong (lỗi giữa chừng không làm mất bản build cũ). `statuses` quyết định
     cả mục dịch nào được áp lẫn quality nào được coi là đã đổi tên (để token luôn khớp tên đã đổi).
     Nếu `base` không có `qualities.json` thì không có gì để đối chiếu token, nên không mục nào bị
-    loại vì token. Ném `AssertionError` nếu một `Name` root của file `NAME_KEYED` bị đổi.
+    loại vì token. Ném `AssertionError` nếu một `Name` (ở mọi cấp) của file `NAME_KEYED` bị đổi, và
+    `ValueError` nếu hai quality khác tên gốc có cùng tên sau build; cả hai đều xảy ra trước khi xoá bản cũ.
     """
     subfolder = {name: sub for sub, names in CONTENT_FILES.items() for name in names}
     unknown = sorted(name for name in base if name not in subfolder)
@@ -187,6 +235,7 @@ def build_addon(base: dict[str, list], store: dict[str, Entry], out_dir: Path,
     for name in blocked:
         name_map.pop(name, None)  # nhóm chưa thống nhất: không đổi tên, không viết lại token
     blocked_keys = {key for keys in blocked.values() for key in keys}
+    _assert_unique_quality_names(base, name_map)
     valid_names = _quality_names_after_build(base, name_map)
 
     stale = skipped_status = 0

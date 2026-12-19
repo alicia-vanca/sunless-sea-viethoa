@@ -145,6 +145,18 @@ def test_name_keyed_root_name_change_aborts_and_keeps_old_build(tmp_path):
     assert old.exists()  # lỗi xảy ra trước khi xoá bản cũ
 
 
+def test_name_keyed_nested_name_change_aborts_and_keeps_old_build(tmp_path):
+    # R14: Name ở mọi cấp của file NAME_KEYED là định danh nội bộ, build không được đổi
+    base = {"qualities.json": load("qualities_mini.json"), "Tiles.json": load("tiles_mini.json")}
+    base["Tiles.json"][0]["Tiles"][0]["TerrainData"][0]["Name"] = "[q:Addressed as]"
+    old = tmp_path / "zz_VietHoa" / "entities" / "old.json"
+    old.parent.mkdir(parents=True)
+    old.write_text("[]", encoding="utf-8")
+    with pytest.raises(AssertionError, match="Tiles.json"):
+        build_addon(base, store_of(base, {"qualities/root:900/Name": DANH_XUNG}), tmp_path)
+    assert old.exists()
+
+
 # ---------------------------------------------------------------- hash, status, token bị loại
 
 def test_stale_and_draft_entries_not_applied(tmp_path):
@@ -347,6 +359,58 @@ def test_twin_qualities_with_stale_second_entry_are_not_renamed(tmp_path):
     rep = build_addon(base, store, tmp_path)
     assert rep.stale == 1 and rep.skipped_group == ["qualities/root:1/Name"]
     assert rep.emitted == {"qualities.json": 0, "events.json": 0}
+
+
+# ---------------------------------------------------------------- tên quality đảo/va nhau (S1, S2)
+
+SUPPLIES_DESC = "events/root:7/Description"
+KEY_A, KEY_B = "qualities/root:1/Name", "qualities/root:2/Name"
+
+
+def swap_base():
+    """Quality A "Fuel", quality B "Supplies"; event 7 nhắc A, event 8 nhắc B (câu gốc)."""
+    return {
+        "qualities.json": [{"Id": 1, "Name": "Fuel"}, {"Id": 2, "Name": "Supplies"}],
+        "events.json": [
+            {"Id": 7, "Name": "Evt", "Description": "You have [q:Fuel] left.", "ChildBranches": [],
+             "QualitiesAffected": [{"Id": 1, "ChangeByAdvanced": "[q:Fuel]+1"}]},
+            {"Id": 8, "Name": "Other", "Description": "Check [q:Supplies].", "ChildBranches": []},
+        ],
+    }
+
+
+def test_translated_string_is_not_renamed_after_being_applied(tmp_path):
+    # S2: A "Fuel" -> "Supplies", B "Supplies" -> "Đồ tiếp tế", bản dịch Description giữ [q:Supplies] (trỏ A)
+    base = swap_base()
+    store = store_of(base, {KEY_A: "Supplies", KEY_B: "Đồ tiếp tế", SUPPLIES_DESC: "Bạn còn [q:Supplies]."})
+    rep = build_addon(base, store, tmp_path)
+    assert rep.dropped_token == [] and rep.applied == 3
+    ev = {e["Id"]: e for e in read(tmp_path, "entities/events.json")}
+    assert ev[7]["Description"] == "Bạn còn [q:Supplies]."  # chuỗi dịch giữ nguyên, không bị viết lại thành B
+    assert ev[7]["QualitiesAffected"][0]["ChangeByAdvanced"] == "[q:Supplies]+1"  # logic Fuel -> Supplies (A)
+    assert ev[8]["Description"] == "Check [q:Đồ tiếp tế]."  # chuỗi gốc nhắc B được viết lại
+    assert {q["Id"]: q["Name"] for q in read(tmp_path, "entities/qualities.json")} == {1: "Supplies", 2: "Đồ tiếp tế"}
+
+
+def test_build_refuses_when_renamed_quality_collides_with_unrenamed_one(tmp_path):
+    # S1: B mới ở nháp nên không đổi tên khi build; A đổi thành "Supplies" => hai quality cùng tên
+    base = swap_base()
+    store = store_of(base, {KEY_A: "Supplies", SUPPLIES_DESC: "Bạn còn [q:Supplies]."})
+    store.update(store_of(base, {KEY_B: "Đồ tiếp tế"}, status="draft"))
+    old = tmp_path / "zz_VietHoa" / "entities" / "old.json"
+    old.parent.mkdir(parents=True)
+    old.write_text("[]", encoding="utf-8")
+    with pytest.raises(ValueError, match="Supplies") as exc:
+        build_addon(base, store, tmp_path)
+    assert KEY_A in str(exc.value) and KEY_B in str(exc.value)
+    assert old.exists()  # từ chối trước khi xoá bản build cũ
+
+
+def test_build_guard_allows_twins_renamed_alike_and_distinct_names(tmp_path):
+    base = twin_base()
+    store = store_of(base, {"qualities/root:1/Name": "Đôi", "qualities/root:2/Name": "Đôi"})
+    build_addon(base, store, tmp_path)  # không raise: cùng tên gốc từ đầu
+    build_addon(base, store_of(base, {"qualities/root:3/Name": "Đơn"}), tmp_path)
 
 
 # ---------------------------------------------------------------- xuống dòng (R9) và khoá hậu tố
