@@ -333,21 +333,21 @@ Scarred Sister	Cô Em Út Mang Sẹo	nhan-vat	Em út trong ba chị em ở Tháp
 Hairless Adviser	Cố Vấn Không Lông	nhan-vat	Cố vấn người (không lông) giữa loài khỉ ở Đế Quốc Bàn Tay	approved	
 Blind Bruiser	Tay Đấm Mù	nhan-vat	Kẻ đánh thuê mù đòi nợ	approved	
 Smiling Priest	Thầy Tu Tươi Cười	nhan-vat	Thầy tu luôn mỉm cười	approved	
-Wandering Parson	Mục Sư Lang Thang	nhan-vat	Mục sư đi khắp nơi	approved	
+Wandering Parson	Mục Sư Lang Thang	nhan-vat	Mục sư đi khắp nơi Riêng nhãn 127206 dùng Mục Sư Rong Ruổi. Trong lời kể giữ Mục Sư Lang Thang.	approved	
 Last Constable	Cảnh Binh Cuối Cùng	nhan-vat	Viên cảnh binh cuối cùng còn lại. "Cảnh binh" hợp thời đại Trong bốn tên truy tìm theo địa điểm 124616–124619, rút thành Cảnh Binh Cuối. XUNG-HO: Cảnh Binh Cuối Cùng tự xưng tôi, gọi thuyền trưởng là thuyền trưởng, kể: cô ta	approved	
 Cheery Man	Gã Vui Tính	nhan-vat	Ông trùm có thế lực ở London, ngồi bên lò sưởi, què một chân ("his Cheeriness" → "ngài Vui Tính" giọng mỉa); có tin đồn chết rồi lại mời thuyền trưởng. "Gã" theo thái độ truyện XUNG-HO: Gã Vui Tính tự xưng tôi, gọi thuyền trưởng là thuyền trưởng, kể: gã	approved	
 Dapper Chap	Chàng Bảnh Bao	nhan-vat	Một người tình có thể có của thuyền trưởng	approved	
 Likely Lass	Cô Nàng Sáng Giá	nhan-vat	Một người tình có thể có của thuyền trưởng	approved	
 Almost Dead Man	Người Gần Chết	nhan-vat	Ông già khò khè sắp chết (DLC Zubmariner)	approved	
 Gallivant	Lãng Tử	nhan-vat	Danh từ gốc của Gnomic Gallivant. Chỉ áp khi viết hoa là danh hiệu	approved	
-Gnomic Gallivant	Lãng Tử Châm Ngôn	nhan-vat	Kẻ rong chơi hay nói kiểu châm ngôn	approved	
+Gnomic Gallivant	Lãng Tử Châm Ngôn	nhan-vat	Kẻ rong chơi hay nói kiểu châm ngôn XUNG-HO: Lãng Tử Châm Ngôn tự xưng tôi, gọi thuyền trưởng là thuyền trưởng, kể: ông ta	approved	
 Unctuous Fellow	Gã Xun Xoe	nhan-vat	Kẻ khúm núm dầu mỡ	approved	
 Avuncular Broker	Tay Môi Giới Hiền Hậu	nhan-vat	Người môi giới có vẻ như ông chú tốt bụng	approved	
 Boisterous Pirate	Hải Tặc Ồn Ào	nhan-vat	Một hải tặc ồn ã	approved	
 Blind Helmsman	Người Lái Tàu Mù	nhan-vat	Người lái tàu bị mù. Khi chỉ quán rượu ở London, viết "quán Người Lái Tàu Mù".	approved	
 Hempen Man	Người Dây Thừng	nhan-vat	Kẻ bằng dây gai, cầm đầu đám Nerveless ở Nook, đòi giết the Maw. "Hempen" gợi dây thừng treo cổ	approved	
 Haruspex	Thầy Bói	nhan-vat	Người xem điềm bằng nội tạng, ở Gant Pole. Chỉ áp khi viết hoa là danh hiệu	approved	
-Fading Haruspex	Thầy Bói Phai Mờ	nhan-vat	Thầy bói đang mờ dần	approved	
+Fading Haruspex	Thầy Bói Phai Mờ	nhan-vat	Thầy bói đang mờ dần XUNG-HO: Thầy Bói Phai Mờ xưng tôi, gọi thuyền trưởng là thuyền trưởng, kể: bà ta	approved	
 King Gracegnaw	Vua Gracegnaw	nhan-vat	Vua của Vương quốc Cavia trên Đảo Pigmote. Tước hiệu + tên (4.1)	approved	
 Fair King	Vua Mỹ Lệ	nhan-vat	Vị vua tiên ở Triều Đình Wildweald. "Fair" lấy nghĩa đẹp (cổ)	approved	
 Wildweald Court	Triều Đình Wildweald	phe	Triều đình tiên của Vua Mỹ Lệ. Wildweald là từ ghép cổ, giữ	approved	
@@ -900,3 +900,53 @@ Rainbowing	Lễ Cầu Vồng	khai-niem	Một trong ba lễ hội ở Chốn Ẩn
 animescence	bệnh cháy hồn	khai-niem	Căn bệnh ở Lục Địa Cổ khiến linh hồn cháy âm ỉ và nung nóng nội tạng.	approved	
 Composer	Nhà Soạn Nhạc	nhan-vat	Tại Wrack.	approved	
 Crypt	Hầm Mộ	dia-danh	Hầm mộ ở Dahut.	approved	
+lungweed	rong phổi	vat-pham		approved	
+Debonair Deductress	Nữ Thám Tử Phong Nhã	nhan-vat		approved	
+Cavities	Hốc Răng	dia-danh		approved	
+Nerveless	Hội Vô Cảm	phe	Tổ chức ở Nook.	approved	
+Mrs Collier	bà Collier	nhan-vat		approved	
+Pulp-Miner	Thợ Mỏ Tủy Răng	chuc-danh		approved	
+Nerveline	Sợi Thần Kinh	vat-pham		approved	
+Anxious University Student	Sinh Viên Viện Đại Học Hay Lo	nhan-vat		approved	
+Drownie Postman	Bưu Tá Người Đuối	nhan-vat		approved	
+haruspicy	bói ruột	khai-niem		approved	
+Sixth Witness	Nhân Chứng Thứ Sáu	nhan-vat		approved	
+Seventh Witness	Nhân Chứng Thứ Bảy	nhan-vat		approved	
+Redolent Fleshmerchant	Tay Buôn Thịt Nức Hương	nhan-vat	XUNG-HO: Tay Buôn Thịt Nức Hương nói đớt, kéo âm th ở cuối tiếng thịt.	approved	
+Triskelegant	Triskelegant	sinh-vat	Tên riêng của một trong các thủy quái.	approved	
+Beloved	Kẻ Dấu Yêu	sinh-vat	Tên riêng của một trong các thủy quái.	approved	
+Thalatte	Thalatte	sinh-vat	Tên riêng của một trong các thủy quái.	approved	
+Heart	Tim	vat-pham	Khi chỉ trái tim trong câu chuyện Anthe. Phân biệt với chỉ số Hearts.	approved	
+Polythreme Exile	Kẻ Lưu Vong Polythreme	nhan-vat	Trong truyện ở Anthe. Nhãn 126778 dùng Lạc Xứ Polythreme để vừa khung.	approved	
+the Salted	Những Kẻ Ngấm Muối	phe	Trong lời tiên tri tại Gant Pole.	approved	
+Avaricious Theologist	Nhà Thần Học Tham Lam	nhan-vat		approved	
+Parson	Mục Sư	nhan-vat	Khi dùng làm cách gọi tắt Mục Sư Lang Thang.	approved	
+tether	rong tơ duyên	vat-pham	Loại rong ở Wrack, gợi mối ràng buộc của tình nhân.	approved	
+Vibrant Lady	Tiểu Thư Rạng Rỡ	nhan-vat		approved	
+Wreckers	bọn Phá Tàu	phe	Chỉ nhóm người dụ tàu mắc nạn ở Wrack.	approved	
+Port Cavendish	Cảng Cavendish	dia-danh		approved	
+Drownie Chorus	Dàn Đồng Ca Người Đuối	phe		approved	
+Sharp Driver	Nữ Lái Tàu Sắc Sảo	nhan-vat		approved	
+Jocular Gentleman	Quý Ông Hóm Hỉnh	nhan-vat		approved	
+Port Demeaux	Cảng Demeaux	dia-danh		approved	
+Cladery Treatment	Cladery Chữa Trị	co-che	Tiền tố các mục ghi việc chữa trị của Người Thừa Kế Cladery.	approved	
+bubble-mouths	những kẻ miệng sủi bọt	khai-niem	Cách dân Nook gọi người từ trên mặt nước xuống.	approved	
+Cumaean Locks	Âu Tàu Cumaean	dia-danh		approved	
+Truth-Hunting Chelonate	Thợ Săn Chân Lý Chelonate	nhan-vat	Nữ thợ săn ở Scrimshander.	approved	
+Monastic Drownie	Tu Sĩ Người Đuối	nhan-vat		approved	
+August Travel-Writer	Nhà Văn Du Ký Đáng Kính	nhan-vat		approved	
+Agreement	Giao Ước	khai-niem	Chỉ giao ước trong câu chuyện ở Scrimshander.	approved	
+Scholar of Lost Causes	Học Giả Mộng Bất Thành	nhan-vat		approved	
+Conflagranti	Conflagranti	sinh-vat		approved	
+Onlookers	Khán Giả	phe	Những người chứng kiến cảnh ngộ của Rosina.	approved	
+Abyssal Rites	Lễ Vực Thẳm	khai-niem		approved	
+Rite of Greeting	Lễ Chào Hỏi	khai-niem		approved	
+Rite of Hearths	Lễ Bếp Lửa	khai-niem		approved	
+Rite of Feasting	Lễ Yến Tiệc	khai-niem		approved	
+Rite of Solace	Lễ An Ủi	khai-niem		approved	
+Her Ladyship	Quý Bà	nhan-vat	Danh xưng của Quý Bà Áo Đen.	approved	
+Lost Pilgrim	Khách Hành Hương Lạc Lối	nhan-vat		approved	
+Unsettled Salvager	Nữ Thợ Trục Vớt Bất An	nhan-vat		approved	
+Royal Bethlehem	Khách Sạn Bethlehem Hoàng Gia	dia-danh	Nơi chăm nom Nữ Thợ Trục Vớt Bất An.	approved	
+Severe Chemist	Nhà Hóa Học Nghiêm Nghị	nhan-vat		approved	
+Chelonate Chronologist	Nhà Biên Niên Sử Chelonate	nhan-vat		approved	
