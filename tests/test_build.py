@@ -178,6 +178,51 @@ def test_draft_entries_apply_when_statuses_include_draft(tmp_path):
     assert read(tmp_path, "entities/events.json")[0]["ChildBranches"][0]["SuccessEvent"]["Name"] == "Nháp"
 
 
+@pytest.mark.parametrize("status", ["reviewed", "draft"])
+@pytest.mark.parametrize(("persona_id", "vi"), [(77, "Khởi tạo"), (78, "PlayerInit")])
+def test_build_rejects_player_init_name_change_and_keeps_old_addon(tmp_path, status, persona_id, vi):
+    base = {"personas.json": [{"Id": 77, "Name": "PlayerInit"}, {"Id": 78, "Name": "The Captain"}]}
+    key = f"personas/root:{persona_id}/Name"
+    store = store_of(base, {key: vi}, status)
+    old = tmp_path / "zz_VietHoa" / "old.json"
+    old.parent.mkdir()
+    old.write_text("[]", encoding="utf-8")
+    statuses = DRAFT_TOO if status == "draft" else build.BUILD_STATUSES
+    with pytest.raises(ValueError, match=key + ".*PlayerInit"):
+        build_addon(base, store, tmp_path, statuses)
+    assert old.exists()
+
+
+def test_build_allows_player_init_description_and_other_persona_names(tmp_path):
+    base = {"personas.json": [
+        {"Id": 77, "Name": "PlayerInit", "Description": "An old hand"},
+        {"Id": 78, "Name": "The Captain"},
+    ]}
+    key = "personas/root:77/Name"
+    store = store_of(base, {
+        key: "PlayerInit",
+        "personas/root:77/Description": "Một tay lão luyện",
+        "personas/root:78/Name": "Thuyền trưởng",
+    })
+    store[key].note = "GIU-NGUYEN"
+    build_addon(base, store, tmp_path)
+    assert read(tmp_path, "entities/personas.json") == [
+        {"Id": 77, "Name": "PlayerInit", "Description": "Một tay lão luyện"},
+        {"Id": 78, "Name": "Thuyền trưởng"},
+    ]
+
+
+def test_build_skips_stale_and_excluded_draft_player_init_name_changes(tmp_path):
+    base = {"personas.json": [{"Id": 77, "Name": "PlayerInit"}]}
+    key = "personas/root:77/Name"
+    store = store_of(base, {key: "Khởi tạo"}, "draft")
+    draft = build_addon(base, store, tmp_path)
+    assert (draft.skipped_status, draft.emitted) == (1, {"personas.json": 0})
+    store[key].hash = "0" * 12
+    stale = build_addon(base, store, tmp_path, DRAFT_TOO)
+    assert (stale.stale, stale.emitted) == (1, {"personas.json": 0})
+
+
 def test_entries_for_unknown_keys_and_blank_vi_are_ignored(tmp_path):
     base = {"events.json": load("events_mini.json")}
     store = store_of(base, {"events/DefaultEvent:100/Description": "  "})

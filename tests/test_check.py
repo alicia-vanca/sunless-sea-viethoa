@@ -831,6 +831,41 @@ def test_keep_marker_in_note_skips_untranslated_only():
     assert codes(check_entry(u, Entry(u.key, u.hash, "Llewellyn", "draft", "giu-nguyen"), [], {})) == ["UNTRANSLATED"]
 
 
+@pytest.mark.parametrize("key", ["personas/root:77/Name", "personas/root:@PlayerInit/Name~2"])
+def test_player_init_name_change_is_an_error(key):
+    u = unit(key, "PlayerInit")
+    changed = Entry(u.key, u.hash, "Khởi tạo", "draft", "GIU-NGUYEN")
+    issues = check_all({u.key: u}, {u.key: changed}, [])
+    issue = only(issues, "PLAYER_INIT_RENAME")
+    assert (issue.key, issue.level) == (u.key, "error")
+    assert "PlayerInit" in issue.msg and "InitialPersona" in issue.msg
+
+
+def test_other_persona_cannot_take_the_player_init_name():
+    issues = check_vi("The Captain", "PlayerInit", key="personas/root:78/Name")
+    issue = only(issues, "PLAYER_INIT_RENAME")
+    assert issue.level == "error" and "dành riêng" in issue.msg
+    assert check_vi("The Captain", "PlayerInit", key="personas/root:78/Description") == []
+
+
+def test_player_init_guard_allows_stale_and_kept_name():
+    u = unit("personas/root:77/Name", "PlayerInit")
+    stale = Entry(u.key, "0" * 12, "Khởi tạo", "reviewed")
+    kept = Entry(u.key, u.hash, "PlayerInit", "reviewed", "GIU-NGUYEN")
+    assert codes(check_entry(u, stale, [], {})) == ["STALE"]
+    assert check_entry(u, kept, [], {}) == []
+
+
+@pytest.mark.parametrize(("key", "src"), [
+    ("personas/root:77/Name", "The Captain"),
+    ("personas/root:77/Description", "PlayerInit"),
+    ("events/root:77/Name", "PlayerInit"),
+    ("personas/Child:77/Name", "PlayerInit"),
+])
+def test_player_init_guard_only_protects_root_persona_name(key, src):
+    assert check_vi(src, "Thuyền trưởng", key=key) == []
+
+
 def test_keep_marker_still_runs_every_other_check():
     u = unit("events/root:1/Description", "Sir Hector of the Isles <i>{x}</i>")
     kept = check_entry(u, Entry(u.key, u.hash, u.src, "draft", "GIU-NGUYEN"), [], {})

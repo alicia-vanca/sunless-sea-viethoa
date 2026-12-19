@@ -4,7 +4,9 @@ Mỗi vấn đề là một `Issue(key, level, code, msg)`; `level` là "error" 
 "warn" (nên xem lại). `check_entry` kiểm một mục; `check_all` thêm `UNKNOWN_KEY` và các kiểm tra
 toàn cục: trùng tên quality sau dịch (`DUP_QUALITY_NAME`), quality dịch thành tên gốc của quality
 khác (`QUALITY_NAME_COLLISION`), quality chung tên gốc mà dịch khác nhau, cùng câu gốc nhưng dịch
-khác nhau. Kiểm từng mục còn có `BAD_QUALITY_NAME` (tên quality chứa `[`/`]` hoặc thừa khoảng trắng
+khác nhau. Kiểm từng mục còn có `PLAYER_INIT_RENAME` (đổi tên persona dùng để khởi tạo nhân vật
+hoặc dùng tên dành riêng đó cho persona khác),
+`BAD_QUALITY_NAME` (tên quality chứa `[`/`]` hoặc thừa khoảng trắng
 đầu/cuối), `LEVEL_FORMAT` (`LevelDescriptionText`/`ChangeDescriptionText` phải giữ dạng `N|chữ~N|chữ…`)
 và cảnh báo `TOKEN_NOT_BUILDABLE` (token trỏ tới tên quality chưa reviewed/final, `build` sẽ bỏ mục).
 
@@ -49,6 +51,7 @@ _TAG = re.compile(r"<[^<>]*>")
 _PLACEHOLDER = re.compile(r"\{[^{}]*\}")
 _ENGLISH = re.compile(r"(?<!\w)(?:" + "|".join(ENGLISH_WORDS) + r")(?!\w)", re.IGNORECASE)
 _QUALITY_NAME_KEY = re.compile(r"qualities/root:[^/]+/Name")
+_ROOT_PERSONA_NAME_KEY = re.compile(r"personas/root:[^/]+/Name(?:~[0-9]+)?")
 LEVEL_FIELDS = frozenset({"LevelDescriptionText", "ChangeDescriptionText"})  # dạng `N|chữ~N|chữ…`
 _LEVEL_NUMBER = re.compile(r"\d+")
 
@@ -149,6 +152,17 @@ def _approved(terms: Iterable[Term]) -> list[Term]:
     return [term for term in terms if term.trang_thai == "approved"]
 
 
+def player_init_name_problem(unit: Unit, vi: str) -> str | None:
+    """Kiểm tên persona mà game tra theo InitialPersona trong config.json."""
+    if vi == unit.src or not _ROOT_PERSONA_NAME_KEY.fullmatch(unit.key):
+        return None
+    if unit.src == "PlayerInit":
+        return "phải giữ nguyên tên PlayerInit vì InitialPersona trong config.json dùng tên này để tạo nhân vật"
+    if vi == "PlayerInit":
+        return "PlayerInit là tên dành riêng cho persona mà InitialPersona trong config.json dùng để tạo nhân vật"
+    return None
+
+
 def check_entry(unit: Unit, entry: Entry, terms: list[Term], name_map: dict[str, str],
                 draft_names: Mapping[str, list[str]] | None = None) -> list[Issue]:
     """Kiểm một mục dịch so với `unit` (cùng khoá).
@@ -175,6 +189,10 @@ def _check_entry(unit: Unit, entry: Entry, approved: list[Term], name_map: dict[
         return issues
     if not vi.strip():
         add(ERROR, "EMPTY", "bản dịch trống")
+        return issues
+    problem = player_init_name_problem(unit, vi)
+    if problem:
+        add(ERROR, "PLAYER_INIT_RENAME", problem)
         return issues
     if vi == src and any(ch.isalpha() for ch in _prose(src)) and KEEP_MARKER not in entry.note:
         add(ERROR, "UNTRANSLATED", f"bản dịch giống hệt câu gốc (nếu cố ý giữ nguyên, ghi {KEEP_MARKER} vào note)")

@@ -31,7 +31,8 @@ from collections import Counter
 from dataclasses import dataclass, field
 from pathlib import Path
 
-from check import BUILD_STATUSES, group_translations, listed, quality_name_map, shared_name_groups, token_counts
+from check import (BUILD_STATUSES, group_translations, listed, player_init_name_problem, quality_name_map,
+                   shared_name_groups, token_counts)
 from common import CONTENT_FILES, NAME_KEYED, iter_content_files, load_json
 from store import STATUSES, Entry, load_store
 from units import Unit, iter_string_slots, iter_units, merge_units
@@ -222,7 +223,8 @@ def build_addon(base: dict[str, list], store: dict[str, Entry], out_dir: Path,
     cả mục dịch nào được áp lẫn quality nào được coi là đã đổi tên (để token luôn khớp tên đã đổi).
     Nếu `base` không có `qualities.json` thì không có gì để đối chiếu token, nên không mục nào bị
     loại vì token. Ném `AssertionError` nếu một `Name` (ở mọi cấp) của file `NAME_KEYED` bị đổi, và
-    `ValueError` nếu hai quality khác tên gốc có cùng tên sau build; cả hai đều xảy ra trước khi xoá bản cũ.
+    `ValueError` nếu bản dịch đổi tên `PlayerInit`, dùng tên đó cho persona khác, hoặc khiến hai quality
+    khác tên gốc có cùng tên sau build. Các lỗi này đều xảy ra trước khi xoá bản cũ.
     """
     subfolder = {name: sub for sub, names in CONTENT_FILES.items() for name in names}
     unknown = sorted(name for name in base if name not in subfolder)
@@ -252,6 +254,8 @@ def build_addon(base: dict[str, list], store: dict[str, Entry], out_dir: Path,
             skipped_status += 1
         elif not entry.vi.strip():
             continue
+        elif problem := player_init_name_problem(unit, entry.vi):
+            raise ValueError(f"{key}: {problem}")
         elif key in blocked_keys:
             skipped_group.append(key)
         elif valid_names is not None and _foreign_tokens(unit, entry.vi, name_map, valid_names):
