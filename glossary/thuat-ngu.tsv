@@ -277,32 +277,32 @@ Pirate-King	Vua Hải Tặc	chuc-danh	Danh hiệu kẻ cầm đầu hải tặc 
 Unfinished Pirates	Hải Tặc Dở Dang	phe	Đám hải tặc thây ma chưa chết hẳn, đối thủ giao chiến	approved	
 Adventuress	Nữ Phiêu Lưu	nhan-vat	Gọi tắt của Delightful Adventuress (sĩ quan pháo, tăng Sắt và Mạng Che). Danh từ gốc cho các danh hiệu "... Adventuress". Chỉ áp khi viết hoa là danh hiệu	approved	
 Delightful Adventuress	Nữ Phiêu Lưu Duyên Dáng	nhan-vat	Sĩ quan nữ phiêu lưu, lắm mưu. Danh hiệu mô tả: danh từ trước, viết hoa từng âm tiết (4.1 bước 3)	approved	
-Presbyterate Adventuress	Nữ Phiêu Lưu Giáo Quốc	nhan-vat	Nữ phiêu lưu người Giáo Quốc	approved	
+Presbyterate Adventuress	Nữ Phiêu Lưu Giáo Quốc	nhan-vat	Nữ phiêu lưu người Giáo Quốc XUNG-HO: Nữ Phiêu Lưu Giáo Quốc xưng tôi, gọi thuyền trưởng, lời kể dùng cô ta.	approved	
 Cladery Heir	Người Thừa Kế Cladery	nhan-vat	Sĩ quan thuộc dòng họ Cladery, mê mổ xẻ. Cladery là tên họ, giữ	approved	
 Pirate-Poet	Thi Sĩ Hải Tặc	nhan-vat	Sĩ quan thi sĩ kiêm hải tặc (quality "The Pirate-Poet", bỏ "The"). Theo ví dụ van-phong 4.1 bước 3	approved	
 Snow Child	Đứa Trẻ Tuyết	nhan-vat	Đứa trẻ bằng tuyết do Ngài Bao Tải tạo ra (quality "The Snow Child", bỏ "The")	approved	
 Sacks and Snow: The Snow Child's Name	Bao Tải và Tuyết: Tên Đứa Trẻ Tuyết	nhan-vat	Quality dùng làm token hiển thị tên do người chơi đặt cho Đứa Trẻ Tuyết; giữ dấu hai chấm, không dài hơn gốc	approved	
-Monkey Foundling	Con Nuôi Bầy Khỉ	nhan-vat	Cô bé bị bỏ rơi được loài khỉ nuôi lớn (Đế Quốc Bàn Tay). Dịch theo nghĩa, ngắn	approved	
-Haunted Doctor	Bác Sĩ Bị Ám	nhan-vat	Sĩ quan bác sĩ bị hồn ma đeo bám. Ví dụ van-phong 4.1; "Bị" viết hoa trong tên (4.3)	approved	
-Determined Doctor	Bác Sĩ Quả Quyết	nhan-vat	Một bác sĩ có thể nhận làm sĩ quan	approved	
-Sigil-Ridden Navigator	Hoa Tiêu Nhiễm Ấn Chú	nhan-vat	Hoa tiêu bị các ấn chú bám như bệnh (gọi tắt "the Navigator"). "Nhiễm" giữ nghĩa "-ridden"	approved	
-Sigil-Eaten Navigator	Hoa Tiêu Bị Ấn Chú Gặm	nhan-vat	Hoa tiêu khi ấn chú đã ăn sâu (giai đoạn sau của Sigil-Ridden Navigator)	approved	
+Monkey Foundling	Con Nuôi Bầy Khỉ	nhan-vat	Cô bé bị bỏ rơi được loài khỉ nuôi lớn (Đế Quốc Bàn Tay). Dịch theo nghĩa, ngắn XUNG-HO: Con Nuôi Bầy Khỉ xưng em, gọi thuyền trưởng, lời kể dùng cô bé.	approved	
+Haunted Doctor	Bác Sĩ Bị Ám	nhan-vat	Sĩ quan bác sĩ bị hồn ma đeo bám. Ví dụ van-phong 4.1; "Bị" viết hoa trong tên (4.3) XUNG-HO: Bác Sĩ Bị Ám xưng tôi, gọi thuyền trưởng, lời kể dùng ông ta.	approved	
+Determined Doctor	Bác Sĩ Quả Quyết	nhan-vat	Một bác sĩ có thể nhận làm sĩ quan XUNG-HO: Bác Sĩ Quả Quyết xưng tôi, gọi thuyền trưởng, lời kể dùng ông ta.	approved	
+Sigil-Ridden Navigator	Hoa Tiêu Nhiễm Ấn Chú	nhan-vat	Hoa tiêu bị các ấn chú bám như bệnh (gọi tắt "the Navigator"). "Nhiễm" giữ nghĩa "-ridden" XUNG-HO: Hoa Tiêu Nhiễm Ấn Chú xưng tôi, gọi thuyền trưởng, lời kể dùng anh ta.	approved	
+Sigil-Eaten Navigator	Hoa Tiêu Bị Ấn Chú Gặm	nhan-vat	Hoa tiêu khi ấn chú đã ăn sâu (giai đoạn sau của Sigil-Ridden Navigator) XUNG-HO: Hoa Tiêu Bị Ấn Chú Gặm xưng tôi, gọi thuyền trưởng, lời kể dùng anh ta.	approved	
 Sly Navigator	Hoa Tiêu Ranh Mãnh	nhan-vat	Một hoa tiêu có thể thuê	approved	
-Bandaged Poissonnier	Đầu Bếp Cá Quấn Băng	nhan-vat	Đầu bếp người Thuộc Địa Mộ, quấn băng (poissonnier = đầu bếp món cá). Tên quality gốc có khoảng trắng thừa ở cuối, glossary đã bỏ	approved	
-Brisk Campaigner	Nhà Vận Động Nhanh Nhảu	nhan-vat	Sĩ quan nữ, người vận động cho các lý tưởng, tháo vát	approved	
-Indomitable Campaigner	Nhà Vận Động Bất Khuất	nhan-vat	Dạng phát triển của Brisk Campaigner	approved	
+Bandaged Poissonnier	Đầu Bếp Cá Quấn Băng	nhan-vat	Đầu bếp người Thuộc Địa Mộ, quấn băng (poissonnier = đầu bếp món cá). Tên quality gốc có khoảng trắng thừa ở cuối, glossary đã bỏ XUNG-HO: Đầu Bếp Cá Quấn Băng xưng tôi, gọi thuyền trưởng, lời kể dùng ông ta.	approved	
+Brisk Campaigner	Nhà Vận Động Nhanh Nhảu	nhan-vat	Sĩ quan nữ, người vận động cho các lý tưởng, tháo vát XUNG-HO: Nhà Vận Động Nhanh Nhảu xưng tôi, gọi thuyền trưởng, lời kể dùng bà ta.	approved	
+Indomitable Campaigner	Nhà Vận Động Bất Khuất	nhan-vat	Dạng phát triển của Brisk Campaigner XUNG-HO: Nhà Vận Động Bất Khuất xưng tôi, gọi thuyền trưởng, lời kể dùng bà ta.	approved	
 Magician	Ảo Thuật Gia	nhan-vat	Danh từ gốc của Genial/Urbane Magician (nghệ sĩ ảo thuật sân khấu). Chỉ áp khi viết hoa là danh hiệu	approved	
 Genial Magician	Ảo Thuật Gia Hiền Hòa	nhan-vat	Sĩ quan ảo thuật gia dễ mến. Xưng tôi, gọi thuyền trưởng hoặc bạn tôi, lời kể dùng ông ta.	approved	
 Urbane Magician	Ảo Thuật Gia Lịch Lãm	nhan-vat	Dạng khác của ảo thuật gia, lịch lãm. Giữ lối xưng tôi, gọi thuyền trưởng và lời kể ông ta ngay cả khi thân phận đổi khác.	approved	
-Nacreous Outcast	Kẻ Lạc Loài Xà Cừ	nhan-vat	Kẻ bị ruồng bỏ, da óng ánh xà cừ	approved	
+Nacreous Outcast	Kẻ Lạc Loài Xà Cừ	nhan-vat	Kẻ bị ruồng bỏ, da óng ánh xà cừ XUNG-HO: Lời kể gọi Kẻ Lạc Loài Xà Cừ là nó.	approved	
 Mechanic	Thợ Cơ Khí	nhan-vat	Danh từ gốc của Tireless Mechanic; khác Engineer (Thợ Máy). Chỉ áp khi viết hoa là danh hiệu	approved	
-Tireless Mechanic	Thợ Cơ Khí Không Mỏi	nhan-vat	Sĩ quan thợ cơ khí làm không biết mệt	approved	
+Tireless Mechanic	Thợ Cơ Khí Không Mỏi	nhan-vat	Sĩ quan thợ cơ khí làm không biết mệt XUNG-HO: Thợ Cơ Khí Không Mỏi xưng tôi, gọi thuyền trưởng, lời kể dùng ông ta.	approved	
 Exile	Kẻ Lưu Vong	nhan-vat	Gọi tắt của Carnelian Exile (sĩ quan, tăng Gương và Trang Sách). Chỉ áp khi viết hoa là danh hiệu	approved	
-Carnelian Exile	Kẻ Lưu Vong Carnelian	nhan-vat	Người lưu vong từ vùng Carnelian	approved	
-Wistful Deviless	Nữ Quỷ Bâng Khuâng	nhan-vat	Nữ quỷ u buồn có thể làm sĩ quan	approved	
+Carnelian Exile	Kẻ Lưu Vong Carnelian	nhan-vat	Người lưu vong từ vùng Carnelian XUNG-HO: Kẻ Lưu Vong Carnelian xưng tôi, gọi thuyền trưởng, lời kể dùng cô ta.	approved	
+Wistful Deviless	Nữ Quỷ Bâng Khuâng	nhan-vat	Nữ quỷ u buồn có thể làm sĩ quan XUNG-HO: Nữ Quỷ Bâng Khuâng xưng tôi, gọi thuyền trưởng, lời kể dùng cô ta.	approved	
 Sage	Hiền Nhân	nhan-vat	Danh từ gốc của Unsettling Sage	approved	
 Unsettling Sage	Hiền Nhân Gây Bất An	nhan-vat	Hiền nhân có vẻ đáng ngại	approved	
-Longshanks Gunner	Pháo Thủ Cẳng Dài	nhan-vat	Pháo thủ nữ xuất thân băng trẻ bụi đời (longshanks). Tránh "chân dài" vì là tiếng lóng đời nay	approved	
+Longshanks Gunner	Pháo Thủ Cẳng Dài	nhan-vat	Pháo thủ nữ xuất thân băng trẻ bụi đời (longshanks). Tránh "chân dài" vì là tiếng lóng đời nay XUNG-HO: Pháo Thủ Cẳng Dài xưng tôi, gọi thuyền trưởng, lời kể dùng cô ta.	approved	
 Cannoneer	Tay Pháo	nhan-vat	Gọi tắt của Irrepressible Cannoneer (sĩ quan pháo tăng mạnh Sắt). Khác Gunner (Pháo Thủ). Chỉ áp khi viết hoa là danh hiệu	approved	
 Irrepressible Cannoneer	Tay Pháo Bất Trị	nhan-vat	Sĩ quan pháo không ai kìm được	approved	
 Incomparable Aurelian	Aurelian Vô Song	nhan-vat	Nghệ sĩ trình diễn có con bướm đêm trong ngực (DLC Zubmariner). Aurelian là tên riêng, giữ; dịch phần tính từ, đặt sau tên	approved	
@@ -317,7 +317,7 @@ Investigator	Thám Tử	nhan-vat	Danh từ gốc của Impolite Investigator. Ch
 Impolite Investigator	Thám Tử Vô Lễ	nhan-vat	Thám tử nói năng thô lỗ	approved	
 Deductress	Nữ Thám Tử	nhan-vat	Nữ thám tử suy luận (Debonair Deductress → Nữ Thám Tử Phong Nhã); khác Investigator (Thám Tử)	approved	
 Modiste	Thợ May	nhan-vat	Danh từ gốc của Merciless Modiste. Chỉ áp khi viết hoa là danh hiệu	approved	
-Merciless Modiste	Thợ May Tàn Nhẫn	nhan-vat	Sĩ quan thợ may thời trang, tăng Sắt, Mạng Che, Trái Tim (quality "The Merciless Modiste", bỏ "The")	approved	
+Merciless Modiste	Thợ May Tàn Nhẫn	nhan-vat	Sĩ quan thợ may thời trang, tăng Sắt, Mạng Che, Trái Tim (quality "The Merciless Modiste", bỏ "The") XUNG-HO: Thợ May Tàn Nhẫn xưng tôi, gọi thuyền trưởng, lời kể dùng cô ta.	approved	
 Acolyte	Môn Đồ	nhan-vat	Danh từ gốc của Austere Acolyte; trung tính giới. Chỉ áp khi viết hoa là danh hiệu	approved	
 Austere Acolyte	Môn Đồ Khắc Khổ	nhan-vat	Nữ môn đồ khéo tay mổ xẻ	approved	
 Diplomat	Nhà Ngoại Giao	nhan-vat	Danh từ gốc của các danh hiệu "... Diplomat". Chỉ áp khi viết hoa là danh hiệu	approved	
@@ -329,7 +329,7 @@ Apprentice	Người Học Việc	nhan-vat	Danh từ gốc của Dogged Apprentic
 Dogged Apprentice	Người Học Việc Bền Bỉ	nhan-vat	Người học việc lì lợm (DLC Zubmariner)	approved	
 Melliferous Sister	Nữ Tu Mật Ngọt	nhan-vat	Nữ tu trông coi Lưỡi Mật (melliferous = sinh mật)	approved	
 Imperious Sister	Nữ Tu Hống Hách	nhan-vat	Một nữ tu Đá Tu Viện	approved	
-Scarred Sister	Nữ Tu Mang Sẹo	nhan-vat	Một nữ tu Đá Tu Viện	approved	
+Scarred Sister	Cô Em Út Mang Sẹo	nhan-vat	Em út trong ba chị em ở Tháp Thợ Săn (109616). Khi tới Đá Tu Viện, cô mới ngỏ ý xin vào tu viện (152492). XUNG-HO: Cô Em Út Mang Sẹo xưng tôi, gọi thuyền trưởng, lời kể dùng cô ta.	approved	
 Hairless Adviser	Cố Vấn Không Lông	nhan-vat	Cố vấn người (không lông) giữa loài khỉ ở Đế Quốc Bàn Tay	approved	
 Blind Bruiser	Tay Đấm Mù	nhan-vat	Kẻ đánh thuê mù đòi nợ	approved	
 Smiling Priest	Thầy Tu Tươi Cười	nhan-vat	Thầy tu luôn mỉm cười	approved	
@@ -352,8 +352,8 @@ King Gracegnaw	Vua Gracegnaw	nhan-vat	Vua của Vương quốc Cavia trên Đả
 Fair King	Vua Mỹ Lệ	nhan-vat	Vị vua tiên ở Triều Đình Wildweald. "Fair" lấy nghĩa đẹp (cổ)	approved	
 Wildweald Court	Triều Đình Wildweald	phe	Triều đình tiên của Vua Mỹ Lệ. Wildweald là từ ghép cổ, giữ	approved	
 Dark-Spectacled Admiral	Đô Đốc Đeo Kính Đen	nhan-vat	Vị đô đốc giao việc ở Bộ Hải Quân	approved	
-Maybe's Daughter	Con Gái Maybe	nhan-vat	Con gái của người tên Maybe (đi tìm mẹ ở Whither). Coi Maybe là tên người, giữ (4.3); cùng cách xử lý với Nobody's Daughter (Con Gái Nobody) để cặp tên song song	approved	
-Nobody's Daughter	Con Gái Nobody	nhan-vat	Người tình bí ẩn có thể gặp (quality 115757); tên song song với Maybe's Daughter, coi Nobody là tên người như Maybe (4.3).	approved	
+Maybe's Daughter	Con Gái Maybe	nhan-vat	Con gái của người tên Maybe (đi tìm mẹ ở Whither). Coi Maybe là tên người, giữ (4.3); cùng cách xử lý với Nobody's Daughter (Con Gái Nobody) để cặp tên song song XUNG-HO: Con Gái Maybe xưng tôi, gọi thuyền trưởng, lời kể dùng cô ta.	approved	
+Nobody's Daughter	Con Gái Nobody	nhan-vat	Người tình bí ẩn có thể gặp (quality 115757); tên song song với Maybe's Daughter, coi Nobody là tên người như Maybe (4.3). XUNG-HO: Con Gái Nobody xưng tôi, gọi thuyền trưởng, lời kể dùng cô ta.	approved	
 Your Father's Bones	Hài Cốt Người Cha	khai-niem	Hoài Bão tìm hài cốt cha thuyền trưởng, tiền tố quality "Your Father's Bones: ...". Bỏ "your"	approved	
 Mihir	Mihir	nhan-vat	Vị thần ở Varchas (Temple of Mihir). Tên ngoại lai, giữ	approved	
 Isery	Isery	nhan-vat	Nhân vật quyền thế ở Varchas, ngôi thứ ba "they". Giữ; không gán giới tính	approved	
@@ -602,3 +602,28 @@ Signs of the South	Ấn Phương Nam	khai-niem	Các dấu khắc trên bàn th�
 Anatomical Cabinet	Tủ Giải Phẫu	vat-pham		approved	
 Ushabti	Tượng Ushabti	vat-pham	Tượng dùng để thách đấu Thi Sĩ Hải Tặc.	approved	
 Stymphalos-class Steam Launch	Xuồng Hơi Nước Lớp Stymphalos	vat-pham	Loại xuồng hơi nước rất nhỏ. Tên 29 ký tự, bằng độ dài gốc.	approved	
+Elegiac Cockatoo	Vẹt Mào Ngâm Bi Ca	sinh-vat		approved	
+Wretched Mog	Mèo Khốn Kiếp	sinh-vat		approved	
+the Principles	Nguyên Lý	khai-niem	Tên gọi tắt của Nguyên Lý San Hô ở Cảng Cecil khi nói về thực thể này.	approved	
+Ascetic Monkey	Khỉ Khổ Hạnh	sinh-vat		approved	
+Parabolan Kitten	Mèo Con Parabola	sinh-vat		approved	
+Comatose Ferret	Chồn Sương Hôn Mê	sinh-vat		approved	
+Longshanks	Cẳng Dài	nhan-vat	Những đứa trẻ vừa rời băng bụi đời. Giữ hình ảnh cẳng dài trong tên pháo thủ.	approved	
+Shady Cook	Đầu Bếp Mờ Ám	nhan-vat	XUNG-HO: Đầu Bếp Mờ Ám xưng tôi, gọi thuyền trưởng, lời kể dùng gã.	approved	
+Gall-Eyed Engineer	Thợ Máy Mắt Nổi Bướu	nhan-vat	Đôi mắt sưng thành bướu, sắp nở. Không giải thích nguyên nhân trong tên. XUNG-HO: Thợ Máy Mắt Nổi Bướu xưng tôi, gọi thuyền trưởng, lời kể dùng cô ta.	approved	
+Plausible Surgeon	Bác Sĩ Có Vẻ Đáng Tin	nhan-vat	XUNG-HO: Bác Sĩ Có Vẻ Đáng Tin xưng tôi, gọi thuyền trưởng, lời kể dùng ông ta.	approved	
+Prudent Magician	Ảo Thuật Gia Thận Trọng	nhan-vat	XUNG-HO: Ảo Thuật Gia Thận Trọng xưng tôi, gọi thuyền trưởng, lời kể dùng ông ta.	approved	
+Albino Tinkerer	Chuột Thợ Bạch Tạng	nhan-vat	Chuột biết làm nhiều nghề.	approved	
+Guinea Page	Tiểu Đồng Chuột Lang	nhan-vat	Chuột lang, không phải chỉ số Trang Sách.	approved	
+Lady in Lilac	Quý Bà Áo Tím Hoa Cà	nhan-vat	XUNG-HO: Lời kể gọi Quý Bà Áo Tím Hoa Cà là bà ta.	approved	
+Clathermont	Clathermont	nhan-vat	Thợ xăm ở London. Giữ nguyên tên riêng.	approved	
+Death	Tử Thần	nhan-vat	Khi cái chết được gọi như một nhân vật. Nghĩa thường dịch tự nhiên.	approved	
+Campaigner	Nhà Vận Động	nhan-vat	Tên gọi tắt của Nhà Vận Động Nhanh Nhảu và Nhà Vận Động Bất Khuất.	approved	
+Nacreous Survivor	Kẻ Sống Sót Xà Cừ	nhan-vat	XUNG-HO: Lời kể gọi Kẻ Sống Sót Xà Cừ là nó.	approved	
+Vigilant Idol	Tượng Thần Canh Thức	vat-pham	Tượng đặt trên bệ la bàn, được nuôi bằng máu dơi biển.	approved	
+Bandaged Chef-Paramount	Vua Đầu Bếp Quấn Băng	nhan-vat	XUNG-HO: Vua Đầu Bếp Quấn Băng xưng tôi, gọi thuyền trưởng, lời kể dùng ông ta.	approved	
+Your Father	Cha Bạn	nhan-vat	Tên đồng hành ở cuối hành trình tìm cha. Trong câu kể dùng cha hoặc cha bạn theo mạch văn.	approved	
+Disillusioned Doctor	Bác Sĩ Vỡ Mộng	nhan-vat	XUNG-HO: Bác Sĩ Vỡ Mộng xưng tôi, gọi thuyền trưởng, lời kể dùng ông ta.	approved	
+Maybe's Rival	Đối Thủ Maybe	nhan-vat	XUNG-HO: Đối Thủ Maybe xưng tôi, gọi thuyền trưởng, lời kể dùng cô ta.	approved	
+Sigil	Ấn Chú	khai-niem	Khi chỉ dấu ấn trên người Hoa Tiêu.	approved	
+Chronicler	Sử Gia	nhan-vat	Tên gọi tắt của Sử Gia Khắc Xương.	approved	
