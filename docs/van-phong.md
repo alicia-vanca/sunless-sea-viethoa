@@ -266,8 +266,9 @@ Bản gốc viết "zee" thay "sea", "zailor" thay "sailor", "zubmarine" thay "s
   ở mọi phương án dưới đây (ngoại lệ của mục 4.1 bước 8). Tên DLC Zubmariner và tên quality có chữ z theo glossary.
 - Các dạng hiếm cố ý chèn z vào từ khác – `zzoup` (22 lần), `ztory` (13), `ztories` (10), `zzouls` (4) – là trò đùa
   riêng của một nhân vật hay món đồ: xử lý như chơi chữ ở mục 8, chèn z vào từ Việt tương ứng nếu vẫn đọc ra
-  (zzoup: "xúp" → "zzúp"; ztory/ztories: "chuyện" → "zhuyện", số nhiều không đổi dạng), ghi `CHOI-CHU`;
-  glossary chốt từng dạng.
+  (zzoup: "xúp" → "zzúp"; ztory/ztories: "chuyện" → "zhuyện", số nhiều không đổi dạng, Zee-Ztory → "Zhuyện Biển"
+  theo PA đang áp; zouls/zzouls: "linh hồn" → "linh zồn"/"linh zzồn"), ghi `CHOI-CHU`;
+  glossary chốt từng dạng (kể cả zider, zong, zonar).
 
 **PA-Z – chờ chốt ở G2**
 
@@ -282,13 +283,17 @@ Bản gốc viết "zee" thay "sea", "zailor" thay "sailor", "zubmarine" thay "s
   "Thủy thủ nào cũng biết: thứ gì Zee đã nuốt thì Zee giữ. Đến tàu ngầm trở về cũng nhẹ đi."
   Ưu: còn dấu vết chữ z. Nhược: một từ tiếng Anh lặp gần nghìn lần trông như chưa dịch,
   và chỉ giữ được một trong ba từ.
-- **PA3 – giữ chất lạ bằng bộ từ riêng cho cả ba:** zee → **khơi** (danh từ: ra khơi, giữa khơi, lòng khơi,
-  quái vật khơi), zailor → **dân khơi**, zubmarine → **tàu lặn**; "sea" thường (biển Mặt Đất, nghĩa chung) vẫn là "biển".
-  "Dân khơi nào cũng biết: thứ gì khơi đã nuốt thì khơi giữ. Đến tàu lặn trở về cũng nhẹ đi."
-  Ưu: cả ba từ đều có dấu riêng, đọc vẫn ra, hơi cổ và lạ tai, tách được biển ngầm khỏi biển thường như bản gốc.
-  Nhược: lạ ở chữ dùng chứ không ở mặt chữ, nên không phải cùng một trò đùa; "khơi" đứng một mình không vừa mọi
-  vị trí trong câu, người dịch sẽ phải xoay câu hoặc lén về "biển"; "dân khơi" là từ đặt ra, lặp gần 500 lần có thể
-  nghe gượng; khác biệt "tàu lặn"/"tàu ngầm" mờ với người đọc.
+- **PA3 – giữ chất lạ bằng bộ từ riêng cho cả ba:** zee → **bể** (từ văn chương cổ chỉ biển: ra bể, giữa bể,
+  nước bể, rong bể, đáy bể, quái vật bể), zailor → **dân đi bể**, zubmarine → **tàu lặn**; "sea" thường
+  (biển Mặt Đất, nghĩa chung) vẫn là "biển".
+  "Dân đi bể nào cũng biết: thứ gì bể đã nuốt thì bể giữ. Đến tàu lặn trở về cũng nhẹ đi."
+  Ưu: cả ba từ đều có dấu riêng, đọc vẫn ra, hơi cổ và lạ tai, tách được biển ngầm khỏi biển thường như bản gốc;
+  "bể" ghép được vào mọi chỗ "biển" đứng (danh từ, sau giới từ, trong từ ghép), không phải xoay câu.
+  Nhược: lạ ở chữ dùng chứ không ở mặt chữ, nên không phải cùng một trò đùa; "bể" còn nghĩa "bể chứa" và "vỡ"
+  (miền Nam), ngữ cảnh thường gỡ được nhưng thỉnh thoảng phải đặt câu tránh nước đôi; "dân đi bể" là cụm đặt ra,
+  lặp gần 500 lần có thể nghe gượng; khác biệt "tàu lặn"/"tàu ngầm" mờ với người đọc.
+  (Đã cân nhắc "khơi" thay "bể": "khơi" chỉ đứng tốt sau động từ "ra khơi", ghép kém – "nước khơi", "quái vật khơi"
+  nghe sai – nên loại.)
 - (Đã loại: viết lệch chính tả tiếng Việt như "ziển", "thủy zủ" – trông như lỗi gõ hoặc chữ teen.)
 
 **Khuyên PA1:** trò đùa ở tiếng Anh sống nhờ "zee" đọc giống "sea"; tiếng Việt không có cặp tương đương mà không
