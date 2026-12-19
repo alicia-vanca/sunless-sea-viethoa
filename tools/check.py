@@ -77,8 +77,8 @@ def _prose(text: str) -> str:
     return _PLACEHOLDER.sub(" ", _TAG.sub(" ", _TOKEN.sub(" ", text)))
 
 
-def _tokens(text: str, name_map: dict[str, str]) -> Counter:
-    """Multiset token `[q|qb|d:…]`; tên của `q`/`qb` đi qua `name_map` (tên chưa có trong map giữ nguyên)."""
+def token_counts(text: str, name_map: dict[str, str]) -> Counter:
+    """Multiset token `[q|qb|d:…]` theo `(loại, tên)`; tên của `q`/`qb` đi qua `name_map` (tên chưa có trong map giữ nguyên)."""
     found: Counter = Counter()
     for kind, name in _TOKEN.findall(text):
         if kind != "d":
@@ -102,7 +102,8 @@ def _show_token(token: tuple[str, str]) -> str:
     return f"[{token[0]}:{token[1]}]"
 
 
-def _listed(keys: Iterable[str]) -> str:
+def listed(keys: Iterable[str]) -> str:
+    """Tối đa `LISTED_KEYS` khoá đầu, kèm `… (+N)` nếu còn nữa."""
     keys = list(keys)
     shown = ", ".join(keys[:LISTED_KEYS])
     return shown if len(keys) <= LISTED_KEYS else f"{shown} … (+{len(keys) - LISTED_KEYS})"
@@ -147,7 +148,7 @@ def _check_entry(unit: Unit, entry: Entry, approved: list[Term], name_map: dict[
     lines_src, lines_vi = src.count("\n"), vi.count("\n")
     if lines_src != lines_vi:
         add(ERROR, "NEWLINE_MISMATCH", f"số \\n khác: gốc {lines_src}, dịch {lines_vi}")
-    toks_src, toks_vi = _tokens(src, name_map), _tokens(vi, {})
+    toks_src, toks_vi = token_counts(src, name_map), token_counts(vi, {})
     if toks_src != toks_vi:
         add(ERROR, "TOKEN_MISMATCH", "token không khớp: " + _delta(toks_src, toks_vi, _show_token))
     holders_src, holders_vi = Counter(_PLACEHOLDER.findall(src)), Counter(_PLACEHOLDER.findall(vi))
@@ -175,11 +176,39 @@ def _check_entry(unit: Unit, entry: Entry, approved: list[Term], name_map: dict[
 
 # ---------------------------------------------------------------- tên quality
 
-def _current_vi(unit: Unit, entry: Entry | None, statuses: Collection[str] = DEFAULT_STATUSES) -> str | None:
+def current_vi(unit: Unit, entry: Entry | None, statuses: Collection[str] = DEFAULT_STATUSES) -> str | None:
     """Bản dịch dùng được của `unit`: hash còn khớp, status thuộc `statuses`, không trống; ngược lại None."""
     if entry is None or entry.hash != unit.hash or entry.status not in statuses or not entry.vi.strip():
         return None
     return entry.vi
+
+
+def quality_name_units(units: dict[str, Unit]) -> list[Unit]:
+    """Mục tên của từng quality (`qualities/root:<Id>/Name`), theo thứ tự của `units`."""
+    return [unit for key, unit in units.items() if _QUALITY_NAME_KEY.fullmatch(key)]
+
+
+def shared_name_groups(units: dict[str, Unit]) -> list[list[Unit]]:
+    """Nhóm quality chung một tên gốc (dữ liệu game có thật): chỉ nhóm từ hai thành viên.
+
+    Thành viên xếp theo khoá, nhóm xếp theo khoá nhỏ nhất. Token `[q:Tên]` chỉ có tên nên không phân
+    biệt được thành viên trong nhóm: cả `check` (`AMBIGUOUS_QUALITY_NAME`) lẫn `build` (đổi tên cả nhóm
+    hoặc không đổi) đều dựa vào đây để cùng hiểu một nhóm là gì.
+    """
+    groups: dict[str, list[Unit]] = defaultdict(list)
+    for unit in quality_name_units(units):
+        groups[unit.src].append(unit)
+    shared = [sorted(members, key=lambda u: u.key) for members in groups.values() if len(members) > 1]
+    return sorted(shared, key=lambda members: members[0].key)
+
+
+def group_translations(members: Iterable[Unit], store: dict[str, Entry],
+                       statuses: Collection[str] = DEFAULT_STATUSES) -> set[str | None]:
+    """Tập bản dịch dùng được (`current_vi`) của các thành viên một nhóm; `None` là thành viên chưa có.
+
+    Nhóm đổi tên được khi tập này đúng một chuỗi; từ hai phần tử trở lên (kể cả `None`) là mơ hồ.
+    """
+    return {current_vi(unit, store.get(unit.key), statuses) for unit in members}
 
 
 def quality_name_map(units: dict[str, Unit], store: dict[str, Entry],
@@ -191,11 +220,10 @@ def quality_name_map(units: dict[str, Unit], store: dict[str, Entry],
     nên tên Anh ứng với đúng một tên Việt; nếu không, map giữ bản dịch của quality đứng trước.
     """
     names: dict[str, str] = {}
-    for key, unit in units.items():
-        if _QUALITY_NAME_KEY.fullmatch(key):
-            vi = _current_vi(unit, store.get(key), statuses)
-            if vi is not None:
-                names.setdefault(unit.src, vi)
+    for unit in quality_name_units(units):
+        vi = current_vi(unit, store.get(unit.key), statuses)
+        if vi is not None:
+            names.setdefault(unit.src, vi)
     return names
 
 
@@ -213,10 +241,9 @@ def _duplicate_quality_names(units: dict[str, Unit], store: dict[str, Entry],
     gây ra nên bỏ qua ở đây; việc dịch chúng khác nhau do `AMBIGUOUS_QUALITY_NAME` bắt.
     """
     groups: dict[str, list[Unit]] = defaultdict(list)
-    for key, unit in units.items():
-        if _QUALITY_NAME_KEY.fullmatch(key):
-            vi = _current_vi(unit, store.get(key))
-            groups[unit.src if vi is None else vi].append(unit)
+    for unit in quality_name_units(units):
+        vi = current_vi(unit, store.get(unit.key))
+        groups[unit.src if vi is None else vi].append(unit)
     issues = []
     for name, members in sorted(groups.items(), key=lambda item: min(u.key for u in item[1])):
         if len(members) < 2 or len({u.src for u in members}) == 1:
@@ -225,7 +252,7 @@ def _duplicate_quality_names(units: dict[str, Unit], store: dict[str, Entry],
         scope = _in_scope(keys, only)
         if scope:
             issues.append(Issue(scope[0], ERROR, "DUP_QUALITY_NAME",
-                                f"{len(keys)} quality cùng tên '{name}' sau khi dịch: {_listed(keys)}"))
+                                f"{len(keys)} quality cùng tên '{name}' sau khi dịch: {listed(keys)}"))
     return issues
 
 
@@ -236,20 +263,16 @@ def _ambiguous_quality_names(units: dict[str, Unit], store: dict[str, Entry],
     Token `[q:Tên]` chỉ có tên nên không phân biệt được các quality đó; bản dịch khác nhau (hoặc
     chỉ một phần được dịch, kể cả bản dịch stale hay trống coi như chưa dịch) làm `name_map` mơ hồ.
     """
-    groups: dict[str, list[Unit]] = defaultdict(list)
-    for key, unit in units.items():
-        if _QUALITY_NAME_KEY.fullmatch(key):
-            groups[unit.src].append(unit)
     issues = []
-    for members in sorted((g for g in groups.values() if len(g) > 1), key=lambda g: min(u.key for u in g)):
-        if len({_current_vi(u, store.get(u.key)) for u in members}) < 2:
+    for members in shared_name_groups(units):
+        if len(group_translations(members, store)) < 2:
             continue
-        keys = sorted(u.key for u in members)
+        keys = [u.key for u in members]
         scope = _in_scope(keys, only)
         if scope:
             issues.append(Issue(scope[0], ERROR, "AMBIGUOUS_QUALITY_NAME",
                                 f"{len(keys)} quality cùng tên gốc phải cùng một bản dịch hoặc đều chưa dịch: "
-                                f"{_listed(keys)}"))
+                                f"{listed(keys)}"))
     return issues
 
 
@@ -258,7 +281,7 @@ def _inconsistent_tm(units: dict[str, Unit], store: dict[str, Entry], only: Coll
     groups: dict[str, dict[str, list[str]]] = defaultdict(dict)
     for key, entry in store.items():
         unit = units.get(key)
-        if unit is not None and _current_vi(unit, entry) is not None:
+        if unit is not None and current_vi(unit, entry) is not None:
             groups[unit.src].setdefault(entry.vi, []).append(key)
     issues = []
     for variants in sorted((v for v in groups.values() if len(v) > 1),
@@ -267,7 +290,7 @@ def _inconsistent_tm(units: dict[str, Unit], store: dict[str, Entry], only: Coll
         scope = _in_scope(keys, only)
         if scope:
             issues.append(Issue(scope[0], WARN, "INCONSISTENT_TM",
-                                f"cùng câu gốc nhưng có {len(variants)} bản dịch khác nhau ở: {_listed(keys)}"))
+                                f"cùng câu gốc nhưng có {len(variants)} bản dịch khác nhau ở: {listed(keys)}"))
     return issues
 
 

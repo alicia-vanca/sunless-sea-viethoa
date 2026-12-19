@@ -1,6 +1,7 @@
 """Test `tools/build.py` bằng fixture giả lập (không dùng chữ gốc của game) và, nếu có, dữ liệu thật."""
 import copy
 import json
+import re
 from pathlib import Path
 
 import pytest
@@ -226,6 +227,70 @@ def test_token_check_needs_the_qualities_file(tmp_path):
     store = store_of(base, {"events/root:2/Description": "Thư ký nhìn lên. [q:Addressed as] {x} ông."})
     rep = build_addon(base, store, tmp_path)
     assert rep.dropped_token == [] and rep.applied == 1
+
+
+# ---------------------------------------------------------------- token vốn đã sai trong câu gốc (R12)
+
+def base_with_bad_token():
+    """Event 2 có `[q:Addressed as:]` (dấu hai chấm thừa, không phải tên quality) như vài câu trong game thật."""
+    base = both_fixtures()
+    base["events.json"][1]["Description"] = "The clerk looks up. [q:Addressed as:] {x} you, he says."
+    return base
+
+
+BAD_KEY = "events/root:2/Description"
+
+
+def test_token_already_invalid_in_source_is_carried_over(tmp_path):
+    base = base_with_bad_token()
+    vi = "Thư ký nhìn lên. [q:Addressed as:] {x} ông."
+    rep = build_addon(base, store_of(base, {BAD_KEY: vi}), tmp_path)
+    assert rep.dropped_token == [] and rep.applied == 1
+    ev2 = [e for e in read(tmp_path, "entities/events.json") if e["Id"] == 2][0]
+    assert ev2["Description"] == vi
+
+
+def test_token_invalid_in_source_survives_a_quality_rename(tmp_path):
+    base = base_with_bad_token()
+    vi = "Thư ký nhìn lên. [q:Addressed as:] {x} ông."
+    store = store_of(base, {BAD_KEY: vi, "qualities/root:900/Name": DANH_XUNG})
+    rep = build_addon(base, store, tmp_path)
+    assert rep.dropped_token == [] and rep.applied == 2
+    ev2 = [e for e in read(tmp_path, "entities/events.json") if e["Id"] == 2][0]
+    assert ev2["Description"] == vi  # tên "Addressed as:" không phải quality nên không bị viết lại
+    assert ev2["QualitiesAffected"][0]["ChangeByAdvanced"] == f"[q:{DANH_XUNG}]+1"
+
+
+@pytest.mark.parametrize("vi", [
+    "Thư ký nhìn lên. [q:Typo] {x} ông.",                                 # tên lạ không có trong câu gốc
+    "Thư ký nhìn lên. [qb:Typo] {x} ông.",                                # như trên, với [qb:...]
+    "Thư ký nhìn lên. [q:Addressed as;] {x} ông.",                        # gõ sai token vốn đã sai
+    "Thư ký nhìn lên. [qb:Addressed as:] {x} ông.",                       # đổi loại token (q -> qb)
+    "Thư ký [q:Addressed as:] nhìn lên. [q:Addressed as:] {x} ông.",      # nhiều hơn số lần có trong câu gốc
+])
+def test_token_not_in_source_and_not_a_quality_is_dropped(tmp_path, vi):
+    base = base_with_bad_token()
+    rep = build_addon(base, store_of(base, {BAD_KEY: vi}), tmp_path)
+    assert rep.dropped_token == [BAD_KEY] and rep.applied == 0
+    assert rep.emitted == {"qualities.json": 0, "events.json": 0}
+
+
+@pytest.mark.parametrize("src, vi", [
+    ("Look [q:Typo] here.", "Nhìn [q:Typo] đây."),
+    ("Look [qb:Typo] here.", "Nhìn [qb:Typo] đây."),
+])
+def test_invalid_token_kept_as_is_is_not_dropped_for_q_and_qb(tmp_path, src, vi):
+    base = both_fixtures()
+    base["events.json"][1]["Description"] = src
+    rep = build_addon(base, store_of(base, {BAD_KEY: vi}), tmp_path)
+    assert rep.dropped_token == [] and rep.applied == 1
+
+
+def test_unknown_token_added_next_to_a_carried_over_one_is_still_dropped(tmp_path):
+    base = base_with_bad_token()
+    vi = "Thư ký nhìn lên. [q:Addressed as:] {x} [qb:Typo] ông."
+    rep = build_addon(base, store_of(base, {BAD_KEY: vi}), tmp_path)
+    assert rep.dropped_token == [BAD_KEY]
 
 
 # ---------------------------------------------------------------- quality trùng tên gốc (R10)
@@ -485,16 +550,30 @@ def test_real_renamed_quality_rewrites_every_token(tmp_path):
 
 
 @pytest.mark.game
-def test_real_twin_qualities_need_both_entries(tmp_path):
+def test_real_twin_qualities_need_every_member_translated_alike(tmp_path):
     base = real_base()
     names = [q["Name"] for q in base["qualities.json"] if isinstance(q.get("Name"), str)]
     twin_name = next(n for n in names if names.count(n) > 1)  # dữ liệu gốc có quality trùng tên
-    twins = [q["Id"] for q in base["qualities.json"] if q.get("Name") == twin_name]
-    assert len(twins) == 2
-    keys = [f"qualities/root:{i}/Name" for i in twins]
-    one = build_addon(base, store_of(base, {keys[0]: "Tên thử"}), tmp_path)
-    assert sum(one.emitted.values()) == 0 and one.skipped_group == [keys[0]]
-    both = build_addon(base, store_of(base, {k: "Tên thử" for k in keys}), tmp_path)
+    twins = sorted(q["Id"] for q in base["qualities.json"] if q.get("Name") == twin_name)
+    assert len(twins) >= 2
+    keys = sorted(f"qualities/root:{i}/Name" for i in twins)
+    for translated in (keys[:1], keys[:-1]):  # thiếu một hay nhiều thành viên đều không đổi tên
+        part = build_addon(base, store_of(base, {k: "Tên thử" for k in translated}), tmp_path)
+        assert sum(part.emitted.values()) == 0 and part.skipped_group == translated
+    whole = build_addon(base, store_of(base, {k: "Tên thử" for k in keys}), tmp_path)
     renamed = {q["Id"]: q["Name"] for q in read(tmp_path, "entities/qualities.json")}
     assert renamed == {i: "Tên thử" for i in twins}
-    assert both.skipped_group == []
+    assert whole.skipped_group == []
+
+
+@pytest.mark.game
+def test_real_tokens_already_invalid_in_source_do_not_block_translation(tmp_path):
+    base = real_base()
+    quality_names = {q["Name"] for q in base["qualities.json"] if isinstance(q.get("Name"), str)}
+    units = units_of(base)
+    bad = sorted(key for key, unit in units.items() for _, name in re.findall(r"\[(qb|q):([^\]]*)\]", unit.src)
+                 if name not in quality_names)
+    assert bad, "dữ liệu thật không còn token sai nào để thử"
+    store = store_of(base, {key: "Dịch thử: " + units[key].src for key in bad})
+    rep = build_addon(base, store, tmp_path)
+    assert rep.dropped_token == [] and rep.applied == len(set(bad))

@@ -414,6 +414,48 @@ def test_quality_name_map_ignores_other_keys_stale_empty_and_unknown_entries():
     assert quality_name_map(units, store) == {"Secrets": "Bí mật"}
 
 
+# ---------------------------------------------------------------- helper dùng chung với build
+
+def test_current_vi_needs_matching_hash_status_and_text():
+    u = unit("events/root:1/Description", "Hello")
+    assert check.current_vi(u, entry(u, "Chào", "draft")) == "Chào"
+    assert check.current_vi(u, entry(u, "Chào", "draft"), frozenset({"reviewed", "final"})) is None
+    assert check.current_vi(u, entry(u, "Chào", "final"), frozenset({"reviewed", "final"})) == "Chào"
+    assert check.current_vi(u, Entry(u.key, "000000000000", "Chào", "final")) is None
+    assert check.current_vi(u, entry(u, "  ", "final")) is None
+    assert check.current_vi(u, None) is None
+
+
+def test_shared_name_groups_lists_quality_names_that_share_one_source():
+    units = {u.key: u for u in (
+        unit("qualities/root:9/Name", "Twin"), unit("qualities/root:2/Name", "Solo"),
+        unit("qualities/root:5/Name", "Twin"), unit("qualities/root:3/Name", "Pair"),
+        unit("qualities/root:4/Name", "Pair"), unit("qualities/root:1/Name", "Twin"),
+        unit("qualities/root:1/Description", "Pair"),  # không phải tên quality
+        unit("events/root:7/Name", "Twin"),             # không phải tên quality
+    )}
+    groups = check.shared_name_groups(units)
+    assert [[u.key for u in g] for g in groups] == [
+        ["qualities/root:1/Name", "qualities/root:5/Name", "qualities/root:9/Name"],
+        ["qualities/root:3/Name", "qualities/root:4/Name"],
+    ]
+    assert check.shared_name_groups({}) == []
+
+
+def test_group_translations_collects_usable_translations_and_none_for_missing():
+    t1, t2 = twins()
+    assert check.group_translations([t1, t2], {}) == {None}
+    assert check.group_translations([t1, t2], {t1.key: entry(t1, "Đôi"), t2.key: entry(t2, "Đôi")}) == {"Đôi"}
+    store = {t1.key: entry(t1, "Đôi", "draft"), t2.key: entry(t2, "Cặp", "final")}
+    assert check.group_translations([t1, t2], store) == {"Đôi", "Cặp"}
+    assert check.group_translations([t1, t2], store, frozenset({"final"})) == {None, "Cặp"}
+
+
+def test_token_counts_maps_quality_names_but_not_d_tokens():
+    counts = check.token_counts("[q:A] [qb:A] [d:A] [q:Z]", {"A": "B"})
+    assert counts == {("q", "B"): 1, ("qb", "B"): 1, ("d", "A"): 1, ("q", "Z"): 1}
+
+
 # ---------------------------------------------------------------- CLI
 
 @pytest.fixture

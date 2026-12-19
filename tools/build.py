@@ -8,7 +8,9 @@ là khoá tra cứu – không bao giờ được đổi.
 
 Thuật toán `build_addon`:
 1. Chọn mục dịch dùng được: hash khớp câu gốc hiện tại, status thuộc `statuses`, không trống.
-   Mục có token `[q:X]`/`[qb:X]` mà `X` không phải tên quality sau build thì loại (`dropped_token`).
+   Mục có token `[q:X]`/`[qb:X]` mà `X` không phải tên quality sau build và cũng không có sẵn trong
+   token của câu gốc (so như `check`: multiset, tên của câu gốc đi qua bảng đổi tên) thì loại
+   (`dropped_token`). Token vốn đã sai trong câu gốc mà bản dịch giữ nguyên vẫn được áp.
 2. Áp `vi` vào mọi vị trí chuỗi có cùng khoá (kể cả bản sao nhúng) của bản sao object gốc.
 3. Đổi tên quality: thay `[q:EN]`/`[qb:EN]` thành `[q:VI]`/`[qb:VI]` trong mọi chuỗi, và trường
    `QualityName` bằng đúng `EN` thành `VI`. Quality chung một tên gốc chỉ đổi tên khi mọi thành viên
@@ -23,10 +25,11 @@ import json
 import re
 import shutil
 import sys
+from collections import Counter
 from dataclasses import dataclass, field
 from pathlib import Path
 
-from check import quality_name_map
+from check import group_translations, listed, quality_name_map, shared_name_groups, token_counts
 from common import CONTENT_FILES, NAME_KEYED, iter_content_files, load_json
 from store import STATUSES, Entry, load_store
 from units import Unit, iter_string_slots, iter_units, merge_units
@@ -38,9 +41,7 @@ ADDON_NAME = "zz_VietHoa"
 
 BUILD_STATUSES = frozenset({"reviewed", "final"})
 QUALITIES_FILE = "qualities.json"
-LISTED_KEYS = 8  # số khoá tối đa liệt kê khi in báo cáo
 
-_QUALITY_NAME_KEY = re.compile(r"qualities/root:[^/]+/Name")
 _QUALITY_TOKEN = re.compile(r"\[(qb|q):([^\]]+)\]")
 _LONE_LF = re.compile(r"(?<!\r)\n")
 
@@ -68,30 +69,18 @@ class BuildReport:
 
 # ---------------------------------------------------------------- chọn mục dịch
 
-def _usable_vi(unit: Unit, entry: Entry | None, statuses: frozenset[str]) -> str | None:
-    """Bản dịch dùng được của `unit`: hash còn khớp, status thuộc `statuses`, không trống."""
-    if entry is None or entry.hash != unit.hash or entry.status not in statuses or not entry.vi.strip():
-        return None
-    return entry.vi
-
-
 def _blocked_quality_names(units: dict[str, Unit], store: dict[str, Entry],
                            statuses: frozenset[str]) -> dict[str, list[str]]:
     """Nhóm quality chung tên gốc chưa đổi tên được: `{tên gốc: [khoá Name của các thành viên]}`.
 
-    Nhóm đổi tên được khi mọi thành viên có bản dịch dùng được và các bản dịch giống hệt nhau.
+    Nhóm (định nghĩa chung với `check`) đổi tên được khi mọi thành viên có bản dịch dùng được và
+    các bản dịch giống hệt nhau, tức `group_translations` đúng một chuỗi, không có `None`.
     """
-    groups: dict[str, list[Unit]] = {}
-    for key, unit in units.items():
-        if _QUALITY_NAME_KEY.fullmatch(key):
-            groups.setdefault(unit.src, []).append(unit)
     blocked = {}
-    for name, members in groups.items():
-        if len(members) < 2:
-            continue
-        translations = {_usable_vi(unit, store.get(unit.key), statuses) for unit in members}
+    for members in shared_name_groups(units):
+        translations = group_translations(members, store, statuses)
         if None in translations or len(translations) > 1:
-            blocked[name] = sorted(unit.key for unit in members)
+            blocked[members[0].src] = [unit.key for unit in members]
     return blocked
 
 
@@ -101,6 +90,17 @@ def _quality_names_after_build(base: dict[str, list], name_map: dict[str, str]) 
     if qualities is None:
         return None
     return {name_map.get(q["Name"], q["Name"]) for q in qualities if isinstance(q.get("Name"), str)}
+
+
+def _foreign_tokens(unit: Unit, vi: str, name_map: dict[str, str], valid_names: set[str]) -> Counter:
+    """Token `q`/`qb` của `vi` trỏ tới tên không phải quality sau build và không có sẵn trong câu gốc.
+
+    So như `TOKEN_MISMATCH` của `check`: multiset `(loại, tên)`, tên của câu gốc đi qua `name_map`.
+    Token vốn sai trong câu gốc (vd. tên có dấu `:` thừa) mà bản dịch giữ nguyên thì không tính.
+    """
+    unknown = Counter({token: count for token, count in token_counts(vi, {}).items()
+                       if token[0] != "d" and token[1] not in valid_names})
+    return unknown - token_counts(unit.src, name_map)
 
 
 def _fit_newlines(src: str, vi: str) -> str:
@@ -205,8 +205,7 @@ def build_addon(base: dict[str, list], store: dict[str, Entry], out_dir: Path,
             continue
         elif key in blocked_keys:
             skipped_group.append(key)
-        elif valid_names is not None and any(m.group(2) not in valid_names
-                                             for m in _QUALITY_TOKEN.finditer(entry.vi)):
+        elif valid_names is not None and _foreign_tokens(unit, entry.vi, name_map, valid_names):
             dropped_token.append(key)
         else:
             applicable[key] = entry.vi
@@ -221,11 +220,6 @@ def build_addon(base: dict[str, list], store: dict[str, Entry], out_dir: Path,
 
 # ---------------------------------------------------------------- CLI
 
-def _listed(keys: list[str]) -> str:
-    shown = ", ".join(keys[:LISTED_KEYS])
-    return shown if len(keys) <= LISTED_KEYS else f"{shown} … (+{len(keys) - LISTED_KEYS})"
-
-
 def _print_report(report: BuildReport, statuses: frozenset[str]) -> None:
     print(f"Addon: {OUT_DIR / ADDON_NAME}")
     for name, count in report.emitted.items():
@@ -235,10 +229,10 @@ def _print_report(report: BuildReport, statuses: frozenset[str]) -> None:
     print(f"Bỏ qua: {report.stale} STALE (hash cũ), {report.skipped_status} chưa đủ status")
     if report.skipped_group:
         print(f"Cảnh báo: {len(report.skipped_group)} tên quality chung tên gốc chưa cùng một bản dịch "
-              f"nên chưa đổi tên: {_listed(report.skipped_group)}")
+              f"nên chưa đổi tên: {listed(report.skipped_group)}")
     if report.dropped_token:
         print(f"Cảnh báo: {len(report.dropped_token)} mục không áp vì token trỏ tới quality chưa có tên đó "
-              f"sau build: {_listed(report.dropped_token)}")
+              f"sau build: {listed(report.dropped_token)}")
     if "draft" in statuses:
         print("Cảnh báo: build gồm cả bản dịch nháp (draft), chỉ để xem thử.")
 
