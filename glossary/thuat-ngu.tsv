@@ -222,7 +222,7 @@ Rubbery Man	Người Cao Su	phe	Sinh vật mềm như cao su, hiền, có xúc t
 Rubbery Men	Người Cao Su	phe	Số nhiều bất quy tắc của Rubbery Man, cùng bản Việt	approved	
 Clay Man	Người Đất Sét	phe	Người nặn bằng đất sét, làm thuê ở London (van-phong 4.1 bước 7)	approved	
 Clay Men	Người Đất Sét	phe	Số nhiều bất quy tắc của Clay Man, cùng bản Việt	approved	
-Bone Men	Người Xương	phe	Một nhóm được dân Chelonate dâng của báu khi chết	approved	
+Bone Men	Người Xương	phe	Một nhóm được dân Chelonate dâng của báu khi chết XUNG-HO: Người Xương xưng ta, gọi ngươi trong lời nghi lễ, lời kể dùng ông ta.	approved	
 Chelonite	dân Chelonate	phe	Dân Chelonate (dạng khác của Chelonate)	approved	
 Londoner	dân London	phe	Người London (van-phong 4.3)	approved	
 Nooker	dân Nook	phe	Dân Nook	approved	
@@ -332,7 +332,7 @@ Imperious Sister	Nữ Tu Hống Hách	nhan-vat	Một nữ tu Đá Tu Viện	appr
 Scarred Sister	Cô Em Út Mang Sẹo	nhan-vat	Em út trong ba chị em ở Tháp Thợ Săn (109616). Khi tới Đá Tu Viện, cô mới ngỏ ý xin vào tu viện (152492). XUNG-HO: Cô Em Út Mang Sẹo xưng tôi, gọi thuyền trưởng, lời kể dùng cô ta.	approved	
 Hairless Adviser	Cố Vấn Không Lông	nhan-vat	Cố vấn người (không lông) giữa loài khỉ ở Đế Quốc Bàn Tay	approved	
 Blind Bruiser	Tay Đấm Mù	nhan-vat	Kẻ đánh thuê mù đòi nợ	approved	
-Smiling Priest	Thầy Tu Tươi Cười	nhan-vat	Thầy tu luôn mỉm cười	approved	
+Smiling Priest	Thầy Tu Tươi Cười	nhan-vat	Thầy tu luôn mỉm cười XUNG-HO: Thầy Tu Tươi Cười xưng tôi khi trò chuyện, xưng ta trong lời giảng, gọi thuyền trưởng, lời kể dùng ông ta.	approved	
 Wandering Parson	Mục Sư Lang Thang	nhan-vat	Mục sư đi khắp nơi Riêng nhãn 127206 dùng Mục Sư Rong Ruổi. Trong lời kể giữ Mục Sư Lang Thang.	approved	
 Last Constable	Cảnh Binh Cuối Cùng	nhan-vat	Viên cảnh binh cuối cùng còn lại. "Cảnh binh" hợp thời đại Trong bốn tên truy tìm theo địa điểm 124616–124619, rút thành Cảnh Binh Cuối. XUNG-HO: Cảnh Binh Cuối Cùng tự xưng tôi, gọi thuyền trưởng là thuyền trưởng, kể: cô ta	approved	
 Cheery Man	Gã Vui Tính	nhan-vat	Ông trùm có thế lực ở London, ngồi bên lò sưởi, què một chân ("his Cheeriness" → "ngài Vui Tính" giọng mỉa); có tin đồn chết rồi lại mời thuyền trưởng. "Gã" theo thái độ truyện XUNG-HO: Gã Vui Tính tự xưng tôi, gọi thuyền trưởng là thuyền trưởng, kể: gã	approved	
@@ -1077,3 +1077,9 @@ Dilmun Club	Hội Dilmun	phe		approved
 Most-Moth	Ngài Chúa	sinh-vat	Bướm đêm thuộc dòng vương giả. Chữ Ngài dùng được cả hai nghĩa.	approved	
 Pale Wastes	Hoang Địa Trắng	dia-danh		approved	
 the Waste	Hoang Địa	dia-danh	Tên gọi tắt Hoang Địa Trắng ở Whither.	approved	
+the White	Đấng Trắng	nhan-vat	Danh xưng trong lời giảng ở Nhà Nguyện.	approved	
+Mutilated Hunter	Nữ Thợ Săn Thương Tật	nhan-vat	Thợ săn ở Chelonate bị nọc sứa làm liệt nửa mặt.	approved	
+Royal Marines	lính thủy đánh bộ Hoàng Gia	phe		approved	
+Geode	Hốc Tinh Thể	dia-danh	Chỉ khối tinh thể ở căn cứ hải quân Trạm V.	approved	
+Bright-Eyed Sequencer	Tín Đồ Trình Tự Mắt Sáng	nhan-vat		approved	
+Sequencer	Tín Đồ Trình Tự	phe		approved	
