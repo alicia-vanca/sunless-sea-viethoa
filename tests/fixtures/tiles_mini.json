@@ -1,0 +1,37 @@
+[
+  {
+    "Name": "mini_tile_group",
+    "Tiles": [
+      {
+        "Name": "mini_tile_a",
+        "HumanName": "Mini Tile A",
+        "Description": "A grey stretch of open water.",
+        "TerrainData": [
+          {
+            "Name": "mini_shoal",
+            "Description": "A shoal drags at the keel.",
+            "QEffectOnEnter": {
+              "QualityName": "Addressed as",
+              "Amount": 1
+            },
+            "QEffectOnExit": {
+              "QualityName": "Secret Thing",
+              "Amount": -1
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "Name": "mini_tile_group_b",
+    "Tiles": [
+      {
+        "Name": "mini_tile_b",
+        "HumanName": "Mini Tile B",
+        "Description": "Calm water, nothing to note.",
+        "TerrainData": []
+      }
+    ]
+  }
+]
