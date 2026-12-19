@@ -309,7 +309,7 @@ Incomparable Aurelian	Aurelian Vô Song	nhan-vat	Nghệ sĩ trình diễn có co
 Visionary	Người Mơ Mộng	nhan-vat	Danh từ gốc của Sprightly Visionary. Chỉ áp khi viết hoa là danh hiệu	approved	
 Sprightly Visionary	Người Mơ Mộng Hoạt Bát	nhan-vat	Sĩ quan đầy ý tưởng lớn (DLC Zubmariner)	approved	
 Philanthropist	Nhà Từ Thiện	nhan-vat	Danh từ gốc của Fierce Philanthropist. Chỉ áp khi viết hoa là danh hiệu	approved	
-Fierce Philanthropist	Nhà Từ Thiện Dữ Dằn	nhan-vat	Bà chủ việc làm ăn mờ ám nhưng có lời, đang tìm chồng là Lytton	approved	
+Fierce Philanthropist	Nhà Từ Thiện Dữ Dằn	nhan-vat	Bà chủ việc làm ăn mờ ám nhưng có lời, đang tìm chồng là Lytton XUNG-HO: Nhà Từ Thiện Dữ Dằn tự xưng tôi, gọi thuyền trưởng là thuyền trưởng, kể: bà ta	approved	
 Exquisite Seneschal	Tổng Quản Thanh Lịch	nhan-vat	Quan tổng quản khỉ của Đế Quốc Bàn Tay	approved	
 Tobacconist	Chủ Tiệm Thuốc Lá	nhan-vat	Danh từ gốc của Crotchety Tobacconist. Không dùng "hiệu thuốc" (nghĩa nhà thuốc). Chỉ áp khi viết hoa là danh hiệu	approved	
 Crotchety Tobacconist	Chủ Tiệm Thuốc Lá Cau Có	nhan-vat	Chủ tiệm thuốc lá khó tính (DLC Zubmariner); vừa 24 ký tự	approved	
@@ -334,8 +334,8 @@ Hairless Adviser	Cố Vấn Không Lông	nhan-vat	Cố vấn người (không l�
 Blind Bruiser	Tay Đấm Mù	nhan-vat	Kẻ đánh thuê mù đòi nợ	approved	
 Smiling Priest	Thầy Tu Tươi Cười	nhan-vat	Thầy tu luôn mỉm cười	approved	
 Wandering Parson	Mục Sư Lang Thang	nhan-vat	Mục sư đi khắp nơi	approved	
-Last Constable	Cảnh Binh Cuối Cùng	nhan-vat	Viên cảnh binh cuối cùng còn lại. "Cảnh binh" hợp thời đại	approved	
-Cheery Man	Gã Vui Tính	nhan-vat	Ông trùm có thế lực ở London, ngồi bên lò sưởi, què một chân ("his Cheeriness" → "ngài Vui Tính" giọng mỉa); có tin đồn chết rồi lại mời thuyền trưởng. "Gã" theo thái độ truyện	approved	
+Last Constable	Cảnh Binh Cuối Cùng	nhan-vat	Viên cảnh binh cuối cùng còn lại. "Cảnh binh" hợp thời đại Trong bốn tên truy tìm theo địa điểm 124616–124619, rút thành Cảnh Binh Cuối. XUNG-HO: Cảnh Binh Cuối Cùng tự xưng tôi, gọi thuyền trưởng là thuyền trưởng, kể: cô ta	approved	
+Cheery Man	Gã Vui Tính	nhan-vat	Ông trùm có thế lực ở London, ngồi bên lò sưởi, què một chân ("his Cheeriness" → "ngài Vui Tính" giọng mỉa); có tin đồn chết rồi lại mời thuyền trưởng. "Gã" theo thái độ truyện XUNG-HO: Gã Vui Tính tự xưng tôi, gọi thuyền trưởng là thuyền trưởng, kể: gã	approved	
 Dapper Chap	Chàng Bảnh Bao	nhan-vat	Một người tình có thể có của thuyền trưởng	approved	
 Likely Lass	Cô Nàng Sáng Giá	nhan-vat	Một người tình có thể có của thuyền trưởng	approved	
 Almost Dead Man	Người Gần Chết	nhan-vat	Ông già khò khè sắp chết (DLC Zubmariner)	approved	
@@ -357,15 +357,15 @@ Nobody's Daughter	Con Gái Nobody	nhan-vat	Người tình bí ẩn có thể g�
 Your Father's Bones	Hài Cốt Người Cha	khai-niem	Hoài Bão tìm hài cốt cha thuyền trưởng, tiền tố quality "Your Father's Bones: ...". Bỏ "your"	approved	
 Mihir	Mihir	nhan-vat	Vị thần ở Varchas (Temple of Mihir). Tên ngoại lai, giữ	approved	
 Isery	Isery	nhan-vat	Nhân vật quyền thế ở Varchas, ngôi thứ ba "they". Giữ; không gán giới tính	approved	
-Rosina	Rosina	nhan-vat	Thành viên Bộ Bảy Chống Nidah. Giữ	approved	
-Lorenzo	Lorenzo	nhan-vat	Nhà thám hiểm từ Mặt Đất, từng là người Dẫn Đường của Bộ Bảy Chống Nidah; nay đã biến đổi (mọc cánh). Giữ tên	approved	
-Batuk	Batuk	nhan-vat	Thành viên Bộ Bảy, giờ thờ ơ. Giữ	approved	
+Rosina	Rosina	nhan-vat	Thành viên Bộ Bảy Chống Nidah. Giữ XUNG-HO: Rosina tự xưng tôi, gọi thuyền trưởng là thuyền trưởng, kể: bà ta	approved	
+Lorenzo	Lorenzo	nhan-vat	Nhà thám hiểm từ Mặt Đất, từng là Người Dẫn Lối của Bộ Bảy Chống Nidah. Nay đã biến đổi, mọc cánh. Giữ tên.	approved	
+Batuk	Batuk	nhan-vat	Thành viên Bộ Bảy, giờ thờ ơ. Giữ XUNG-HO: Batuk tự xưng tôi, gọi thuyền trưởng là thuyền trưởng, kể: ông ta	approved	
 Mariam	Mariam	nhan-vat	Người tập hợp lại Bộ Bảy Chống Nidah, giữ tượng các thành viên cũ, cùng thuyền trưởng bày mưu vượt Lục Địa Cổ. Giữ tên	approved	
 Penstock	Penstock	nhan-vat	Người quản lý đất đai ở London, trông Dinh thự. Giữ (van-phong 4.1). Xưng tôi, gọi thuyền trưởng, lời kể dùng ông ta.	approved	
 Zaira	Zaira	nhan-vat	Người bảo trợ trên Đảo Mèo. Giữ	approved	
 Barnabas	Barnabas	nhan-vat	Vệ sĩ Người Đất Sét đeo mặt nạ của Nữ Phiêu Lưu Duyên Dáng: to lớn, lừ đừ, câm, gương mặt trơn không nét; đi kèm thuyền trưởng và cùng thoát khỏi Hầm mộ. Ngôi thứ ba: "gã" hoặc "Barnabas" (gốc dùng "he"); gần như không nói. Giữ tên	approved	
 Phoebe	Phoebe	nhan-vat	Một trong các chị em (Phoebe the Arsoniste → Phoebe Kẻ Phóng Hỏa). Giữ	approved	
-Lytton	Lytton	nhan-vat	Chồng mất tích của Nhà Từ Thiện Dữ Dằn. Giữ	approved	
+Lytton	Lytton	nhan-vat	Chồng mất tích của Nhà Từ Thiện Dữ Dằn. Giữ XUNG-HO: Lytton tự xưng tôi, gọi thuyền trưởng là thuyền trưởng, kể: ông ta	approved	
 Arnold	Arnold	nhan-vat	Phụ tá của Nữ Thám Tử ở Nook. Giữ	approved	
 Huffam	Huffam	nhan-vat	Ông John Huffam ở London, sưu tầm chuyện kể. Giữ	approved	
 Slivvy	Slivvy	nhan-vat	Cậu bé pháp sư nói lắp ở Flit. Giữ. Xưng em hoặc bọn em, gọi thuyền trưởng. Lời kể dùng cậu bé hoặc cậu ta. Nói lắp bằng cách lặp âm đầu.	approved	
@@ -720,3 +720,27 @@ Cavia	Cavia	phe		approved
 Murinia	Murinia	phe		approved	
 His Complexity	Đức Phức Tạp	nhan-vat	Cách tôn xưng có ý giễu nhại.	approved	
 Sacks and Snow	Bao Tải và Tuyết	co-che	Tuyến truyện Ngài Bao Tải và Đứa Trẻ Tuyết.	approved	
+Bruiser	Tay Đấm	nhan-vat	Gọi tắt Tay Đấm Mù.	approved	
+Once-Great Poet	Thi Hào Một Thuở	nhan-vat	Nhà thơ ở Bóng Khả Hãn.	approved	
+The Last Constable: Venderbight	Cảnh Binh Cuối: Venderbight	co-che	Chỉ rút Cảnh Binh Cuối Cùng trong bốn tên truy tìm nhân vật theo địa điểm.	approved	
+The Last Constable: Khan's Heart	Cảnh Binh Cuối: Trái Tim Khả Hãn	co-che	Chỉ rút Cảnh Binh Cuối Cùng trong bốn tên truy tìm nhân vật theo địa điểm.	approved	
+The Last Constable: Gaider's Mourn	Cảnh Binh Cuối: Gaider's Mourn	co-che	Chỉ rút Cảnh Binh Cuối Cùng trong bốn tên truy tìm nhân vật theo địa điểm.	approved	
+The Last Constable: Demeaux Island	Cảnh Binh Cuối: Đảo Demeaux	co-che	Chỉ rút Cảnh Binh Cuối Cùng trong bốn tên truy tìm nhân vật theo địa điểm.	approved	
+City of Freedom	Thành Phố Tự Do	dia-danh		approved	
+City of Flowers	Thành Phố Hoa	dia-danh		approved	
+City of Refuge	Thành Phố Nương Thân	dia-danh		approved	
+City of Peace	Thành Phố Bình Yên	dia-danh		approved	
+Death Hath no more Dominion	Tử Thần Hết Quyền Ngự Trị	co-che	Tên hoài bão của Bộ Bảy Chống Nidah.	approved	
+Ivory Archives	Văn Khố Ngà	dia-danh	Văn khố ở Scrimshander.	approved	
+locket	mề đay	vat-pham	Kỷ vật thường có chân dung bên trong.	approved	
+City of Delights	Thành Phố Lạc Thú	dia-danh		approved	
+City of Rememberance	Thành Phố Tưởng Niệm	dia-danh	Cách viết khác của City of Remembrance trong lời chỉ đường đến Scrimshander.	approved	
+City of Regrets	Thành Phố Tiếc Nuối	dia-danh		approved	
+the Financier	Nhà Tài Trợ	nhan-vat		approved	
+the Propagandist	Nhà Tuyên Truyền	nhan-vat		approved	
+Bourdain	Bourdain	nhan-vat	XUNG-HO: Bourdain tự xưng tôi, gọi thuyền trưởng là thuyền trưởng, kể: ông ta	approved	
+the Healer	Thầy Thuốc	nhan-vat		approved	
+Banded Prince	Hoàng Tử Vằn	nhan-vat	Vị hoàng tử hổ ở Bờ Biển Carnelian.	approved	
+the Guide	Người Dẫn Lối	nhan-vat	Vai trò dẫn đường của Bộ Bảy Chống Nidah.	approved	
+the Soldier	Chiến Binh	nhan-vat		approved	
+Arik	Arik	nhan-vat		approved	

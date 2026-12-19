@@ -1,0 +1,120 @@
+{"key": "qualities/root:124603/ChangeDescriptionText", "hash": "f432c9660c28", "vi": "0|Thời gian trôi trên Đảo Thịt Cừu.", "status": "final", "note": ""}
+{"key": "qualities/root:124603/Description", "hash": "f8c210ffcaba", "vi": "Mọi sự đều yên ắng. Hẳn là mọi sự đều ổn.", "status": "final", "note": ""}
+{"key": "qualities/root:124603/LevelDescriptionText", "hash": "ae37ae8642d3", "vi": "0|Thời gian vẫn trôi trên Đảo Thịt Cừu", "status": "final", "note": ""}
+{"key": "qualities/root:124603/Name", "hash": "2be6fe8ddd7e", "vi": "Đảo Thịt Cừu: Lại Một Ngày", "status": "final", "note": ""}
+{"key": "qualities/root:124612/ChangeDescriptionText", "hash": "449a510b7cee", "vi": "0|Bạn lại nhận lời nghe Tay Đấm nói cho hết.~99|Bạn từ chối việc mới Gã Vui Tính giao.~10|Bạn đã nhận việc Gã Vui Tính giao.~20|Bạn đã nhận việc Gã Vui Tính giao.~30|Bạn đã nhận việc Gã Vui Tính giao.~91|Bạn đã làm xong việc được giao.~199|Việc giữa bạn và Gã Vui Tính đã xong. Tạm thời là thế.~95|Bạn có tin dữ cho Tay Đấm Mù.~96|Thi Hào Một Thuở sống ở Bóng Khả Hãn.~97|Bạn đang mơ thấy một khu rừng trắng bệch.~98|Đem phương thuốc về cho Tay Đấm Mù ở London.~110|Bạn được mời đến uống rượu với Gã Vui Tính.\t", "status": "final", "note": ""}
+{"key": "qualities/root:124612/Description", "hash": "7c181b69d597", "vi": "Gã chẳng dung thứ cho kẻ ngốc, cũng chẳng dung thứ cho thất bại.", "status": "final", "note": "XUNG-HO: Gã Vui Tính tự xưng tôi, gọi thuyền trưởng là thuyền trưởng, kể: gã"}
+{"key": "qualities/root:124612/LevelDescriptionText", "hash": "30e47e1943fd", "vi": "0|Bạn lại nhận lời nghe Tay Đấm nói cho hết~20|Bạn nhận lời truy tìm Cảnh Binh Cuối Cùng~99|Bạn từ chối việc mới Gã Vui Tính giao~30|Bạn nhận lời đến Thành Vua Đáy Biển tìm cách chữa chân cho Gã Vui Tính~10|Bạn nhận lời thu gom linh hồn cho Gã Vui Tính~92|Bạn có lời nhắn của Cảnh Binh Cuối Cùng gửi Gã Vui Tính~94|Bạn đã thu gom linh hồn cho Gã Vui Tính~110|Bạn được mời đến uống rượu với Gã Vui Tính~199|Việc giữa bạn và Gã Vui Tính đã xong~95|Trở về London báo tin dữ cho Tay Đấm Mù~96|Gặp Thi Hào Một Thuở ở Bóng Khả Hãn~97|Bạn đang mơ thấy một khu rừng trắng bệch~98|Trở về gặp Tay Đấm Mù ở London~91|Bạn đã đưa Cảnh Binh Cuối Cùng lên tàu", "status": "final", "note": ""}
+{"key": "qualities/root:124612/Name", "hash": "e762983588c5", "vi": "Mục Tiêu: Việc Gã Vui Tính Giao", "status": "final", "note": ""}
+{"key": "qualities/root:124616/ChangeDescriptionText", "hash": "d012686a3d4d", "vi": "1|Có người đã trông thấy Cảnh Binh Cuối Cùng ở Venderbight.", "status": "final", "note": ""}
+{"key": "qualities/root:124616/Description", "hash": "36ef826dc448", "vi": "Cô ta đang làm nhiệm vụ giữa đám người gần chết chăng?", "status": "final", "note": "XUNG-HO: Cảnh Binh Cuối Cùng tự xưng tôi, gọi thuyền trưởng là thuyền trưởng, kể: cô ta"}
+{"key": "qualities/root:124616/LevelDescriptionText", "hash": "f17686d2fcf8", "vi": "1|Bạn chưa đi tìm cô ta ở Venderbight", "status": "final", "note": ""}
+{"key": "qualities/root:124616/Name", "hash": "5e1af2ae6c29", "vi": "Cảnh Binh Cuối: Venderbight", "status": "final", "note": ""}
+{"key": "qualities/root:124617/ChangeDescriptionText", "hash": "d01231be222e", "vi": "1|Có người đã trông thấy Cảnh Binh Cuối Cùng ở Trái Tim Khả Hãn.", "status": "final", "note": ""}
+{"key": "qualities/root:124617/Description", "hash": "516665cc68e3", "vi": "Liệu cô ta có đang ẩn náu ở thành phố kình địch của London?", "status": "final", "note": ""}
+{"key": "qualities/root:124617/LevelDescriptionText", "hash": "bfbe85ca4ff6", "vi": "1|Bạn chưa đi tìm cô ta ở Trái Tim Khả Hãn", "status": "final", "note": ""}
+{"key": "qualities/root:124617/Name", "hash": "07f4b999e54f", "vi": "Cảnh Binh Cuối: Trái Tim Khả Hãn", "status": "final", "note": ""}
+{"key": "qualities/root:124618/ChangeDescriptionText", "hash": "8963b80f17ee", "vi": "1|Có người đã trông thấy Cảnh Binh Cuối Cùng ở Gaider's Mourn", "status": "final", "note": ""}
+{"key": "qualities/root:124618/Description", "hash": "e8f41ebcef96", "vi": "Cô ta đang bắt bọn hải tặc ở Rừng Cướp Biển đền tội chăng?", "status": "final", "note": ""}
+{"key": "qualities/root:124618/LevelDescriptionText", "hash": "1ed29bc478ab", "vi": "1|Bạn chưa đi tìm cô ta ở Gaider's Mourn", "status": "final", "note": ""}
+{"key": "qualities/root:124618/Name", "hash": "f91ff888cd8c", "vi": "Cảnh Binh Cuối: Gaider's Mourn", "status": "final", "note": ""}
+{"key": "qualities/root:124619/ChangeDescriptionText", "hash": "60c1c783c574", "vi": "1|Có người đã trông thấy Cảnh Binh Cuối Cùng trên Đảo Demeaux.", "status": "final", "note": ""}
+{"key": "qualities/root:124619/Description", "hash": "2868b061aa44", "vi": "Cô ta đã tìm được chỗ ẩn thân giữa đám bào tử rồi chăng?", "status": "final", "note": ""}
+{"key": "qualities/root:124619/LevelDescriptionText", "hash": "90e28acc6710", "vi": "1|Bạn chưa đi tìm cô ta trên Đảo Demeaux", "status": "final", "note": ""}
+{"key": "qualities/root:124619/Name", "hash": "86b5f569367f", "vi": "Cảnh Binh Cuối: Đảo Demeaux", "status": "final", "note": ""}
+{"key": "qualities/root:124647/ChangeDescriptionText", "hash": "df8daac4d4ba", "vi": "35|Bạn đã thoát khỏi Đảo Thịt Cừu.~10|Trên Đảo Thịt Cừu có gì thay đổi chăng?~20|Trên Đảo Thịt Cừu có gì thay đổi chăng?~30|Trên Đảo Thịt Cừu có gì thay đổi chăng?~40|Trên Đảo Thịt Cừu có gì thay đổi chăng?~32|Bạn tình cờ bắt gặp một bữa tiệc ghê rợn.~31|Bạn đã lên bờ. ", "status": "final", "note": ""}
+{"key": "qualities/root:124647/Description", "hash": "b2a4d2a8a24e", "vi": "Những hòn đảo ngoài biển luôn chuyển mình", "status": "final", "note": ""}
+{"key": "qualities/root:124647/LevelDescriptionText", "hash": "3f4cdbbf0da1", "vi": "35|Đảo Thịt Cừu bị phong tỏa~40|Cờ Hãn Quốc tung bay trên Đảo Thịt Cừu~10|Trên Đảo Thịt Cừu, mọi sự đều ổn~30|Đảo Thịt Cừu đang mở tiệc~31|Bạn đang thám hiểm Đảo Thịt Cừu~32|Bạn đang thám hiểm Đảo Thịt Cừu~22|Đảo Thịt Cừu đang sửa soạn mở hội~25|Đảo Thịt Cừu vắng tanh", "status": "final", "note": ""}
+{"key": "qualities/root:124647/Name", "hash": "6906942cb7c0", "vi": "Đảo Thịt Cừu: Chuyện trên Đảo", "status": "final", "note": ""}
+{"key": "qualities/root:127498/ChangeDescriptionText", "hash": "eed45152e65a", "vi": "10|Báo cho Nhà Từ Thiện Dữ Dằn biết tin về chồng bà ta.~20|Bạn đã làm tròn bổn phận với Nhà Từ Thiện.", "status": "final", "note": ""}
+{"key": "qualities/root:127498/Description", "hash": "af51886860f9", "vi": "Bà ta đợi ở Cảng Carnelian.", "status": "final", "note": "XUNG-HO: Nhà Từ Thiện Dữ Dằn tự xưng tôi, gọi thuyền trưởng là thuyền trưởng, kể: bà ta"}
+{"key": "qualities/root:127498/LevelDescriptionText", "hash": "a4d3ede57cbf", "vi": "20|Bạn đã nói thật~30|Bạn đã nói dối", "status": "final", "note": ""}
+{"key": "qualities/root:127498/Name", "hash": "984ef6808469", "vi": "Mục Tiêu: Báo Tin về Chồng Nhà Từ Thiện", "status": "final", "note": ""}
+{"key": "qualities/root:127499/Description", "hash": "19dc44921679", "vi": "Chồng bà ta đã trốn đến Thành Phố Tự Do chăng?", "status": "final", "note": ""}
+{"key": "qualities/root:127499/Name", "hash": "aec20e63fa17", "vi": "Nhà Từ Thiện Dữ Dằn: Nook", "status": "final", "note": ""}
+{"key": "qualities/root:127500/Description", "hash": "3b90259ad6d3", "vi": "Chồng bà ta có ở Thành Phố Tưởng Niệm không?", "status": "final", "note": ""}
+{"key": "qualities/root:127500/Name", "hash": "38a4df7b35bd", "vi": "Nhà Từ Thiện Dữ Dằn: Scrimshander", "status": "final", "note": ""}
+{"key": "qualities/root:127501/Description", "hash": "64b921ae605c", "vi": "Liệu chồng bà ta còn sống ở Thành Phố Hoa không?", "status": "final", "note": ""}
+{"key": "qualities/root:127501/Name", "hash": "51bc24f76cb8", "vi": "Nhà Từ Thiện Dữ Dằn: Anthe", "status": "final", "note": ""}
+{"key": "qualities/root:127502/Description", "hash": "028901347555", "vi": "Chồng bà ta đã lui về Thành Phố Nương Thân chăng?", "status": "final", "note": ""}
+{"key": "qualities/root:127502/Name", "hash": "ae949162ff69", "vi": "Nhà Từ Thiện Dữ Dằn: Chốn Ẩn Náu", "status": "final", "note": ""}
+{"key": "qualities/root:127503/Description", "hash": "a34418fda3fa", "vi": "Có lẽ ông ta ẩn mình ở nơi lũ quái vật tìm về để chết.", "status": "final", "note": "XUNG-HO: Lytton tự xưng tôi, gọi thuyền trưởng là thuyền trưởng, kể: ông ta"}
+{"key": "qualities/root:127503/Name", "hash": "1e9011f39ac3", "vi": "Nhà Từ Thiện Dữ Dằn: Gant Pole", "status": "final", "note": ""}
+{"key": "qualities/root:127504/Description", "hash": "73ff468b906a", "vi": "Ông ta đã tìm đến Thành Phố Bình Yên chăng?", "status": "final", "note": ""}
+{"key": "qualities/root:127504/Name", "hash": "046fb19f7c05", "vi": "Nhà Từ Thiện Dữ Dằn: Dahut", "status": "final", "note": ""}
+{"key": "qualities/root:127726/ChangeDescriptionText", "hash": "fdb9eddc4bd5", "vi": "1|Con thú rùng mình khó chịu khi bạn xâm phạm chốn này.", "status": "final", "note": ""}
+{"key": "qualities/root:127726/Description", "hash": "565e7a7b093f", "vi": "Tự do chẳng bao giờ tù đọng.", "status": "final", "note": ""}
+{"key": "qualities/root:127726/LevelDescriptionText", "hash": "b992f8cc776a", "vi": "1|Con thú ngủ say~2|Máu lơ lửng trong nước, tan dần.~3|Nước ở Nook có vị mật đắng lạ thường~4|Từng bọt khí hôi thối sủi lên từ dạ dày con thú~5|Miệng con thú há rộng, đợi mồi", "status": "final", "note": ""}
+{"key": "qualities/root:127726/Name", "hash": "b6890bfcc6fe", "vi": "Nook: Những Dòng Chảy", "status": "final", "note": ""}
+{"key": "qualities/root:128512/ChangeDescriptionText", "hash": "42a3a3199d86", "vi": "10|Bắt đầu cuộc tìm kiếm ở London.~20|Theo đuổi hoài bão trên Đảo Mèo.~30|Cùng Nhà Từ Thiện Dữ Dằn theo đuổi hoài bão ở Cảng Carnelian.~35|Bạn phải lùng tìm trong các thành phố dưới biển...~40|Tìm chồng Nhà Từ Thiện ở Low Barnet, gần London.~50|Bạn đã trao cho Lytton chiếc mề đay của Nhà Từ Thiện.~60|Theo đuổi hoài bão ở Scrimshander - tìm Mariam trong Văn Khố Ngà.~70|Bạn phải quy tụ lại Bộ Bảy Chống Nidah.~200|Vạch kế hoạch chinh phục Nidah.~300|Bảy năm trôi qua...~1000|Bảy người đã chinh phục Nidah.~2000|Một người đã chinh phục Nidah.~3000|Nidah thoát nạn, người cứu thành được ban thưởng.", "status": "final", "note": ""}
+{"key": "qualities/root:128512/Description", "hash": "c129feaebae7", "vi": "Tương truyền, xưa có bảy người toan dân chủ hóa cái chết.", "status": "final", "note": ""}
+{"key": "qualities/root:128512/LevelDescriptionText", "hash": "a84c11fd0916", "vi": "10|Bắt đầu cuộc tìm kiếm ở London~20|Tìm Isery trên Đảo Mèo~30|Tìm Nhà Từ Thiện Dữ Dằn ở Cảng Carnelian~35|Tìm chồng Nhà Từ Thiện Dữ Dằn trong các thành phố dưới biển~40|Tìm chồng Nhà Từ Thiện Dữ Dằn ở Low Barnet, gần London~50|Hỏi Lytton về Bộ Bảy Chống Nidah~60|Tìm Mariam sâu trong Văn Khố Ngà ở Scrimshander~200|Cùng Mariam bàn kế chinh phục Nidah~70|Quy tụ lại Bộ Bảy Chống Nidah~300|Bảy năm trôi qua...~1000|Bảy người đã chinh phục Nidah~2000|Một người đã chinh phục Nidah~3000|Nidah vẫn đứng vững, còn bạn được ban thưởng cả một vương quốc", "status": "final", "note": ""}
+{"key": "qualities/root:128512/Name", "hash": "68f71b92c584", "vi": "Hoài Bão: Tử Thần Hết Quyền Ngự Trị", "status": "final", "note": ""}
+{"key": "qualities/root:128513/ChangeDescriptionText", "hash": "fda315e408c5", "vi": "1|Tìm Lytton ở Wrack, Thành Phố Lạc Thú.", "status": "final", "note": ""}
+{"key": "qualities/root:128513/Description", "hash": "919614d2335d", "vi": "Chồng Nhà Từ Thiện Dữ Dằn đã từng đến Wrack chưa?", "status": "final", "note": ""}
+{"key": "qualities/root:128513/Name", "hash": "916b1eb4e3a8", "vi": "Hoài Bão: Tìm Lytton: Wrack", "status": "final", "note": ""}
+{"key": "qualities/root:128514/ChangeDescriptionText", "hash": "aede4721ddd0", "vi": "1|Tìm Lytton ở Scrimshander, Thành Phố Tưởng Niệm.", "status": "final", "note": ""}
+{"key": "qualities/root:128514/Description", "hash": "4c76dc318128", "vi": "Chồng Nhà Từ Thiện Dữ Dằn đã từng đến Scrimshander chưa?", "status": "final", "note": ""}
+{"key": "qualities/root:128514/Name", "hash": "9501fcc74710", "vi": "Hoài Bão: Tìm Lytton: Scrimshander", "status": "final", "note": ""}
+{"key": "qualities/root:128515/ChangeDescriptionText", "hash": "e27c944a3fbf", "vi": "1|Tìm Lytton ở Chốn Ẩn Náu, Thành Phố Nương Thân.", "status": "final", "note": ""}
+{"key": "qualities/root:128515/Description", "hash": "6d81f597c95b", "vi": "Chồng Nhà Từ Thiện Dữ Dằn đã từng đến Chốn Ẩn Náu chưa?", "status": "final", "note": ""}
+{"key": "qualities/root:128515/Name", "hash": "0e9b40f32c9a", "vi": "Hoài Bão: Tìm Lytton: Chốn Ẩn Náu", "status": "final", "note": ""}
+{"key": "qualities/root:128516/ChangeDescriptionText", "hash": "ca5dcf1be5a0", "vi": "1|Tìm Lytton ở Anthe, Thành Phố Hoa.", "status": "final", "note": ""}
+{"key": "qualities/root:128516/Description", "hash": "7e1647568bf0", "vi": "Chồng Nhà Từ Thiện Dữ Dằn đã từng đến Anthe chưa?", "status": "final", "note": ""}
+{"key": "qualities/root:128516/Name", "hash": "9a684794587f", "vi": "Hoài Bão: Tìm Lytton: Anthe", "status": "final", "note": ""}
+{"key": "qualities/root:128517/ChangeDescriptionText", "hash": "d63d741d9593", "vi": "1|Tìm Lytton ở Dahut, Thành Phố Bình Yên.", "status": "final", "note": ""}
+{"key": "qualities/root:128517/Description", "hash": "53dbdd580c01", "vi": "Chồng Nhà Từ Thiện Dữ Dằn đã từng đến Dahut chưa?", "status": "final", "note": ""}
+{"key": "qualities/root:128517/Name", "hash": "fa3b427a1b2c", "vi": "Hoài Bão: Tìm Lytton: Dahut", "status": "final", "note": ""}
+{"key": "qualities/root:128518/ChangeDescriptionText", "hash": "7b5d0ad880a8", "vi": "1|Tìm Lytton ở Nook, Thành Phố Tự Do.", "status": "final", "note": ""}
+{"key": "qualities/root:128518/Description", "hash": "3fb83f05d41d", "vi": "Chồng Nhà Từ Thiện Dữ Dằn đã từng đến Nook chưa?", "status": "final", "note": ""}
+{"key": "qualities/root:128518/Name", "hash": "44cd6daaa2f9", "vi": "Hoài Bão: Tìm Lytton: Nook", "status": "final", "note": ""}
+{"key": "qualities/root:128519/ChangeDescriptionText", "hash": "b10fe4ec1153", "vi": "1|Tìm Lytton ở Aigul, Thành Phố Tiếc Nuối.", "status": "final", "note": ""}
+{"key": "qualities/root:128519/Description", "hash": "167a33f29e0b", "vi": "Chồng Nhà Từ Thiện Dữ Dằn đã từng đến Aigul chưa?", "status": "final", "note": ""}
+{"key": "qualities/root:128519/Name", "hash": "07201c5781b8", "vi": "Hoài Bão: Tìm Lytton: Aigul", "status": "final", "note": ""}
+{"key": "qualities/root:128520/ChangeDescriptionText", "hash": "7573c559b994", "vi": "10|Bạn đang tìm Lytton.", "status": "final", "note": ""}
+{"key": "qualities/root:128520/Description", "hash": "6a9e3c3c2650", "vi": "Tìm người chồng mất tích của Nhà Từ Thiện Dữ Dằn trong các thành phố dưới biển sâu.", "status": "final", "note": ""}
+{"key": "qualities/root:128520/Name", "hash": "39868daa8cab", "vi": "Hoài Bão: Truy Tìm Lytton", "status": "final", "note": ""}
+{"key": "qualities/root:128588/ChangeDescriptionText", "hash": "e49bae1cd61a", "vi": "1|Bộ Bảy cần người tài trợ.~5|Bộ Bảy đã tìm được người tài trợ.", "status": "final", "note": ""}
+{"key": "qualities/root:128588/Description", "hash": "bb04015d1216", "vi": "Khi Bộ Bảy Chống Nidah tái hợp, ai sẽ tài trợ cho họ?", "status": "final", "note": ""}
+{"key": "qualities/root:128588/LevelDescriptionText", "hash": "2548e70782f5", "vi": "1|Bạn chưa mời được ai~5|Nhà Từ Thiện Dữ Dằn", "status": "final", "note": ""}
+{"key": "qualities/root:128588/Name", "hash": "a1257f27deec", "vi": "Hoài Bão: Nhà Tài Trợ", "status": "final", "note": ""}
+{"key": "qualities/root:128589/ChangeDescriptionText", "hash": "48106fb936f7", "vi": "1|Bộ Bảy cần một Nhà Tuyên Truyền.~5|Bộ Bảy đã tìm được Nhà Tuyên Truyền.~3|Biết đâu Nhà Ngoại Giao Phàm Ăn ở London thay được Bourdain.", "status": "final", "note": ""}
+{"key": "qualities/root:128589/Description", "hash": "8eb7c3a8545c", "vi": "Ai sẽ loan tin?", "status": "final", "note": ""}
+{"key": "qualities/root:128589/LevelDescriptionText", "hash": "80fc33b29934", "vi": "1|Bạn chưa mời được ai~5|Bourdain, hay những gì còn sót lại của ông ta~3|Nếu không đưa được Bourdain về, có lẽ Nhà Ngoại Giao Phàm Ăn ở London sẽ thay ông ta được~10|Nhà Ngoại Giao Phàm Ăn", "status": "final", "note": "XUNG-HO: Bourdain tự xưng tôi, gọi thuyền trưởng là thuyền trưởng, kể: ông ta"}
+{"key": "qualities/root:128589/Name", "hash": "d0d0af22b26d", "vi": "Hoài Bão: Nhà Tuyên Truyền", "status": "final", "note": ""}
+{"key": "qualities/root:128590/ChangeDescriptionText", "hash": "000eed1c895a", "vi": "1|Bộ Bảy cần một thầy thuốc.~5|Bộ Bảy đã tìm được thầy thuốc.", "status": "final", "note": ""}
+{"key": "qualities/root:128590/Description", "hash": "b78858874dd9", "vi": "Ai sẽ che chở cho Bộ Bảy trước muôn vàn hiểm nguy của Giáo Quốc?", "status": "final", "note": ""}
+{"key": "qualities/root:128590/LevelDescriptionText", "hash": "717717eb1887", "vi": "1|Bạn chưa mời được ai~10|Hoàng Tử Vằn~5|Rosina~3|Nếu Rosina không thể giúp sức, may ra Hoàng Tử Vằn ở Bờ Biển Carnelian thay được bà ta", "status": "final", "note": "XUNG-HO: Rosina tự xưng tôi, gọi thuyền trưởng là thuyền trưởng, kể: bà ta"}
+{"key": "qualities/root:128590/Name", "hash": "c98ca845ed28", "vi": "Hoài Bão: Thầy Thuốc", "status": "final", "note": ""}
+{"key": "qualities/root:128591/ChangeDescriptionText", "hash": "a195d0ed851a", "vi": "1|Bộ Bảy cần người dẫn lối.~5|Bộ Bảy đã tìm được người dẫn lối.~3|Biết đâu Isery trên Đảo Mèo thay được Lorenzo.", "status": "final", "note": ""}
+{"key": "qualities/root:128591/Description", "hash": "5718743261e0", "vi": "Ai sẽ dẫn đường đến Nidah?", "status": "final", "note": ""}
+{"key": "qualities/root:128591/LevelDescriptionText", "hash": "671e8e79add3", "vi": "1|Bạn chưa mời được ai~5|Isery~3|Tìm Isery trên Đảo Mèo", "status": "final", "note": ""}
+{"key": "qualities/root:128591/Name", "hash": "b43bfe361892", "vi": "Hoài Bão: Người Dẫn Lối", "status": "final", "note": ""}
+{"key": "qualities/root:128592/ChangeDescriptionText", "hash": "669aa426466a", "vi": "5|Bộ Bảy đã tìm được người chỉ huy.~1|Bộ Bảy cần người chỉ huy.~3|Biết đâu bạn thuyết phục được Batuk trở lại với Bộ Bảy.", "status": "final", "note": ""}
+{"key": "qualities/root:128592/Description", "hash": "6c04de18dfa4", "vi": "Ai sẽ chỉ huy các quân đoàn của Bộ Bảy?", "status": "final", "note": ""}
+{"key": "qualities/root:128592/LevelDescriptionText", "hash": "3d7f50cc5b8b", "vi": "1|Bạn chưa mời được ai~5|Batuk~3|Thuyết phục Batuk trở lại với Bộ Bảy", "status": "final", "note": ""}
+{"key": "qualities/root:128592/Name", "hash": "6f024e722a31", "vi": "Hoài Bão: Chiến Binh", "status": "final", "note": ""}
+{"key": "qualities/root:128593/ChangeDescriptionText", "hash": "ebda2a8eaf8c", "vi": "1|Bộ Bảy cần một thuyền trưởng chỉ huy hạm đội.~5|Bộ Bảy đã tìm được thuyền trưởng chỉ huy hạm đội.", "status": "final", "note": ""}
+{"key": "qualities/root:128593/Description", "hash": "c26a75d5db5f", "vi": "Ai sẽ chỉ huy các hạm đội của Bộ Bảy?", "status": "final", "note": ""}
+{"key": "qualities/root:128593/LevelDescriptionText", "hash": "cffc422c14c9", "vi": "1|Bạn chưa mời được ai~5|Arik", "status": "final", "note": ""}
+{"key": "qualities/root:128593/Name", "hash": "ad5ecd76537c", "vi": "Hoài Bão: Thuyền Trưởng", "status": "final", "note": ""}
+{"key": "qualities/root:128596/ChangeDescriptionText", "hash": "c0c8e177b7dc", "vi": "7|Bộ Bảy Chống Nidah đã tái hợp.~1|Bạn đã mời được một người gia nhập Bộ Bảy.", "status": "final", "note": ""}
+{"key": "qualities/root:128596/Description", "hash": "1fc128c6b5a6", "vi": "Bạn phải quy tụ lại Bộ Bảy Chống Nidah.", "status": "final", "note": ""}
+{"key": "qualities/root:128596/LevelDescriptionText", "hash": "7217c736fc1d", "vi": "1|Một người trong Bộ Bảy~2|Hai người trong Bộ Bảy~3|Ba người trong Bộ Bảy~4|Bốn người trong Bộ Bảy~5|Năm người trong Bộ Bảy~6|Sáu người trong Bộ Bảy~7|Đủ cả Bộ Bảy", "status": "final", "note": ""}
+{"key": "qualities/root:128596/Name", "hash": "2ca5ca5cca40", "vi": "Hoài Bão: Bộ Bảy Tái Hợp", "status": "final", "note": ""}
+{"key": "qualities/root:128889/ChangeDescriptionText", "hash": "9866f73d9a58", "vi": "1|Tìm cách đánh bại quân đội của Trưởng Lão.~0|Bạn đã bắt đầu bày mưu đánh bại quân đội của Trưởng Lão.", "status": "final", "note": ""}
+{"key": "qualities/root:128889/Description", "hash": "f6c8ea9cede7", "vi": "Làm sao đánh bại vô vàn quân đoàn của Trưởng Lão?", "status": "final", "note": ""}
+{"key": "qualities/root:128889/Name", "hash": "26f209199a69", "vi": "Hoài Bão: Quân Đội Nidah", "status": "final", "note": ""}
+{"key": "qualities/root:128890/ChangeDescriptionText", "hash": "ef94c3d778c7", "vi": "1|Tìm cách phá thủng tường thành Nidah.~0|Bạn đã bắt đầu bày mưu phá thủng tường thành Nidah.", "status": "final", "note": ""}
+{"key": "qualities/root:128890/Description", "hash": "8c884a3b965a", "vi": "Tường thành xây bằng đá bazan đen, cao hơn cả cung điện Nữ Hoàng, dày hơn cả chiều dài một chiếc thiết giáp hạm. Làm sao phá nổi tường thành ấy?", "status": "final", "note": ""}
+{"key": "qualities/root:128890/Name", "hash": "c84efffaa086", "vi": "Hoài Bão: Tường Thành Nidah", "status": "final", "note": ""}
+{"key": "qualities/root:128891/ChangeDescriptionText", "hash": "15faf94e690e", "vi": "1|Tìm cách đến Nidah.~0|Bạn đã bắt đầu tính kế đến Nidah.", "status": "final", "note": ""}
+{"key": "qualities/root:128891/Description", "hash": "fa812c6108eb", "vi": "Nidah nằm sâu trong lòng Lục Địa Cổ, bên kia những cánh rừng rậm, sa mạc và đồng bằng. Làm sao đến được đó?", "status": "final", "note": ""}
+{"key": "qualities/root:128891/Name", "hash": "d43503bb5e2e", "vi": "Hoài Bão: Đường đến Nidah", "status": "final", "note": ""}
+{"key": "qualities/root:128924/ChangeDescriptionText", "hash": "e4741e6a75c9", "vi": "2|Bạn vừa kể xong, Batuk đặt một câu hỏi. Ông ta ngẫm nghĩ về lời đáp của bạn.~1|Batuk chăm chú lắng nghe bạn nói.~0|Bạn vừa dứt lời, Batuk bật dậy, đi đi lại lại trong khoang rỗng của chiếc răng.~4|Batuk bảo ông ta sẽ không trở lại với Bộ Bảy.~3|Batuk làm ra vẻ thờ ơ, nhưng bạn biết ông ta vẫn lắng nghe.", "status": "final", "note": ""}
+{"key": "qualities/root:128924/Description", "hash": "6e51083f4c1d", "vi": "Ông ta bảo chẳng thiết gì đến Bộ Bảy Chống Nidah. [Giảm chỉ số này xuống 0 để ông ta đổi ý.]", "status": "final", "note": "XUNG-HO: Batuk tự xưng tôi, gọi thuyền trưởng là thuyền trưởng, kể: ông ta"}
+{"key": "qualities/root:128924/Name", "hash": "59ead9ad1ec3", "vi": "Hoài Bão: Batuk Thờ Ơ", "status": "final", "note": ""}
+{"key": "qualities/root:128942/ChangeDescriptionText", "hash": "cb6c25613d69", "vi": "1|Có kẻ trông thấy bạn.", "status": "final", "note": ""}
+{"key": "qualities/root:128942/Description", "hash": "9de777ea12f6", "vi": "Có kẻ trông thấy bạn.", "status": "final", "note": ""}
+{"key": "qualities/root:128942/LevelDescriptionText", "hash": "990b1463ebe8", "vi": "1|Có kẻ trông thấy bạn", "status": "final", "note": ""}
+{"key": "qualities/root:128942/Name", "hash": "b1ae17b91462", "vi": "Bị Trông Thấy", "status": "final", "note": ""}
