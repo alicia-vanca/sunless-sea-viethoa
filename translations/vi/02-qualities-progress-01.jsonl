@@ -1,0 +1,43 @@
+{"key": "qualities/root:108907/Description", "hash": "68e72c397306", "vi": "Đây là Cái Giá Chưa Trả.", "status": "final", "note": ""}
+{"key": "qualities/root:108907/Name", "hash": "cf11e908b065", "vi": "Cái Giá Chưa Trả", "status": "final", "note": ""}
+{"key": "qualities/root:108908/Name", "hash": "669b23342211", "vi": "XGương", "status": "final", "note": ""}
+{"key": "qualities/root:108909/Name", "hash": "45bd25edd898", "vi": "XSắt", "status": "final", "note": ""}
+{"key": "qualities/root:108910/Name", "hash": "e0119c680f33", "vi": "XTrang Sách", "status": "final", "note": ""}
+{"key": "qualities/root:108911/Name", "hash": "28b1e866e83d", "vi": "XTrái Tim", "status": "final", "note": ""}
+{"key": "qualities/root:108913/Description", "hash": "53305dd6cf2f", "vi": "Khả năng chống ngư lôi của hệ phòng vệ đã bố trí, tính bằng %", "status": "final", "note": ""}
+{"key": "qualities/root:108913/Name", "hash": "3d0c5cebca84", "vi": "Chống Ngư Lôi", "status": "final", "note": ""}
+{"key": "qualities/root:113089/Description", "hash": "0d1bb70269b7", "vi": "Đợi yết kiến Hội Đồng Nhện ở Rạn Cứu Thế.", "status": "final", "note": ""}
+{"key": "qualities/root:113089/Name", "hash": "552c6caae1b0", "vi": "Rạn Cứu Thế: Mời Vào Phòng Khách, Ai Đó Nói...", "status": "final", "note": "CHOI-CHU: Để ngỏ người cất lời mời như trong bài thơ về con nhện dụ ruồi vào phòng khách."}
+{"key": "qualities/root:113204/Description", "hash": "694eb54c49d0", "vi": "Con tàu nào cũng có bí mật riêng.", "status": "final", "note": ""}
+{"key": "qualities/root:113204/Name", "hash": "2aa33c9c6908", "vi": "Rạn Cứu Thế: Số Phận Tàu Nocturne", "status": "final", "note": ""}
+{"key": "qualities/root:113224/Description", "hash": "e1fd4dfd917c", "vi": "Tàu sắp rã ra từng mảnh, nhưng cũng may là chẳng còn phải đi xa nữa.", "status": "final", "note": ""}
+{"key": "qualities/root:113224/Name", "hash": "34961847d917", "vi": "Rạn Cứu Thế: Chuyến Cuối của Tàu Nocturne", "status": "final", "note": ""}
+{"key": "qualities/root:113225/Description", "hash": "7709053c5a05", "vi": "Tàu đâu đã sẵn sàng cho một trận đánh thế này!", "status": "final", "note": ""}
+{"key": "qualities/root:113225/Name", "hash": "cc6b84545330", "vi": "Rạn Cứu Thế: Độ Bền Tàu Nocturne", "status": "final", "note": ""}
+{"key": "qualities/root:113232/Description", "hash": "2790afe80804", "vi": "May ra thì nó chỉ giết bạn thôi.", "status": "final", "note": ""}
+{"key": "qualities/root:113232/Name", "hash": "4f10383c9126", "vi": "Rạn Cứu Thế: Ý Chí Lorn-Fluke Tham Lam", "status": "final", "note": ""}
+{"key": "qualities/root:113233/Description", "hash": "4ba326bb7431", "vi": "Chúng vẫn luôn rình rập. Bạn cũng thế.", "status": "final", "note": ""}
+{"key": "qualities/root:113233/Name", "hash": "5e33db6a6a09", "vi": "Rạn Cứu Thế: Do Thám Nhện Sầu", "status": "final", "note": ""}
+{"key": "qualities/root:113234/Name", "hash": "9e05b7c86f58", "vi": "Rạn Cứu Thế: RC_SR_ShowCheats", "status": "final", "note": ""}
+{"key": "qualities/root:113240/Description", "hash": "ed4f3b1f3119", "vi": "Cuộc vui nào rồi cũng tàn...", "status": "final", "note": ""}
+{"key": "qualities/root:113240/LevelDescriptionText", "hash": "29b8ffe7ede9", "vi": "1|Hội Tơ Lụa mở màn~6|Hội Tơ Lụa sắp tàn~2|Hội Tơ Lụa bắt đầu rộn ràng~3|Hội Tơ Lụa gieo vui khắp đảo~4|Hội Tơ Lụa đang hồi náo nhiệt~5|Hội Tơ Lụa tưởng chừng chẳng bao giờ dứt~7|Hội Tơ Lụa đang tàn~8|Hội Tơ Lụa đã tan", "status": "final", "note": ""}
+{"key": "qualities/root:113240/Name", "hash": "b350a1d3122f", "vi": "Rạn Cứu Thế: Dự Hội Tơ Lụa", "status": "final", "note": ""}
+{"key": "qualities/root:113321/Description", "hash": "bf6131636397", "vi": "Rạn Cứu Thế tạ ơn những láng giềng hào phóng", "status": "final", "note": ""}
+{"key": "qualities/root:113321/LevelDescriptionText", "hash": "c33c6220ccdf", "vi": "1|Hội Tơ Lụa đã khai mạc~2|Hội Tơ Lụa đã tan~5|Hội Tơ Lụa bị hủy~6|Hội Tơ Lụa bị hủy vĩnh viễn", "status": "final", "note": ""}
+{"key": "qualities/root:113321/Name", "hash": "b64eae8f8eb7", "vi": "Rạn Cứu Thế: Hội Tơ Lụa", "status": "final", "note": ""}
+{"key": "qualities/root:127586/ChangeDescriptionText", "hash": "b2e5b21fa56a", "vi": "3|Rõ là thư đã bị bóc.~2|Chẳng ai nhận ra thư đã có người đọc đâu. Nhỉ?~1|Bạn đã nhận chuyển một lá thư từ biệt đến Chốn Ẩn Náu.", "status": "final", "note": ""}
+{"key": "qualities/root:127586/Description", "hash": "8658a4eefb8a", "vi": "Lá thư Người Gần Chết viết để từ biệt người tình ở Chốn Ẩn Náu.", "status": "final", "note": ""}
+{"key": "qualities/root:127586/LevelDescriptionText", "hash": "68790c7cff0e", "vi": "1|Còn nguyên, chưa bóc~2|Đã đọc trộm, không để lại dấu~3|Rõ là đã có người đọc", "status": "final", "note": ""}
+{"key": "qualities/root:127586/Name", "hash": "889e74ade7d8", "vi": "Undercrow: Đưa Thư Từ Biệt đến Chốn Ẩn Náu", "status": "final", "note": ""}
+{"key": "qualities/root:127589/ChangeDescriptionText", "hash": "3d051f1cbb06", "vi": "1|Bạn đã nhận chuyển một lá thư tạ lỗi đến Nook.~2|Chẳng ai nhận ra thư đã có người đọc đâu. Nhỉ?~3|Rõ là thư đã bị bóc.", "status": "final", "note": ""}
+{"key": "qualities/root:127589/Description", "hash": "e747c0fbce5f", "vi": "Lá thư Người Gần Chết viết để tạ lỗi với một người bạn chiến đấu cũ ở Nook.", "status": "final", "note": ""}
+{"key": "qualities/root:127589/LevelDescriptionText", "hash": "68790c7cff0e", "vi": "1|Còn nguyên, chưa bóc~2|Đã đọc trộm, không để lại dấu~3|Rõ là đã có người đọc", "status": "final", "note": ""}
+{"key": "qualities/root:127589/Name", "hash": "e8b2b5bb0d65", "vi": "Undercrow: Đưa Thư Tạ Lỗi đến Nook", "status": "final", "note": ""}
+{"key": "qualities/root:127590/ChangeDescriptionText", "hash": "1a46a91e8cfd", "vi": "1|Bạn đã nhận chuyển một lá thư tình đến Anthe.~2|Chẳng ai nhận ra thư đã có người đọc đâu. Nhỉ?~3|Rõ là thư đã bị bóc.", "status": "final", "note": ""}
+{"key": "qualities/root:127590/Description", "hash": "7ce2ef448837", "vi": "Lá thư Người Gần Chết gửi một người ở Anthe để thổ lộ mối tình bất tử.", "status": "final", "note": ""}
+{"key": "qualities/root:127590/LevelDescriptionText", "hash": "68790c7cff0e", "vi": "1|Còn nguyên, chưa bóc~2|Đã đọc trộm, không để lại dấu~3|Rõ là đã có người đọc", "status": "final", "note": ""}
+{"key": "qualities/root:127590/Name", "hash": "2c2d1f82bce7", "vi": "Undercrow: Đưa Thư Tình đến Anthe", "status": "final", "note": ""}
+{"key": "qualities/root:638/Description", "hash": "54e0c0895df1", "vi": "Các đối thủ đã tụt lại khá xa.", "status": "final", "note": ""}
+{"key": "qualities/root:638/Name", "hash": "ba6ff3ebdeb9", "vi": "Dẫn Đầu", "status": "final", "note": ""}
+{"key": "qualities/root:639/Description", "hash": "f5eed1824308", "vi": "Đồng hồ vẫn tích tắc!", "status": "final", "note": ""}
+{"key": "qualities/root:639/Name", "hash": "1be774e58e75", "vi": "Thì Giờ Còn Lại...", "status": "final", "note": ""}
