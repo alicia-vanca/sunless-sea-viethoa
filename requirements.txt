@@ -2,3 +2,4 @@ UnityPy
 TypeTreeGeneratorAPI
 fonttools
 dnfile
+pytest

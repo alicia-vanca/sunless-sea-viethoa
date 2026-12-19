@@ -1,0 +1,53 @@
+[
+  {
+    "Id": 1,
+    "Name": "The harbour watch",
+    "Description": "Lamps flicker along the quay. [q:Addressed as] is not called out.",
+    "Teaser": "A quiet night.",
+    "MoveToArea": {
+      "Id": 5,
+      "Name": "Port A",
+      "Description": "A small and sleepy port.",
+      "MoveMessage": "You have moved to a new area"
+    },
+    "ChildBranches": [
+      {
+        "Id": 10,
+        "Name": "Walk the quay",
+        "Description": "Gulls wheel overhead.",
+        "ButtonText": "Go",
+        "DefaultEvent": {
+          "Id": 100,
+          "Name": "Nothing stirs",
+          "Description": "The night keeps its counsel."
+        },
+        "SuccessEvent": {
+          "Id": 101,
+          "Name": "A lantern bobs",
+          "Description": "Someone waves from a skiff.\r\n<b>Wave back.</b>"
+        }
+      }
+    ],
+    "QualitiesAffected": []
+  },
+  {
+    "Id": 2,
+    "Name": "The customs shed",
+    "Description": "The clerk looks up. [q:Addressed as] {x} you, he says.",
+    "Teaser": "A queue forms.",
+    "MoveToArea": {
+      "Id": 5,
+      "Name": "Port A",
+      "Description": "A small and sleepy port.",
+      "MoveMessage": "You have moved to a new area"
+    },
+    "QualitiesAffected": [
+      {
+        "Id": 20,
+        "ChangeByAdvanced": "[q:Addressed as]+1",
+        "AssociatedQualityId": 900
+      }
+    ],
+    "ChildBranches": []
+  }
+]
