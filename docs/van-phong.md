@@ -16,7 +16,10 @@ Bản dịch thử ở khao-sat.md mục 9 (ghi chú `POC`) không ràng buộc,
 | PA-NGOI | Người kể gọi thuyền trưởng là gì | PA2: "bạn" tiết chế, lược chủ ngữ khi câu vẫn rõ | 2 |
 | PA-XUNGHO | Quý tộc, quan chức gọi thuyền trưởng là gì | PA2: "thuyền trưởng", tự xưng "tôi"/"ta" theo vị thế | 3 |
 | PA-Z | Xử lý `zee`, `zailor`, `zubmarine` | PA1: dịch thường (biển, thủy thủ, tàu ngầm) | 5 |
+| DANHXUNG (xin duyệt) | Chữ các bậc của quality *Addressed as* (token `[q:Addressed as]`) | `Bà`, `Ông`, `Công dân`, `Ngài`, `Phu nhân`, `Thuyền trưởng`, `(lầm bầm)` | 3 |
+| VIETHOA-Q (xin duyệt) | Viết hoa tên quality | Viết hoa mọi âm tiết của từ chính, kể cả tên dài (như tên riêng, mục 4.3) | 4.3, 6 |
 
+Hai dòng "xin duyệt" là quyết định đã có đề xuất duy nhất nhưng ảnh hưởng rộng, cần người dùng gật đầu.
 Mọi điểm khác trong tài liệu là quyết định đã chốt, có lý do một dòng. Cho tới khi người dùng chốt,
 agent dịch theo phương án khuyên.
 
@@ -39,6 +42,7 @@ agent dịch theo phương án khuyên.
 - **Giọng theo nhân vật:** quý tộc nói trau chuốt, vòng vo; thủy thủ nói mộc, cộc, có tiểu từ (đấy, chứ, nhỉ, à);
   dân London tầng lớp dưới nói thân mật, suồng sã. **Không** dùng chính tả phương ngữ (dzậy, hông, mô, răng)
   để tả giọng quê hay giọng Cockney: người đọc sẽ gắn nhân vật với một vùng miền Việt Nam.
+  (Lối viết cổ chỉ dùng cho bia khắc, văn bản xưa – mục 8 – không dùng cho giọng nói nhân vật.)
 - Đơn vị đo giữ hệ Anh theo tên Việt quen dùng (dặm, sải, pao, thước Anh); tiền tệ theo glossary.
 
 **Ví dụ** (EN là câu tự viết để minh hoạ)
@@ -73,7 +77,7 @@ Người kể nói với người chơi ở ngôi thứ hai, thì hiện tại, 
   kéo giọng về hiện đại.
 - **PA2 – "bạn" tiết chế (khuyên).** Dùng "bạn" ở câu mở đoạn và khi đổi chủ thể; các câu tiếp theo lược chủ ngữ
   hoặc đổi cấu trúc để "bạn" không lặp quá một lần trong hai câu.
-  "Bạn châm tẩu, lặng nhìn đám thủy thủ. Chẳng ai dám nhìn lại. Phải nói thật, ván bài này đang thua."
+  "Bạn châm tẩu, lặng nhìn đám thủy thủ. Chẳng ai dám nhìn lại. Phải nói thật, ván này bạn đang thua."
   Ưu: tự nhiên như văn viết tiếng Việt, giữ được giọng mỉa. Nhược: agent dịch phải tự cân, reviewer phải soát.
 - **PA3 – "ngài".**
   "Ngài châm tẩu, lặng nhìn đám thủy thủ. Chẳng ai dám nhìn vào mắt ngài. Phải nói thật, ngài đang thua bài."
@@ -86,16 +90,17 @@ Người kể nói với người chơi ở ngôi thứ hai, thì hiện tại, 
 
 **Nguyên tắc nền (đã chốt)**
 
-1. **Thuyền trưởng trung tính giới.** Người chơi chọn cách được gọi qua quality *Addressed as* (bà, ông, công dân,
-   lãnh chúa, phu nhân, thuyền trưởng, lầm bầm). Vì vậy ngoài token, mọi nhân vật gọi thuyền trưởng bằng
+1. **Thuyền trưởng trung tính giới.** Người chơi chọn cách được gọi qua quality *Addressed as*
+   (Madam, Sir, Citizen, my lord, my lady, Captain, (mumble); chữ Việt đề xuất ở điểm 2 dưới đây). Vì vậy ngoài token, mọi nhân vật gọi thuyền trưởng bằng
    **"thuyền trưởng"** (cả khi hô gọi lẫn làm đại từ ngôi hai), hoặc "ngài", "mày", "ngươi" tuỳ vai –
    các từ này không mang giới tính. Không bao giờ dùng anh/chị/ông/bà/cô/cậu cho thuyền trưởng ngoài token.
 2. **Token `[q:Addressed as]` chỉ là tiếng hô gọi.** Game thay token bằng chữ của bậc được chọn. Đặt token ở
    vị trí hô gọi: đầu lời thoại, hoặc sau "thưa" ở cuối câu; người thô lỗ dùng dạng "[q:Addressed as] này, ...".
    Không dùng token làm chủ ngữ hay tân ngữ (bậc "(lầm bầm)" sẽ làm câu vô nghĩa). Viết token đúng từng ký tự,
    kể cả biến thể lạ có dấu `:` bên trong.
-   Đề xuất chữ các bậc (glossary chốt, `LevelDescriptionText` của quality 102969): `Bà`, `Ông`, `Công dân`,
-   `Ngài`, `Phu nhân`, `Thuyền trưởng`, `(lầm bầm)` – viết hoa chữ đầu để đứng được ở đầu câu và đọc như danh xưng
+   **Đề xuất DANHXUNG (xin duyệt ở G2)** – chữ các bậc, `LevelDescriptionText` của quality 102969, theo thứ tự
+   Madam, Sir, Citizen, my lord, my lady, Captain, (mumble): `Bà`, `Ông`, `Công dân`, `Ngài`, `Phu nhân`,
+   `Thuyền trưởng`, `(lầm bầm)`. Đây là danh sách duy nhất; nơi khác trong tài liệu dẫn về đây. Viết hoa chữ đầu để đứng được ở đầu câu và đọc như danh xưng
    kính trọng khi đứng giữa câu; không gắn sẵn "thưa" để người dịch tự quyết mức lễ độ theo người nói.
    > Ví dụ: "[q:Addressed as], chuyến hàng này không được chậm." / "Tôi không quên ơn đâu, thưa [q:Addressed as]."
 3. **Mỗi nhân vật lặp lại giữ nguyên một cách xưng hô.** Batch đầu tiên gặp nhân vật quyết định và ghi vào `note`
@@ -110,7 +115,7 @@ Người kể nói với người chơi ở ngôi thứ hai, thì hiện tại, 
 | Người kể → thuyền trưởng | – | theo PA-NGOI (khuyên "bạn" tiết chế) | mục 2 |
 | Thủy thủ, sĩ quan → thuyền trưởng | tôi; số đông: chúng tôi, thủy thủ thô: bọn tôi | Thuyền trưởng | "Cap'n", "Skipper" cũng là "Thuyền trưởng", độ suồng sã thể hiện bằng tiểu từ |
 | Dân thường, chủ quán, con buôn → thuyền trưởng | tôi | thuyền trưởng; kẻ khúm núm, nịnh: ngài | |
-| Quý tộc, quan chức (Bộ Hải quân, quan cai trị) → thuyền trưởng | **PA-XUNGHO** | **PA-XUNGHO** | xem dưới |
+| Quý tộc, quan chức (Bộ Hải Quân, quan cai trị) → thuyền trưởng | **PA-XUNGHO** | **PA-XUNGHO** | xem dưới |
 | Kẻ thù thô lỗ (cướp biển, côn đồ, lính đánh thuê) → thuyền trưởng | tao; số đông: bọn tao | mày | |
 | Kẻ thù kẻ cả, có học, vua chúa thù địch → thuyền trưởng | ta | ngươi | |
 | Kẻ đáng sợ mà lịch thiệp (ác quỷ, gián điệp, kẻ buôn linh hồn) → thuyền trưởng | tôi | thuyền trưởng, hoặc ngài (giọng mỉa) | sự lịch sự là một phần cái rợn, đừng làm thô đi |
@@ -132,13 +137,16 @@ Người kể nói với người chơi ở ngôi thứ hai, thì hiện tại, 
 > EN (tự viết): "I trust the voyage was not too tiresome, Captain. Do sit. The Admiralty has a small request."
 
 - **PA1 – "ngài", tự xưng "tôi".**
-  "Tôi mong chuyến đi không làm ngài quá mệt, thưa thuyền trưởng. Mời ngài ngồi. Bộ Hải quân có một thỉnh cầu nhỏ."
-  Ưu: lịch sự, quen tai kiểu phim dịch. Nhược: xoá mất thứ bậc xã hội mà game hay đem ra mỉa
-  (quý tộc London coi thuyền trưởng là kẻ làm thuê); "ngài" thành từ dùng cho cả hai phía.
+  "Tôi mong chuyến đi không làm ngài quá mệt, thưa thuyền trưởng. Mời ngài ngồi. Bộ Hải Quân có một thỉnh cầu nhỏ."
+  Ưu: lịch sự, quen tai kiểu phim dịch. Nhược: cùng một người nói, token cho ra "thưa Bà" (hay "thưa Ông",
+  "Công dân") rồi câu sau lại "ngài" – hai kính ngữ khác bậc cho cùng thuyền trưởng, đọc như đổi người;
+  thêm nữa xoá thứ bậc xã hội mà game hay đem ra mỉa (quý tộc London coi thuyền trưởng là kẻ làm thuê),
+  và "ngài" thành từ dùng cho cả hai phía.
 - **PA2 – "thuyền trưởng", tự xưng "tôi"; vua chúa và kẻ kiêu ngạo tự xưng "ta" (khuyên).**
-  "Chuyến đi không đến nỗi mệt chứ, thuyền trưởng? Mời ngồi. Bộ Hải quân có một việc nhỏ."
+  "Chuyến đi không đến nỗi mệt chứ, thuyền trưởng? Mời ngồi. Bộ Hải Quân có một việc nhỏ."
   Một ông hoàng: "Ta nghe danh thuyền trưởng đã lâu. Ngồi đi."
-  Ưu: giữ thứ bậc, lịch sự mà lạnh, thống nhất với nguyên tắc trung tính giới. Nhược: lặp "thuyền trưởng" –
+  Ưu: giữ thứ bậc, lịch sự mà lạnh; "thuyền trưởng" là tên vai, đứng cạnh chữ của token ("thưa Bà... thuyền trưởng")
+  không vênh bậc như "ngài". Nhược: lặp "thuyền trưởng" –
   xử lý bằng cách lược ngôi hai khi câu vẫn rõ.
 
 **Khuyên PA2:** đúng quan hệ xã hội thời Victoria và giữ "ngài" làm dấu hiệu của sự khúm núm hay mỉa mai.
@@ -147,7 +155,8 @@ Người kể nói với người chơi ở ngôi thứ hai, thì hiện tại, 
 
 - Chọn theo vị thế và thái độ của truyện với nhân vật: **ông ta/bà ta** (lớn tuổi, có địa vị), **anh ta/cô ta**
   (trẻ, ngang hàng), **gã/mụ** (đáng ngờ, thô lỗ), **hắn/ả** (phản diện, nguy hiểm), **y** (nam, trang trọng, dùng thưa).
-- "it" chỉ người hay sinh vật → **nó**. "they" số ít (nhân vật không rõ hoặc không theo giới) → lặp danh hiệu,
+- "it" chỉ thú, vật, sinh vật → **nó**. "it" chỉ một nhân vật dạng người mà bản chất không rõ → lặp danh hiệu
+  ("kẻ lạ mặt", "vị khách") hoặc **nó**, không gán "hắn"/"ả". "they" số ít (nhân vật không rõ hoặc không theo giới) → lặp danh hiệu,
   hoặc "người đó", "người ấy"; không tự gán giới tính.
 - Không dùng **anh ấy/cô ấy** (giọng hiện đại, xem mục 9).
 - Người khác nói về thuyền trưởng: "thuyền trưởng", "vị thuyền trưởng", "người đó".
@@ -155,7 +164,7 @@ Người kể nói với người chơi ở ngôi thứ hai, thì hiện tại, 
 
 > EN (tự viết): The Bosun spits. "She's not right, that one." The stranger at the bar raises its glass to you.
 > VI: Viên thủy thủ trưởng nhổ toẹt. "Mụ đó không bình thường đâu." Kẻ lạ mặt bên quầy nâng ly về phía bạn.
-> (Kẻ lạ được gốc gọi "it": dùng "kẻ lạ mặt", không gán "hắn" hay "ả".)
+> (Kẻ lạ dạng người được gốc gọi "it": lặp danh hiệu "kẻ lạ mặt", không gán "hắn" hay "ả".)
 
 ## 4. Tên riêng
 
@@ -169,12 +178,12 @@ dạng `TERM? en => vi`.
 | 0 | Đã có trong glossary `approved` | Dùng đúng bản glossary, không biến tấu | – |
 | 1 | **Tên người** (tên, họ, tên ngoại lai) | **Giữ nguyên** chính tả, không phiên âm kiểu Việt | Penstock, Zaira, Lorenzo, Mihir |
 | 2 | Biệt danh dạng **"Mr/Mrs + từ thường"** là chơi chữ (các Chủ nhân ở Chợ, nhân vật huyền thoại) | **Dịch nghĩa** thành "Ngài/Bà + nghĩa" | Mr Iron → Ngài Sắt (tạm) |
-| 3 | **Danh hiệu mô tả** (tính từ + danh từ, kiểu nhân vật đặc trưng của game) | **Dịch nghĩa**, đảo trật tự Việt (danh từ trước), viết hoa mỗi âm tiết | Haunted Doctor → Bác Sĩ Bị Ám; Pirate-Poet → Thi Sĩ Hải Tặc |
+| 3 | **Danh hiệu mô tả** (tính từ + danh từ, kiểu nhân vật đặc trưng của game) | **Dịch nghĩa**, đảo trật tự Việt (danh từ trước), viết hoa mỗi âm tiết | Haunted Doctor → Bác Sĩ Bị Ám ("Bị" viết hoa, xem 4.3); Pirate-Poet → Thi Sĩ Hải Tặc |
 | 4 | **Địa danh thật** hoặc **tên không mang nghĩa tiếng Anh** (bịa, cổ, ngoại lai) | **Giữ nguyên** | London, Low Barnet, Irem, Varchas, Dahut, Polythreme |
 | 5 | Địa danh **"danh từ chung + tên riêng"** | Dịch phần chung, **đặt trước**, giữ phần riêng | Port Carnelian → Cảng Carnelian; Mount X → Núi X |
 | 6 | Địa danh **mô tả bằng từ tiếng Anh thường** | **Dịch nghĩa** nếu đạt cả hai điều kiện ở 4.2; không đạt → giữ nguyên | Isle of Cats → Đảo Mèo; Mutton Island → Đảo Thịt Cừu; Fallen London → London Sa Ngã |
 | 7 | **Phe phái, quốc gia, dân tộc, loài** | Dịch nghĩa nếu là từ tiếng Anh có nghĩa; giữ nguyên nếu là từ bịa | Admiralty → Bộ Hải Quân; Khanate → Hãn Quốc; Clay Men → Người Đất Sét |
-| 8 | **Thuật ngữ thế giới** (cõi, tiền tệ, thế lực vũ trụ), kể cả từ bịa ghép từ từ có nghĩa | Dịch nghĩa phần có nghĩa thành từ Việt ngắn, viết hoa như tên riêng | Surface → Mặt Đất; Neath (← beneath) dịch theo nghĩa "cõi bên dưới" |
+| 8 | **Thuật ngữ thế giới** (cõi, tiền tệ, thế lực vũ trụ), kể cả từ bịa ghép từ từ có nghĩa | Dịch nghĩa phần có nghĩa thành từ Việt ngắn, viết hoa như tên riêng. **Ngoại lệ: Unterzee giữ nguyên** (tên bịa mang dáng ngoại, mang luôn nét lạ chữ z – mục 5). **Neath** chưa chốt ở đây: glossary đưa thành PA lên G2 | Surface → Mặt Đất |
 | 9 | **Tên tàu** | **Giữ nguyên**, thêm "tàu" phía trước khi câu cần | tàu Nocturne |
 | 10 | **Tên tác phẩm** (sách, bài hát, vở kịch) | Dịch nghĩa, viết hoa chữ đầu và tên riêng bên trong (kiểu tên sách Việt); giữ `<i>` nếu gốc có | – |
 | 11 | **Chức danh, vị trí trên tàu** | Dịch nghĩa; viết hoa khi gốc viết hoa (dùng như tên, tên quality), viết thường khi là danh từ thường | First Officer → Phó Thuyền Trưởng (tạm); the surgeon → bác sĩ tàu |
@@ -183,7 +192,8 @@ dạng `TERM? en => vi`.
 **Tước hiệu đi với tên người giữ nguyên:** Mr → ông, Mrs → bà, Miss → cô, Madame → bà,
 Doctor → bác sĩ, Captain X → thuyền trưởng X (viết thường trong câu kể, hoa ở đầu câu và khi hô gọi);
 Lord → Huân tước, Lady → Phu nhân, Sir (hiệp sĩ) → Ngài, King/Queen → Vua/Nữ hoàng
-(viết hoa: là một phần của danh hiệu). Lý do: theo lệ dịch tiểu thuyết Anh sang tiếng Việt, người đọc quen.
+(chỉ viết hoa chữ đầu của tước hiệu: "Huân tước X", "Nữ hoàng X" – tước hiệu đứng trước tên người là danh xưng,
+không phải tên dịch nghĩa, nên không áp luật viết hoa mọi âm tiết ở 4.3; chữ các bậc DANHXUNG cũng vậy). Lý do: theo lệ dịch tiểu thuyết Anh sang tiếng Việt, người đọc quen.
 
 ### 4.2 Khi nào dịch nghĩa địa danh và tên mô tả
 
@@ -202,6 +212,8 @@ Không đạt điều kiện nào → giữ nguyên. Từ ghép bịa nghĩa m�
 
 - **Viết hoa:** tên dịch nghĩa viết hoa chữ cái đầu **mỗi âm tiết của từ chính** (danh, động, tính, số từ);
   hư từ (của, và, với, những, các, ở, nơi, cho) viết thường, trừ khi đứng đầu tên.
+  **"bị", "được" trong tên tính là từ chính, viết hoa** ("Bác Sĩ Bị Ám"): trong tên chúng mang nghĩa, và viết thường
+  giữa tên trông như lỗi gõ. Ví dụ hư từ: "Ân Huệ Miễn Cưỡng của Quan Cảng".
   Danh từ chung là một phần của tên thì viết hoa ("Đảo Mèo"); đứng một mình làm danh từ thường thì viết thường
   ("hòn đảo"). Gạch nối tiếng Anh bỏ ở bản dịch nghĩa ("Thi Sĩ Hải Tặc"), giữ trong tên giữ nguyên.
 - **Sở hữu cách trong tên** "X's Y": Y dịch trước, X sau, **không thêm "của"**.
@@ -211,7 +223,8 @@ Không đạt điều kiện nào → giữ nguyên. Từ ghép bịa nghĩa m�
 - **Sở hữu cách trong câu** "Penstock's ledger" → "sổ cái của Penstock" hoặc "sổ cái Penstock" (bỏ "của" khi rõ nghĩa).
 - **Số nhiều:** tiếng Việt không đổi dạng tên. "Snuffers", "the Drownies" → tên + lượng từ theo sắc thái:
   trung tính **những/các**, khinh miệt **bọn/lũ**, không cần lượng từ khi câu đã rõ số nhiều.
-  Glossary chỉ ghi một dạng (số ít) cho cả hai.
+  Glossary ghi dạng số ít; `terms_in` tự nhận thêm đuôi `s`/`'s`. **Số nhiều bất quy tắc** (Clay Man / Clay Men,
+  dạng `-ies`...) không được nhận tự động: glossary ghi riêng từng dạng thực sự xuất hiện trong game, cùng một bản Việt.
 - **Tên chỉ dân, tính từ chỉ nơi chốn:** "Londoner" → "dân London"; "Iremi craft" → "đồ thủ công Irem";
   "Khanate envoy" → "sứ giả Hãn Quốc".
 - **Dạng rút gọn:** gốc gọi tắt (the Isle, the Port, Hands) thì dùng dạng tắt Việt glossary ghi kèm
@@ -228,6 +241,9 @@ Không đạt điều kiện nào → giữ nguyên. Từ ghép bịa nghĩa m�
   Mỗi tên 1–2 âm tiết.
 - Câu cố ý nối hai nghĩa (nghĩa chỉ số và nghĩa thường) → mục 8.
 - `check` chỉ cảnh báo `GLOSSARY_MISS` (warn) với các từ này; reviewer xét theo ngữ cảnh, không sửa máy móc.
+- **Cho người soạn glossary:** cột `ghi_chu` của các từ này ghi "chỉ áp khi là tên chỉ số" (hoặc "khi là tên thực thể").
+  Không bao giờ đưa từ thường (sắt, tim, gương, trang, mạng che...) vào cột `cam`: `FORBIDDEN_TERM` là lỗi `error`
+  và so khớp không phân biệt hoa thường, nên sẽ chặn cả câu dùng nghĩa thường.
 
 > EN (tự viết): [The Bosun increases Iron.] / He bends the iron bar with a grunt.
 > VI: [Thủy thủ trưởng tăng ‹Iron›.] / Gã rên một tiếng, bẻ cong thanh sắt.
@@ -246,10 +262,12 @@ Bản gốc viết "zee" thay "sea", "zailor" thay "sailor", "zubmarine" thay "s
 
 **Đã chốt, áp cho mọi phương án**
 
-- Tên riêng có chữ z (Unterzee, tên DLC Zubmariner, tên quality) theo glossary.
-- Các dạng hiếm cố ý chèn z vào từ khác (kiểu "zoup", "ztory") là trò đùa riêng của một nhân vật hay một món đồ:
-  xử lý như chơi chữ ở mục 8 – chèn chữ z vào từ Việt tương ứng nếu vẫn đọc ra (ví dụ "xúp" → "zúp"),
-  ghi `CHOI-CHU`.
+- **Unterzee giữ nguyên** "Unterzee" (tên riêng, khoảng 126 lần): tên bịa mang dáng ngoại, giữ luôn nét lạ chữ z
+  ở mọi phương án dưới đây (ngoại lệ của mục 4.1 bước 8). Tên DLC Zubmariner và tên quality có chữ z theo glossary.
+- Các dạng hiếm cố ý chèn z vào từ khác – `zzoup` (22 lần), `ztory` (13), `ztories` (10), `zzouls` (4) – là trò đùa
+  riêng của một nhân vật hay món đồ: xử lý như chơi chữ ở mục 8, chèn z vào từ Việt tương ứng nếu vẫn đọc ra
+  (zzoup: "xúp" → "zzúp"; ztory/ztories: "chuyện" → "zhuyện", số nhiều không đổi dạng), ghi `CHOI-CHU`;
+  glossary chốt từng dạng.
 
 **PA-Z – chờ chốt ở G2**
 
@@ -264,29 +282,39 @@ Bản gốc viết "zee" thay "sea", "zailor" thay "sailor", "zubmarine" thay "s
   "Thủy thủ nào cũng biết: thứ gì Zee đã nuốt thì Zee giữ. Đến tàu ngầm trở về cũng nhẹ đi."
   Ưu: còn dấu vết chữ z. Nhược: một từ tiếng Anh lặp gần nghìn lần trông như chưa dịch,
   và chỉ giữ được một trong ba từ.
+- **PA3 – giữ chất lạ bằng bộ từ riêng cho cả ba:** zee → **khơi** (danh từ: ra khơi, giữa khơi, lòng khơi,
+  quái vật khơi), zailor → **dân khơi**, zubmarine → **tàu lặn**; "sea" thường (biển Mặt Đất, nghĩa chung) vẫn là "biển".
+  "Dân khơi nào cũng biết: thứ gì khơi đã nuốt thì khơi giữ. Đến tàu lặn trở về cũng nhẹ đi."
+  Ưu: cả ba từ đều có dấu riêng, đọc vẫn ra, hơi cổ và lạ tai, tách được biển ngầm khỏi biển thường như bản gốc.
+  Nhược: lạ ở chữ dùng chứ không ở mặt chữ, nên không phải cùng một trò đùa; "khơi" đứng một mình không vừa mọi
+  vị trí trong câu, người dịch sẽ phải xoay câu hoặc lén về "biển"; "dân khơi" là từ đặt ra, lặp gần 500 lần có thể
+  nghe gượng; khác biệt "tàu lặn"/"tàu ngầm" mờ với người đọc.
+- (Đã loại: viết lệch chính tả tiếng Việt như "ziển", "thủy zủ" – trông như lỗi gõ hoặc chữ teen.)
 
 **Khuyên PA1:** trò đùa ở tiếng Anh sống nhờ "zee" đọc giống "sea"; tiếng Việt không có cặp tương đương mà không
-trông như lỗi chính tả hay chữ teen, làm hỏng giọng gothic. Nét lạ được giữ qua tên riêng Unterzee.
+trông như lỗi chính tả hay chữ teen, làm hỏng giọng gothic. Nét lạ chữ z được giữ qua tên riêng Unterzee (đã chốt
+giữ nguyên) và các dạng hiếm. PA3 là lựa chọn thứ hai nếu người dùng muốn giữ chất lạ ở cả ba từ.
 Nếu chọn PA1, glossary có thể ghi "biển Zee" vào cột `cam`.
 
 ## 6. Chữ giao diện và lựa chọn
 
 | Trường | Quy tắc | Giới hạn |
 |---|---|---|
-| `Name` của branch (nút lựa chọn) | Câu ngắn, **mở đầu bằng động từ**, lược chủ ngữ, không "bạn", không dấu chấm cuối; giữ `!`/`?` như gốc. Gốc là cụm danh từ hay tiêu đề cố ý (tên nơi, tiêu đề một mục) thì giữ dạng cụm danh từ | không dài hơn gốc quá 30% |
+| `Name` của branch (nút lựa chọn) | Câu ngắn, **mở đầu bằng động từ**, lược chủ ngữ, không "bạn"; không thêm dấu chấm cuối khi gốc không có, giữ `!`, `?`, `...` cuối như gốc. Gốc là cụm danh từ hay tiêu đề cố ý (tên nơi, tiêu đề một mục) thì giữ dạng cụm danh từ. Gốc là lời thoại trong ngoặc kép thì giữ ngoặc kép, dịch như lời thoại (không ép mở đầu bằng động từ) | hướng dẫn mềm: không dài hơn gốc quá 30% (`check` không kiểm) |
 | `Description` của branch | Câu gợi ý trước khi chọn; giữ nguyên điều kiện và hệ quả, kể cả phần trong `[...]` | – |
 | `Name` của event | Tiêu đề ngắn, cụm danh từ hoặc câu cảm thán như gốc; gốc có ngoặc kép thì giữ | – |
-| `Teaser` | Dòng mồi của event, thường là đoạn mở của `Description`. Viết lại cho gọn, giữ cái móc câu; gốc kết `...` thì giữ `...` | **≤ 70 ký tự** (game cắt ở 70; `check` báo `TEASER_LONG`) |
-| `Name` của quality hiện ở thanh bên (chỉ số, tài nguyên, sĩ quan, tiến trình truyện) | Cụm danh từ, viết hoa như tên riêng (mục 4.3), duy nhất | **≤ 24 ký tự** |
-| `Name` của quality khác | Như trên; gốc ≤ 24 ký tự thì bản dịch ≤ 24; gốc dài hơn thì bản dịch không dài hơn gốc | – |
+| `Teaser` | Dòng mồi của event, thường là đoạn mở của `Description`. Viết lại cho gọn, giữ cái móc câu; gốc kết `...` thì giữ `...` | **≤ 70 ký tự** (game cắt ở 70; `check` chỉ cảnh báo `TEASER_LONG`, mức warn; 1.943/5.633 teaser gốc đã dài hơn 70) |
+| `Name` của quality: (a) 63 quality code dùng trực tiếp, (b) quality có tên gốc ≤ 24 ký tự | Cụm danh từ, viết hoa như tên riêng (mục 4.3, đề xuất VIETHOA-Q), duy nhất | **≤ 24 ký tự, bắt buộc** |
+| `Name` của quality khác (tên gốc > 24 ký tự) | Như trên | **không dài hơn tên gốc**, cố gắng ngắn hơn |
 | `LevelDescriptionText`, `ChangeDescriptionText` | Dạng `N\|chữ~N\|chữ`: giữ số, `\|`, `~`, thứ tự và khoảng trắng lạ đúng như gốc, chỉ dịch phần chữ | `check` báo `LEVEL_FORMAT` |
 | Ghi chú cơ chế `[...]` | Văn hướng dẫn rõ, dùng "bạn", tên chỉ số theo glossary, giữ đúng con số | – |
 | Tutorials, chữ giao diện | Ngắn, mệnh lệnh nhẹ ("Bấm", "Rê chuột lên") | – |
 
-- Độ dài tính theo số ký tự Unicode đã chuẩn hoá NFC, kể cả khoảng trắng và dấu câu. Teaser có token thì tính
-  token theo tên Việt dài nhất mà nó có thể hiện ra.
-- Không chắc một quality có hiện ở thanh bên không: áp giới hạn 24. Với 63 quality code dùng trực tiếp
-  (`work/terms/well-known-ids.tsv`) giới hạn là bắt buộc.
+- Độ dài tính theo số ký tự Unicode đã chuẩn hoá NFC, kể cả khoảng trắng và dấu câu. Với Teaser có token:
+  `check` đếm chuỗi thô, tính cả chữ của token như đang viết (`[q:...]` tiếng Anh); game hiện tên Việt thay vào.
+  Giữ cả hai cách đếm ≤ 70.
+- 63 quality code dùng trực tiếp nằm ở `work/terms/well-known-ids.tsv` (khao-sat.md ghi 65, số đúng là 63).
+  Quality nào thực sự hiện ở thanh bên sẽ xác nhận ở plan 04; cho tới khi đó áp đúng bảng trên.
 - Tên quality dạng "Nơi chốn: Tiêu đề" giữ cấu trúc có dấu hai chấm.
 - Cả trường giữ nguyên như gốc (ví dụ nút chỉ là một tên riêng giữ nguyên) → ghi `GIU-NGUYEN` vào `note`.
 
@@ -298,7 +326,7 @@ Nếu chọn PA1, glossary có thể ghi "biển Zee" vào cột `cam`.
 > Teaser: "Gã thủy thủ già cứ nhìn chằm chằm vào ngọn đèn mũi tàu, môi mấp máy như đang đếm thứ gì đó mà chỉ gã thấy..." (108 ký tự, bị cắt)
 > → "Gã thủy thủ già nhìn ngọn đèn mũi tàu, môi mấp máy đếm gì đó..." (63 ký tự)
 
-> Quality (tự đặt, nghĩa "sự nể mặt miễn cưỡng của quan cảng"): "Ân Huệ Miễn Cưỡng Của Quan Cảng" (31, quá dài) → "Quan Cảng Nể Mặt" (16).
+> Quality (tự đặt, nghĩa "sự nể mặt miễn cưỡng của quan cảng"): "Ân Huệ Miễn Cưỡng của Quan Cảng" (31, quá dài) → "Quan Cảng Nể Mặt" (16).
 
 ## 7. Dấu câu và định dạng
 
@@ -341,8 +369,9 @@ Nếu chọn PA1, glossary có thể ghi "biển Zee" vào cột `cam`.
   không dựng được thì đổi gợi ý cho khớp đáp án đã dịch, không giữ chữ tiếng Anh.
 - **Thơ, bài hát:** giữ số dòng và chỗ xuống dòng; có vần (vần chân hoặc vần lưng), nhịp đều. Ưu tiên thơ tự do
   có vần hoặc thơ 7–8 chữ; chỉ dùng lục bát khi bài gốc là bài hát dân gian, vì lục bát kéo giọng về làng quê Việt.
-- **Chính tả cổ cố ý** (bia khắc, văn bản xưa viết sai kiểu cổ): dùng lối viết cổ của tiếng Việt
-  ("nầy", "giời", "nhời", "sanh") ở mức vừa đủ nhận ra.
+- **Chính tả cổ cố ý** (chỉ bia khắc, văn bản xưa viết kiểu cổ): dùng từ và lối hành văn cổ ("chớ", "bèn",
+  "đặng", "vậy thay", "kẻ nào") ở mức vừa đủ nhận ra. Không dùng cho giọng nói của nhân vật đang sống
+  (khi đó áp luật cấm chính tả phương ngữ ở mục 1).
 - **Tật nói** (nói ngọng, nói lắp, nói líu): chọn một dấu hiệu nhẹ, nhất quán theo nhân vật và ghi `XUNG-HO`.
   Không dùng lỗi chính tả gắn với vùng miền (l/n, s/x, tr/ch). Nói đớt dùng "th" thay "s"/"x"; nói lắp lặp âm đầu.
 - Tên riêng chơi chữ → mục 4 (bước 2, 3, 6).
@@ -354,7 +383,7 @@ Nếu chọn PA1, glossary có thể ghi "biển Zee" vào cột `cam`.
 > note: `CHOI-CHU: gốc chơi hai nghĩa của 'bite' (vị cay / cắn người) → đổi sang 'gắt' (vị gắt / tính gắt)`
 
 > Câu đố (đáp án: dòng sông; gốc tự đặt chơi chữ "mouth"/"run", tiếng Việt không có "miệng sông")
-> VI: "Có cửa mà chẳng có nhà, / Ngày đêm chạy mãi chẳng ra khỏi lòng."
+> VI: "Ta có cửa mà chẳng có tường, / Ta chạy hoài mà chẳng có chân. / Ta là gì?" (thơ tự do, không lục bát)
 > note: `CHOI-CHU: đổi gợi ý 'mouth' → 'cửa (sông)', 'run' → 'chạy'; đáp án giữ nguyên`
 
 > Nói đớt: "Sự thay đổi vẫn còn." → "Thự thay đổi vẫn còn."
@@ -369,7 +398,7 @@ Reviewer trừ điểm "Tự nhiên" khi gặp các lỗi sau.
 | Bị động "được/bị" không cần | Con tàu được neo bởi thủy thủ. | Thủy thủ neo tàu lại. |
 | Chuỗi "của" lặp | Chìa khoá của cánh cửa của căn hầm của ông ta. | Chìa khoá cửa hầm nhà ông ta. |
 | "Anh ấy/Cô ấy" thừa, đại từ lặp | Cô ấy cầm ly. Cô ấy uống. Cô ấy cười. | Cô ta cầm ly, uống cạn, rồi cười. |
-| Dịch sát thành ngữ tiếng Anh | Trời mưa như chó với mèo. / Đó là một miếng bánh. | Trời mưa như trút. / Dễ ợt. |
+| Dịch sát thành ngữ tiếng Anh | Trời mưa như chó với mèo. / Đó là một miếng bánh. | Trời mưa như trút. / Dễ như trở bàn tay. |
 | Dấu thời "đã/đang/sẽ" dày đặc | Bạn đã đi đến bến và đã thấy một con tàu đang neo. | Bạn ra bến, thấy một con tàu đang neo. |
 | Mệnh đề quan hệ dịch sát "cái mà, người mà" | Con cá mà bạn đã bắt thì đang nhìn bạn. | Con cá bạn vừa bắt đang nhìn bạn. |
 | "Có thể" cho mọi "can" | Bạn có thể nghe thấy tiếng hát. | Văng vẳng tiếng hát. |
