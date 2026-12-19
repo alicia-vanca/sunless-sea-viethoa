@@ -1,0 +1,80 @@
+{"key": "personas/root:3950/Description", "hash": "b31f8147411a", "vi": "Thiết lập ban đầu cho người chơi", "status": "final", "note": ""}
+{"key": "personas/root:3950/Name", "hash": "7b0d41e10056", "vi": "PlayerInit", "status": "final", "note": "GIU-NGUYEN"}
+{"key": "personas/root:4545/Description", "hash": "78629618cf14", "vi": "[sắp bỏ]", "status": "final", "note": ""}
+{"key": "personas/root:4545/Name", "hash": "6f287ede9ec7", "vi": "Tinh Nhuệ", "status": "final", "note": ""}
+{"key": "personas/root:4546/Description", "hash": "4b635107bb99", "vi": "Tàu III", "status": "final", "note": ""}
+{"key": "personas/root:4546/Name", "hash": "4b635107bb99", "vi": "Tàu III", "status": "final", "note": ""}
+{"key": "personas/root:4547/Description", "hash": "b9fc6f613cf6", "vi": "Tàu VIII", "status": "final", "note": ""}
+{"key": "personas/root:4547/Name", "hash": "b9fc6f613cf6", "vi": "Tàu VIII", "status": "final", "note": ""}
+{"key": "personas/root:4748/Description", "hash": "fde9a063e89a", "vi": "Kẻ địch đầu trò chơi", "status": "final", "note": ""}
+{"key": "personas/root:4748/Name", "hash": "03245d367214", "vi": "Tàu 0", "status": "final", "note": ""}
+{"key": "personas/root:5041/Description", "hash": "1ce3930422bc", "vi": "Dùng cho Núi Băng Sống và các loài quái vật khổng lồ khác chuyên nghiền nát đối phương.", "status": "final", "note": ""}
+{"key": "personas/root:5041/Name", "hash": "81f2682efdc9", "vi": "Đòn Nghiền Nát", "status": "final", "note": ""}
+{"key": "personas/root:5042/Description", "hash": "5337c31e389a", "vi": "Dùng cho lươn, cá mập và những loài đại loại thế.", "status": "final", "note": ""}
+{"key": "personas/root:5042/Name", "hash": "a60262240199", "vi": "Đòn Cắn", "status": "final", "note": ""}
+{"key": "personas/root:5043/Description", "hash": "a750b3acab9d", "vi": "Tàu V", "status": "final", "note": ""}
+{"key": "personas/root:5043/Name", "hash": "a750b3acab9d", "vi": "Tàu V", "status": "final", "note": ""}
+{"key": "personas/root:5044/Description", "hash": "32ffa9c0036c", "vi": "Xuồng và các loại tương tự.", "status": "final", "note": ""}
+{"key": "personas/root:5044/Name", "hash": "181e3fd2bac9", "vi": "Tàu I", "status": "final", "note": ""}
+{"key": "personas/root:5045/Description", "hash": "5986b5bf6441", "vi": "Tàu VII", "status": "final", "note": ""}
+{"key": "personas/root:5045/Name", "hash": "5986b5bf6441", "vi": "Tàu VII", "status": "final", "note": ""}
+{"key": "personas/root:5047/Description", "hash": "abfe32004e3d", "vi": "Những con thú và tàu có thể dùng Giả Định để tấn công.", "status": "final", "note": ""}
+{"key": "personas/root:5047/Name", "hash": "2b96c9eb3fae", "vi": "Đòn Giả Định", "status": "final", "note": ""}
+{"key": "personas/root:5048/Description", "hash": "e65a37604505", "vi": "Cả Thân Tàu lẫn Sinh Lực đều giảm 50 điểm", "status": "final", "note": ""}
+{"key": "personas/root:5048/Name", "hash": "6b525cabbdff", "vi": "Mong Manh", "status": "final", "note": ""}
+{"key": "personas/root:5051/Description", "hash": "3a67b07a2894", "vi": "Thứ quái vật gặp ở đầu trò chơi, đập một cái là xong.", "status": "final", "note": ""}
+{"key": "personas/root:5051/Name", "hash": "64d4cc2acc00", "vi": "Quái Vật Tí Hon", "status": "final", "note": ""}
+{"key": "personas/root:5182/Description", "hash": "acbe9e9cc2c0", "vi": "Tàu IX", "status": "final", "note": ""}
+{"key": "personas/root:5182/Name", "hash": "acbe9e9cc2c0", "vi": "Tàu IX", "status": "final", "note": ""}
+{"key": "personas/root:5183/Description", "hash": "703ee3553421", "vi": "Thủy thủ càng đông, đòn đánh càng gây nhiều sát thương. Hiệu ứng Kinh Hãi tăng theo số người trong Thủy Thủ Đoàn. Lương Thực có thể hư hại.", "status": "final", "note": ""}
+{"key": "personas/root:5183/Name", "hash": "fb2a81809aab", "vi": "Đánh Theo Đàn", "status": "final", "note": ""}
+{"key": "personas/root:5197/Description", "hash": "a797164b624e", "vi": "Một toán địch ít người trên đất liền.", "status": "final", "note": ""}
+{"key": "personas/root:5197/Name", "hash": "2be3ef58079a", "vi": "Toán Nhỏ", "status": "final", "note": ""}
+{"key": "personas/root:5198/Description", "hash": "6e778e516078", "vi": "Mẫu cơ bản để liên kết với London Sa Ngã.", "status": "final", "note": ""}
+{"key": "personas/root:5198/Name", "hash": "c8e6f949b8ad", "vi": "Hoa Tiêu", "status": "final", "note": ""}
+{"key": "personas/root:5203/Description", "hash": "7341aeae01f8", "vi": "Một toán có vũ trang trên đất liền, nguy hiểm vừa phải. Lưu ý chữ số 9 ở cuối chỉ số Sắt dùng để làm tròn khi chia cho 10 rồi cộng 1 trong các hành động liên quan.", "status": "final", "note": ""}
+{"key": "personas/root:5203/Name", "hash": "c323b1dbb2d0", "vi": "Vũ Trang Nhẹ", "status": "final", "note": ""}
+{"key": "personas/root:5206/Description", "hash": "90e2c21134ea", "vi": "Tàu X", "status": "final", "note": ""}
+{"key": "personas/root:5206/Name", "hash": "90e2c21134ea", "vi": "Tàu X", "status": "final", "note": ""}
+{"key": "personas/root:5230/Description", "hash": "91a4fd47a198", "vi": "Quái Vật I", "status": "final", "note": ""}
+{"key": "personas/root:5230/Name", "hash": "91a4fd47a198", "vi": "Quái Vật I", "status": "final", "note": ""}
+{"key": "personas/root:5231/Description", "hash": "d749be6e6e80", "vi": "Quái Vật III", "status": "final", "note": ""}
+{"key": "personas/root:5231/Name", "hash": "d749be6e6e80", "vi": "Quái Vật III", "status": "final", "note": ""}
+{"key": "personas/root:5232/Description", "hash": "9b9af786aed9", "vi": "Quái Vật V", "status": "final", "note": ""}
+{"key": "personas/root:5232/Name", "hash": "9b9af786aed9", "vi": "Quái Vật V", "status": "final", "note": ""}
+{"key": "personas/root:5233/Description", "hash": "ce5b317f55cc", "vi": "Quái Vật VII", "status": "final", "note": ""}
+{"key": "personas/root:5233/Name", "hash": "ce5b317f55cc", "vi": "Quái Vật VII", "status": "final", "note": ""}
+{"key": "personas/root:5234/Description", "hash": "38a7893106ed", "vi": "Quái Vật VIII", "status": "final", "note": ""}
+{"key": "personas/root:5234/Name", "hash": "38a7893106ed", "vi": "Quái Vật VIII", "status": "final", "note": ""}
+{"key": "personas/root:5235/Description", "hash": "603ae5f1666c", "vi": "Quái Vật IX", "status": "final", "note": ""}
+{"key": "personas/root:5235/Name", "hash": "603ae5f1666c", "vi": "Quái Vật IX", "status": "final", "note": ""}
+{"key": "personas/root:5236/Description", "hash": "e3259fae1ec6", "vi": "Quái Vật X", "status": "final", "note": ""}
+{"key": "personas/root:5236/Name", "hash": "e3259fae1ec6", "vi": "Quái Vật X", "status": "final", "note": ""}
+{"key": "personas/root:5238/Description", "hash": "b19aa9eed078", "vi": "Tăng Thủy Thủ Đoàn và Thân Tàu", "status": "final", "note": ""}
+{"key": "personas/root:5238/Name", "hash": "f582d152918d", "vi": "Người Đất Sét", "status": "final", "note": ""}
+{"key": "personas/root:5239/Description", "hash": "1d8a998d54e2", "vi": "Liên kết với London Sa Ngã để nhận chiếc hộp chỉ mở được trong Sunless Sea.", "status": "final", "note": ""}
+{"key": "personas/root:5239/Name", "hash": "aec94737b1df", "vi": "FL_Hộp Đố Khóa Lời Thì Thầm", "status": "final", "note": ""}
+{"key": "personas/root:5240/Description", "hash": "031feb96c142", "vi": "Dùng Pháo Sáng Cực Mạnh", "status": "final", "note": ""}
+{"key": "personas/root:5240/Name", "hash": "031feb96c142", "vi": "Dùng Pháo Sáng Cực Mạnh", "status": "final", "note": ""}
+{"key": "personas/root:5241/Description", "hash": "289ba52b179e", "vi": "Có Thiết Bị Năng Lượng U Ám - có thể dùng Quá Tải U Ám", "status": "final", "note": ""}
+{"key": "personas/root:5241/Name", "hash": "d204b6052c56", "vi": "Dùng Quá Tải U Ám", "status": "final", "note": ""}
+{"key": "personas/root:5242/Description", "hash": "763f083aa7d1", "vi": "Có ba Thiết Bị Mờ Ám - có thể dùng Thiết Bị Mờ Ám", "status": "final", "note": ""}
+{"key": "personas/root:5242/Name", "hash": "48e07ec752db", "vi": "Có Thiết Bị Mờ Ám", "status": "final", "note": ""}
+{"key": "personas/root:5254/Description", "hash": "1fc464dc7244", "vi": "Liên kết Báo Đen Parabola với London Sa Ngã", "status": "final", "note": ""}
+{"key": "personas/root:5254/Name", "hash": "4afc081943c9", "vi": "FL_Báo Đen Parabola", "status": "final", "note": ""}
+{"key": "personas/root:5261/Description", "hash": "0e6e4457fbcf", "vi": "Quái Vật II", "status": "final", "note": ""}
+{"key": "personas/root:5261/Name", "hash": "0e6e4457fbcf", "vi": "Quái Vật II", "status": "final", "note": ""}
+{"key": "personas/root:5262/Description", "hash": "d2fa505c6568", "vi": "Quái Vật IV", "status": "final", "note": ""}
+{"key": "personas/root:5262/Name", "hash": "d2fa505c6568", "vi": "Quái Vật IV", "status": "final", "note": ""}
+{"key": "personas/root:5263/Description", "hash": "fa76afe56809", "vi": "Quái Vật VI", "status": "final", "note": ""}
+{"key": "personas/root:5263/Name", "hash": "fa76afe56809", "vi": "Quái Vật VI", "status": "final", "note": ""}
+{"key": "personas/root:5264/Description", "hash": "c439bca683aa", "vi": "Tàu II", "status": "final", "note": ""}
+{"key": "personas/root:5264/Name", "hash": "c439bca683aa", "vi": "Tàu II", "status": "final", "note": ""}
+{"key": "personas/root:5265/Description", "hash": "165f718a3122", "vi": "Tàu IV", "status": "final", "note": ""}
+{"key": "personas/root:5265/Name", "hash": "165f718a3122", "vi": "Tàu IV", "status": "final", "note": ""}
+{"key": "personas/root:5266/Description", "hash": "3233ef0e36a8", "vi": "Tàu VI", "status": "final", "note": ""}
+{"key": "personas/root:5266/Name", "hash": "3233ef0e36a8", "vi": "Tàu VI", "status": "final", "note": ""}
+{"key": "personas/root:5275/Description", "hash": "6adfb58e6105", "vi": "Liên kết Mèo Con Parabola với London Sa Ngã", "status": "final", "note": ""}
+{"key": "personas/root:5275/Name", "hash": "12fa3db46731", "vi": "FL_Mèo Con Parabola", "status": "final", "note": ""}
+{"key": "personas/root:6186/Description", "hash": "53db2aadec29", "vi": "Dùng cho một thuộc tính liên trò chơi của London Sa Ngã, nhận qua mã khuyến mãi dịp ra mắt.", "status": "final", "note": ""}
+{"key": "personas/root:6186/Name", "hash": "cdcb80098879", "vi": "Người Mang Rương Dài", "status": "final", "note": "CHOI-CHU: Boxer gợi cả người đánh quyền Anh lẫn người mang rương. Chọn nghĩa gắn với vật phẩm Rương Dài."}
