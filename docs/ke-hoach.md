@@ -9,7 +9,7 @@ Xem bằng chứng kỹ thuật ở [khao-sat.md](khao-sat.md). Vai trò, chọn
 | [01 – Công cụ](superpowers/plans/2026-12-19-01-cong-cu.md) | Trích, kiểm tra, đóng gói, cài addon; thử nghiệm trong game | G1 |
 | [02 – Thuật ngữ và văn phong](superpowers/plans/2026-12-19-02-thuat-ngu-van-phong.md) | Glossary, van-phong.md, batch thử | G2 (người dùng duyệt) |
 | [03 – Dịch nội dung](superpowers/plans/2026-12-19-03-dich-noi-dung.md) | Chia batch, gói ngữ cảnh, vòng dịch–review–chốt | G3, G4, G5 |
-| 04 – Font và giao diện | Viết sau G1, dựa trên kết quả thử nghiệm font và BepInEx | |
+| [04 – Phông chữ và giao diện](superpowers/plans/2026-12-20-04-font-giao-dien.md) | Dịch nhãn, thông báo và kiểm tra kiểu chữ trong game | G5 |
 
 Thứ tự: 01 → 02 → 03; plan 04 chạy song song với 03 sau khi có kết quả G1.
 
