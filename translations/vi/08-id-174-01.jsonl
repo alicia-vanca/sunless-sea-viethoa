@@ -1,0 +1,60 @@
+{"key": "events/ChildBranches:142555/Description", "hash": "1feb3c0f889e", "vi": "Khó lòng đưa tàu về London. Thiên hạ sẽ làm ầm lên mất. Nhưng ở Rừng Cướp Biển hẳn có người chịu mua.", "status": "final", "note": ""}
+{"key": "events/ChildBranches:142555/Name", "hash": "924b9f31c494", "vi": "Cử một toán thủy thủ tiếp quản, đưa tàu đến Rừng Cướp Biển", "status": "final", "note": ""}
+{"key": "events/ChildBranches:142556/Description", "hash": "2e6a5c3fbbdd", "vi": "Lấy được gì thì lấy. Che giấu bằng chứng tội ác của bạn.", "status": "final", "note": ""}
+{"key": "events/ChildBranches:142556/Name", "hash": "93b64382cd4a", "vi": "Cướp sạch rồi đánh đắm tàu", "status": "final", "note": ""}
+{"key": "events/ChildBranches:142558/Description", "hash": "1feb3c0f889e", "vi": "Khó lòng đưa tàu về London. Thiên hạ sẽ làm ầm lên mất. Nhưng ở Rừng Cướp Biển hẳn có người chịu mua.", "status": "final", "note": ""}
+{"key": "events/ChildBranches:142558/Name", "hash": "924b9f31c494", "vi": "Cử một toán thủy thủ tiếp quản, đưa tàu đến Rừng Cướp Biển", "status": "final", "note": ""}
+{"key": "events/ChildBranches:142559/Description", "hash": "2e6a5c3fbbdd", "vi": "Lấy được gì thì lấy. Che giấu bằng chứng tội ác của bạn.", "status": "final", "note": ""}
+{"key": "events/ChildBranches:142559/Name", "hash": "93b64382cd4a", "vi": "Cướp sạch rồi đánh đắm tàu", "status": "final", "note": ""}
+{"key": "events/ChildBranches:142563/Description", "hash": "2e6a5c3fbbdd", "vi": "Lấy được gì thì lấy. Che giấu bằng chứng tội ác của bạn.", "status": "final", "note": ""}
+{"key": "events/ChildBranches:142563/Name", "hash": "93b64382cd4a", "vi": "Cướp sạch rồi đánh đắm tàu", "status": "final", "note": ""}
+{"key": "events/ChildBranches:142566/Description", "hash": "7560a67ff367", "vi": "Lấy được gì thì lấy.", "status": "final", "note": ""}
+{"key": "events/ChildBranches:142566/Name", "hash": "0afb4f7f5afa", "vi": "Lục tìm trong xác tàu", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:174334/Description", "hash": "07a624a2eecb", "vi": "Chẳng ai còn trông thấy con tàu bạn chiếm được nữa. Dù sao, bạn đã giao cho họ một việc đáng ngờ, mà biển cả thì rộng. Đám thủy thủ còn lại lén nhìn bạn. Giờ các người đều là hải tặc cả sao? Có lẽ họ sẽ lẻn đi ở cảng kế tiếp, từng người một, từng đôi một. Có lẽ họ sẽ cùng bạn mang đầy sẹo, trở nên dữ dằn và tuyệt vọng.", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:174334/Name", "hash": "347991828bb1", "vi": "Vào bóng tối", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:174334/Teaser", "hash": "2708ef5f5940", "vi": "Chẳng ai còn trông thấy con tàu bạn chiếm được nữa...", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:174336/Description", "hash": "fc2fd6936eac", "vi": "Đám thủy thủ lục soát tàu. Cả bọn đều thành đồng lõa trong vụ cướp này. Họ chẳng vui gì, nhưng tạm thời vẫn vâng lời. Đây là những gì họ tìm được - ", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:174336/Name", "hash": "b0c0b74c5c49", "vi": "Thế này là sao?", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:174336/Teaser", "hash": "d0118f75ff56", "vi": "Thủy thủ miễn cưỡng lục soát tàu, nhưng tạm thời vẫn vâng lời...", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:174340/Description", "hash": "07a624a2eecb", "vi": "Chẳng ai còn trông thấy con tàu bạn chiếm được nữa. Dù sao, bạn đã giao cho họ một việc đáng ngờ, mà biển cả thì rộng. Đám thủy thủ còn lại lén nhìn bạn. Giờ các người đều là hải tặc cả sao? Có lẽ họ sẽ lẻn đi ở cảng kế tiếp, từng người một, từng đôi một. Có lẽ họ sẽ cùng bạn mang đầy sẹo, trở nên dữ dằn và tuyệt vọng.", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:174340/Name", "hash": "347991828bb1", "vi": "Vào bóng tối", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:174340/Teaser", "hash": "2708ef5f5940", "vi": "Chẳng ai còn trông thấy con tàu bạn chiếm được nữa...", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:174342/Description", "hash": "fc2fd6936eac", "vi": "Đám thủy thủ lục soát tàu. Cả bọn đều thành đồng lõa trong vụ cướp này. Họ chẳng vui gì, nhưng tạm thời vẫn vâng lời. Đây là những gì họ tìm được - ", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:174342/Name", "hash": "b0c0b74c5c49", "vi": "Thế này là sao?", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:174342/Teaser", "hash": "d0118f75ff56", "vi": "Thủy thủ miễn cưỡng lục soát tàu, nhưng tạm thời vẫn vâng lời...", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:174350/Description", "hash": "fc2fd6936eac", "vi": "Đám thủy thủ lục soát tàu. Cả bọn đều thành đồng lõa trong vụ cướp này. Họ chẳng vui gì, nhưng tạm thời vẫn vâng lời. Đây là những gì họ tìm được - ", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:174350/Name", "hash": "b0c0b74c5c49", "vi": "Thế này là sao?", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:174350/Teaser", "hash": "d0118f75ff56", "vi": "Thủy thủ miễn cưỡng lục soát tàu, nhưng tạm thời vẫn vâng lời...", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:174356/Description", "hash": "87784866fd01", "vi": "Đám thủy thủ chẳng vui gì khi phải đồng lõa trong tội ác này, nhưng tạm thời vẫn vâng lời. Đây là những gì họ tìm được - ", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:174356/Name", "hash": "b0c0b74c5c49", "vi": "Thế này là sao?", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:174356/Teaser", "hash": "9a9333f8b9f1", "vi": "Đám thủy thủ miễn cưỡng đồng lõa, nhưng tạm thời vẫn vâng lời...", "status": "final", "note": ""}
+{"key": "events/RareDefaultEvent:174338/Description", "hash": "18fdf8a84298", "vi": "Một nữ thủy thủ không chịu nổi nữa. Cô ra khơi đâu phải để làm hải tặc! Bạn đã phản bội tình đồng đội trên biển! Cô lao vào bạn, khiến thủy thủ trưởng buộc phải nổ súng bắn cô. Những ánh mắt u ám, những vành môi mím chặt. Nhưng đây rồi, chiến lợi phẩm bạn phải vất vả lắm mới giành được.", "status": "final", "note": ""}
+{"key": "events/RareDefaultEvent:174338/Name", "hash": "b31b1e107ba0", "vi": "Một sự cố đáng tiếc", "status": "final", "note": ""}
+{"key": "events/RareDefaultEvent:174338/Teaser", "hash": "70315f17c4fd", "vi": "Một nữ thủy thủ không chịu nổi nữa...", "status": "final", "note": ""}
+{"key": "events/RareDefaultEvent:174343/Description", "hash": "18fdf8a84298", "vi": "Một nữ thủy thủ không chịu nổi nữa. Cô ra khơi đâu phải để làm hải tặc! Bạn đã phản bội tình đồng đội trên biển! Cô lao vào bạn, khiến thủy thủ trưởng buộc phải nổ súng bắn cô. Những ánh mắt u ám, những vành môi mím chặt. Nhưng đây rồi, chiến lợi phẩm bạn phải vất vả lắm mới giành được.", "status": "final", "note": ""}
+{"key": "events/RareDefaultEvent:174343/Name", "hash": "b31b1e107ba0", "vi": "Một sự cố đáng tiếc", "status": "final", "note": ""}
+{"key": "events/RareDefaultEvent:174343/Teaser", "hash": "70315f17c4fd", "vi": "Một nữ thủy thủ không chịu nổi nữa...", "status": "final", "note": ""}
+{"key": "events/RareDefaultEvent:174351/Description", "hash": "18fdf8a84298", "vi": "Một nữ thủy thủ không chịu nổi nữa. Cô ra khơi đâu phải để làm hải tặc! Bạn đã phản bội tình đồng đội trên biển! Cô lao vào bạn, khiến thủy thủ trưởng buộc phải nổ súng bắn cô. Những ánh mắt u ám, những vành môi mím chặt. Nhưng đây rồi, chiến lợi phẩm bạn phải vất vả lắm mới giành được.", "status": "final", "note": ""}
+{"key": "events/RareDefaultEvent:174351/Name", "hash": "b31b1e107ba0", "vi": "Một sự cố đáng tiếc", "status": "final", "note": ""}
+{"key": "events/RareDefaultEvent:174351/Teaser", "hash": "70315f17c4fd", "vi": "Một nữ thủy thủ không chịu nổi nữa...", "status": "final", "note": ""}
+{"key": "events/RareDefaultEvent:174357/Description", "hash": "18fdf8a84298", "vi": "Một nữ thủy thủ không chịu nổi nữa. Cô ra khơi đâu phải để làm hải tặc! Bạn đã phản bội tình đồng đội trên biển! Cô lao vào bạn, khiến thủy thủ trưởng buộc phải nổ súng bắn cô. Những ánh mắt u ám, những vành môi mím chặt. Nhưng đây rồi, chiến lợi phẩm bạn phải vất vả lắm mới giành được.", "status": "final", "note": ""}
+{"key": "events/RareDefaultEvent:174357/Name", "hash": "b31b1e107ba0", "vi": "Một sự cố đáng tiếc", "status": "final", "note": ""}
+{"key": "events/RareDefaultEvent:174357/Teaser", "hash": "70315f17c4fd", "vi": "Một nữ thủy thủ không chịu nổi nữa...", "status": "final", "note": ""}
+{"key": "events/SuccessEvent:174335/Description", "hash": "8dde99b7bd34", "vi": "Bạn cử những tay liều lĩnh nhất trong đám thủy thủ lên tàu. Họ chẳng biết hối hận là gì, còn đem những vết máu ra bông đùa. May ra - nếu tin được họ - bạn sẽ có thứ gì đó chờ sẵn ở Rừng Cướp Biển.", "status": "final", "note": ""}
+{"key": "events/SuccessEvent:174335/Name", "hash": "6d9a2fa195d1", "vi": "Chờ lệnh của bạn", "status": "final", "note": ""}
+{"key": "events/SuccessEvent:174335/Teaser", "hash": "e826ae4b5339", "vi": "Bạn cử đám thủy thủ liều lĩnh nhất, chẳng biết hối hận, lên tàu...", "status": "final", "note": ""}
+{"key": "events/SuccessEvent:174341/Description", "hash": "8dde99b7bd34", "vi": "Bạn cử những tay liều lĩnh nhất trong đám thủy thủ lên tàu. Họ chẳng biết hối hận là gì, còn đem những vết máu ra bông đùa. May ra - nếu tin được họ - bạn sẽ có thứ gì đó chờ sẵn ở Rừng Cướp Biển.", "status": "final", "note": ""}
+{"key": "events/SuccessEvent:174341/Name", "hash": "6d9a2fa195d1", "vi": "Chờ lệnh của bạn", "status": "final", "note": ""}
+{"key": "events/SuccessEvent:174341/Teaser", "hash": "e826ae4b5339", "vi": "Bạn cử đám thủy thủ liều lĩnh nhất, chẳng biết hối hận, lên tàu...", "status": "final", "note": ""}
+{"key": "events/root:174333/Description", "hash": "efe76536a2da", "vi": "Đàn ông, đàn bà vô tội đã chết, nhưng đó là chuyện của họ. Cũng là chuyện của bạn nếu bị bắt, nhưng thôi, đừng bận tâm chuyện đó. Giờ thì sao?", "status": "final", "note": ""}
+{"key": "events/root:174333/Name", "hash": "de3bd198d99a", "vi": "Bạn đã đánh bại một tàu hơi nước chở thuê", "status": "final", "note": ""}
+{"key": "events/root:174333/Teaser", "hash": "646048f1ea5c", "vi": "Đàn ông, đàn bà vô tội đã chết, nhưng đó là chuyện của họ...", "status": "final", "note": ""}
+{"key": "events/root:174339/Description", "hash": "efe76536a2da", "vi": "Đàn ông, đàn bà vô tội đã chết, nhưng đó là chuyện của họ. Cũng là chuyện của bạn nếu bị bắt, nhưng thôi, đừng bận tâm chuyện đó. Giờ thì sao?", "status": "final", "note": ""}
+{"key": "events/root:174339/Name", "hash": "514e9f14959e", "vi": "Bạn đã đánh bại một tàu buôn", "status": "final", "note": ""}
+{"key": "events/root:174339/Teaser", "hash": "646048f1ea5c", "vi": "Đàn ông, đàn bà vô tội đã chết, nhưng đó là chuyện của họ...", "status": "final", "note": ""}
+{"key": "events/root:174347/Description", "hash": "efe76536a2da", "vi": "Đàn ông, đàn bà vô tội đã chết, nhưng đó là chuyện của họ. Cũng là chuyện của bạn nếu bị bắt, nhưng thôi, đừng bận tâm chuyện đó. Giờ thì sao?", "status": "final", "note": ""}
+{"key": "events/root:174347/Name", "hash": "dc45d761fc16", "vi": "Bạn đã đánh đắm một tàu buôn", "status": "final", "note": ""}
+{"key": "events/root:174347/Teaser", "hash": "646048f1ea5c", "vi": "Đàn ông, đàn bà vô tội đã chết, nhưng đó là chuyện của họ...", "status": "final", "note": ""}
+{"key": "events/root:174353/Description", "hash": "efe76536a2da", "vi": "Đàn ông, đàn bà vô tội đã chết, nhưng đó là chuyện của họ. Cũng là chuyện của bạn nếu bị bắt, nhưng thôi, đừng bận tâm chuyện đó. Giờ thì sao?", "status": "final", "note": ""}
+{"key": "events/root:174353/Name", "hash": "ed30a2f3e69d", "vi": "Bạn đã đánh đắm một tàu hơi nước chở thuê", "status": "final", "note": ""}
+{"key": "events/root:174353/Teaser", "hash": "646048f1ea5c", "vi": "Đàn ông, đàn bà vô tội đã chết, nhưng đó là chuyện của họ...", "status": "final", "note": ""}
