@@ -275,7 +275,7 @@
 {"key": "events/DefaultEvent:141879/Teaser", "hash": "a5a8a6cbc064", "vi": "Đáng lẽ câu này sẽ cho bạn phông nền Godfall...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:143384/Description", "hash": "b6ad4166d317", "vi": "Cây cối ở Cõi Ngầm cằn cỗi, xác xơ - chắt chiu sự sống bằng lối dị tổng hợp - nhưng táo ở Đảo Thịt Cừu chua gắt, đậm vị, hợp làm rượu záo. Rượu záo? Rượu táo chứ! Thứ này mạnh hơn vẻ ngoài nhiều. Bạn ngả người trên ghế, nhìn qua ô cửa kính chì tới con tàu đang neo an toàn, rồi thấy mình huýt sáo. Chủ quán nở nụ cười thân thiện, lại mài dao phay.", "status": "final", "note": "CHOI-CHU: cây cối ở Cõi Ngầm sống bằng lối dị tổng hợp thay vì quang hợp; CHOI-CHU: giữ trò viết lệch rượu záo rồi tự sửa thành rượu táo"}
 {"key": "events/DefaultEvent:143384/Name", "hash": "4ea9ba41369f", "vi": "Rượu Táo và Cá Dory Hang", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:143384/Teaser", "hash": "99a054efeb55", "vi": "Táo ở Đảo Thịt Cừu hợp làm rượu záo...", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:143384/Teaser", "hash": "99a054efeb55", "vi": "Táo Đảo Thịt Cừu chua gắt, đậm vị, hợp làm rượu záo...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:146911/Description", "hash": "d56739aadb93", "vi": "Bạn không thuộc những lối mòn trên đồi như dân đảo, nên cứ phải leo chứ chẳng đi. Lên tới đỉnh, mồ hôi phủ bóng trên da. Những tảng đá đen đón bạn bằng vẻ dửng dưng trống rỗng. Nếu có chuyện gì diễn ra trên này thì bạn đã đến quá muộn. Dù sao, chuyến leo trèo cũng là dịp tập luyện tốt.", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:146911/Name", "hash": "9920ca2fa6ec", "vi": "Muộn mất rồi", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:146911/Teaser", "hash": "c5639a2c9ce2", "vi": "Bạn chẳng thuộc đường đồi như dân đảo; lên đến đỉnh thì đã quá muộn...", "status": "final", "note": ""}
@@ -317,7 +317,7 @@
 {"key": "events/DefaultEvent:148086/Teaser", "hash": "6d41fd7df78c", "vi": "Của bạn đây! - ", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:149031/Description", "hash": "2eb37c990abd", "vi": "Nhớ thử đổi vật phẩm trên thanh vật phẩm nhanh.", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:149031/Name", "hash": "d99170ff9a3f", "vi": "Giờ bạn đã có mọi thứ có thể có!", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:149031/Teaser", "hash": "9b91d06a9488", "vi": "Thử đổi vật phẩm trên thanh nhanh nhé...", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:149031/Teaser", "hash": "9b91d06a9488", "vi": "Nhớ thử đổi vật phẩm trên thanh vật phẩm nhanh...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:149101/Description", "hash": "3bc15c8aae3e", "vi": "-", "status": "final", "note": "GIU-NGUYEN"}
 {"key": "events/DefaultEvent:149101/Name", "hash": "3bc15c8aae3e", "vi": "-", "status": "final", "note": "GIU-NGUYEN"}
 {"key": "events/DefaultEvent:149101/Teaser", "hash": "3bc15c8aae3e", "vi": "-", "status": "final", "note": "GIU-NGUYEN"}
@@ -475,7 +475,7 @@
 {"key": "events/root:189552/Description", "hash": "55901eb989b3", "vi": "Mưa trong đám tang thật hợp lễ. Cõi Ngầm ban cho buổi chiều này một trong những cơn mưa phùn mỏng manh, u sầu. Giọt nước lấp lánh trên xẻng, quan tài và vầng trán nhợt nhạt của mục sư. Ít dân London còn nhớ cha bạn, nhưng không khí trọng đại - hành trình dài! Cuối cùng được yên nghỉ! - đã kéo đến khá đông người. Những người đưa tang xếp hàng bắt tay bạn. Khi họ lên tiếng, bạn chỉ nghe thấy biển.", "status": "final", "note": ""}
 {"key": "events/root:189552/Name", "hash": "40250ee6cb9c", "vi": "Hài Cốt Người Cha: Bến An Toàn", "status": "final", "note": ""}
 {"key": "events/root:189552/Teaser", "hash": "8abb373d581c", "vi": "Trời mưa trong đám tang thật hợp lễ...", "status": "final", "note": ""}
-{"key": "events/root:189558/Description", "hash": "3cf8344cb923", "vi": "Tiền đổi chủ. Người của Bà Góa cúi chào rồi rời đi. Cha bạn ôm chầm lấy bạn, mừng rỡ. \"Ta có gia đình tuyệt nhất thế gian!\" ông reo lên. Ông quay đi, gục người qua mạn tàu rồi nôn khá nền nã xuống cảng. Ông cười xin lỗi.", "status": "final", "note": ""}
+{"key": "events/root:189558/Description", "hash": "3cf8344cb923", "vi": "Tiền đổi chủ. Người của Góa Phụ cúi chào rồi rời đi. Cha bạn ôm chầm lấy bạn, mừng rỡ. \"Ta có gia đình tuyệt nhất thế gian!\" ông reo lên. Ông quay đi, gục người qua mạn tàu rồi nôn khá nền nã xuống cảng. Ông cười xin lỗi.", "status": "final", "note": ""}
 {"key": "events/root:189558/Name", "hash": "dbb01de791aa", "vi": "Cha Bạn Trở Về", "status": "final", "note": ""}
 {"key": "events/root:189558/Teaser", "hash": "108f56a5e061", "vi": "Tiền đổi chủ...", "status": "final", "note": ""}
 {"key": "events/root:189560/Description", "hash": "50d31650451a", "vi": "Đại diện của Báo Hoa Mai đến gặp bạn trong thư phòng. Bà ta lộng lẫy. Tơ lụa trên người đủ mua một con tàu; châu báu có lẽ mua được cả hòn đảo. Chiếc thiết giáp hạm Hãn Quốc đang nằm ngoài khơi có thể san bằng dinh thự của bạn trong một giờ.", "status": "final", "note": ""}

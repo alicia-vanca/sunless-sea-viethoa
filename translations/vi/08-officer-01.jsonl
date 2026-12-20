@@ -16,13 +16,13 @@
 {"key": "events/ChildBranches:127110/Name", "hash": "7e6ca5c9d61d", "vi": "Tăng Trái Tim", "status": "final", "note": ""}
 {"key": "events/ChildBranches:127111/Description", "hash": "731b37766f06", "vi": "\"Kể tôi nghe một chuyện, tôi sẽ kể chuyện khác. Biển đầy những chuyện kể.\" [Dùng một Bí Mật để tăng Gương, nhưng tối đa là 50.]", "status": "final", "note": ""}
 {"key": "events/ChildBranches:127111/Name", "hash": "f4900c449c46", "vi": "Tăng Gương", "status": "final", "note": ""}
-{"key": "events/ChildBranches:127501/Description", "hash": "fd38436b81dc", "vi": "Bạn đã giấu đủ lâu rồi. [Bộc lộ thân phận! Bạn sẽ được chọn Quá Khứ, Hoài Bão và Danh Xưng mong muốn - đồng thời nhận thêm điểm năng lực chuyên biệt.]", "status": "final", "note": ""}
+{"key": "events/ChildBranches:127501/Description", "hash": "fd38436b81dc", "vi": "Bạn đã giữ kín những bí mật của mình đủ lâu rồi. [Bộc lộ thân phận! Bạn sẽ được chọn Quá Khứ, Hoài Bão và Danh Xưng mong muốn - đồng thời nhận thêm điểm năng lực chuyên biệt.]", "status": "final", "note": ""}
 {"key": "events/ChildBranches:127501/Name", "hash": "9e5ac75da9b5", "vi": "Trả lời ông ta về quá khứ", "status": "final", "note": ""}
 {"key": "events/ChildBranches:127610/Description", "hash": "243cd84a924b", "vi": "Quỷ là kẻ đối thoại thú vị, dù có thể nguy hiểm.", "status": "final", "note": ""}
 {"key": "events/ChildBranches:127610/Name", "hash": "84c4e9534c8b", "vi": "Mời cô ta dùng bữa trong khoang thuyền trưởng", "status": "final", "note": ""}
 {"key": "events/ChildBranches:127622/Description", "hash": "1dff862ae7a4", "vi": "\"Thuyền trưởng sẵn sàng chưa? Có thể đau đấy.\" [Dùng một Bí Mật để tăng Sắt, trừ khi chỉ số đã trên 100. Có thể đau: không chọn được nếu bạn bị thương nặng.]", "status": "final", "note": ""}
 {"key": "events/ChildBranches:127622/Name", "hash": "90f4bfd8abd6", "vi": "Tăng Sắt", "status": "final", "note": ""}
-{"key": "events/ChildBranches:127624/Description", "hash": "fd38436b81dc", "vi": "Bạn đã giấu đủ lâu rồi. [Bộc lộ thân phận! Bạn sẽ được chọn Quá Khứ, Hoài Bão và Danh Xưng mong muốn - đồng thời nhận thêm điểm năng lực chuyên biệt.]", "status": "final", "note": ""}
+{"key": "events/ChildBranches:127624/Description", "hash": "fd38436b81dc", "vi": "Bạn đã giữ kín những bí mật của mình đủ lâu rồi. [Bộc lộ thân phận! Bạn sẽ được chọn Quá Khứ, Hoài Bão và Danh Xưng mong muốn - đồng thời nhận thêm điểm năng lực chuyên biệt.]", "status": "final", "note": ""}
 {"key": "events/ChildBranches:127624/Name", "hash": "94e79f814706", "vi": "Trả lời câu hỏi về quá khứ", "status": "final", "note": ""}
 {"key": "events/ChildBranches:127625/Description", "hash": "a2d2d64545a0", "vi": "\"Trong khoang thuyền trưởng ấy à? Được thôi. Nhưng món tráng miệng phải là kem tuyết cà phê. Sao? Tôi thích kem tuyết cà phê. Không có kem tuyết thì khỏi ăn tối. Xin phép nhé. Lại có người bốc cháy rồi.\"", "status": "final", "note": ""}
 {"key": "events/ChildBranches:127625/Name", "hash": "e9a51b18cb6d", "vi": "Mời dùng bữa cùng mình", "status": "final", "note": ""}

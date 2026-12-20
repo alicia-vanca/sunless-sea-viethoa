@@ -41,6 +41,13 @@ Số mục và từ dưới đây tính lũy kế từ sau G2. Cột câu trùng
 - Lượt rà bổ sung ngày 20/12 đã đọc đủ 408 cảnh báo thuật ngữ trên 330 khóa. Mục 180458 nói về người em gái nhờ tìm nỗi ân hận của anh mình. Mục 240996 cấp đúng vật phẩm 105976 nên lời kể và dòng mồi cùng dùng Rương Dài. Các dòng mồi 176028, 179008, 239728, 239755, 239988, 245698 và 256266 đã được chỉnh để giữ tên riêng, thế bài và chi tiết nhận diện. Những trường hợp còn lại dùng nghĩa thường, cách gọi rút gọn hoặc cách diễn đạt phù hợp với ngữ cảnh.
 - 16 nhóm `INCONSISTENT_TM`, bốn lỗi xuống dòng, một lỗi thẻ, một dòng mồi quá dài và một chuỗi chưa dịch đều thuộc các lô đang mở. Đã ghi nhận để rà ở G3 của từng lô, chưa sửa chéo tệp đang do nhóm khác sở hữu.
 
+### Mốc 50
+
+- Đã đối chiếu 50 lô gồm các lô 1–40 và 42–51. Cả 9.919 khóa và 167.610 từ nguồn đều khớp mốc ban đầu. Cộng thêm 391 khóa đã duyệt ở G2, kho dịch có 10.310 khóa đã chốt.
+- Trong 2.441 cảnh báo thuật ngữ, 618 lượt thuộc nháp. Với phần đã duyệt, 1.003 lượt khớp cả mã băm, bản dịch và danh sách từ đã rà ở mốc trước. Đã đọc 820 lượt còn lại trên 629 khóa. Đối thoại 230619 xác nhận Góa Phụ là cách gọi tắt của Góa Phụ Nhã Nhặn. Tại Hãn Quốc, tên gọi tắt của Thị Tộc Báo chỉ một phe. Lựa chọn 183787 nhắc tới Sợi Thần Kinh có thể đem bán.
+- Đã hiệu đính 19 mục trong tám lô, gồm cả sáu lần chọn bộc lộ thân phận và hai kết quả trở lại buồng Thợ Cơ Khí. Sau sửa, các mục này đều khớp những câu gốc trùng trong phần đã chốt và không có lỗi kỹ thuật.
+- Trong 15 nhóm câu trùng dịch khác nhau, bốn nhóm chỉ gồm mục đã chốt. Mục 150943 dùng chữ cái đầu trong dòng mồi của danh sách 16 tên. Hai mục 131645 và 131788 giữ nguyên lệnh đổi địa hình ở phần mô tả, dòng mồi diễn đạt ngắn bằng lời. Mục 138796 gọi tên Phương Bắc, còn 176755 và 178365 chỉ hướng đi trong rừng. Các nhóm còn lại có bản nháp, được chuyển về từng lô để đối chiếu trước khi duyệt. Hai cảnh báo sót tiếng Anh và ba dòng mồi dài đều thuộc lô đang mở.
+
 ## Kiểm tra trong game
 
 Ở bản thử đến lô 12, đã đối chiếu 1.734 mục đã duyệt với bản cài và mở bản lưu ở Tháp Thợ Săn. Ở độ phân giải 1920 × 1080, sáu chức vụ, tiêu đề nhóm trong nhật ký, mô tả Hoài Bão và Dặn Dò Thuyền Trưởng đều hiện đủ dấu, không tràn khung. Một số nhãn cố định như tên thẻ vẫn còn tiếng Anh. Bốn tệp lưu và thiết lập giữ nguyên mã băm sau lần thử này.

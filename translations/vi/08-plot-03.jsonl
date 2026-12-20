@@ -125,7 +125,7 @@
 {"key": "events/DefaultEvent:165949/Teaser", "hash": "6b807e46d8da", "vi": "\"Thự chú ý của Muối,\" nó khăng khăng nói...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:165950/Description", "hash": "3ca6f23f5f46", "vi": "Gương mặt nhân sư phía bắc gần như chẳng còn gì, nhưng Kẻ Lạc Loài Xà Cừ vẫn cắm cúi trèo lên. Tới đỉnh, nó dừng lại, rồi lộn mình trên không - một vòng cung chuẩn như vẽ bằng com pa, lao thẳng vào lòng biển tối. Nó biến mất, nước chỉ khẽ tõm một tiếng.\r\n\r\nBạn đợi. Chẳng có gì phải lo. Hẳn nó thở được dưới nước. Bạn đợi thêm. Đã có chút lo, trong vòng lễ độ cho phép. Đợi thêm nữa, nỗi lo hiện hình thành một đám thủy thủ tình cờ tụ lại bên lan can - tình cờ thôi, vì nào ai chịu nhận mình bận lòng vì số phận một Người Cao Su.\r\n\r\nNgười Cao Su trồi lên! Nó bước từng bậc lên cầu tàu, hân hoan và trịnh trọng như cha xứ bước lên bục giảng. Trong tay nó là một quân cờ bằng Đá Nhân Sư, giơ cao quá đầu... \"Nguyên Lý,\" nó thở khò khè.", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:165950/Name", "hash": "0c8b2ae8ecff", "vi": "Vẻ duyên dáng bất ngờ", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:165950/Teaser", "hash": "e759f8ae1963", "vi": "Mặt nhân sư phía bắc gần tan hết, nó vẫn cặm cụi trèo lên...", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:165950/Teaser", "hash": "e759f8ae1963", "vi": "Mặt nhân sư gần tan hết, Kẻ Lạc Loài Xà Cừ vẫn cố trèo lên...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:166081/Description", "hash": "f9cc203c4890", "vi": "\"Chỗ đó duyên dáng làm sao! Nếu thích da thịt và tiếng hét. Mà tôi thích cả hai, nên cảm ơn nhiều lắm.\"", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:166081/Name", "hash": "efc52f7c0a81", "vi": "Tiếng sấm xa", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:166081/Teaser", "hash": "a1d3a9004bd0", "vi": "\"Chỗ đó duyên dáng làm sao! - ", "status": "final", "note": ""}
@@ -225,7 +225,7 @@
 {"key": "events/DefaultEvent:175341/Teaser", "hash": "3372c69f1798", "vi": "Xem ra dân Chelonate cũng biết đến Polythreme...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:181986/Description", "hash": "f9bb1d3f3290", "vi": "Con Blemmigan bò lên mặt Sư Tử Muối phía bắc, luồn những tua mảnh vào tận khe nứt nhỏ nhất, cứ thế tiến về doanh trại của những Kẻ Phá Dỡ. Bạn bỏ nó lại, đang mò mẫm lần dây buộc lều trong tiếng ríu rít khe khẽ.", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:181986/Name", "hash": "2f5c3b0d13ce", "vi": "Đánh hơi thấy mùi quen chăng?", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:181986/Teaser", "hash": "0fc730f06580", "vi": "Con Blemmigan bò lên mặt sư tử phía bắc, luồn tua vào khe đá...", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:181986/Teaser", "hash": "0fc730f06580", "vi": "Blemmigan bò lên mặt Sư Tử Muối, lần tới trại những Kẻ Phá Dỡ...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:182147/Description", "hash": "d4b4938ad5ec", "vi": "\"Qua khỏi Cổng sẽ có lắm kẻ thèm khát. Tôi chẳng biết những thứ này hữu dụng đến đâu - nhưng vẫn có thể hy vọng. Giờ thì, thứ khác...\"", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:182147/Teaser", "hash": "6c88d9b698d7", "vi": "\"Qua khỏi Cổng sẽ có lắm kẻ thèm khát...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:182527/Description", "hash": "6930a752c825", "vi": "Ghi lại hoạt động của những Kẻ Phá Dỡ, dù chẳng đáng là bao. Viết về đá và im lặng.", "status": "final", "note": ""}
