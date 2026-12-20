@@ -6,7 +6,7 @@ import pytest
 
 import ui_catalog
 from store import Entry
-from ui_catalog import (Occurrence, compile_catalog, compile_scoped_catalog,
+from ui_catalog import (Occurrence, compile_catalog, compile_global_catalog, compile_scoped_catalog,
                         index_sources, write_catalog, write_scoped_catalog)
 from units import unit_hash
 
@@ -56,6 +56,24 @@ def test_scoped_catalog_writes_path_source_target_and_rejects_unscoped(tmp_path)
     with pytest.raises(ValueError, match="DLL"):
         compile_scoped_catalog(sources, {a.key: a, b.key: b},
                                {"asset/ui:1": {"key": a.key, "path": "Menu/Choice"}})
+
+
+def test_global_catalog_accepts_only_pure_ui_dll_literals():
+    sources = index_sources([Occurrence("dll/Game:1", "A"), Occurrence("dll/Game:2", "B")])
+    a, b = example("A", "Á"), example("B", "Ƃ")
+    rows, skipped = compile_global_catalog(
+        sources, {a.key: a, b.key: b},
+        [{"key": a.key, "location": "dll/Game:1", "category": "ui"},
+         {"key": b.key, "location": "dll/Game:2", "category": "mixed"}])
+    assert rows == [("@global", "A", "Á")] and skipped == [b.key]
+
+
+def test_global_catalog_skips_prefab_literals():
+    entry = example("A", "Á")
+    rows, skipped = compile_global_catalog(
+        index_sources([Occurrence("asset/scene:1", "A")]), {entry.key: entry},
+        [{"key": entry.key, "location": "asset/scene:1", "category": "ui"}])
+    assert rows == [] and skipped == []
 
 
 @pytest.mark.parametrize("src,vi", [("A", ""), ("A", "A"), ("a\nb", "a b"),

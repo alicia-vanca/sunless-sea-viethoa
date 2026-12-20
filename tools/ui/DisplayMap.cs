@@ -62,7 +62,7 @@ namespace VietHoa
                 var path = Decode(parts[0]);
                 var source = Decode(parts[1]);
                 var target = Decode(parts[2]);
-                if (String.IsNullOrWhiteSpace(path) || path.Split('/').Any(String.IsNullOrWhiteSpace)
+                if (String.IsNullOrWhiteSpace(path) || (path != "@global" && path.Split('/').Any(String.IsNullOrWhiteSpace))
                     || String.IsNullOrWhiteSpace(source) || String.IsNullOrWhiteSpace(target)
                     || path.Contains("\0") || source.Contains("\0") || target.Contains("\0")
                     || !unique.Add(path + "\0" + source))
@@ -93,6 +93,8 @@ namespace VietHoa
             Dictionary<string, string> translations;
             exact.TryGetValue(value, out translations);
             if (translations == null && patterns.Count == 0) return value;
+            string global;
+            if (translations != null && translations.TryGetValue("@global", out global)) return global;
             string scope = path.Replace("(Clone)", "");
             for (int start = 0; start >= 0; )
             {

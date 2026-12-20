@@ -265,6 +265,41 @@ def write_scoped_catalog(path: Path, rows: Iterable[tuple[str, str, str]]) -> No
     path.write_bytes(data)
 
 
+def compile_global_catalog(sources: dict[str, Source], store: dict[str, Entry],
+                          classifications: Iterable[dict]) -> tuple[list[tuple[str, str, str]], list[str]]:
+    """Select DLL literals proven to be display text at every observed use site.
+
+    Global rows are deliberately limited to keys whose classification is exclusively
+    ``ui`` and which have no prefab occurrence. Mixed or uncertain literals remain
+    out of the release table until a concrete control path is recorded.
+    """
+    by_key = defaultdict(list)
+    for row in classifications:
+        by_key[row["key"]].append(row)
+    rows, skipped = [], []
+    for key, entry in store.items():
+        unit = sources.get(key)
+        if unit is None or unit_hash(unit.src) != entry.hash or key != entry.key:
+            raise ValueError(f"{key} thiếu nguồn hoặc sai mã băm")
+        if any(loc.startswith("asset/") for loc in unit.locations):
+            continue
+        sites = by_key.get(key, [])
+        if not sites or any(site.get("category") != "ui" for site in sites):
+            if sites: skipped.append(key)
+            continue
+        if entry.status not in {"reviewed", "final"} or "TERM?" in entry.note:
+            raise ValueError(f"{key} chưa duyệt")
+        if not entry.vi.strip() or unicodedata.normalize("NFC", entry.vi) != entry.vi:
+            raise ValueError(f"{key} trống hoặc chưa chuẩn hoá NFC")
+        if entry.vi == unit.src:
+            if "GIU-NGUYEN" not in entry.note.split("; "):
+                raise ValueError(f"{key} chưa dịch")
+            continue
+        validator = translate_partial_tokens if "UI-PART" in entry.note.split("; ") else translate_tokens
+        rows.append(("@global", unit.src, validator(unit.src, entry.vi, key)))
+    return rows, skipped
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("command", choices=["extract", "build"])
@@ -275,6 +310,8 @@ def main():
     parser.add_argument("--work", type=Path, default=ROOT / "work/ui")
     parser.add_argument("--out", type=Path, default=ROOT / "build/ui/labels.tsv")
     parser.add_argument("--paths", type=Path, help="work/ui/prefab-paths.json cho lệnh build-scoped")
+    parser.add_argument("--classification", type=Path,
+                        help="work/ui-uses/classification.jsonl để thêm literal DLL chỉ dùng ở UI")
     parser.add_argument("--allow-unscoped", action="store_true",
                         help="bỏ qua khóa DLL chưa có phạm vi, chỉ dùng khi khảo sát")
     parser.add_argument("--scoped", action="store_true", help="ghi bảng ba cột có phạm vi")
@@ -295,6 +332,12 @@ def main():
             paths = json.loads(args.paths.read_text(encoding="utf-8"))
             rows, missing = compile_scoped_catalog(sources, store, paths,
                                                    allow_unscoped=args.allow_unscoped)
+            if args.classification:
+                classifications = [json.loads(line) for line in
+                                   args.classification.read_text(encoding="utf-8").splitlines() if line]
+                global_rows, skipped = compile_global_catalog(sources, store, classifications)
+                rows.extend(global_rows)
+                print(f"Thêm {len(global_rows)} literal UI dùng chung; bỏ qua {len(skipped)} khóa hỗn hợp/không chắc")
             write_scoped_catalog(args.out, rows)
             print(f"Đã ghi {len(rows)} dòng có phạm vi tại {args.out}; bỏ qua {len(missing)} khóa DLL")
         else:
