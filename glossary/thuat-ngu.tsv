@@ -272,7 +272,7 @@ Eater of Names	Kẻ Ăn Tên	sinh-vat	Quái vật nuốt tên gọi. Dịch ngh�
 Undergalley	Tàu Lặn Chèo	vat-pham	Loại tàu lặn của hải tặc (Corsair Undergalley → Tàu Lặn Chèo Hải Tặc). Dịch nghĩa (galley chạy dưới nước)	approved	
 Putterpony	Putterpony	vat-pham	Loại tàu lặn nhỏ lạch bạch. Từ ghép bịa, giữ	approved	
 Snaplamprey	Snaplamprey	khai-niem	Một trò chơi bài có luật riêng. Tên trò chơi bịa, giữ	approved	
-Postal Rat	Chuột Đưa Thư	sinh-vat	Chuột làm nghề đưa thư	approved	
+Postal Rat	Chuột Đưa Thư	sinh-vat	Chuột làm nghề đưa thư XUNG-HO: Chuột Đưa Thư xưng tôi, gọi thuyền trưởng, lời kể dùng hắn.	approved	
 Pirate-King	Vua Hải Tặc	chuc-danh	Danh hiệu kẻ cầm đầu hải tặc ở Đảo Mèo (Leopold, Pirate-King of the Isle of Cats)	approved	
 Unfinished Pirates	Hải Tặc Dở Dang	phe	Đám hải tặc thây ma chưa chết hẳn, đối thủ giao chiến	approved	
 Adventuress	Nữ Phiêu Lưu	nhan-vat	Gọi tắt của Delightful Adventuress (sĩ quan pháo, tăng Sắt và Mạng Che). Danh từ gốc cho các danh hiệu "... Adventuress". Chỉ áp khi viết hoa là danh hiệu	approved	
@@ -1552,3 +1552,18 @@ blackspore	bào tử đen	vat-pham	Thứ bào tử được dùng để bớt m�
 braising-alembic	Bình Chưng Cất Hầm Om	vat-pham	Dụng cụ giả kim trong bếp của người đầu bếp quấn băng.	approved	
 athanor-stove	Lò Athanor	vat-pham	Bếp dùng lò luyện kim loại của nhà giả kim.	approved	
 eden-fungus	nấm eden	sinh-vat	Nấm dùng trong món ăn trên tàu.	approved	
+Slowcake's Exceptionals	Danh nhân của Slowcake	vat-pham	Cuốn danh bạ những nhân vật nổi tiếng dùng để phân loại thư.	approved	
+Dignified Lady	Quý Bà Đoan Trang	nhan-vat		approved	
+Contraband	Hàng Lậu	vat-pham		approved	
+the Post	Bưu Vụ	phe		approved	
+astrolabe	thiên bàn	vat-pham		approved	
+Dean of Cryptotheology	Trưởng Khoa Mật Thần Học	chuc-danh		approved	
+Nevercold Brass	Đồng Thau Không Nguội	vat-pham	Hợp kim ở Địa Ngục.	approved	
+Avid Gloves	Găng Háu Ăn	vat-pham		approved	
+Nocturnal movement	phong trào Dạ Hành	phe		approved	
+Over-Secretary in Charge of Cultural Conspiracy	Tổng Thư Ký Phụ Trách Âm Mưu Văn Hóa	chuc-danh		approved	
+Carnelian Clarion	Carnelian Clarion	vat-pham		approved	
+Taiman	Taimen	phe	Cách viết khác của tên Thị Tộc Taimen trên lá cờ ở Cảng Carnelian.	approved	
+Master of Footage	Quan Đo Đất	chuc-danh	Người phân chỗ cho các quầy ở Chợ Xanh.	approved	
+The Dauntless Trimaran	Chiếc thuyền ba thân bất khuất	vat-pham	Vở kịch Khả Hãn ưa thích.	approved	
+airag	rượu sữa ngựa airag	vat-pham	Thức uống lên men của Hãn Quốc.	approved	
