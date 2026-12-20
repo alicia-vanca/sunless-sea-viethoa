@@ -6,7 +6,8 @@ import pytest
 
 import ui_catalog
 from store import Entry
-from ui_catalog import Occurrence, compile_catalog, index_sources, write_catalog
+from ui_catalog import (Occurrence, compile_catalog, compile_scoped_catalog,
+                        index_sources, write_catalog, write_scoped_catalog)
 from units import unit_hash
 
 
@@ -38,6 +39,23 @@ def test_compile_preserves_bom_free_multiline_table(tmp_path):
     write_catalog(dest, mapping)
     pair = dest.read_bytes().rstrip(b"\n").split(b"\t")
     assert [base64.b64decode(x, validate=True).decode() for x in pair] == [source, target]
+
+
+def test_scoped_catalog_writes_path_source_target_and_rejects_unscoped(tmp_path):
+    sources = index_sources([Occurrence("asset/ui:1", "A"), Occurrence("dll/Game:2", "B")])
+    a, b = example("A", "Á"), example("B", "Ƃ")
+    rows, missing = compile_scoped_catalog(
+        sources, {a.key: a, b.key: b},
+        {"asset/ui:1": {"key": a.key, "path": "Menu/Choice"}},
+        allow_unscoped=True)
+    assert rows == [("Menu/Choice", "A", "Á")] and missing == [b.key]
+    out = tmp_path / "scoped.tsv"
+    write_scoped_catalog(out, rows)
+    fields = out.read_bytes().rstrip(b"\n").split(b"\t")
+    assert [base64.b64decode(x, validate=True).decode() for x in fields] == ["Menu/Choice", "A", "Á"]
+    with pytest.raises(ValueError, match="DLL"):
+        compile_scoped_catalog(sources, {a.key: a, b.key: b},
+                               {"asset/ui:1": {"key": a.key, "path": "Menu/Choice"}})
 
 
 @pytest.mark.parametrize("src,vi", [("A", ""), ("A", "A"), ("a\nb", "a b"),

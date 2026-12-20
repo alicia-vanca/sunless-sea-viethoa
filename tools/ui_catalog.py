@@ -202,6 +202,52 @@ def write_catalog(path: Path, mapping: dict[str, str]) -> None:
     path.write_bytes(data)
 
 
+def compile_scoped_catalog(sources: dict[str, Source], store: dict[str, Entry],
+                           prefab_paths: dict[str, dict], *, allow_unscoped: bool = False
+                           ) -> tuple[list[tuple[str, str, str]], list[str]]:
+    """Biên dịch bảng ba cột có phạm vi đường dẫn cho từng vị trí prefab.
+
+    Chuỗi chỉ xuất hiện trong DLL chưa có đường dẫn đối tượng giao diện thì không được
+    đưa vào bảng. Mặc định báo lỗi để gói phát hành không vô tình thay chữ toàn cục.
+    ``allow_unscoped`` chỉ dành cho bản khảo sát và trả về danh sách khóa bị bỏ qua.
+    """
+    rows = []
+    missing = []
+    for key, entry in store.items():
+        unit = sources.get(key)
+        if unit is None or unit_hash(unit.src) != entry.hash or key != entry.key:
+            raise ValueError(f"{key} thiếu nguồn hoặc sai mã băm")
+        if entry.status not in {"reviewed", "final"} or "TERM?" in entry.note:
+            raise ValueError(f"{key} chưa duyệt")
+        if not entry.vi.strip() or unicodedata.normalize("NFC", entry.vi) != entry.vi:
+            raise ValueError(f"{key} trống hoặc chưa chuẩn hoá NFC")
+        if entry.vi == unit.src:
+            if "GIU-NGUYEN" not in entry.note.split("; "):
+                raise ValueError(f"{key} chưa dịch")
+            continue
+        locations = [loc for loc in unit.locations if loc.startswith("asset/")]
+        if not locations:
+            missing.append(key)
+            continue
+        for location in locations:
+            info = prefab_paths.get(location)
+            if not info or info.get("key") != key or not info.get("path"):
+                raise ValueError(f"{key} thiếu phạm vi prefab tại {location}")
+            rows.append((info["path"], unit.src, translate_tokens(unit.src, entry.vi, key)))
+    if missing and not allow_unscoped:
+        raise ValueError(f"{len(missing)} khóa DLL chưa có phạm vi runtime, bắt đầu ở {missing[0]}")
+    return rows, missing
+
+
+def write_scoped_catalog(path: Path, rows: Iterable[tuple[str, str, str]]) -> None:
+    """Ghi scope, nguồn và đích, mỗi trường UTF-8 base64."""
+    path.parent.mkdir(exist_ok=True, parents=True)
+    def encode(text):
+        return base64.b64encode(text.encode("utf-8"))
+    data = b"".join(b"\t".join(encode(value) for value in row) + b"\n" for row in rows)
+    path.write_bytes(data)
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("command", choices=["extract", "build"])
@@ -211,6 +257,10 @@ def main():
     parser.add_argument("--store", type=Path, default=ROOT / "translations/ui")
     parser.add_argument("--work", type=Path, default=ROOT / "work/ui")
     parser.add_argument("--out", type=Path, default=ROOT / "build/ui/labels.tsv")
+    parser.add_argument("--paths", type=Path, help="work/ui/prefab-paths.json cho lệnh build-scoped")
+    parser.add_argument("--allow-unscoped", action="store_true",
+                        help="bỏ qua khóa DLL chưa có phạm vi, chỉ dùng khi khảo sát")
+    parser.add_argument("--scoped", action="store_true", help="ghi bảng ba cột có phạm vi")
     args = parser.parse_args()
     sources = index_sources(extract_sources(args.game))
     store = load_store(args.store)
@@ -222,9 +272,18 @@ def main():
             "".join(json.dumps(e, ensure_ascii=False) + "\n" for e in entries), encoding="utf-8", newline="\n")
         print(f"{len(entries)} chuỗi, {sum(len(e['locations']) for e in entries)} vị trí")
     else:
-        result = compile_catalog(sources, store)
-        write_catalog(args.out, result)
-        print(f"Đã ghi {len(result)} bản dịch tại {args.out}")
+        if args.scoped:
+            if not args.paths:
+                raise ValueError("build-scoped cần --paths")
+            paths = json.loads(args.paths.read_text(encoding="utf-8"))
+            rows, missing = compile_scoped_catalog(sources, store, paths,
+                                                   allow_unscoped=args.allow_unscoped)
+            write_scoped_catalog(args.out, rows)
+            print(f"Đã ghi {len(rows)} dòng có phạm vi tại {args.out}; bỏ qua {len(missing)} khóa DLL")
+        else:
+            result = compile_catalog(sources, store)
+            write_catalog(args.out, result)
+            print(f"Đã ghi {len(result)} bản dịch tại {args.out}")
 
 
 if __name__ == "__main__":
