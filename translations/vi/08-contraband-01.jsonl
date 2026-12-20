@@ -1,0 +1,30 @@
+{"key": "events/ChildBranches:138714/Description", "hash": "e8a07387682f", "vi": "Con tàu này không có chỗ cho Nhện Sầu.", "status": "final", "note": ""}
+{"key": "events/ChildBranches:138714/Name", "hash": "383f56c3253a", "vi": "Ném chúng xuống biển!", "status": "final", "note": ""}
+{"key": "events/ChildBranches:138715/Description", "hash": "5311e625d9cf", "vi": "Còn thủy thủ đoàn thì có lẽ không vui đến thế.", "status": "final", "note": ""}
+{"key": "events/ChildBranches:138715/Name", "hash": "607d85a222f7", "vi": "Làm vui lòng đầu bếp", "status": "final", "note": ""}
+{"key": "events/ChildBranches:138904/Description", "hash": "b553432c6c30", "vi": "Vẫn là một chiếc thùng niêm kín, đựng thứ chắc chắn không phải trứng Nhện Sầu. Thật nhẹ nhõm. Hay chỉ là bạn gặp may? Dù thế nào, chúng cũng đã đến nơi. Bạn cũng vậy.", "status": "final", "note": ""}
+{"key": "events/ChildBranches:138904/Name", "hash": "3915e5045856", "vi": "Giao Đồ Lặt Vặt cho người đang chờ", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:167910/Description", "hash": "d0410e705f27", "vi": "Nếu biết, chúng sẽ phải bơi rất lâu mới tới nơi. Tiếc là chúng chẳng chịu đi nếu chưa giãy giụa đôi chút.", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:167910/Name", "hash": "e032183b9ec6", "vi": "Nhện Sầu có biết bơi không?", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:167910/Teaser", "hash": "03a4e6f351a8", "vi": "Nếu vậy, chúng sẽ phải bơi rất lâu mới tới nơi...", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:167911/Description", "hash": "2b57e3584e1d", "vi": "Thủy thủ đoàn sẽ chấp nhận. Miễn là lấy túi nọc độc ra trước. Họ đã thấy chuyện gì xảy ra với một thủy thủ bị Nhện Sầu chích.", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:167911/Name", "hash": "808dd86cebcb", "vi": "Nếu có ai hỏi, cứ bảo là món ăn ngoại quốc.", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:167911/Teaser", "hash": "6bc231436129", "vi": "Thủy thủ đoàn sẽ chấp nhận...", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:168213/Description", "hash": "595a25d66af2", "vi": "Địa chỉ trên thùng là gì nhỉ? Cung Điện Đóng Cửa à? Nghĩ lại thì cũng chẳng quan trọng.", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:168213/Name", "hash": "042f091b333b", "vi": "Giờ là chuyện của người khác rồi", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:168213/Teaser", "hash": "b1d885016f6b", "vi": "Địa chỉ trên thùng là gì nhỉ?", "status": "final", "note": ""}
+{"key": "events/RareDefaultEvent:168214/Description", "hash": "fcffbf5a6f36", "vi": "Địa chỉ trên thùng là gì nhỉ? Học Viện Summerset à? Nghĩ lại thì cũng chẳng quan trọng.", "status": "final", "note": ""}
+{"key": "events/RareDefaultEvent:168214/Name", "hash": "042f091b333b", "vi": "Giờ là chuyện của người khác rồi", "status": "final", "note": ""}
+{"key": "events/RareDefaultEvent:168214/Teaser", "hash": "b1d885016f6b", "vi": "Địa chỉ trên thùng là gì nhỉ?", "status": "final", "note": ""}
+{"key": "events/SuccessEvent:167912/Description", "hash": "55fc67a3bc30", "vi": "Nếu biết, chúng sẽ phải bơi rất lâu mới tới nơi.", "status": "final", "note": ""}
+{"key": "events/SuccessEvent:167912/Name", "hash": "e032183b9ec6", "vi": "Nhện Sầu có biết bơi không?", "status": "final", "note": ""}
+{"key": "events/SuccessEvent:167912/Teaser", "hash": "03a4e6f351a8", "vi": "Nếu vậy, chúng sẽ phải bơi rất lâu mới tới nơi...", "status": "final", "note": ""}
+{"key": "events/SuccessEvent:167913/Description", "hash": "f5adbd3aa49e", "vi": "Thủy thủ đoàn sẽ chấp nhận. Miễn là lấy túi nọc độc ra trước.", "status": "final", "note": ""}
+{"key": "events/SuccessEvent:167913/Name", "hash": "808dd86cebcb", "vi": "Nếu có ai hỏi, cứ bảo là món ngoại quốc", "status": "final", "note": ""}
+{"key": "events/SuccessEvent:167913/Teaser", "hash": "6bc231436129", "vi": "Thủy thủ đoàn sẽ chấp nhận...", "status": "final", "note": ""}
+{"key": "events/root:167909/Description", "hash": "7e52f47f4388", "vi": "Khi chiếc thùng từ Rạn Cứu Thế nổ tung, tràn ra cả ổ Nhện Sầu nở sớm... chuyện đó cũng chẳng hoàn toàn bất ngờ.", "status": "final", "note": ""}
+{"key": "events/root:167909/Name", "hash": "80f0a5e2ca38", "vi": "Đồ Lặt Vặt? Chỉ Thế Thôi?", "status": "final", "note": ""}
+{"key": "events/root:167909/Teaser", "hash": "bc580c03c60d", "vi": "Thùng từ Rạn Cứu Thế nổ tung, tràn ra cả ổ Nhện Sầu nở sớm...", "status": "final", "note": ""}
+{"key": "events/root:168212/Description", "hash": "78fe8bb7c1ab", "vi": "Người đàn ông đang chờ không phải tín đồ giáo phái. Chỉ là một người dân bình thường khác. Đeo một chiếc bịt mắt bằng lụa. Vài năm nữa, có lẽ ai cũng sẽ đeo chúng.", "status": "final", "note": ""}
+{"key": "events/root:168212/Name", "hash": "6d2d3514a048", "vi": "Đồ Lặt Vặt. Chỉ Thế Thôi.", "status": "final", "note": ""}
+{"key": "events/root:168212/Teaser", "hash": "c8a961a56d69", "vi": "Người đàn ông đang chờ không phải tín đồ giáo phái...", "status": "final", "note": ""}
