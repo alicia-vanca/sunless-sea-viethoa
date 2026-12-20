@@ -124,7 +124,7 @@ def verify_baseline(path: Path, sources: dict[str, Source], selected_keys: Itera
                          f"({expected.get(first, 'thiếu')} → {actual.get(first, 'thiếu')}).")
 
 
-def translate_tokens(src: str, vi: str, key: str) -> str:
+def _translate_tokens(src: str, vi: str, key: str, *, allow_partial: bool = False) -> str:
     def signature(text, allow_contacts):
         stack = []
         fields = Counter()
@@ -149,13 +149,19 @@ def translate_tokens(src: str, vi: str, key: str) -> str:
                         raise ValueError(f"{key} chưa hỗ trợ địa chỉ nằm trong thuộc tính thẻ")
                     name = match["tag_name"].lower()
                     if token.startswith("</"):
-                        if not stack or stack.pop() != name:
+                        if not stack:
+                            if allow_partial:
+                                parts.extend((fields, token))
+                                fields = Counter()
+                                continue
+                            raise ValueError(f"{key} thẻ đóng sai thứ tự: {token}")
+                        if stack.pop() != name:
                             raise ValueError(f"{key} thẻ đóng sai thứ tự: {token}")
                     elif name not in VOID_TAGS and not token.endswith("/>"):
                         stack.append(name)
                 parts.extend((fields, token))
                 fields = Counter()
-        if stack:
+        if stack and not allow_partial:
             raise ValueError(f"{key} thiếu thẻ đóng: {stack[-1]}")
         parts.append(fields)
         return parts, contacts
@@ -169,6 +175,15 @@ def translate_tokens(src: str, vi: str, key: str) -> str:
     return MARKUP.sub(
         lambda match: contacts[match[0]].popleft() if match[0] in CONTACT_FIELDS else match[0], vi
     )
+
+
+def translate_tokens(src: str, vi: str, key: str) -> str:
+    return _translate_tokens(src, vi, key)
+
+
+def translate_partial_tokens(src: str, vi: str, key: str) -> str:
+    """Validate a fragment whose markup is closed by an adjacent UI literal."""
+    return _translate_tokens(src, vi, key, allow_partial=True)
 
 
 def compile_catalog(sources: dict[str, Source], store: dict[str, Entry]) -> dict[str, str]:
@@ -186,7 +201,8 @@ def compile_catalog(sources: dict[str, Source], store: dict[str, Entry]) -> dict
             if "GIU-NGUYEN" not in e.note.split("; "):
                 raise ValueError(f"{key} chưa dịch")
             continue
-        result[unit.src] = translate_tokens(unit.src, e.vi, key)
+        validator = translate_partial_tokens if "UI-PART" in e.note.split("; ") else translate_tokens
+        result[unit.src] = validator(unit.src, e.vi, key)
     missing = [key for key, unit in sources.items() if key not in store
                and any(loc.startswith("asset/") for loc in unit.locations)]
     if missing:
@@ -229,11 +245,12 @@ def compile_scoped_catalog(sources: dict[str, Source], store: dict[str, Entry],
         if not locations:
             missing.append(key)
             continue
+        validator = translate_partial_tokens if "UI-PART" in entry.note.split("; ") else translate_tokens
         for location in locations:
             info = prefab_paths.get(location)
             if not info or info.get("key") != key or not info.get("path"):
                 raise ValueError(f"{key} thiếu phạm vi prefab tại {location}")
-            rows.append((info["path"], unit.src, translate_tokens(unit.src, entry.vi, key)))
+            rows.append((info["path"], unit.src, validator(unit.src, entry.vi, key)))
     if missing and not allow_unscoped:
         raise ValueError(f"{len(missing)} khóa DLL chưa có phạm vi runtime, bắt đầu ở {missing[0]}")
     return rows, missing

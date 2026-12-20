@@ -104,6 +104,22 @@ def test_copy_only_contact_data_from_installed_source():
         compile_catalog(sources, {e.key: e})
 
 
+def test_partial_markup_fragments_can_be_validated_when_marked():
+    opening = example("Your score is <b>", "Điểm của bạn là <b>", note="UI-PART")
+    closing = example("</b> points", "</b> điểm", note="UI-PART")
+    sources = index_sources([Occurrence("asset/scene:1", "Your score is <b>"),
+                             Occurrence("asset/scene:2", "</b> points")])
+    assert compile_catalog(sources, {opening.key: opening, closing.key: closing}) == {
+        "Your score is <b>": "Điểm của bạn là <b>", "</b> points": "</b> điểm"
+    }
+
+
+def test_partial_markup_requires_explicit_marker():
+    entry = example("</b> points", "</b> điểm")
+    with pytest.raises(ValueError):
+        compile_catalog(index_sources([Occurrence("asset/scene:1", "</b> points")]), {entry.key: entry})
+
+
 def test_cannot_change_link_or_introduce_an_unbound_field():
     source = "Link: https://example.org/page"
     sources = index_sources([Occurrence("asset/scene:1", source)])
