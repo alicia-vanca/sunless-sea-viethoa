@@ -1,0 +1,35 @@
+{"key": "events/ChildBranches:128918/Description", "hash": "84ff0258a09f", "vi": "Có điều bạn từng thấy, tận bên kia đại dương đen. Hãy kể lại.", "status": "final", "note": ""}
+{"key": "events/ChildBranches:128918/Name", "hash": "a4ceede047d6", "vi": "Kể chuyện xứ xa", "status": "final", "note": ""}
+{"key": "events/ChildBranches:128919/Description", "hash": "e178369e7495", "vi": "Bạn đã trở về nhà an toàn, nhưng suýt nữa thì không. Hãy kể cho con nghe.", "status": "final", "note": ""}
+{"key": "events/ChildBranches:128919/Name", "hash": "3499401c4d36", "vi": "Kể chuyện về biển", "status": "final", "note": ""}
+{"key": "events/ChildBranches:128920/Description", "hash": "3ecd56886fc8", "vi": "\"Mặt Trời rực sáng và tàn nhẫn, ngọt như quả đào...\"", "status": "final", "note": ""}
+{"key": "events/ChildBranches:128920/Name", "hash": "283c6e869ae3", "vi": "Kể cho con và người thương nghe về Mặt Đất", "status": "final", "note": ""}
+{"key": "events/ChildBranches:128921/Description", "hash": "c065b87511aa", "vi": "Cũng có khả năng rất nhỏ là nó sẽ trốn thoát rồi ăn thịt ai đó. Chắc chỉ là cô hầu phòng thôi.", "status": "final", "note": ""}
+{"key": "events/ChildBranches:128921/Name", "hash": "4861d8a9cb9a", "vi": "Tặng con một con vật nuôi", "status": "final", "note": ""}
+{"key": "events/ChildBranches:128922/Description", "hash": "a3eabc8cd652", "vi": "Kệ kia còn chỗ đặt nó đấy.", "status": "final", "note": ""}
+{"key": "events/ChildBranches:128922/Name", "hash": "0a67b357cbf7", "vi": "Tặng con một kỷ vật", "status": "final", "note": ""}
+{"key": "events/ChildBranches:128923/Description", "hash": "b8032498005a", "vi": "Nó sẽ cuộn mình, lặng lẽ phát sáng trên tủ đầu giường của con. Nói thật, đây là món quà hơi kỳ quặc dành cho trẻ con.", "status": "final", "note": ""}
+{"key": "events/ChildBranches:128923/Name", "hash": "9ceb3c78c23b", "vi": "Tặng con một quả Trứng Phán Quan", "status": "final", "note": ""}
+{"key": "events/ChildBranches:129016/Description", "hash": "fbe8ec30927a", "vi": "Một buổi tối trong phòng khách bên con và người thương. Rồi ai nấy đi ngủ.", "status": "final", "note": ""}
+{"key": "events/ChildBranches:129016/Name", "hash": "d1211b0587b8", "vi": "Cứ tận hưởng thời gian bên họ", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:150965/Description", "hash": "3864266b9b59", "vi": "Mắt con tròn xoe như đồng xu. Con cất những ký ức ấy làm nhiên liệu cho giấc mơ. Mãi về sau, bạn bắt gặp cảnh tượng mình đã kể, nguệch ngoạc trên tờ giấy khổ lớn bằng nét chữ non nớt...", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:150965/Teaser", "hash": "7a633c6ac1e7", "vi": "Mắt con tròn xoe như đồng xu...", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:150966/Description", "hash": "c07b7d3f3d20", "vi": "Sương biển cuộn dày, trắng đục bên ô cửa sổ. Con ré lên thích thú rồi chui tọt xuống chăn.", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:150966/Teaser", "hash": "8cf9811502ac", "vi": "Sương biển cuộn dày, trắng đục bên ô cửa sổ...", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:150967/Description", "hash": "522a798b3bb7", "vi": "Cả hai đều chưa từng thấy Mặt Đất; chưa phải lúc này -", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:150967/Name", "hash": "bcf0537bd12b", "vi": "Một Ngày Nào Đó", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:150967/Teaser", "hash": "522a798b3bb7", "vi": "Cả hai đều chưa từng thấy Mặt Đất; chưa phải lúc này -", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:150968/Description", "hash": "bca88f9049ae", "vi": "Con chẳng muốn ôm nó; nhưng chiếc bể sẽ chiếm vị trí trang trọng nhất trong phòng ngủ của con. Đôi mắt trừng trừng và những chiếc nanh phập phồng sẽ khơi dậy trong con những mộng tưởng huy hoàng về cuộc săn quái vật biển...", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:150968/Name", "hash": "63485bbd3e68", "vi": "Sợ Hãi và Kỳ Diệu", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:150968/Teaser", "hash": "a604daf52497", "vi": "Con chẳng muốn ôm nó; nhưng bể sẽ chiếm chỗ trang trọng nhất...", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:150969/Description", "hash": "9330e82e26ac", "vi": "Con xem ra rất muốn chơi với Cổ Vật. Có lẽ nó sẽ vỡ mất. Có lẽ bên trong có một viên ngọc, một tấm bản đồ, hay một linh hồn. Có khi nó ăn được. Có lẽ bạn nên thuê người trông trẻ tinh mắt hơn.", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:150969/Name", "hash": "298638aea71a", "vi": "Nguy Cơ Nứt Vỡ", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:150969/Teaser", "hash": "e392d9bbd332", "vi": "Con xem ra rất muốn chơi với Cổ Vật. Có lẽ nó sẽ vỡ mất...", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:150970/Description", "hash": "82f74aba1a0a", "vi": "\"Một ngày nào đó,\" con thì thầm - mắt mở to, đăm đăm, lấp lánh trong ánh sáng linh hồn - \"con sẽ đặt nó ở mũi tàu của con. Con sẽ cứ đi về phương đông mãi, cho đến khi bầu trời tắt lịm.\"", "status": "final", "note": "XUNG-HO: con của thuyền trưởng xưng con; giữ thuyền trưởng trung tính giới"}
+{"key": "events/DefaultEvent:150970/Name", "hash": "70a0da02a0e1", "vi": "Mê Hoặc", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:150970/Teaser", "hash": "fd824d3a8fdb", "vi": "\"Một ngày nào đó,\" con thì thầm - mắt lấp lánh - \"con sẽ đặt nó...", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:151068/Description", "hash": "547a3629a922", "vi": "Bánh nướng xốp và mứt nấm bolet, cùng chuyện gì xảy ra khi xoay một đứa trẻ nhanh đến mức nó suýt nôn. Cuối buổi tối lặng yên; những câu chuyện sẻ chia; dơi đập cánh ngoài cửa sổ. Mãi về sau, hơi ấm của đam mê trở lại, sau vị muối lạnh của biển cả.", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:151068/Teaser", "hash": "3905902b44fb", "vi": "Bánh nướng xốp, mứt nấm bolet, và chuyện gì xảy ra khi xoay đứa trẻ...", "status": "final", "note": ""}
+{"key": "events/root:150964/Description", "hash": "4a1f1d635a2f", "vi": "Thật là một niềm vui. Nhưng niềm vui ấy liệu có kéo dài mãi? Người thủy thủ biết rõ hai thế giới.\r\n [Nếu bạn tặng con những món quà phù hợp, con sẽ nhận Cơn Sốt Biển. Nếu Cơn Sốt Biển đạt 25, con sẽ quyết định bỏ nhà ra khơi, trở thành Hậu Duệ của bạn. Đó sẽ là khởi đầu cho một dòng dõi thuyền trưởng đi biển nối đời!]", "status": "final", "note": ""}
+{"key": "events/root:150964/Name", "hash": "245371ce8a20", "vi": "Thời Gian Bên Gia Đình", "status": "final", "note": ""}
+{"key": "events/root:150964/Teaser", "hash": "cd4d891930a9", "vi": "Thật là một niềm vui...", "status": "final", "note": ""}
