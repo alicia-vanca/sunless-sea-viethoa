@@ -743,7 +743,7 @@ the Healer	Thầy Thuốc	nhan-vat		approved
 Banded Prince	Hoàng Tử Vằn	nhan-vat	Vị hoàng tử hổ ở Bờ Biển Carnelian. XUNG-HO: Hoàng Tử Vằn tự xưng ta, gọi thuyền trưởng là thuyền trưởng, kể: ngài	approved	
 the Guide	Người Dẫn Lối	nhan-vat	Vai trò dẫn đường của Bộ Bảy Chống Nidah.	approved	
 the Soldier	Chiến Binh	nhan-vat		approved	
-Arik	Arik	nhan-vat		approved	
+Arik	Arik	nhan-vat	XUNG-HO: Arik xưng tôi, gọi thuyền trưởng là thuyền trưởng, lời kể dùng ông ta	approved	
 Extraordinary Implication	Hàm Ý Phi Thường	vat-pham		approved	
 Ambiguous Eolith	Đá Ghè Khả Nghi	vat-pham	Mảnh đá có thể do sinh vật có trí khôn hoặc chính biển ghè nên.	approved	
 Unread Log	Nhật Ký Tàu Chưa Đọc	vat-pham		approved	
@@ -830,7 +830,7 @@ Eye	Con Mắt	khai-niem	Con Mắt trong cơn ác mộng, không áp khi chỉ b�
 Antiquarian	Người Chơi Đồ Cổ	nhan-vat	Khi dùng như một danh hiệu.	approved	
 Heartmetal Smith	Thợ Rèn Tâm Kim	nhan-vat		approved	
 Tardy Lamp-Lighter	Tay Thắp Đèn Trễ Giờ	nhan-vat		approved	
-Keeper of the Western Principal Mirror	Người Giữ Gương Chính Phía Tây	nhan-vat		approved	
+Keeper of the Western Principal Mirror	Người Giữ Gương Chính Phía Tây	nhan-vat	XUNG-HO: Người Giữ Lửa xưng ta, gọi thuyền trưởng là Taamas (ngươi), lời kể dùng bà ta	approved	
 Hospital	Bệnh Viện	dia-danh	Địa điểm trong câu chuyện Varchas.	approved	
 Guard-House	Đồn Gác	dia-danh	Địa điểm trong câu chuyện Varchas.	approved	
 Jewel-Turbaned Youth	Chàng Trai Khăn Nạm Ngọc	nhan-vat	XUNG-HO: Chàng Trai Khăn Nạm Ngọc xưng tôi, gọi thuyền trưởng là Taamas hoặc thuyền trưởng, lời kể dùng anh ta	approved	
@@ -1462,3 +1462,28 @@ Quartermaster	người quản kho	chuc-danh	Thủy thủ trông coi hàng hóa t
 The Empress Likes Them Quiet	Nữ Hoàng Thích Những Kẻ Lặng Thinh	khai-niem	Tên tiết mục tạp kỹ thủy thủ biểu diễn trong buổi hòa nhạc.	approved	
 Consequential Undercommittee	Tiểu Ban Hệ Quả	phe	Tiểu ban tặng nhạc cụ cho thuyền trưởng từng là học giả.	approved	
 zither	đàn zither	vat-pham	Đàn dây đặt nằm mà Tiểu Ban Hệ Quả tặng cho cựu học giả.	approved	
+White-Cloaked Guard	Người Gác Áo Trắng	nhan-vat	XUNG-HO: Người Gác Áo Trắng xưng ta, gọi thuyền trưởng là Taamas (ngươi), lời kể dùng ông ta	approved	
+carnelian	đá carnelian	vat-pham	Đá quý, phân biệt với Cảng Carnelian.	approved	
+Guard House	Đồn Gác	dia-danh		approved	
+Temple of Mihir	Đền Mihir	dia-danh		approved	
+Fungus-Carter	Người Chở Nấm	nhan-vat		approved	
+Bearded Watchman	Người Gác Râu Rậm	nhan-vat	XUNG-HO: Người Gác Râu Rậm xưng chúng tôi, gọi thuyền trưởng là thuyền trưởng, lời kể dùng ông ta	approved	
+Standing Stones	Những Tảng Đá Đứng	dia-danh		approved	
+Sisterhood	Hội Chị Em	phe	Hội nữ tu ở Đá Tu Viện.	approved	
+kefir	kefir	vat-pham		approved	
+Light	Ánh Sáng	nhan-vat	Chỉ dùng khi là tên con quỷ trong chuyện ở Đảo Mục Đồng.	approved	
+Ship of Lights	Tàu Ánh Sáng	khai-niem		approved	
+Snivelling Caitiff	Kẻ Khốn Khổ Thút Thít	nhan-vat	XUNG-HO: Kẻ Khốn Khổ Thút Thít xưng tôi, gọi thuyền trưởng, lời kể dùng hắn	approved	
+Visagers	dân Visage	phe		approved	
+Fresh Ears	Đôi Tai Mới	khai-niem	Tên đoạn kể về những người chịu nghe Mục Sư truyền giáo.	approved	
+Muscular Prioress	Bề Trên Vạm Vỡ	nhan-vat	XUNG-HO: Bề Trên Vạm Vỡ xưng tôi, gọi thuyền trưởng, lời kể dùng bà ta	approved	
+laver-bread	rong biển nấu nhuyễn	vat-pham	Món rong biển nấu nhuyễn dùng trong bữa ở Đá Tu Viện.	approved	
+Visager	người Visage	nhan-vat		approved	
+Feast of St Neot	Bữa Tiệc Thánh Neot	khai-niem		approved	
+St Stalactite	Thánh Nhũ Đá	nhan-vat		approved	
+Albino Moray	lươn moray bạch tạng	sinh-vat		approved	
+Brothers	huynh đệ	phe	Các tu sĩ Godfall gọi nhau như vậy.	approved	
+Abbot-Captain	Viện Trưởng-Thuyền Trưởng	nhan-vat		approved	
+Abbot-Commander	Viện Trưởng-Chỉ Huy	nhan-vat		approved	
+Shouting Monks	Tu Sĩ La Hét	phe		approved	
+supplicant	Kẻ Khẩn Cầu	nhan-vat	Danh hiệu ông lão cầu xin được phục tùng ở Godfall.	approved	
