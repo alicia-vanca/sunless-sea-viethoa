@@ -1328,7 +1328,7 @@ The Rose and Tiger	Hoa Hồng và Hổ	dia-danh	Tên quán rượu có biển h�
 lamplighter bees	ong thắp đèn	sinh-vat	Dạng số nhiều của loài ong làm mật từ hoa hồng lưu đày.	approved	
 Barkeep	Chủ Quán	nhan-vat	Chủ quán Hoa Hồng và Hổ, phát trâm cài mắt mèo cho khách. XUNG-HO: Chủ Quán ở quán Hoa Hồng và Hổ xưng tôi, gọi thuyền trưởng, lời kể dùng ông ta.	approved	
 Catties	dân Đảo Mèo	phe	Tên gọi người dân Đảo Mèo.	approved	
-Leopold	Leopold	nhan-vat	Tên riêng của Vua Hải Tặc ở Đảo Mèo.	approved	
+Leopold	Leopold	nhan-vat	Tên riêng của Vua Hải Tặc ở Đảo Mèo. XUNG-HO: Leopold xưng ta, gọi ngươi hoặc bạn ta lúc thân tình, lời kể dùng ông ta.	approved	
 Patron	Người Bảo Trợ	chuc-danh	Dùng khi chỉ người bảo trợ của thuyền trưởng ở Đảo Mèo, kể cả Isery và Zaira.	approved	
 Infernal Rarefactions	Khoa Giãn Nở Địa Ngục	phe	Tên khoa thuộc Viện Đại Học, nơi Isery từng làm việc. Khi có cả Department of chỉ dùng một chữ Khoa.	approved	
 Vortex root	Rễ Xoáy	dia-danh	Tên địa danh trong mạch thử nghiệm.	approved	
@@ -1567,3 +1567,15 @@ Taiman	Taimen	phe	Cách viết khác của tên Thị Tộc Taimen trên lá c�
 Master of Footage	Quan Đo Đất	chuc-danh	Người phân chỗ cho các quầy ở Chợ Xanh.	approved	
 The Dauntless Trimaran	Chiếc thuyền ba thân bất khuất	vat-pham	Vở kịch Khả Hãn ưa thích.	approved	
 airag	rượu sữa ngựa airag	vat-pham	Thức uống lên men của Hãn Quốc.	approved	
+ramming-goo	keo húc	vat-pham	Chất keo đông cứng ở chóp sứa, dùng để húc. Lời đùa xốt keo nhắc lại chất này.	approved	
+Cavendish Abbey	Tu Viện Cavendish	dia-danh	Ngọn tháp đá của các Nữ Tu Mật Ngọt tại Cảng Cavendish.	approved	
+Wide-Eyed Dockmaster	Quản Bến Mắt Tròn	nhan-vat	Người quản bến công khai đề nghị được đút lót khi thuyền trưởng đến Đảo Mèo. XUNG-HO: Quản Bến Mắt Tròn xưng tôi, gọi thuyền trưởng là ngài, lời kể dùng bà ta	approved	
+Key to the Cage Gardens	Chìa Khóa Vườn Lồng	vat-pham	Chiếc chìa bằng bạc vua Leopold trao cho người được tin cậy, cùng tên vật phẩm 113394.	approved	
+villanelle	thơ villanelle	khai-niem	Thể thơ có điệp khúc mà con Blemmigan ứng tác trên mái quán rượu.	approved	
+Pirate-King's Notice	Vua Hải Tặc Để Mắt	chi-so	Chỉ số 113372. Cần đạt 5 điểm mới có Người Bảo Trợ ngỏ lời.	approved	
+Lower Apistic Mysteries	Những Huyền Nhiệm Sơ Đẳng về Ong	khai-niem	Những bí nhiệm nhập môn về ong mà tập sinh tại Tu Viện Cavendish được truyền dạy.	approved	
+Bee-Smokers	Lò Hun Ong	vat-pham	Dụng cụ tạo khói để hun ong trong tu viện.	approved	
+Customs House	Nhà Hải Quan	dia-danh	Nơi khách đến Visage nhận mặt nạ và trả lại khi rời đảo.	approved	
+Library of Parts	Thư Viện Mảnh Rời	dia-danh	Thư viện ở Visage, nơi mỗi quyển sách chỉ còn lại từng phần, cũng gợi các vai diễn.	approved	
+Temple of Apis	Đền Apis	dia-danh	Ngôi đền có con bò đực đen trên mặt mang hình thoi trắng ở Visage.	approved	
+Assigner of Corpses	Người Phân Phát Thi Hài	nhan-vat	Người phân thi hài cho những bên tiếp nhận ở Visage. Đoạn 176410 cho biết một thi hài được phân cho Vua Đáy Biển.	approved	
