@@ -1,0 +1,514 @@
+{"key": "events/ChildBranches:112278/Description", "hash": "d523c0d96ba3", "vi": "Trang bị cho mình.", "status": "final", "note": ""}
+{"key": "events/ChildBranches:112278/Name", "hash": "89270bd054bf", "vi": "Trang Bị", "status": "final", "note": ""}
+{"key": "events/ChildBranches:113340/Description", "hash": "878eb6ac1bfc", "vi": "Các phép thử chỉ số nhiều mức", "status": "final", "note": ""}
+{"key": "events/ChildBranches:113340/Name", "hash": "380ce71eeeaa", "vi": "Thử độ khó", "status": "final", "note": ""}
+{"key": "events/ChildBranches:116181/Description", "hash": "5bc66b257645", "vi": "Công Suất Máy và Hiệu Suất Nhiên Liệu +++", "status": "final", "note": ""}
+{"key": "events/ChildBranches:116181/Name", "hash": "2383038052ca", "vi": "Tăng công suất tối đa", "status": "final", "note": ""}
+{"key": "events/ChildBranches:116650/Name", "hash": "af124d203849", "vi": "Thay Tháp Thợ Săn", "status": "final", "note": ""}
+{"key": "events/ChildBranches:116691/Name", "hash": "a404c413711d", "vi": "Điều khiển Zeppelin", "status": "final", "note": ""}
+{"key": "events/ChildBranches:116783/Name", "hash": "2d3709ff8258", "vi": "Phá hủy Zeppelin", "status": "final", "note": ""}
+{"key": "events/ChildBranches:123071/Name", "hash": "d86c5b77f2be", "vi": "Thắng trò chơi", "status": "final", "note": ""}
+{"key": "events/ChildBranches:124096/Description", "hash": "7b56e3edc269", "vi": "Đi dọc bờ biển một đoạn từ bến tàu.", "status": "final", "note": ""}
+{"key": "events/ChildBranches:124096/Name", "hash": "50f6159da078", "vi": "Khám phá bờ biển", "status": "final", "note": ""}
+{"key": "events/ChildBranches:124097/Description", "hash": "7d86d405b7e1", "vi": "Trên đảo chỉ có một quán rượu. Quán Cock and Magpie nổi tiếng với rượu táo địa phương và, dĩ nhiên, đồ biển.", "status": "final", "note": ""}
+{"key": "events/ChildBranches:124097/Name", "hash": "cc428788b3dd", "vi": "Uống rượu ở quán Cock and Magpie", "status": "final", "note": ""}
+{"key": "events/ChildBranches:124911/Description", "hash": "5ff25c0d8b26", "vi": "Quyết định bạn từng là ai và muốn trở thành người thế nào.", "status": "final", "note": ""}
+{"key": "events/ChildBranches:124911/Name", "hash": "1cbecd201c65", "vi": "Chọn Quá Khứ", "status": "final", "note": ""}
+{"key": "events/ChildBranches:124912/Description", "hash": "d483536bbbb6", "vi": "Quyết định sau. [Nếu chỉ muốn ra biển ngay, hãy chọn phương án này. Sau này bạn sẽ có dịp nhìn lại quá khứ.]", "status": "final", "note": ""}
+{"key": "events/ChildBranches:124912/Name", "hash": "9648cd8f8203", "vi": "Quá Khứ Ngập Bóng Tối", "status": "final", "note": ""}
+{"key": "events/ChildBranches:126189/Name", "hash": "acc46d2c8534", "vi": "Có Gì Đó Đang Đợi", "status": "final", "note": ""}
+{"key": "events/ChildBranches:126365/Description", "hash": "7b56e3edc269", "vi": "Đi dọc bờ biển một đoạn từ bến tàu.", "status": "final", "note": ""}
+{"key": "events/ChildBranches:126365/Name", "hash": "50f6159da078", "vi": "Khám phá bờ biển", "status": "final", "note": ""}
+{"key": "events/ChildBranches:126366/Description", "hash": "6334a594c0ab", "vi": "Đi dọc bờ biển một đoạn từ bến tàu.", "status": "final", "note": ""}
+{"key": "events/ChildBranches:126366/Name", "hash": "50f6159da078", "vi": "Khám phá bờ biển", "status": "final", "note": ""}
+{"key": "events/ChildBranches:126367/Description", "hash": "128d19f83b4d", "vi": "Một đêm ấm áp trên Đảo Thịt Cừu. Cơn gió êm thổi từ Phương Đông, mang theo lời hứa hẹn. Đuốc nhấp nhô trên sườn đồi. Dù đang diễn ra chuyện gì, chỉ dân đảo mới được dự - nhưng bạn vẫn có thể lần theo họ.", "status": "final", "note": ""}
+{"key": "events/ChildBranches:126367/Name", "hash": "ce89f81283cb", "vi": "Lễ tế nửa đêm?", "status": "final", "note": ""}
+{"key": "events/ChildBranches:126368/Description", "hash": "9976c5558ed1", "vi": "Trên Unterzee vốn chẳng mấy khi có gió. Vậy mà Đảo Thịt Cừu thỉnh thoảng hứng những cơn gió giật và lùa kỳ quái, như một mảnh thời tiết chỉ quanh quẩn nơi này; không khí trên đồi đôi khi mang theo những mùi hương đáng chú ý...", "status": "final", "note": ""}
+{"key": "events/ChildBranches:126368/Name", "hash": "83083bef121f", "vi": "Đến đồi cao phía trên thị trấn", "status": "final", "note": ""}
+{"key": "events/ChildBranches:126369/Description", "hash": "7b56e3edc269", "vi": "Đi dọc bờ biển một đoạn từ bến tàu.", "status": "final", "note": ""}
+{"key": "events/ChildBranches:126369/Name", "hash": "50f6159da078", "vi": "Khám phá bờ biển", "status": "final", "note": ""}
+{"key": "events/ChildBranches:126370/Description", "hash": "55df27151fc2", "vi": "Họ đi biển quanh đảo, vá lưới gần bến cảng. Chuyện gì ở đây họ cũng thấy, nhưng phải có tiền thì họ mới chịu mở miệng.", "status": "final", "note": ""}
+{"key": "events/ChildBranches:126370/Name", "hash": "a7c2f28af77e", "vi": "Trò chuyện với ngư dân", "status": "final", "note": ""}
+{"key": "events/ChildBranches:126371/Name", "hash": "c24aa9a6e1a7", "vi": "Đi tới Đảo Thịt Cừu", "status": "final", "note": ""}
+{"key": "events/ChildBranches:126592/Description", "hash": "8ea86f056eef", "vi": "\"Meo. Meoooo.\" Một sinh vật lốm đốm, xơ xác, mắt vàng quấn quanh mắt cá chân bạn như một chuỗi cùm. Chưa bao giờ bạn thấy mèo há miệng rộng đến thế. Hẳn nó đói. [Đây là Linh Vật, một loại Sĩ Quan.]", "status": "final", "note": ""}
+{"key": "events/ChildBranches:126592/Name", "hash": "2feda1d049cb", "vi": "Nhặt một con Mèo Khốn Kiếp", "status": "final", "note": ""}
+{"key": "events/ChildBranches:127067/Description", "hash": "2f4f616ef2d6", "vi": "Xóa số lượng đang có", "status": "final", "note": ""}
+{"key": "events/ChildBranches:127067/Name", "hash": "424f7d70b230", "vi": "Đặt lại Buôn Rương Dài", "status": "final", "note": ""}
+{"key": "events/ChildBranches:127068/Description", "hash": "54970371a8b7", "vi": "Vui lắm phải không?", "status": "final", "note": ""}
+{"key": "events/ChildBranches:127068/Name", "hash": "3e999184c8b5", "vi": "Đặt Toàn Bộ Biển Rộng thành 80", "status": "final", "note": ""}
+{"key": "events/ChildBranches:127069/Description", "hash": "54970371a8b7", "vi": "Vui lắm phải không?", "status": "final", "note": ""}
+{"key": "events/ChildBranches:127069/Name", "hash": "e384540ddb28", "vi": "Đặt Toàn Bộ Biển Rộng thành 20", "status": "final", "note": ""}
+{"key": "events/ChildBranches:127070/Description", "hash": "54970371a8b7", "vi": "Vui lắm phải không?", "status": "final", "note": ""}
+{"key": "events/ChildBranches:127070/Name", "hash": "2225202f2639", "vi": "Đặt Toàn Bộ Biển Rộng thành 40", "status": "final", "note": ""}
+{"key": "events/ChildBranches:127071/Description", "hash": "54970371a8b7", "vi": "Vui lắm phải không?", "status": "final", "note": ""}
+{"key": "events/ChildBranches:127071/Name", "hash": "3e8f6e31e651", "vi": "Đặt Toàn Bộ Biển Rộng thành 60", "status": "final", "note": ""}
+{"key": "events/ChildBranches:127072/Description", "hash": "364debb23aec", "vi": "Cần trợ giúp khám phá ư?", "status": "final", "note": ""}
+{"key": "events/ChildBranches:127072/Name", "hash": "32d7f3113d6d", "vi": "Đặt Sắt lên 50", "status": "final", "note": ""}
+{"key": "events/ChildBranches:127073/Description", "hash": "7da23a65f493", "vi": "Ừm, Mạng Che.", "status": "final", "note": ""}
+{"key": "events/ChildBranches:127073/Name", "hash": "4d243da6acc8", "vi": "Đặt Mạng Che lên 50", "status": "final", "note": ""}
+{"key": "events/ChildBranches:127097/Description", "hash": "364debb23aec", "vi": "Cần trợ giúp khám phá ư?", "status": "final", "note": ""}
+{"key": "events/ChildBranches:127097/Name", "hash": "33051f7eed6c", "vi": "Đặt Gương lên 50", "status": "final", "note": ""}
+{"key": "events/ChildBranches:127099/Description", "hash": "652f1aceee15", "vi": "Đúng như tên gọi.", "status": "final", "note": ""}
+{"key": "events/ChildBranches:127099/Name", "hash": "156e0380daa1", "vi": "Trái Tim 50", "status": "final", "note": ""}
+{"key": "events/ChildBranches:127775/Description", "hash": "be1ce0af32ef", "vi": "Mỗi món tăng thêm 1, để bạn có thể tiếp tục nhận thêm (riêng Scintillack Xanh Lam chỉ được đặt thành 1).", "status": "final", "note": ""}
+{"key": "events/ChildBranches:127775/Name", "hash": "fade46a9b2fa", "vi": "Nhận mọi vật phẩm chiến đấu", "status": "final", "note": ""}
+{"key": "events/ChildBranches:127799/Name", "hash": "816c52fd2bdd", "vi": "Không", "status": "final", "note": ""}
+{"key": "events/ChildBranches:127800/Name", "hash": "5397e0583f14", "vi": "Có", "status": "final", "note": ""}
+{"key": "events/ChildBranches:127801/Name", "hash": "03909ad2368d", "vi": "Chẳng bên nào", "status": "final", "note": ""}
+{"key": "events/ChildBranches:127819/Name", "hash": "f270f3adb1da", "vi": "Ra biển", "status": "final", "note": ""}
+{"key": "events/ChildBranches:127823/Name", "hash": "e458a530b678", "vi": "Đi tới Núi Palmerston", "status": "final", "note": ""}
+{"key": "events/ChildBranches:127862/Name", "hash": "6116a270f2eb", "vi": "Đi tới London", "status": "final", "note": ""}
+{"key": "events/ChildBranches:128479/Description", "hash": "4730cffb60da", "vi": "Một Lương Thực, nếu bạn nhất quyết.", "status": "final", "note": ""}
+{"key": "events/ChildBranches:128479/Name", "hash": "841660d9c039", "vi": "Nhặt chiến lợi phẩm!", "status": "final", "note": ""}
+{"key": "events/ChildBranches:128480/Name", "hash": "9dfa9093f10b", "vi": "Chiến Đấu!", "status": "final", "note": ""}
+{"key": "events/ChildBranches:128481/Name", "hash": "f47dc0c0711b", "vi": "Bỏ Chạy!", "status": "final", "note": ""}
+{"key": "events/ChildBranches:128482/Name", "hash": "3628c277a85b", "vi": "CHẾT", "status": "final", "note": ""}
+{"key": "events/ChildBranches:128785/Name", "hash": "f7314c0c360b", "vi": "Kinh Hãi +10", "status": "final", "note": ""}
+{"key": "events/ChildBranches:128882/Name", "hash": "8725754c17ca", "vi": "Mò Bùn - Tìm Thấy Gì?", "status": "final", "note": ""}
+{"key": "events/ChildBranches:128883/Name", "hash": "3dc546a2dfe1", "vi": "Những Nỗi Lo Lặt Vặt #1", "status": "final", "note": ""}
+{"key": "events/ChildBranches:128884/Description", "hash": "885debe2a36a", "vi": "Sao giả", "status": "final", "note": ""}
+{"key": "events/ChildBranches:128884/Name", "hash": "704021f79359", "vi": "Ngẩng Lên - Ta Đang Ở Đâu? #1", "status": "final", "note": ""}
+{"key": "events/ChildBranches:128885/Description", "hash": "370f9160c551", "vi": "Mặt Trăng Giả", "status": "final", "note": ""}
+{"key": "events/ChildBranches:128885/Name", "hash": "704021f79359", "vi": "Ngẩng Lên - Ta Đang Ở Đâu? #1", "status": "final", "note": ""}
+{"key": "events/ChildBranches:128886/Description", "hash": "c64a15737300", "vi": "Vách Hang\r\nCảm giác khoan khoái khi ngước nhìn", "status": "final", "note": ""}
+{"key": "events/ChildBranches:128886/Name", "hash": "704021f79359", "vi": "Ngẩng Lên - Ta Đang Ở Đâu? #1", "status": "final", "note": ""}
+{"key": "events/ChildBranches:128887/Description", "hash": "86a0d2468f98", "vi": "Xem ta đang ở đâu?\r\nTa đang ở khúc nào trên sông\r\nCâu trả lời có vần.", "status": "final", "note": ""}
+{"key": "events/ChildBranches:128887/Name", "hash": "378bafe841ac", "vi": "Còn cách ngọn núi bao xa?", "status": "final", "note": ""}
+{"key": "events/ChildBranches:128889/Name", "hash": "0fb1a7f9e4d2", "vi": "Hành động lặp lại - bạn có nhận ra không?", "status": "final", "note": ""}
+{"key": "events/ChildBranches:128890/Description", "hash": "c29c0f233434", "vi": "Trần hang thấp, có thứ gì đó viết trên đó.", "status": "final", "note": ""}
+{"key": "events/ChildBranches:128890/Name", "hash": "5f4fe33bd8bd", "vi": "Ta đang ở đâu? #3", "status": "final", "note": ""}
+{"key": "events/ChildBranches:128891/Description", "hash": "7cc0a496a50d", "vi": "Sao Cõi Ngầm xếp thành những chòm sao", "status": "final", "note": ""}
+{"key": "events/ChildBranches:128891/Name", "hash": "1c32d5cccc26", "vi": "Ta đang ở đâu? #4", "status": "final", "note": ""}
+{"key": "events/ChildBranches:128892/Description", "hash": "f74aa259609a", "vi": "Mặt Trăng Giả", "status": "final", "note": ""}
+{"key": "events/ChildBranches:128892/Name", "hash": "0e6fc2743c2b", "vi": "Ta đang ở đâu? #5", "status": "final", "note": ""}
+{"key": "events/ChildBranches:128896/Description", "hash": "32073c84b541", "vi": "Lỗ trên trần hang #1\r\nTôi chẳng còn cảm nhận được bản thân.", "status": "final", "note": ""}
+{"key": "events/ChildBranches:128896/Name", "hash": "6854bb6b5594", "vi": "Ta đang ở đâu? #6", "status": "final", "note": ""}
+{"key": "events/ChildBranches:128897/Description", "hash": "5ea44bdff28a", "vi": "Trần hang #2", "status": "final", "note": ""}
+{"key": "events/ChildBranches:128897/Name", "hash": "114deabe7849", "vi": "Ta đang ở đâu? #7", "status": "final", "note": ""}
+{"key": "events/ChildBranches:128900/Description", "hash": "8950c850cf8c", "vi": "Đến mẩu truyện 11", "status": "final", "note": ""}
+{"key": "events/ChildBranches:128900/Name", "hash": "d9abae8df778", "vi": "Xuống một trong các nhánh sông.", "status": "final", "note": ""}
+{"key": "events/ChildBranches:128901/Description", "hash": "d01ad6849a72", "vi": "Chuyện thuộc về thời gian, chứ không thuộc về không gian - ý niệm.\r\n\r\nTôi gần như chẳng biết mình đang ở đâu.", "status": "final", "note": ""}
+{"key": "events/ChildBranches:128901/Name", "hash": "baefa883e413", "vi": "Chỉ lựa chọn này mới có.", "status": "final", "note": ""}
+{"key": "events/ChildBranches:128902/Name", "hash": "4162700bb047", "vi": "Bạn đang mang gì?", "status": "final", "note": ""}
+{"key": "events/ChildBranches:128904/Description", "hash": "f2462af8d9bf", "vi": "Chỉ rịn ra từng giọt\r\nMột nạn nhân cụ thể. Nói về người ấy.", "status": "final", "note": ""}
+{"key": "events/ChildBranches:128904/Name", "hash": "5ff2f9f50dd6", "vi": "Những việc đã làm trước đó", "status": "final", "note": ""}
+{"key": "events/ChildBranches:128909/Name", "hash": "0fb1a7f9e4d2", "vi": "Hành động lặp lại - bạn có nhận ra không?", "status": "final", "note": ""}
+{"key": "events/ChildBranches:128910/Name", "hash": "426deac3724a", "vi": "Thư trong chai", "status": "final", "note": ""}
+{"key": "events/ChildBranches:128911/Description", "hash": "2a156b740adb", "vi": "Liên quan đến một hành động trước đó.\r\nDừng ở Quảng trường Albert - gắn với Hoàng thân Albert\r\nQueen Vic\r\nNhững tòa nhà cũ nát phía sau đã đổ xuống lòng tôi.", "status": "final", "note": ""}
+{"key": "events/ChildBranches:128911/Name", "hash": "319b41185fd6", "vi": "Cứu một thủy thủ bị ốm được không?", "status": "final", "note": ""}
+{"key": "events/ChildBranches:128912/Name", "hash": "148335bad578", "vi": "Trên đường trôi, nó đã va phải gì?", "status": "final", "note": ""}
+{"key": "events/ChildBranches:128913/Name", "hash": "057113c6f131", "vi": "Đảo đã vỡ ra đến mức nào.", "status": "final", "note": ""}
+{"key": "events/ChildBranches:128914/Description", "hash": "e301702950fa", "vi": "Đó là lúc bạn khiến tôi nổi giận.", "status": "final", "note": "XUNG-HO: dòng sông tự xưng tôi, gọi thuyền trưởng là bạn, kể: dòng sông"}
+{"key": "events/ChildBranches:128914/Name", "hash": "a4ff88e7346e", "vi": "Đếm các cây cầu.", "status": "final", "note": ""}
+{"key": "events/ChildBranches:128930/Name", "hash": "a23361068f2a", "vi": "Không ai trong thủy thủ đoàn thờ phụng nó.", "status": "final", "note": ""}
+{"key": "events/ChildBranches:128931/Name", "hash": "1bb4837692e2", "vi": "Tyburn khỏe mạnh", "status": "final", "note": ""}
+{"key": "events/ChildBranches:128933/Name", "hash": "e024ead5bdd3", "vi": "Nói về Kỷ Băng Hà - ngày càng sâu hơn.", "status": "final", "note": ""}
+{"key": "events/ChildBranches:128934/Name", "hash": "ecb41ccddac9", "vi": "Nhìn ra từ mép vực - cứ nhìn mãi.", "status": "final", "note": ""}
+{"key": "events/ChildBranches:128935/Description", "hash": "7e9273c1ef6c", "vi": "Nó hỏi tên bạn - có vẻ đã thoải mái hơn.\r\nTừng ở bên sông Rhine.", "status": "final", "note": ""}
+{"key": "events/ChildBranches:128935/Name", "hash": "0c236022e98f", "vi": "Kỷ Băng Hà 2", "status": "final", "note": ""}
+{"key": "events/ChildBranches:128937/Name", "hash": "797cbc015ab3", "vi": "Vỡ bờ - nhấn chìm bao người.", "status": "final", "note": ""}
+{"key": "events/ChildBranches:128938/Description", "hash": "42d496332cff", "vi": "Người Nigeria\r\n\r\nQuần đùi màu cam\r\n\r\nHai lần triều lên xuống.", "status": "final", "note": ""}
+{"key": "events/ChildBranches:128938/Name", "hash": "1b7b3fc5ed06", "vi": "Một thân người", "status": "final", "note": ""}
+{"key": "events/ChildBranches:128939/Name", "hash": "5784ed769df0", "vi": "Một đứa bé chết trong đó", "status": "final", "note": ""}
+{"key": "events/ChildBranches:128940/Description", "hash": "f56ea2b20d96", "vi": "Bạn tưởng đó là dấu hiệu của trí tuệ - nhưng thật ra chỉ là một...", "status": "final", "note": ""}
+{"key": "events/ChildBranches:128940/Name", "hash": "1a41da1ef06a", "vi": "Vài thứ được xếp ngay ngắn", "status": "final", "note": ""}
+{"key": "events/ChildBranches:128943/Description", "hash": "666b02844d7b", "vi": "Khúc Ca Của Unterzee\r\nNhưng chẳng nhìn xem nó có giết thứ gì không.", "status": "final", "note": ""}
+{"key": "events/ChildBranches:128943/Name", "hash": "fd6fb3fec91e", "vi": "Một thủy thủ đi tiểu", "status": "final", "note": ""}
+{"key": "events/ChildBranches:128944/Name", "hash": "5b7d273f1c79", "vi": "Chợ, bờ sông, tường thành, đền miếu.", "status": "final", "note": ""}
+{"key": "events/ChildBranches:128945/Description", "hash": "8955fe5f7315", "vi": "Ngược Dòng Sông.", "status": "final", "note": ""}
+{"key": "events/ChildBranches:128945/Name", "hash": "231991a054ad", "vi": "Lau sậy, làng mạc, vân vân.", "status": "final", "note": ""}
+{"key": "events/ChildBranches:128946/Name", "hash": "d91846b589f7", "vi": "Cắm trại bên ngọn lửa khí tự nhiên", "status": "final", "note": ""}
+{"key": "events/ChildBranches:128947/Name", "hash": "526bbfa417ab", "vi": "Tôi thử nói trực tiếp với bạn.", "status": "final", "note": ""}
+{"key": "events/ChildBranches:128949/Name", "hash": "369629a7ee94", "vi": "Tôi vẫn thà làm một con thuyền hơn - được trôi đi tiếp.", "status": "final", "note": ""}
+{"key": "events/ChildBranches:128950/Name", "hash": "1c44530bd09e", "vi": "Đây là hòn đảo Shelley từng đốt pháo hoa", "status": "final", "note": ""}
+{"key": "events/ChildBranches:128953/Description", "hash": "d10706c63e49", "vi": "Dùng Lương Thực.", "status": "final", "note": ""}
+{"key": "events/ChildBranches:128953/Name", "hash": "cc704aabc1bd", "vi": "Chữa trị cho thủy thủ bị thương", "status": "final", "note": ""}
+{"key": "events/ChildBranches:128954/Name", "hash": "45fda6407c68", "vi": "Hòn đảo đã vỡ ra đủ chưa?", "status": "final", "note": ""}
+{"key": "events/ChildBranches:128956/Description", "hash": "e1b66fb0d5b9", "vi": "Thác nước - tự uống dòng suối đầu nguồn của mình.", "status": "final", "note": ""}
+{"key": "events/ChildBranches:128956/Name", "hash": "2ad6922fe0a2", "vi": "Bạn thấy gì?", "status": "final", "note": ""}
+{"key": "events/ChildBranches:128957/Name", "hash": "2ad6922fe0a2", "vi": "Bạn thấy gì?", "status": "final", "note": ""}
+{"key": "events/ChildBranches:128958/Description", "hash": "81c7afd6473c", "vi": "Đủ loại dấu chân trên boong\r\nThủy Thủ Đoàn +2", "status": "final", "note": ""}
+{"key": "events/ChildBranches:128958/Name", "hash": "7a810cfebccb", "vi": "Con tàu trồi lên, nguyên vẹn như xưa.", "status": "final", "note": ""}
+{"key": "events/ChildBranches:128959/Description", "hash": "6ac947af80f6", "vi": "Uốn lượn như dải thịt xông khói.", "status": "final", "note": ""}
+{"key": "events/ChildBranches:128959/Name", "hash": "923223166c96", "vi": "Trèo lên - đá dòng chảy - thạch cao tuyết hoa.", "status": "final", "note": ""}
+{"key": "events/ChildBranches:128960/Description", "hash": "11895ac074f4", "vi": "Những chuyện kể biển của bạn", "status": "final", "note": ""}
+{"key": "events/ChildBranches:128960/Name", "hash": "6a20506eef5e", "vi": "Liệu người ta có tin bạn không?", "status": "final", "note": ""}
+{"key": "events/ChildBranches:128961/Name", "hash": "783235e4b357", "vi": "Chẩn đoán cuối cùng.", "status": "final", "note": ""}
+{"key": "events/ChildBranches:128965/Description", "hash": "4be9945beb2c", "vi": "Nó trôi đến theo con nước - thuyền của bạn.", "status": "final", "note": ""}
+{"key": "events/ChildBranches:128965/Name", "hash": "e0c6e6a1bbb4", "vi": "Nhìn con thuyền tiền sử này", "status": "final", "note": ""}
+{"key": "events/ChildBranches:128966/Description", "hash": "9b43b8f87530", "vi": "Deakin)", "status": "final", "note": "GIU-NGUYEN"}
+{"key": "events/ChildBranches:128966/Name", "hash": "320345378550", "vi": "Người Bơi", "status": "final", "note": ""}
+{"key": "events/ChildBranches:128967/Name", "hash": "071cc7324cc3", "vi": "Đám đông tụ tập dọc hai bờ sông vì lý do nào đó.", "status": "final", "note": ""}
+{"key": "events/ChildBranches:128968/Description", "hash": "4ea945528f0b", "vi": "Tôi trở nặng hơn sau khi rời sông Rhine.\r\n\r\nNhắc đến Pangaea\r\n\r\nTrước Kỷ Băng Hà, bây giờ.\r\n\r\nMột đường thoát nước biệt lập, hàng triệu năm trước", "status": "final", "note": ""}
+{"key": "events/ChildBranches:128968/Name", "hash": "fcf5925f014c", "vi": "Lại nhớ tới sông Rhine", "status": "final", "note": ""}
+{"key": "events/ChildBranches:128972/Description", "hash": "e29de79c1dbe", "vi": "Họ đã chuyển đi\r\nHọc sinh nam\r\nTôi đã truyền bệnh cho các cậu ấy.", "status": "final", "note": ""}
+{"key": "events/ChildBranches:128972/Name", "hash": "4d312c2d3fc8", "vi": "Eton, Windsor", "status": "final", "note": ""}
+{"key": "events/ChildBranches:128973/Name", "hash": "09e2cc713107", "vi": "Những Nỗi Lo Lặt Vặt #2", "status": "final", "note": ""}
+{"key": "events/ChildBranches:128974/Description", "hash": "a2f9c4d8cba2", "vi": "Bỏ lại lời tự thú của mình.", "status": "final", "note": ""}
+{"key": "events/ChildBranches:128974/Name", "hash": "902bb14cd02a", "vi": "Những Nỗi Lo Lặt Vặt #3", "status": "final", "note": ""}
+{"key": "events/ChildBranches:128975/Description", "hash": "0af836076c5e", "vi": "Nhìn bên dưới - liệu tôi có để lại lời tự thú của mình?", "status": "final", "note": ""}
+{"key": "events/ChildBranches:128975/Name", "hash": "fdef1a98b2c8", "vi": "Bạn cứ tìm thấy những thứ này mãi", "status": "final", "note": ""}
+{"key": "events/ChildBranches:128976/Description", "hash": "cea199720c26", "vi": "Đốt lửa ở đó\r\nĐọc dòng chữ khắc\r\nĐám đàn ông biết họ đang ở đâu - trên bãi biển.", "status": "final", "note": ""}
+{"key": "events/ChildBranches:128976/Name", "hash": "ed1f83a3339b", "vi": "Cắm trại dưới Cổng Kẻ Phản Bội", "status": "final", "note": ""}
+{"key": "events/ChildBranches:128977/Description", "hash": "457368c1a51c", "vi": "Sạch biết bao.", "status": "final", "note": ""}
+{"key": "events/ChildBranches:128977/Name", "hash": "9eb0991f3f54", "vi": "Tôi đóng băng.", "status": "final", "note": ""}
+{"key": "events/ChildBranches:128978/Description", "hash": "dcee3327e1e9", "vi": "Vài người đã chết.\r\nTôi chỉ muốn xem chuyện gì đang xảy ra.", "status": "final", "note": ""}
+{"key": "events/ChildBranches:128978/Name", "hash": "59db237b76ed", "vi": "Tôi nhớ ngọn lửa.", "status": "final", "note": ""}
+{"key": "events/ChildBranches:128979/Name", "hash": "e976482de83e", "vi": "Cây Kim của Cleopatra", "status": "final", "note": ""}
+{"key": "events/ChildBranches:128980/Description", "hash": "4f752a031de3", "vi": "Dịch tả, nước chanh.", "status": "final", "note": ""}
+{"key": "events/ChildBranches:128980/Name", "hash": "4caa000ef6b9", "vi": "Cứu vài thủy thủ khỏi chết", "status": "final", "note": ""}
+{"key": "events/ChildBranches:128981/Description", "hash": "0c2803b413a0", "vi": "Hố xí.\r\n\r\nÔi, giá mà được làm một dòng suối trên núi.\r\n\r\nBãi xương.", "status": "final", "note": ""}
+{"key": "events/ChildBranches:128981/Name", "hash": "6b6eb005fe30", "vi": "Lò Mổ", "status": "final", "note": ""}
+{"key": "events/ChildBranches:128985/Description", "hash": "49cfe24b3d40", "vi": "Có chuyện xảy ra ở xưởng thuộc da.", "status": "final", "note": ""}
+{"key": "events/ChildBranches:128985/Name", "hash": "6c68b2f16507", "vi": "Nó quên lắng nghe.", "status": "final", "note": ""}
+{"key": "events/ChildBranches:128987/Description", "hash": "1cffcb623503", "vi": "Chuyển động - nhột nhạt, sụp đổ.", "status": "final", "note": ""}
+{"key": "events/ChildBranches:128987/Name", "hash": "f26143a5875a", "vi": "Cá là những vết loét do nằm lâu ở mặt dưới.", "status": "final", "note": ""}
+{"key": "events/ChildBranches:129006/Name", "hash": "65e2369a0749", "vi": "Lập danh mục về cô ta", "status": "final", "note": ""}
+{"key": "events/ChildBranches:129015/Description", "hash": "30e2bd0ba33d", "vi": "Caesar từng băng qua tôi - ông ta sẽ không làm thế lần nữa.", "status": "final", "note": ""}
+{"key": "events/ChildBranches:129015/Name", "hash": "3171f16aa3c6", "vi": "Cầu London", "status": "final", "note": ""}
+{"key": "events/ChildBranches:129882/Name", "hash": "426739dd29a3", "vi": "Đặt Có Gì Đó Đang Đợi về 0", "status": "final", "note": ""}
+{"key": "events/ChildBranches:129883/Name", "hash": "db09e3bfd3fe", "vi": "Đặt Có Gì Đó Đang Đợi lên 10", "status": "final", "note": ""}
+{"key": "events/ChildBranches:129884/Name", "hash": "d8fffe9d50e2", "vi": "Thành Phố Gương 0", "status": "final", "note": ""}
+{"key": "events/ChildBranches:129885/Name", "hash": "b5c597c2f3e6", "vi": "Thành Phố Gương 1", "status": "final", "note": ""}
+{"key": "events/ChildBranches:129915/Name", "hash": "cd65183e9465", "vi": "Làm mới hành động", "status": "final", "note": ""}
+{"key": "events/ChildBranches:131987/Description", "hash": "9571d412b8fa", "vi": "Nếu đã góp nhặt đủ, có lẽ bạn sẽ vỡ ra điều gì đó...", "status": "final", "note": ""}
+{"key": "events/ChildBranches:131987/Name", "hash": "d387c62ec6f1", "vi": "Ghi lại những điều quan sát được", "status": "final", "note": ""}
+{"key": "events/ChildBranches:133948/Description", "hash": "ec2951d1d8e5", "vi": "Đất màu mỡ, yên tĩnh, đôi khi hơi lầy: Đảo Thịt Cừu là nơi hoàn hảo cho Blemmigan.", "status": "final", "note": ""}
+{"key": "events/ChildBranches:133948/Name", "hash": "0df5293ae4a2", "vi": "Đưa một con Blemmigan lên bờ", "status": "final", "note": ""}
+{"key": "events/ChildBranches:143994/Description", "hash": "630eb786474d", "vi": "Cắt!", "status": "final", "note": ""}
+{"key": "events/ChildBranches:143994/Name", "hash": "73e7c1b03592", "vi": "Chuyển cảnh nhanh trước đã", "status": "final", "note": ""}
+{"key": "events/ChildBranches:147408/Description", "hash": "612be9e307ee", "vi": "Từ lâu, Kẻ Ăn Tên đã cướp bóc những kẻ xa lạ thiếu khôn ngoan nhân danh Tử Thần và Vỏ Mai Vĩ Đại. Có lẽ trên tàu còn thứ gì hữu dụng.", "status": "final", "note": ""}
+{"key": "events/ChildBranches:147408/Name", "hash": "25250dcf4930", "vi": "Chiếm lấy hàng hóa của nó", "status": "final", "note": ""}
+{"key": "events/ChildBranches:147409/Description", "hash": "7c78c8329a98", "vi": "Màu của nó là gant: sắc màu còn lại khi mọi thứ khác đã bị nuốt chửng.", "status": "final", "note": ""}
+{"key": "events/ChildBranches:147409/Name", "hash": "e687f30b9b30", "vi": "Chiếm lấy tượng mũi tàu", "status": "final", "note": ""}
+{"key": "events/ChildBranches:147422/Description", "hash": "7b56e3edc269", "vi": "Đi dọc bờ biển một đoạn từ bến tàu.", "status": "final", "note": ""}
+{"key": "events/ChildBranches:147422/Name", "hash": "50f6159da078", "vi": "Khám phá bờ biển", "status": "final", "note": ""}
+{"key": "events/ChildBranches:147437/Description", "hash": "7b56e3edc269", "vi": "Đi dọc bờ biển một đoạn từ bến tàu.", "status": "final", "note": ""}
+{"key": "events/ChildBranches:147437/Name", "hash": "50f6159da078", "vi": "Khám phá bờ biển", "status": "final", "note": ""}
+{"key": "events/ChildBranches:150794/Description", "hash": "0236b0b0b2ca", "vi": "Bạn sẽ mất Tên ấy và toàn bộ tiến độ tới giờ.", "status": "final", "note": ""}
+{"key": "events/ChildBranches:150794/Name", "hash": "8fbd02950a43", "vi": "Từ bỏ nỗ lực", "status": "final", "note": ""}
+{"key": "events/ChildBranches:150795/Description", "hash": "872545249abf", "vi": "Nhớ lại ai đã đưa bạn đến đây. Thứ cổ xưa dữ tợn trong bóng tối ấy.", "status": "final", "note": ""}
+{"key": "events/ChildBranches:150795/Name", "hash": "1df1e158bdb7", "vi": "Chữ cái thứ năm: Đấng Trắng", "status": "final", "note": ""}
+{"key": "events/ChildBranches:150796/Description", "hash": "872545249abf", "vi": "Nhớ lại ai đã đưa bạn đến đây. Thứ cổ xưa dữ tợn trong bóng tối ấy.", "status": "final", "note": ""}
+{"key": "events/ChildBranches:150796/Name", "hash": "f534136bbc3f", "vi": "Chữ cái thứ năm: Vienna", "status": "final", "note": ""}
+{"key": "events/ChildBranches:150797/Description", "hash": "0616ac8cc5af", "vi": "Lữ Khách luôn trở về. Ai không trở lại thì chẳng phải Lữ Khách.", "status": "final", "note": ""}
+{"key": "events/ChildBranches:150797/Name", "hash": "870989b73b34", "vi": "Chữ cái cuối cùng: Phương Đông", "status": "final", "note": ""}
+{"key": "events/ChildBranches:150798/Description", "hash": "f511dbe83d94", "vi": "Nhớ nơi trắng đen ấy, lạnh lẽo biết bao sau mùa nóng.", "status": "final", "note": ""}
+{"key": "events/ChildBranches:150798/Name", "hash": "2f1dcfba316b", "vi": "Chữ cái thứ sáu: rừng mùa đông", "status": "final", "note": ""}
+{"key": "events/ChildBranches:150799/Description", "hash": "f511dbe83d94", "vi": "Nhớ nơi trắng đen ấy, lạnh lẽo biết bao sau mùa nóng.", "status": "final", "note": ""}
+{"key": "events/ChildBranches:150799/Name", "hash": "222f7fc78a9c", "vi": "Chữ cái thứ sáu: cung điện pha lê nhiễm độc", "status": "final", "note": ""}
+{"key": "events/ChildBranches:151963/Description", "hash": "ade7383fc559", "vi": "Từng người đưa tang lần lượt ra về. Văng vẳng tiếng sóng vỗ.", "status": "final", "note": ""}
+{"key": "events/ChildBranches:151963/Name", "hash": "a3d070bc45a5", "vi": "Trở về nhà", "status": "final", "note": ""}
+{"key": "events/ChildBranches:151966/Description", "hash": "153e1a7c2bcd", "vi": "Hành trình của bạn đã kết thúc; theo cách riêng, bạn đã chinh phục Unterzee.", "status": "final", "note": ""}
+{"key": "events/ChildBranches:151966/Name", "hash": "360b0139323f", "vi": "Kết cục có hậu?", "status": "final", "note": ""}
+{"key": "events/ChildBranches:151967/Description", "hash": "ca3919961f28", "vi": "Dù vậy, bà quỳ xuống, chạm trán vào sàn trước khi bắt đầu bàn chuyện. Bà chỉ là đại diện cho một quân vương - còn bạn cũng là một quân vương. Đây là Vương Quốc của bạn.", "status": "final", "note": ""}
+{"key": "events/ChildBranches:151967/Name", "hash": "a58951f13604", "vi": "Sự nể trọng của Báo Hoa Mai", "status": "final", "note": ""}
+{"key": "events/ChildBranches:151969/Description", "hash": "ee61b31f8ea7", "vi": "Người vô chính phủ không quỳ gối; họ là kẻ thù của vương quyền. Dù vậy, ông ta miễn cưỡng gật đầu. Bạn là đồng minh đầy thế lực, họ buộc phải kính trọng. Đây là Vương Quốc của bạn.", "status": "final", "note": ""}
+{"key": "events/ChildBranches:151969/Name", "hash": "7f81680455f5", "vi": "Sự nể trọng của Bóng Khả Hãn", "status": "final", "note": ""}
+{"key": "events/ChildBranches:151970/Description", "hash": "d258b55fef23", "vi": "Đại sứ nhún vai - hẳn bà đã lường trước chuyện này - rồi rốt cuộc cúi chào thật sâu. Bà chỉ là đại diện của một quân vương - còn bạn cũng là một quân vương. Đây là Vương Quốc của bạn.", "status": "final", "note": ""}
+{"key": "events/ChildBranches:151970/Name", "hash": "ff88a8c17081", "vi": "Sự nể trọng của London", "status": "final", "note": ""}
+{"key": "events/ChildBranches:151971/Description", "hash": "293d540ad835", "vi": "Bạn đọc những câu đã học - lời mở đầu của một giao ước giữa Giáo Quốc và một thế lực nào đó từ thời xa xưa, trước khi London sụp đổ, trước khi Chợ đặt chân tới Cõi Ngầm.\r\n\r\nLập tức, thái độ ông ta thay đổi. Nụ cười chân thành, ấm áp hiện trên môi. \"Khá lắm,\" ông ta nói. \"Chúng tôi công nhận chủ quyền của bạn.\" Ông cúi chào.", "status": "final", "note": ""}
+{"key": "events/ChildBranches:151971/Name", "hash": "0225fc199432", "vi": "Một giao ước cổ xưa", "status": "final", "note": ""}
+{"key": "events/ChildBranches:151972/Description", "hash": "bfd58f0a4351", "vi": "Đúng một tuần sau, một tàu hộ tống của Hải Quân Hoàng Gia đổ bộ lính thủy đánh bộ để bình định 'quốc gia cướp bóc' của bạn. Bạn đã sẵn sàng đón tiếp. Bạn cho họ về nhà an toàn, còn giữ lại tàu hộ tống.\r\n\r\nMột tháng sau, Đế Quốc xin phép cử đại sứ...", "status": "final", "note": ""}
+{"key": "events/ChildBranches:151972/Name", "hash": "762c9143a0a9", "vi": "Lên bờ", "status": "final", "note": ""}
+{"key": "events/ChildBranches:151973/Description", "hash": "0b6437efbf0d", "vi": "Vảy đã lấp ló, rồi cả móng vuốt.", "status": "final", "note": ""}
+{"key": "events/ChildBranches:151973/Name", "hash": "5c5d1784bace", "vi": "Một vòng cung hoàn hảo", "status": "final", "note": ""}
+{"key": "events/ChildBranches:151974/Description", "hash": "3adc4e9673b5", "vi": "Ánh sáng càng bừng lên, phô rõ mọi sắc màu trong lớp băng quanh bạn. Sáng hơn nữa, rồi chẳng còn thấy gì.", "status": "final", "note": ""}
+{"key": "events/ChildBranches:151974/Name", "hash": "f804a48d7e95", "vi": "Sáng hơn nữa", "status": "final", "note": ""}
+{"key": "events/ChildBranches:151975/Description", "hash": "8e0f0d5ebdbd", "vi": "Ánh đèn mái nhà mà bạn chẳng thể trở về sớm tắt dần; sự phấn khích của thủy thủ đoàn cũng vậy. Đường phía trước còn dài; dơi biển tránh xa con tàu, nhưng nỗi sợ tầm thường hơn - đói và khát - ngày một lớn khi khẩu phần cạn dần.", "status": "final", "note": ""}
+{"key": "events/ChildBranches:151975/Name", "hash": "753aff2ab39e", "vi": "Không đường về", "status": "final", "note": ""}
+{"key": "events/ChildBranches:163599/Name", "hash": "f6f5040b5d82", "vi": "Tăng sức mạnh", "status": "final", "note": ""}
+{"key": "events/ChildBranches:163600/Name", "hash": "fdaf1c78e70b", "vi": "Tăng văn minh", "status": "final", "note": ""}
+{"key": "events/ChildBranches:163601/Name", "hash": "304c17ecc5bc", "vi": "Tăng tinh thần", "status": "final", "note": ""}
+{"key": "events/ChildBranches:163602/Name", "hash": "c44f6bafcf4b", "vi": "Giảm sức mạnh", "status": "final", "note": ""}
+{"key": "events/ChildBranches:163603/Name", "hash": "2a5cef3cafd9", "vi": "Giảm tinh thần", "status": "final", "note": ""}
+{"key": "events/ChildBranches:163604/Name", "hash": "e63661b7c653", "vi": "Giảm văn minh", "status": "final", "note": ""}
+{"key": "events/ChildBranches:163605/Name", "hash": "1a0884f36210", "vi": "Đặt lại đồng hồ", "status": "final", "note": ""}
+{"key": "events/ChildBranches:163609/Name", "hash": "527cfe53cc33", "vi": "Thiết lập mặc định - Chiến thắng của Chuột", "status": "final", "note": ""}
+{"key": "events/ChildBranches:173279/Description", "hash": "32dac04d10b3", "vi": "Dịch chuyển tới Cổng Hồng.", "status": "final", "note": ""}
+{"key": "events/ChildBranches:173279/Name", "hash": "a4b0f85ecf9e", "vi": "Cổng Hồng", "status": "final", "note": ""}
+{"key": "events/ChildBranches:173934/Description", "hash": "1aa359594044", "vi": "Người của Gã Vui Tính đang uống rượu trong quán.", "status": "final", "note": ""}
+{"key": "events/ChildBranches:173934/Name", "hash": "7242e3b437e5", "vi": "Giao hàng cho Ngài Bao Tải", "status": "final", "note": ""}
+{"key": "events/ChildBranches:180454/Description", "hash": "1b768559a8af", "vi": "Một người phụ nữ trung niên đội chiếc mũ có mạng che mặt đang nhìn chằm chằm, chờ bạn để ý rồi lắng nghe bà.", "status": "final", "note": ""}
+{"key": "events/ChildBranches:180454/Name", "hash": "78fdc070fd46", "vi": "Để ý đến người phụ nữ trùm mạng", "status": "final", "note": ""}
+{"key": "events/ChildBranches:181490/Description", "hash": "60a8417c1bbb", "vi": "Dịch chuyển tới Aigul", "status": "final", "note": ""}
+{"key": "events/ChildBranches:181490/Name", "hash": "70123436f20b", "vi": "Aigul", "status": "final", "note": "GIU-NGUYEN"}
+{"key": "events/ChildBranches:181529/Description", "hash": "516b9783fca5", "vi": "p", "status": "final", "note": "GIU-NGUYEN"}
+{"key": "events/ChildBranches:181529/Name", "hash": "216ddb020299", "vi": "Nhận một thuộc tính kiểm thử bất kỳ", "status": "final", "note": ""}
+{"key": "events/ChildBranches:183701/Name", "hash": "8acb30677660", "vi": "Dahut", "status": "final", "note": "GIU-NGUYEN"}
+{"key": "events/ChildBranches:183708/Name", "hash": "c283a4271649", "vi": "Wrack", "status": "final", "note": ""}
+{"key": "events/ChildBranches:183709/Description", "hash": "3eb65786145e", "vi": "br", "status": "final", "note": "GIU-NGUYEN"}
+{"key": "events/ChildBranches:183709/Name", "hash": "72f27da7e3bc", "vi": "Chốn Ẩn Náu", "status": "final", "note": ""}
+{"key": "events/ChildBranches:184002/Description", "hash": "4c1235121b69", "vi": "Dưới đáy biển sâu, nơi thủy quái tìm đến để chết.", "status": "final", "note": ""}
+{"key": "events/ChildBranches:184002/Name", "hash": "ae1db6353736", "vi": "Gant Pole", "status": "final", "note": ""}
+{"key": "events/ChildBranches:184625/Name", "hash": "a1a5e2de6d47", "vi": "Nook", "status": "final", "note": "GIU-NGUYEN"}
+{"key": "events/ChildBranches:185546/Name", "hash": "c270824f4252", "vi": "Low Barnet", "status": "final", "note": "GIU-NGUYEN"}
+{"key": "events/ChildBranches:185547/Name", "hash": "deced3071930", "vi": "Anthe", "status": "final", "note": "GIU-NGUYEN"}
+{"key": "events/ChildBranches:185548/Name", "hash": "e9fb5131c3de", "vi": "Scrimshander", "status": "final", "note": "GIU-NGUYEN"}
+{"key": "events/ChildBranches:185549/Name", "hash": "6ef2ea6ea15e", "vi": "Lặn tới Crow", "status": "final", "note": ""}
+{"key": "events/ChildBranches:185562/Name", "hash": "83a175b0cdc0", "vi": "Tin Mới", "status": "final", "note": ""}
+{"key": "events/ChildBranches:185563/Name", "hash": "443d65df556a", "vi": "Tất cả thuộc tính kiểm thử", "status": "final", "note": ""}
+{"key": "events/ChildBranches:186165/Name", "hash": "15f2289067a2", "vi": "Chỉ Số Siêu Cao", "status": "final", "note": ""}
+{"key": "events/ChildBranches:187726/Name", "hash": "c6c9a02a1601", "vi": "Thử tương tác với vật thể bị ám", "status": "final", "note": ""}
+{"key": "events/ChildBranches:187756/Description", "hash": "8a5bc97fe04b", "vi": "Một Nhà Sử Học Du Dương nhướng mày nhìn thùng hàng bạn mang từ tàu ngầm.\r\n [Chức năng này chưa được thực hiện]", "status": "final", "note": ""}
+{"key": "events/ChildBranches:187756/Name", "hash": "85e032227150", "vi": "Giao Thùng Hàng Lời Đáp", "status": "final", "note": ""}
+{"key": "events/ChildBranches:190922/Description", "hash": "474389eccd4f", "vi": "Đó là một mẩu của ai đó. Có lẽ không phải mẩu của <i>bạn</i>, nhưng ai mà đếm cho xuể?", "status": "final", "note": ""}
+{"key": "events/ChildBranches:190922/Name", "hash": "9efd024907bc", "vi": "Để lại một món kỷ vật Cladery", "status": "final", "note": ""}
+{"key": "events/ChildBranches:192662/Name", "hash": "fdfee1bb6d14", "vi": "Nhận một tàu ngầm cho mình", "status": "final", "note": ""}
+{"key": "events/ChildBranches:193075/Description", "hash": "006674be2af7", "vi": "Ông liếc đầy lo lắng về phía quán Cock and Magpie, nhưng cái bắt tay rất chắc.", "status": "final", "note": ""}
+{"key": "events/ChildBranches:193075/Name", "hash": "73632f510b25", "vi": "Mục Sư Lang Thang", "status": "final", "note": ""}
+{"key": "events/ChildBranches:194328/Name", "hash": "4686fc4a48b9", "vi": "Nhảy chẳng thể ghìm lại", "status": "final", "note": ""}
+{"key": "events/ChildBranches:194329/Name", "hash": "8b83036bf59b", "vi": "Nhảy CC", "status": "final", "note": ""}
+{"key": "events/ChildBranches:194368/Name", "hash": "9edfd601d0d6", "vi": "Khả Hãn Uzb", "status": "final", "note": ""}
+{"key": "events/Deck:8557/Description", "hash": "a91bcce893b5", "vi": "Luôn", "status": "final", "note": ""}
+{"key": "events/Deck:8557/Name", "hash": "a91bcce893b5", "vi": "Luôn", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:126205/Name", "hash": "45824a6c6ad7", "vi": "Bạn thua :(", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:131568/Name", "hash": "1a3ee55794ea", "vi": "Đi thôi!", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:131645/Description", "hash": "dcec0dd51ac3", "vi": "[CHANGE_TERRAIN],EmpireofHands/airbase_half,EmpireofHands/airbase_empty", "status": "final", "note": "GIU-NGUYEN"}
+{"key": "events/DefaultEvent:131645/Name", "hash": "3bc15c8aae3e", "vi": "-", "status": "final", "note": "GIU-NGUYEN"}
+{"key": "events/DefaultEvent:131645/Teaser", "hash": "dcec0dd51ac3", "vi": "Đế Quốc Bàn Tay - dọn trống sân bay đang xây dở.", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:131788/Description", "hash": "8ea7f3f4aad9", "vi": "[CHANGE_TERRAIN],EmpireofHands/airbase_half,EmpireofHands/airbase_burnt", "status": "final", "note": "GIU-NGUYEN"}
+{"key": "events/DefaultEvent:131788/Name", "hash": "5939270df6aa", "vi": "Chúc mừng!", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:131788/Teaser", "hash": "8ea7f3f4aad9", "vi": "Đế Quốc Bàn Tay - đốt sân bay đang xây dở.", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:141879/Description", "hash": "c40401b4cabb", "vi": "Đáng lẽ câu này sẽ cho bạn phông nền Godfall. Thực ra thì không, chẳng nên thế!", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:141879/Name", "hash": "03bfe42191b6", "vi": "Bạn thắng rồi!", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:141879/Teaser", "hash": "a5a8a6cbc064", "vi": "Đáng lẽ câu này sẽ cho bạn phông nền Godfall...", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:143384/Description", "hash": "b6ad4166d317", "vi": "Cây cối ở Cõi Ngầm cằn cỗi, xác xơ - chắt chiu sự sống bằng lối dị tổng hợp - nhưng táo ở Đảo Thịt Cừu chua gắt, đậm vị, hợp làm rượu záo. Rượu záo? Rượu táo chứ! Thứ này mạnh hơn vẻ ngoài nhiều. Bạn ngả người trên ghế, nhìn qua ô cửa kính chì tới con tàu đang neo an toàn, rồi thấy mình huýt sáo. Chủ quán nở nụ cười thân thiện, lại mài dao phay.", "status": "final", "note": "CHOI-CHU: cây cối ở Cõi Ngầm sống bằng lối dị tổng hợp thay vì quang hợp; CHOI-CHU: giữ trò viết lệch rượu záo rồi tự sửa thành rượu táo"}
+{"key": "events/DefaultEvent:143384/Name", "hash": "4ea9ba41369f", "vi": "Rượu Táo và Cá Dory Hang", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:143384/Teaser", "hash": "99a054efeb55", "vi": "Táo ở Đảo Thịt Cừu hợp làm rượu záo...", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:146911/Description", "hash": "d56739aadb93", "vi": "Bạn không thuộc những lối mòn trên đồi như dân đảo, nên cứ phải leo chứ chẳng đi. Lên tới đỉnh, mồ hôi phủ bóng trên da. Những tảng đá đen đón bạn bằng vẻ dửng dưng trống rỗng. Nếu có chuyện gì diễn ra trên này thì bạn đã đến quá muộn. Dù sao, chuyến leo trèo cũng là dịp tập luyện tốt.", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:146911/Name", "hash": "9920ca2fa6ec", "vi": "Muộn mất rồi", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:146911/Teaser", "hash": "c5639a2c9ce2", "vi": "Bạn chẳng thuộc đường đồi như dân đảo; lên đến đỉnh thì đã quá muộn...", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:146912/Description", "hash": "f27074a250e0", "vi": "Bạn đứng trên vách đá, nhìn xuống ngôi làng trên Đảo. Khói từ ống khói quán Cock and Magpie bay thẳng lên. Gió chẳng đủ sức lay tóc hay nâng cổ áo. Bên dưới, một cô gái trẻ mang thứ trông như hoa thật, vừa trao cho những người mình gặp vừa nhún gối chào.", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:146912/Name", "hash": "39470e6a6267", "vi": "Yên Bình", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:146912/Teaser", "hash": "f82115d3b721", "vi": "Bạn đứng trên vách đá, nhìn xuống ngôi làng trên Đảo...", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:146918/Description", "hash": "e7576750e004", "vi": "Thuyền hải tặc lướt sóng. Bọn buôn lậu làm ăn. Tàu Hãn Quốc ghé vào tiếp tế. Chẳng có gì ly kỳ, nhưng cũng đủ khiến Bộ Hải Quân quan tâm.", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:146918/Name", "hash": "abe3bf83238a", "vi": "Tàu Nhỏ, Bí Mật Nhỏ", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:146918/Teaser", "hash": "2add856949eb", "vi": "Hải tặc ngoài biển, bọn buôn lậu và tàu Hãn Quốc ghé tiếp tế...", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:147268/Description", "hash": "979060346696", "vi": "Nó nhảy khỏi tay bạn, biến mất trong bóng tối trên tàu. Một giờ sau, người ta phát hiện năm con chuột bị giết dã man trên boong trước. [Kéo Linh Vật mới từ thẻ Sĩ Quan tới ô của nó ở đầu màn hình. Nếu làm việc này ngoài biển thay vì trong cảng, tinh thần Thủy Thủ Đoàn có thể bị ảnh hưởng.]", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:147268/Name", "hash": "f7ffe51b6e19", "vi": "Mùi gì thế?", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:147268/Teaser", "hash": "bfb5f7d4807f", "vi": "Nó nhảy khỏi tay bạn, biến mất trong bóng tối trên tàu...", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:148041/Description", "hash": "9ff50403200d", "vi": "Xong, giờ bạn đã quên hết những gì từng biết về việc này.", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:148041/Name", "hash": "0ed838b5d7e9", "vi": "Đặt lại rồi!", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:148041/Teaser", "hash": "13a3a81d1170", "vi": "Xong, bạn đã quên hết những gì từng biết...", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:148042/Description", "hash": "44befb480aef", "vi": "Vậy là bạn có thể đi khám phá rồi.", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:148042/Name", "hash": "d081ae1d499f", "vi": "Được rồi, 20 nhé.", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:148042/Teaser", "hash": "184e5d1c5139", "vi": "Vậy là bạn có thể đi khám phá...", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:148043/Description", "hash": "44befb480aef", "vi": "Vậy là bạn có thể đi khám phá rồi.", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:148043/Name", "hash": "7c58ad63c172", "vi": "Được rồi, đặt ở mức 40.", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:148043/Teaser", "hash": "184e5d1c5139", "vi": "Vậy là bạn có thể đi khám phá...", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:148044/Description", "hash": "44befb480aef", "vi": "Vậy là bạn có thể đi khám phá rồi.", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:148044/Name", "hash": "47ea72092196", "vi": "Được rồi, đặt ở mức 60.", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:148044/Teaser", "hash": "184e5d1c5139", "vi": "Vậy là bạn có thể đi khám phá...", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:148045/Description", "hash": "44befb480aef", "vi": "Vậy là bạn có thể đi khám phá rồi.", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:148045/Name", "hash": "5f7a2c875994", "vi": "Được rồi, đặt ở mức 80.", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:148045/Teaser", "hash": "184e5d1c5139", "vi": "Vậy là bạn có thể đi khám phá...", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:148046/Description", "hash": "e089489e2b62", "vi": "Hoan hô, nhiều Gương thật!", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:148046/Name", "hash": "bc3a754052db", "vi": "Đấy, như vậy sẽ giúp được.", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:148046/Teaser", "hash": "155c2f4cebd5", "vi": "Hoan hô, nhiều Gương thật! - ", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:148047/Description", "hash": "b7b297e72d63", "vi": "Của bạn đây!", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:148047/Name", "hash": "9fadd5cc825c", "vi": "50 Mạng Che", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:148047/Teaser", "hash": "6d41fd7df78c", "vi": "Của bạn đây! - ", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:148083/Description", "hash": "0a9d87588760", "vi": "Hoan hô, nhiều Sắt thật!", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:148083/Name", "hash": "bc3a754052db", "vi": "Đấy, như vậy sẽ giúp được.", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:148083/Teaser", "hash": "c8a4f801f952", "vi": "Hoan hô, nhiều Sắt thật! - ", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:148086/Description", "hash": "b7b297e72d63", "vi": "Của bạn đây!", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:148086/Name", "hash": "a8192357b526", "vi": "Hay quá!", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:148086/Teaser", "hash": "6d41fd7df78c", "vi": "Của bạn đây! - ", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:149031/Description", "hash": "2eb37c990abd", "vi": "Nhớ thử đổi vật phẩm trên thanh vật phẩm nhanh.", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:149031/Name", "hash": "d99170ff9a3f", "vi": "Giờ bạn đã có mọi thứ có thể có!", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:149031/Teaser", "hash": "9b91d06a9488", "vi": "Thử đổi vật phẩm trên thanh nhanh nhé...", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:149101/Description", "hash": "3bc15c8aae3e", "vi": "-", "status": "final", "note": "GIU-NGUYEN"}
+{"key": "events/DefaultEvent:149101/Name", "hash": "3bc15c8aae3e", "vi": "-", "status": "final", "note": "GIU-NGUYEN"}
+{"key": "events/DefaultEvent:149101/Teaser", "hash": "3bc15c8aae3e", "vi": "-", "status": "final", "note": "GIU-NGUYEN"}
+{"key": "events/DefaultEvent:149111/Description", "hash": "3bc15c8aae3e", "vi": "-", "status": "final", "note": "GIU-NGUYEN"}
+{"key": "events/DefaultEvent:149111/Name", "hash": "3bc15c8aae3e", "vi": "-", "status": "final", "note": "GIU-NGUYEN"}
+{"key": "events/DefaultEvent:149111/Teaser", "hash": "3bc15c8aae3e", "vi": "-", "status": "final", "note": "GIU-NGUYEN"}
+{"key": "events/DefaultEvent:150219/Description", "hash": "23e9fed5234c", "vi": "Một ngày nào đó, có lẽ ta sẽ ăn thịt ngươi.", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:150219/Name", "hash": "05c999fa906a", "vi": "Ăn Ta Đi.", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:150219/Teaser", "hash": "697afe3f269f", "vi": "Một ngày nào đó, có lẽ ta sẽ ăn thịt ngươi...", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:150943/Description", "hash": "83319bbfbacb", "vi": "Kydbrook\r\nPeck\r\nHackney\r\nWalkbrook\r\nTyburn\r\nFleet\r\nEffra - từng nằm dưới nước\r\nNecking - Bill Sikes\r\nSudbrook\r\nFleet\r\nFalconbrook\r\nWestbourne\r\nRavensbourne\r\nLea\r\nDarent\r\nWandle", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:150943/Teaser", "hash": "83319bbfbacb", "vi": "K\r\nP\r\nH\r\nW\r\nT\r\nF\r\nE - từng chìm\r\nN - B. Sikes\r\nS\r\nF\r\nF\r\nW\r\nR\r\nL\r\nD\r\nW", "status": "final", "note": "CHOI-CHU: dòng mồi viết tắt tên sông theo thứ tự, tên đầy đủ trong mô tả"}
+{"key": "events/DefaultEvent:151028/Description", "hash": "03d56ff015f9", "vi": "Đầu cắm trên cọc", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:151028/Teaser", "hash": "03d56ff015f9", "vi": "Đầu cắm trên cọc", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:155739/Description", "hash": "03b0c8ad72d8", "vi": "Bạn đã học được... điều gì đó. Chuyện này chuyện nọ, &nbsp;<i>chuyện gì đó</i>&nbsp; rồi chuyện kia. Một điều gì đó &nbsp;<i>đen tối</i>.", "status": "final", "note": "CHOI-CHU: giữ nhịp lặp vô nghĩa để câu đùa dồn vào chữ đen tối cuối"}
+{"key": "events/DefaultEvent:155739/Name", "hash": "44f224b4b1cc", "vi": "Điều Gì Đó!", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:155739/Teaser", "hash": "f1938fb5882a", "vi": "Bạn đã học được...", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:158940/Description", "hash": "bb5873c9aed1", "vi": "Người đánh cá dõi theo hình dáng tím vụt dọc bãi biển. \"Không đúng đâu,\" người đánh cá nghiêm giọng nói. \"Chẳng tự nhiên chút nào. Còn tệ hơn cả bồ công anh.\"", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:158940/Name", "hash": "d509bc45efef", "vi": "Không Tán Thành", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:158940/Teaser", "hash": "97457cb1a84a", "vi": "Người đánh cá nhìn theo hình dáng tím chạy dọc bãi biển...", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:176549/Description", "hash": "9f335b46b510", "vi": "Thêm hiệu ứng ngoại lai cho chắc.", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:176549/Name", "hash": "69ebf3f470b0", "vi": "Khí Cầu Zeppelin Hoàn Tất", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:176549/Teaser", "hash": "9125407bbdb8", "vi": "Thêm hiệu ứng ngoại lai cho chắc...", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:182156/Description", "hash": "e8b1791a2a1b", "vi": "Chúng hẳn lấy món này từ vùng biển gần Gant Pole, nơi thu hút những quái vật hấp hối. Ký ức về cái chết chậm rãi dưới đáy sâu bám vào nó như mảnh da dính trên xương. Có lẽ bạn sẽ tìm ra cách dùng nó.", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:182156/Name", "hash": "59048efecff9", "vi": "Di Vật Ghê Rợn", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:182156/Teaser", "hash": "7bb158949384", "vi": "Chúng hẳn lấy món này gần Gant Pole, nơi quái vật hấp hối tìm đến...", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:187629/Description", "hash": "b7ac64f8566c", "vi": "Đầu ngón tay bạn sẽ mãi mang sẹo, nhưng Tên ấy đã mất.", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:187629/Name", "hash": "2e503251443f", "vi": "Bàn Tay Rũ Xuống", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:187629/Teaser", "hash": "d26d0297d2a7", "vi": "Đầu ngón tay bạn sẽ mãi mang sẹo, còn Tên ấy đã biến mất...", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:187630/Description", "hash": "3c4f4b6d612e", "vi": "\"Tìm nàng đi,\" hắn bảo bạn, \"rồi ngươi sẽ tìm thấy kho báu. Hãy đi xuống. Ngươi chỉ cần lấy một ít thôi. Cái giá ta đòi chẳng đáng là bao. Ngươi sẽ nhận được thứ ta đã hứa.\" Quầng hào quang của hắn chập chờn như thể hắn đang cười. Khi ấy, bạn chẳng biết gì về Cõi Ngầm. Nếu biết trước, có lẽ bạn đã chẳng bao giờ tới đây. Năm chữ cái. Bạn nhớ ánh sao.", "status": "final", "note": "XUNG-HO: Đấng Trắng tự xưng ta, gọi thuyền trưởng là ngươi, kể: Đấng Trắng"}
+{"key": "events/DefaultEvent:187630/Name", "hash": "9bd86f0ce7b4", "vi": "Bí Mật Tột Cùng", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:187630/Teaser", "hash": "09f8e00f268e", "vi": "\"Tìm nàng đi,\" hắn bảo bạn, \"rồi ngươi sẽ tìm thấy kho báu...", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:187632/Description", "hash": "c3473537b1d7", "vi": "\"Tìm nàng đi,\" hắn bảo bạn, \"rồi ngươi sẽ tìm thấy kho báu. Hãy đi xuống. Ngươi chỉ cần lấy một ít thôi. Cái giá ta đòi chẳng đáng là bao. Ngươi sẽ nhận được thứ ta đã hứa.\" Ngọn đèn khí chập chờn như thể hắn đang cười. Khi ấy, bạn chẳng biết gì về Cõi Ngầm. Nếu biết trước, có lẽ bạn đã chẳng bao giờ tới đây. Năm chữ cái. Bạn nhớ mùi không khí mùa đông. Tiếng chuông đồng hồ.", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:187632/Name", "hash": "9bd86f0ce7b4", "vi": "Bí Mật Tột Cùng", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:187632/Teaser", "hash": "09f8e00f268e", "vi": "\"Tìm nàng đi,\" hắn bảo bạn, \"rồi ngươi sẽ tìm thấy kho báu...", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:187633/Description", "hash": "fb591bf4f40e", "vi": "Tên ấy thuộc về bạn. Có lẽ vốn dĩ luôn là thế - có lẽ bạn chỉ đang trở về nhà. Ký ức về những chuyến đi của bạn rách nát, nhòe mờ như tấm bản đồ gặp mưa. Những ký ức khác, từ những chuyến đi khác, dồn vào bạn - hoặc trồi lên từ cốt lõi trong bạn như núi non.\r\n\r\nBạn gần như có thể lên đường về Phương Đông. Lối đi được ghi trên lớp da bí mật của linh hồn bạn. Nhưng giờ có quá nhiều con người trong bạn. Bạn phải giết gần như tất cả những gì mình là. Chỉ có một nơi ở Cõi Ngầm bạn mới làm được điều đó. [Bạn đã tìm ra điều kiện chiến thắng bí mật. Hãy đến Lâu Đài Kẻ Ăn Vua để đi bước tiếp theo... và mang theo Kẻ Lưu Vong Carnelian.]", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:187633/Name", "hash": "d70239571a6a", "vi": "Lịch Sử Thôi Thúc", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:187633/Teaser", "hash": "93f656da7a13", "vi": "Tên ấy thuộc về bạn...", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:187634/Description", "hash": "4363ddf46392", "vi": "Bạn đi bộ một lúc, cân nhắc lời đề nghị của hắn. Gió kéo tay áo; hơi nước xoáy quanh chân. Cõi Ngầm xa rời mọi điều bạn từng làm và từng biết. Có lẽ bạn sẽ chẳng bao giờ trở về nhà. Nhưng nỗi khát khao ấy, nỗi khát khao ấy... Sáu chữ cái. Ngước lên. Những ánh sáng cứng như ngọc quý trên nền đen của bầu trời vô tận.", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:187634/Name", "hash": "11d834521fd2", "vi": "Bóng Đan Lưới", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:187634/Teaser", "hash": "e6e95d30c3f3", "vi": "Bạn đi bộ một lúc, cân nhắc lời đề nghị...", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:187635/Description", "hash": "03d606d20aae", "vi": "Bạn đi bộ một lúc, cân nhắc lời đề nghị của hắn. Bức xạ níu tay áo; hơi nước xoáy quanh chân. Cõi Ngầm xa rời mọi điều bạn từng làm và từng biết. Có lẽ bạn sẽ chẳng bao giờ trở về nhà. Nhưng nỗi khát khao ấy, nỗi khát khao ấy... Sáu chữ cái. Ngước lên. Những ánh sáng cứng như ngọc quý trên nền đen của bầu trời vô tận.", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:187635/Name", "hash": "3e779f4c45f5", "vi": "Hành Lang Đan Lưới", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:187635/Teaser", "hash": "e6e95d30c3f3", "vi": "Bạn đi bộ một lúc, cân nhắc lời đề nghị...", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:189553/Description", "hash": "68e888710893", "vi": "Sau đó, bạn cho gia nhân nghỉ tối. Căn nhà trống không. Đồng hồ tích tắc. Xà nhà kẽo kẹt như bầu bạn. Bạn vẫn nghe thấy biển. [Sự nghiệp thuyền trưởng này đã hoàn tất.]", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:189553/Name", "hash": "4edb528875af", "vi": "Một chiều lặng lẽ", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:189553/Teaser", "hash": "f7b19a68fc6f", "vi": "Bạn cho gia nhân nghỉ tối. Căn nhà trống không...", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:189559/Description", "hash": "4e103e425929", "vi": "Danh tiếng cha bạn vang xa, hồi ông còn chưa sa vào rượu chè và nợ nần. Giờ hai cha con thành huyền thoại: vị thuyền trưởng lớn tuổi từng bị cho là mất tích, và vị thuyền trưởng trẻ tuổi đã tìm được ông giữa bao điều bất khả. Tiểu sử, lời mời, đề nghị đầu tư tới tấp đổ về. Cha bạn quả thật hôi hám, cư xử chẳng ra gì, lại tham tiền; nhưng ông cũng thương người theo cách riêng, có vô số chuyện lạ đời để kể, và nhìn chung vô hại. [Bạn đã gây dựng một dòng dõi đáng tự hào. Nếu trước giờ chưa có Hậu Duệ, thì nay đã có. Chúc mừng! Bạn đã chiến thắng!]", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:189559/Name", "hash": "d848f765c1f8", "vi": "Chiến Công Của Hai Thuyền Trưởng", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:189559/Teaser", "hash": "737ef069e276", "vi": "Trước khi sa vào rượu chè và nợ nần, cha bạn từng rất nổi danh...", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:189561/Description", "hash": "f5b7c7e64291", "vi": "London là nơi bạn khởi đầu - nhưng giờ đây là nhà. Từ thuyền trưởng đến người sáng lập quốc gia quả là hành trình dài. Ai biết con đường ấy sẽ đưa bạn đến đâu? [Xin chúc mừng! Bạn đã hoàn thành một Hoài Bão ẩn. Xin thứ lỗi. Ý chúng tôi là: bạn đã hoàn thành một Hoài Bão ẩn... thưa Bệ Hạ.]", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:189561/Name", "hash": "b6b516fd7432", "vi": "Người sáng lập quốc gia", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:189561/Teaser", "hash": "1f4a1060cd89", "vi": "London là nơi bạn khởi đầu, nhưng nay đã thành nhà...", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:189564/Description", "hash": "f5b7c7e64291", "vi": "London là nơi bạn khởi đầu - nhưng giờ đây là nhà. Từ thuyền trưởng đến người sáng lập quốc gia quả là hành trình dài. Ai biết con đường ấy sẽ đưa bạn đến đâu? [Xin chúc mừng! Bạn đã hoàn thành một Hoài Bão ẩn. Xin thứ lỗi. Ý chúng tôi là: bạn đã hoàn thành một Hoài Bão ẩn... thưa Bệ Hạ.]", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:189564/Name", "hash": "b6b516fd7432", "vi": "Người sáng lập quốc gia", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:189564/Teaser", "hash": "1f4a1060cd89", "vi": "London là nơi bạn khởi đầu, nhưng nay đã thành nhà...", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:189566/Description", "hash": "f5b7c7e64291", "vi": "London là nơi bạn khởi đầu - nhưng giờ đây là nhà. Từ thuyền trưởng đến người sáng lập quốc gia quả là hành trình dài. Ai biết con đường ấy sẽ đưa bạn đến đâu? [Xin chúc mừng! Bạn đã hoàn thành một Hoài Bão ẩn. Xin thứ lỗi. Ý chúng tôi là: bạn đã hoàn thành một Hoài Bão ẩn... thưa Bệ Hạ.]", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:189566/Name", "hash": "b6b516fd7432", "vi": "Người sáng lập quốc gia", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:189566/Teaser", "hash": "1f4a1060cd89", "vi": "London là nơi bạn khởi đầu, nhưng nay đã thành nhà...", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:189568/Description", "hash": "af08ac9b358d", "vi": "Đây là Vương Quốc của bạn. London là nơi bạn khởi đầu - nhưng giờ đây là nhà. Từ thuyền trưởng đến người sáng lập quốc gia quả là hành trình dài. Ai biết con đường ấy sẽ đưa bạn đến đâu? [Xin chúc mừng! Bạn đã hoàn thành một Hoài Bão ẩn. Xin thứ lỗi. Ý chúng tôi là: bạn đã hoàn thành một Hoài Bão ẩn... thưa Bệ Hạ.]", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:189568/Name", "hash": "b6b516fd7432", "vi": "Người sáng lập quốc gia", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:189568/Teaser", "hash": "cce3f27d6a06", "vi": "Đây là Vương Quốc của bạn...", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:189570/Description", "hash": "af08ac9b358d", "vi": "Đây là Vương Quốc của bạn. London là nơi bạn khởi đầu - nhưng giờ đây là nhà. Từ thuyền trưởng đến người sáng lập quốc gia quả là hành trình dài. Ai biết con đường ấy sẽ đưa bạn đến đâu? [Xin chúc mừng! Bạn đã hoàn thành một Hoài Bão ẩn. Xin thứ lỗi. Ý chúng tôi là: bạn đã hoàn thành một Hoài Bão ẩn... thưa Bệ Hạ.]", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:189570/Name", "hash": "b6b516fd7432", "vi": "Người sáng lập quốc gia", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:189570/Teaser", "hash": "cce3f27d6a06", "vi": "Đây là Vương Quốc của bạn...", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:189572/Description", "hash": "41b228b8b49f", "vi": "Bạn sẽ lao vun vút như mũi tên qua những khoảng trống mắt người không thấy. Bụng bạn sẽ đầy cá, bụng bạn tình sẽ đầy con. Bạn sẽ nghe chuyện lũ Fluke kể, nhận sự thờ phụng của các loài thú thấp kém, rồi ăn thịt kẻ mất cảnh giác. Bạn đã về nhà.", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:189572/Teaser", "hash": "9416b75bf992", "vi": "Bạn sẽ phóng như tên qua những khoảng người thường không thấy...", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:189574/Description", "hash": "a9c1fd5e7100", "vi": "Bạn đã sang bên kia! Bốn phía là màn đêm rực nóng, kỳ diệu của Hoang Vực Trên Cao. Những vì sao nhìn bạn với vẻ hung tợn. Gió từ hư vô xé tóc, lột da bạn. Thương Gia cười vang. Hàng hóa của bạn mở bung như tấm bản đồ. \"Trước hết,\" Thương Gia nói, \"Lò Rèn Linh Hồn. Xem thử họ sẽ tạo ra ai cho chúng ta.\"", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:189574/Name", "hash": "e7fcf7cd95d0", "vi": "Một nơi phía trên", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:189574/Teaser", "hash": "cb78b1b4f118", "vi": "Bạn đã sang bên kia! Màn đêm kỳ diệu của Hoang Vực Trên Cao...", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:189576/Description", "hash": "8f94a1af12d2", "vi": "Ngày này qua ngày khác... tuần này sang tuần khác... có lẽ còn lâu hơn... biển chỉ là một khoảng tối phẳng lì, xa xôi như người tình đã phụ bạc. Lương Thực gần cạn. Tiếng bàn tán về binh biến râm ran. Rồi khi mọi hy vọng đã tắt-\r\n\r\n\"Đất liền!\" - tiếng reo không tưởng vang lên.", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:189576/Name", "hash": "5ccf7fb4a7f8", "vi": "Câu chuyện chẳng ai biết đến", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:189576/Teaser", "hash": "088604b3925b", "vi": "Suốt nhiều ngày...", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:208250/Description", "hash": "4ad583af22c2", "vi": "xxxx", "status": "final", "note": "GIU-NGUYEN"}
+{"key": "events/DefaultEvent:208250/Name", "hash": "b60d121b438a", "vi": "xxx", "status": "final", "note": "GIU-NGUYEN"}
+{"key": "events/DefaultEvent:208250/Teaser", "hash": "4ad583af22c2", "vi": "xxxx", "status": "final", "note": "GIU-NGUYEN"}
+{"key": "events/DefaultEvent:224530/Description", "hash": "02c5601f28cb", "vi": "\"Con chim nhỏ thất lạc của chúng ta ấy à? Thế này nhé. Ông chủ tôi gửi lời cảm ơn tới thuyền trưởng; đây là phần thưởng đã hứa, cũng là phần thuyền trưởng xứng đáng được nhận.\r\n\r\nChỉ có điều, chỉ có hai người có thể đang giữ đồ của ngài Vui Tính: kẻ đã đánh cắp nó, và kẻ đã mua nó rồi nghĩ rằng có thể bán trả lại - đúng như thuyền trưởng đang làm ngay đây. Không có ý gì riêng đâu, nhưng e rằng tôi phải đánh vỡ thứ gì đó. Coi như lời cảnh cáo cho những kẻ khác đang định giở trò. Này, ta công bằng nhé? Dùng đồng xu đi. Đầu hay cẳng?\r\n\r\nHắn tung đồng xu lên. Cao vút, gần chạm xà nhà. Thay vì đợi nó rơi xuống, bạn đấm thẳng vào mặt hắn. Khách trong quán càu nhàu, nhưng rồi cũng được xoa dịu bằng rượu đãi cả lượt. Dĩ nhiên, tiền lấy từ túi gã kia, còn thừa lại một ít cho bạn.\"", "status": "final", "note": "CHOI-CHU: đổi lối gọi sấp/ngửa thành đầu/cẳng để giữ lời đe dọa trừng phạt; XUNG-HO: người của Gã Vui Tính xưng tôi, gọi thuyền trưởng là thuyền trưởng, kể: hắn"}
+{"key": "events/DefaultEvent:224530/Name", "hash": "0ba3207bdf8b", "vi": "Làm Ơn Mắc Oán", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:224530/Teaser", "hash": "49db24bbaf3d", "vi": "\"Con chim nhỏ thất lạc của chúng ta ấy à? Thế này nhé...", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:234982/Description", "hash": "99b1e1c351f9", "vi": "Bà đẩy xấp giấy vào chiếc hộp quá khổ rồi bước nhanh về phía bạn. \"Tôi đã đi khắp Scrimshander mà không tìm thấy chữ viết của em trai tôi hay dòng khắc nào nhắc đến cậu ấy,\" bà nói. \"Lạ thật, vì tôi được cam đoan chắc chắn rằng cậu ấy đã tới đây... Trong khi đó, tôi đã hứa trả một khoản tiền, nên vài ngày tới chưa thể rời Scrimshander. Vì vậy tôi đành nhờ đến thuyền trưởng! Thuyền trưởng có thể giúp tôi không? Thuyền trưởng có nhận làm thuê không? Đây là chuyện... chuyện hiếu nghĩa gia đình, là tình ruột thịt.\"", "status": "final", "note": "XUNG-HO: Nữ Tu Hống Hách xưng tôi, gọi thuyền trưởng là thuyền trưởng, kể: bà ta"}
+{"key": "events/DefaultEvent:234982/Name", "hash": "7b63c08aec92", "vi": "Chuyện của Nữ Tu Hống Hách", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:234982/Teaser", "hash": "93955ecfeb66", "vi": "Bà đẩy xấp giấy vào chiếc hộp quá khổ rồi bước nhanh về phía bạn...", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:236635/Description", "hash": "73740fb8a174", "vi": "DÙNG THẺ BR, ĐỪNG DÙNG THẺ ĐOẠN VĂN", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:236635/Teaser", "hash": "73740fb8a174", "vi": "DÙNG THẺ BR, ĐỪNG DÙNG THẺ ĐOẠN VĂN", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:239937/Description", "hash": "06865f9d7ad9", "vi": "Đây là bài kiểm tra.\r\n\r\nTrong bài kiểm tra này, ta dùng thẻ br.", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:239937/Teaser", "hash": "0a93b402bf6d", "vi": "Đây là bài kiểm tra...", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:246127/Description", "hash": "8937bbeeece8", "vi": "\"À, thứ lỗi cho tôi. Phải rồi. Tôi sẽ khắc phục ngay.\" Chiếc thùng nặng trĩu, bên trong chứa những thứ mỏng như tơ, nhanh chóng được mang đi. \"Chúng tôi xin cảm tạ thuyền trưởng. Còn lời đáp thì thuyền trưởng sẽ không có đâu.\"", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:246127/Teaser", "hash": "c4e0b43a69ed", "vi": "\"À, thứ lỗi cho tôi...", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:254217/Description", "hash": "a6303a49483c", "vi": "Chưa xác định", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:254217/Name", "hash": "a6303a49483c", "vi": "Chưa xác định", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:254217/Teaser", "hash": "a6303a49483c", "vi": "Chưa xác định", "status": "final", "note": ""}
+{"key": "events/RareDefaultEvent:146917/Description", "hash": "06c0e2013fc5", "vi": "Tối nay quán phục vụ Cục Cao Su kiểu Đảo Thịt Cừu! Người ta làm món này ở London, nhưng chẳng giống. Thứ này dai như sụn nếu sụn có thể ánh vàng. Mặn quá mức của một món ăn tử tế, vậy mà không hiểu sao bạn cứ ăn mãi.\r\n\r\n\"Tại giếng nước ấy,\" một anh chàng trẻ đang ngà ngà vì rượu táo nói. \"Không có giếng tử tế thì chẳng làm được Cục Cao Su ra hồn. Có lý chứ. Ở đây bọn tôi chăm giếng. Đối đãi với nó cho phải phép. Còn Kẻ Chết Đuối trông nom chúng tôi.\" Chủ quán bước tới, tát cậu ta rồi giật lấy ly rượu táo.", "status": "final", "note": ""}
+{"key": "events/RareDefaultEvent:146917/Name", "hash": "71b31770fe06", "vi": "Cục Cao Su Tươi", "status": "final", "note": ""}
+{"key": "events/RareDefaultEvent:146917/Teaser", "hash": "7e67065b144d", "vi": "Tối nay quán phục vụ Cục Cao Su kiểu Đảo Thịt Cừu! - ", "status": "final", "note": ""}
+{"key": "events/RareSuccessEvent:146915/Description", "hash": "8edd46aff102", "vi": "Bạn đứng trên vách đá, nhìn xuống ngôi làng nhỏ quét vôi trắng. Khói từ ống khói quán Cock and Magpie bay thẳng lên. Ngay khi bạn dõi nhìn, làn khói nghiêng đi. Cơn gió bất chợt thổi khói mỏng như vệt bút chì, rồi tan biến. Gió thét lên không báo trước, như một vị thần bị chẻ làm đôi.\r\n\r\nTiếng thét dịu dần, nhường chỗ cho âm thanh rì rầm chợt bao quanh bạn, tựa như có những giọng nói thì thầm. Bạn dám thề mình nghe thấy lời lẽ - 'dưới đáy', 'dưới bảy cột', 'không đâu không đâu không đâu không đâu...'\r\n\r\nChắc những hang động quanh đảo đã dồn luồng khí lại. Ít nhất đó là lời giải thích khiến người ta yên lòng nhất. Bên dưới, dân đảo lần lượt nhấp một ngụm từ bình rượu chuyền tay và nâng ly về phía đất liền. Gió thổi từ phương Nam.", "status": "final", "note": ""}
+{"key": "events/RareSuccessEvent:146915/Name", "hash": "fda3c5fb723a", "vi": "Tiếng Gió", "status": "final", "note": ""}
+{"key": "events/RareSuccessEvent:146915/Teaser", "hash": "ee7ab85c6277", "vi": "Khói từ quán Cock and Magpie bay lên, rồi gió thét...", "status": "final", "note": ""}
+{"key": "events/SuccessEvent:146914/Description", "hash": "3bafc2c16d01", "vi": "Bạn đứng trên vách đá, nhìn xuống ngôi làng nhỏ. Khói từ ống khói quán Cock and Magpie bay thẳng lên. Ngay khi bạn dõi nhìn, làn khói nghiêng đi. Cơn gió bất chợt thổi khói mỏng như vệt bút chì, rồi tan biến. Gió thét lên không báo trước, như một vị thần bị chẻ làm đôi.\r\n\r\nTiếng gì mà khiếp! Chắc những hang động quanh đảo đã dồn luồng khí lại. Ít nhất đó là lời giải thích khiến người ta yên lòng nhất. Bên dưới, dân đảo lần lượt nhấp một ngụm từ bình rượu chuyền tay và nâng ly về phía đất liền. Gió thổi từ phương Nam.", "status": "final", "note": ""}
+{"key": "events/SuccessEvent:146914/Name", "hash": "7f8bc6ffd143", "vi": "Nâng Ly Chúc Gió", "status": "final", "note": ""}
+{"key": "events/SuccessEvent:146914/Teaser", "hash": "4f1aeeabe2f3", "vi": "Khói từ quán Cock and Magpie bay thẳng lên. Rồi gió đổi chiều...", "status": "final", "note": ""}
+{"key": "events/SuccessEvent:146916/Description", "hash": "c4dbe464cfc6", "vi": "Bạn chẳng thuộc những lối mòn trên vách đá như dân đảo, nên cứ phải leo chứ chẳng đi. Lên tới đỉnh, mồ hôi phủ bóng trên da. Họ đã bắt đầu mà không đợi bạn. Thật thất lễ.\r\n\r\nMột ông lão đội mũ lông vũ, người gần như chẳng mặc gì khác: có vẻ ông ta đang dẫn lễ. Một phụ tá cầm bắp ngô (kiếm đâu ra thứ ấy dưới này nhỉ?), người khác cầm vò đá, người nữa cầm một tấm đất sét. Vị tư tế già nói với toàn thể giáo đoàn.\r\n\r\nBạn chỉ nghe được vài câu rời rạc: \"Kẻ Chết Đuối không phải thần.\" (Dân làng rít lên đáp lại.) \"Ngài đến từ Phương Bắc, và sẽ trở về Phương Bắc.\" (Một tràng đáp lời khác.) \"Phương Bắc quá lạnh với thần linh.\" (\"Quá lạnh với thần linh,\" họ đồng thanh ngân nga đầy thích thú.)\r\n\r\nCuối cùng, họ gật đầu đồng thuận. Cả vòng người đồng loạt quay lại, túm lấy một người trong số họ - một người cầm đèn (đàn ông hay đàn bà?). Họ khiêng người ấy (có thể là bà ta?) đến mép vực rồi ném thân thể giãy giụa xuống dưới, vào những con sóng đen bóng nhẫy tận xa bên dưới.\r\n\r\nXong việc, dân đảo cởi áo choàng, vui vẻ đi bộ về thị trấn. Ai nấy có vẻ khoan khoái. Có lẽ buổi lễ đêm nay diễn ra suôn sẻ. Họ kéo nhau đến quán Cock and Magpie uống một vại.", "status": "final", "note": ""}
+{"key": "events/SuccessEvent:146916/Teaser", "hash": "70cae122d9c1", "vi": "Họ đã bắt đầu buổi lễ mà không đợi bạn...", "status": "final", "note": ""}
+{"key": "events/SuccessEvent:156770/Name", "hash": "00d8d7f7cd74", "vi": "Bạn thắng :)", "status": "final", "note": ""}
+{"key": "events/root:124489/Description", "hash": "dafb1e47a27a", "vi": "[q:Danh Xưng], mẩu truyện này phải luôn sẵn có cho nhân vật của đội ngũ phát triển. Nếu đang chơi thật, bấm vào mấy thứ này có thể làm hỏng bét ván chơi.", "status": "final", "note": ""}
+{"key": "events/root:124489/Name", "hash": "8dc50da42e7d", "vi": "Bộ Dụng Cụ", "status": "final", "note": ""}
+{"key": "events/root:124489/Teaser", "hash": "e3edd2b6b885", "vi": "[q:Danh Xưng], mẩu truyện luôn có cho nhân vật phát triển...", "status": "final", "note": ""}
+{"key": "events/root:143382/Description", "hash": "be841416a68f", "vi": "Ngày trước, làng chài giản dị này từng thuộc vùng ngoại ô London, trước khi London sụp xuống và nước tràn vào. Khói cuộn thành vòng trên những ống khói nhà tranh. Sau thị trấn nhô lên ngọn đồi hiu quạnh.", "status": "final", "note": ""}
+{"key": "events/root:143382/Name", "hash": "1fd961a36f81", "vi": "Bến Quaker (ĐÃ NGỪNG DÙNG)", "status": "final", "note": ""}
+{"key": "events/root:143382/Teaser", "hash": "66a9f42b6bf8", "vi": "Làng chài này từng ở ngoại ô London, trước khi thành phố sụp xuống...", "status": "final", "note": ""}
+{"key": "events/root:144628/Description", "hash": "b5f1530c6e06", "vi": "Ba thập kỷ trước, dưới triều Victoria, lũ dơi đã cướp mất London. Giờ đây, thành phố nằm sâu một dặm dưới mặt đất.\r\n\r\nĐiều đó khiến mọi người khốn đốn. Nhưng nhờ vậy, trước mắt bạn mở ra một đại dương đen mênh mông. Chào mừng tới Unterzee.", "status": "final", "note": ""}
+{"key": "events/root:144628/Name", "hash": "92c0faf02f51", "vi": "Rèn Nên Thuyền Trưởng", "status": "final", "note": ""}
+{"key": "events/root:144628/Teaser", "hash": "2c3f173f3e7a", "vi": "Ba thập kỷ trước, lũ dơi cướp mất London...", "status": "final", "note": ""}
+{"key": "events/root:148040/Description", "hash": "266789c7b26d", "vi": "Dùng mục này để đặt lại vài thứ. Xóa trước khi đưa vào bản phát hành!", "status": "final", "note": ""}
+{"key": "events/root:148040/Name", "hash": "a130b17ed3bf", "vi": "Mẩu Truyện Thử Nghiệm Emland", "status": "final", "note": ""}
+{"key": "events/root:148040/Teaser", "hash": "6cf501542c64", "vi": "Dùng mục này để đặt lại vài thứ...", "status": "final", "note": ""}
+{"key": "events/root:149061/Description", "hash": "3bc15c8aae3e", "vi": "-", "status": "final", "note": "GIU-NGUYEN"}
+{"key": "events/root:149061/Name", "hash": "40425f03f289", "vi": "-Mẫu Kịch Bản", "status": "final", "note": ""}
+{"key": "events/root:149061/Teaser", "hash": "3bc15c8aae3e", "vi": "-", "status": "final", "note": "GIU-NGUYEN"}
+{"key": "events/root:150216/Description", "hash": "e223d4dcf97d", "vi": "Ta vốn chẳng là gì, vậy mà giờ - giờ còn chẳng bằng hư vô. Đồ súc sinh vô tâm.", "status": "final", "note": ""}
+{"key": "events/root:150216/Name", "hash": "3d6b8a082865", "vi": "Chiến Lợi Phẩm Quái Thú Mẫu", "status": "final", "note": ""}
+{"key": "events/root:150216/Teaser", "hash": "c4f883c915db", "vi": "Ta vốn chẳng là gì, giờ - giờ còn chẳng bằng hư vô...", "status": "final", "note": ""}
+{"key": "events/root:150220/Description", "hash": "50f1534e1a4e", "vi": "Ta vốn không tồn tại, nhưng muốn thì ngươi cứ đánh ta.", "status": "final", "note": ""}
+{"key": "events/root:150220/Name", "hash": "529c301307d2", "vi": "Quái Thú Mẫu", "status": "final", "note": ""}
+{"key": "events/root:150220/Teaser", "hash": "a010b242540d", "vi": "Ta vốn không tồn tại, nhưng muốn thì ngươi cứ đánh ta...", "status": "final", "note": ""}
+{"key": "events/root:150920/Description", "hash": "0c32f05bcc0d", "vi": "Tới nơi kế tiếp - dùng Lương Thực.\r\nNhư một đoạn kết.\r\nGiữ phần mở đầu ngắn.", "status": "final", "note": ""}
+{"key": "events/root:150920/Name", "hash": "4d7b0a95dfd1", "vi": "3 - Dạo Bước", "status": "final", "note": ""}
+{"key": "events/root:150920/Teaser", "hash": "6fb086b72501", "vi": "Tới nơi kế tiếp - dùng Lương Thực...", "status": "final", "note": ""}
+{"key": "events/root:150922/Description", "hash": "b801031cb7d5", "vi": "Bạn chẳng nhận ra điều đó, chỉ cố tìm cách sửa chữa.\r\nThừa nhận sự thật.\r\nNói về bạn - có lẽ tổ tiên bạn từng nô đùa trong lòng tôi.", "status": "final", "note": ""}
+{"key": "events/root:150922/Name", "hash": "24cb020c22d0", "vi": "4 - Mẩu Truyện Trị Liệu", "status": "final", "note": ""}
+{"key": "events/root:150922/Teaser", "hash": "48b837e77878", "vi": "Bạn chẳng nhận ra, chỉ cố tìm cách sửa...", "status": "final", "note": ""}
+{"key": "events/root:150929/Description", "hash": "33055c8b05c7", "vi": "Đầu Nguồn Thames\r\nCuối cùng bạn cũng đến bên tôi - tiếng nói của tôi vang trên trần hang.\r\nĐó là một măng đá. Kết từ đá dòng chảy.\r\nPhải trèo lên.\r\nHòn đảo đã vỡ ra đến mức nào?\r\nYên tĩnh hơn ở dưới này.\r\nTrước khi bạn trèo lên, nó chỉ còn là một khúc gỗ trôi.", "status": "final", "note": ""}
+{"key": "events/root:150929/Name", "hash": "46900ef9f3b4", "vi": "12 - Ngọn Núi", "status": "final", "note": ""}
+{"key": "events/root:150929/Teaser", "hash": "ed6994266aa6", "vi": "Đầu Nguồn Thames\r\nRốt cuộc bạn đã đến - tiếng tôi trên vòm hang...", "status": "final", "note": ""}
+{"key": "events/root:150942/Description", "hash": "1aeaeab7f2f8", "vi": "Chọn con sông nào có quan trọng gì không?\r\n\r\nMột chuỗi trầm tích dưới biển.\r\n\r\nKhông thể sinh sản - đã thử giao phối với sông Rhine.", "status": "final", "note": ""}
+{"key": "events/root:150942/Name", "hash": "4228678de2c1", "vi": "11 - Xuống một trong các nhánh sông", "status": "final", "note": ""}
+{"key": "events/root:150942/Teaser", "hash": "6e36250b422a", "vi": "Chọn con sông nào có quan trọng không?", "status": "final", "note": ""}
+{"key": "events/root:150953/Description", "hash": "c8884987ae80", "vi": "Sông ngòi đều... có giới tính\r\n\r\nNhư bạn bè - những nhánh nhỏ - đừng đi - tôi tản mác khắp nơi.\r\n\r\nỞ đây có vị tiêu.", "status": "final", "note": ""}
+{"key": "events/root:150953/Name", "hash": "aeda1b233a39", "vi": "5 - Canary Wharf", "status": "final", "note": "GIU-NGUYEN"}
+{"key": "events/root:150953/Teaser", "hash": "1a525931498f", "vi": "Sông ngòi đều...", "status": "final", "note": ""}
+{"key": "events/root:150987/Description", "hash": "41a0613a14c5", "vi": "Llud\r\n\r\nBeli Maw\r\n\r\nToàn lau sậy và cỏ bấc.\r\n\r\nDương xỉ, rêu tản, tảo.\r\n\r\nMột cây cầu riêng.", "status": "final", "note": ""}
+{"key": "events/root:150987/Name", "hash": "7c70e07f2d84", "vi": "8 - Thượng Lưu", "status": "final", "note": ""}
+{"key": "events/root:150987/Teaser", "hash": "458100e801d6", "vi": "Llud\r\n\r\nBeli Maw\r\n\r\nToàn lau sậy và cỏ bấc...", "status": "final", "note": ""}
+{"key": "events/root:150989/Description", "hash": "8c08db610204", "vi": "Ở đây nặng mùi khủng khiếp.\r\nMột màn uế khí\r\nCầu Tháp - bị bọn ma ám làm nhơ nhuốc.\r\nKhu Ổ Chuột - Bill Sikes - một người của bạn tìm thấy xác gã, nhưng chẳng biết đó là ai. Gã chết trong Cuộc Sụp Đổ.\r\nChim chóc lại đổi khác - bồ câu không ngón.\r\nPhụ nữ trêu một con cá đuối.\r\nCác cọc neo do Hiệp Sĩ Dòng Đền cắm thành hình năm chấm.", "status": "final", "note": ""}
+{"key": "events/root:150989/Name", "hash": "3c052b04213b", "vi": "9 - Thành Phố", "status": "final", "note": ""}
+{"key": "events/root:150989/Teaser", "hash": "31f0d422a650", "vi": "Ở đây nặng mùi khủng khiếp...", "status": "final", "note": ""}
+{"key": "events/root:152424/Name", "hash": "2b2f9e4edace", "vi": "Thử Nghiệm Meg", "status": "final", "note": ""}
+{"key": "events/root:176548/Description", "hash": "24b8a33b3d8b", "vi": "Gặp Hoàng Đế Khỉ để ăn mừng.", "status": "final", "note": ""}
+{"key": "events/root:176548/Name", "hash": "58c878e42adc", "vi": "BỊ ĐƯA TỚI ZLIMBO - ĐOẠN KẾT KHÔNG DÙNG", "status": "final", "note": ""}
+{"key": "events/root:176548/Teaser", "hash": "66082ca78733", "vi": "Gặp Hoàng Đế Khỉ để ăn mừng...", "status": "final", "note": ""}
+{"key": "events/root:182154/Description", "hash": "e8b01b17d531", "vi": "Đám sâu nằm im. Dân Chelonate đã bị giết sạch. Chiếm nó làm tàu chiến lợi phẩm, mang theo cả xương lẫn sâu biển ư...? Chỉ cần liếc sang thủy thủ trưởng, ý định ấy đã tan biến. Ông ta chậm rãi lắc đầu.", "status": "final", "note": ""}
+{"key": "events/root:182154/Name", "hash": "175f18f7f48d", "vi": "Thủy Thủ Đoàn của Kẻ Ăn Tên đã chết", "status": "final", "note": ""}
+{"key": "events/root:182154/Teaser", "hash": "35751bf6492d", "vi": "Đám sâu nằm im...", "status": "final", "note": ""}
+{"key": "events/root:187628/Description", "hash": "141a4cf5f490", "vi": "Bạn đang nhận lấy một cái Tên. Nếu mang một cái tên, hẳn đó phải là tên của bạn. Nhưng bạn là ai? Nơi này nghiền nát bao danh tính thành một điểm duy nhất. Bạn từng là ai? Bạn sẽ trở thành ai?", "status": "final", "note": ""}
+{"key": "events/root:187628/Name", "hash": "dbc65aefb19c", "vi": "Tên Bốc Cháy", "status": "final", "note": ""}
+{"key": "events/root:187628/Teaser", "hash": "d6e94573c2ad", "vi": "Bạn đang nhận lấy một cái Tên...", "status": "final", "note": ""}
+{"key": "events/root:189552/Description", "hash": "55901eb989b3", "vi": "Mưa trong đám tang thật hợp lễ. Cõi Ngầm ban cho buổi chiều này một trong những cơn mưa phùn mỏng manh, u sầu. Giọt nước lấp lánh trên xẻng, quan tài và vầng trán nhợt nhạt của mục sư. Ít dân London còn nhớ cha bạn, nhưng không khí trọng đại - hành trình dài! Cuối cùng được yên nghỉ! - đã kéo đến khá đông người. Những người đưa tang xếp hàng bắt tay bạn. Khi họ lên tiếng, bạn chỉ nghe thấy biển.", "status": "final", "note": ""}
+{"key": "events/root:189552/Name", "hash": "40250ee6cb9c", "vi": "Hài Cốt Người Cha: Bến An Toàn", "status": "final", "note": ""}
+{"key": "events/root:189552/Teaser", "hash": "8abb373d581c", "vi": "Trời mưa trong đám tang thật hợp lễ...", "status": "final", "note": ""}
+{"key": "events/root:189558/Description", "hash": "3cf8344cb923", "vi": "Tiền đổi chủ. Người của Bà Góa cúi chào rồi rời đi. Cha bạn ôm chầm lấy bạn, mừng rỡ. \"Ta có gia đình tuyệt nhất thế gian!\" ông reo lên. Ông quay đi, gục người qua mạn tàu rồi nôn khá nền nã xuống cảng. Ông cười xin lỗi.", "status": "final", "note": ""}
+{"key": "events/root:189558/Name", "hash": "dbb01de791aa", "vi": "Cha Bạn Trở Về", "status": "final", "note": ""}
+{"key": "events/root:189558/Teaser", "hash": "108f56a5e061", "vi": "Tiền đổi chủ...", "status": "final", "note": ""}
+{"key": "events/root:189560/Description", "hash": "50d31650451a", "vi": "Đại diện của Báo Hoa Mai đến gặp bạn trong thư phòng. Bà ta lộng lẫy. Tơ lụa trên người đủ mua một con tàu; châu báu có lẽ mua được cả hòn đảo. Chiếc thiết giáp hạm Hãn Quốc đang nằm ngoài khơi có thể san bằng dinh thự của bạn trong một giờ.", "status": "final", "note": ""}
+{"key": "events/root:189560/Name", "hash": "1336ea43eb22", "vi": "Lời Ngỏ Với Hãn Quốc", "status": "final", "note": ""}
+{"key": "events/root:189560/Teaser", "hash": "647ba9991468", "vi": "Đại diện Báo Hoa Mai tới gặp bạn trong thư phòng...", "status": "final", "note": ""}
+{"key": "events/root:189563/Description", "hash": "e60e6e4f3ec9", "vi": "Đại sứ của phe Vô Chính Phủ đến gặp bạn trong thư phòng. Ông ta đi đi lại lại, khoa tay trong đôi găng lấp lánh, liệt kê đủ lý do nên liên minh với một quân vương tự xưng. Bạn là kẻ ít tệ hơn. Bạn đã tỏ ra cảm thông với chính nghĩa của họ. Có lẽ một ngày nào đó, bạn sẽ giải phóng hòn đảo khỏi chế độ bạo ngược của chính mình. Bạn đợi ông ta nói xong.", "status": "final", "note": ""}
+{"key": "events/root:189563/Name", "hash": "6a9d5b29cc13", "vi": "Một hiệp ước với Bóng Khả Hãn", "status": "final", "note": ""}
+{"key": "events/root:189563/Teaser", "hash": "d11c68998e53", "vi": "Đại sứ vô chính phủ đến gặp bạn trong thư phòng...", "status": "final", "note": ""}
+{"key": "events/root:189565/Description", "hash": "2a6c798c2a55", "vi": "Vị Đại Sứ Mệt Mỏi đến bàn đàm phán. Bà khăng khăng mọi đề xuất đều tuyệt đối, cuối cùng và không thể tranh cãi; nhưng hễ bị vặn hỏi, cái nào cũng hóa ra chẳng phải thế. Không, bạn không muốn cai trị nhân danh Nữ Hoàng. Không, địa vị tự trị chưa đủ. Không, bạn không thừa nhận Nữ Hoàng đã ban vùng đất ấy cho mình. Bạn là quân vương, hoặc chẳng là gì cả.", "status": "final", "note": ""}
+{"key": "events/root:189565/Name", "hash": "85a316dd76b6", "vi": "Dàn Xếp Với London", "status": "final", "note": ""}
+{"key": "events/root:189565/Teaser", "hash": "1849878db93f", "vi": "Vị Đại Sứ Mệt Mỏi đến đàm phán, khăng khăng mọi đề xuất của bà...", "status": "final", "note": ""}
+{"key": "events/root:189567/Description", "hash": "3eace3fb3743", "vi": "Một tuần sau, đại diện của Học Viện Tử Vong xuất hiện trên một trong những con tàu sống khét tiếng của Giáo Quốc. Máu từ tàu nhuộm đỏ vùng nước quanh đó. Ông ta mặc lễ phục Đế Quốc đẹp nhất - chiếc sơ mi và áo đuôi tôm rõ ràng được may ở London. Ông ta nhã nhặn, dễ mến và vô cùng, vô cùng vòng vo. Sau cùng, ông ta cũng chịu cúi tai xuống gần miệng bạn để nghe lời bạn.", "status": "final", "note": ""}
+{"key": "events/root:189567/Name", "hash": "9e2c1b21d0d0", "vi": "Thỏa thuận với Giáo Quốc", "status": "final", "note": ""}
+{"key": "events/root:189567/Teaser", "hash": "cf9cbe2e50fb", "vi": "Đại diện Học Viện Tử Vong đến trên tàu sống của Giáo Quốc...", "status": "final", "note": ""}
+{"key": "events/root:189569/Description", "hash": "90bfe0d1f7bf", "vi": "Tuần đầu, một toán đột kích từ Đảo Mèo tấn công. Không ai sống sót. Bạn dựng giá treo trên bãi biển để phô bày xác chúng. Tuần thứ hai, Hải Tặc Dở Dang mở cuộc tấn công. Bạn nghiền nát chúng thành đống vụn. Giờ đây bạn có một vườn đá. Sang tuần thứ ba, một tàu ba thân của Hãn Quốc ghét cái vườn rau nhà bạn, nã pháo biến dưa chuột thành bột. Bạn chiếm con tàu, đổi tên nó, đưa vào hạm đội làm chiếc thứ hai.", "status": "final", "note": ""}
+{"key": "events/root:189569/Name", "hash": "41c06c15c761", "vi": "Chẳng Ai", "status": "final", "note": ""}
+{"key": "events/root:189569/Teaser", "hash": "a90c458611ef", "vi": "Tuần đầu, toán đột kích từ Đảo Mèo tấn công...", "status": "final", "note": ""}
+{"key": "events/root:189571/Description", "hash": "cd2b81ddebe3", "vi": "Bạn lao xuống nước như con dao bị phóng đi. Tiếng hò của thủy thủ đoàn chợt tắt. Nước mở ra như cánh cổng rồi khép lại như vòng tay người tình. Miệng bạn đầy vị muối; bạn nuốt trọn, lòng biết ơn. Đang đổi thay, đang đổi thay. Da bạn bắt đầu bong ra. Vài ngày nữa, lớp da ấy sẽ rời hết.", "status": "final", "note": ""}
+{"key": "events/root:189571/Name", "hash": "849e1bb9cedb", "vi": "Chốn Dưới Sâu", "status": "final", "note": ""}
+{"key": "events/root:189571/Teaser", "hash": "7771b07c5cfd", "vi": "Bạn lao xuống nước như lưỡi dao phóng đi...", "status": "final", "note": ""}
+{"key": "events/root:189573/Description", "hash": "6ef7ab201e61", "vi": "Cánh Cổng không mở như những cánh cổng khác - chẳng có gì lay chuyển - nhưng mặt cổng bừng sáng như lớp da của một vì sao. Ánh sáng ấy giống vầng chói dữ dội phun ra từ những vết nứt của Cỗ Máy Bình Minh. Thương Gia và cỗ máy của ông ta sáng như thủy tinh - xương cốt bên trong rực lên - đẹp đến nỗi thủy thủ phải kêu lên rồi quỳ sụp.", "status": "final", "note": ""}
+{"key": "events/root:189573/Name", "hash": "7e8795e80932", "vi": "Hành trình của Thương Gia", "status": "final", "note": ""}
+{"key": "events/root:189573/Teaser", "hash": "e760154c4df2", "vi": "Cổng chẳng mở như những cánh cổng khác - vẫn im lìm - mà rực sáng...", "status": "final", "note": ""}
+{"key": "events/root:189575/Description", "hash": "d966deef1ab4", "vi": "Máu khỉ bị phản bội và tiếng tru bất lực của Hoàng Đế ban phước cho chuyến hải trình của bạn. Đế Quốc Bàn Tay sẽ ra sao, giờ bạn đã đánh cắp giấc mơ của họ? Chuyện đó chẳng liên quan đến bạn, cũng chẳng phải vấn đề của bạn.", "status": "final", "note": ""}
+{"key": "events/root:189575/Name", "hash": "7e8c47114ef6", "vi": "Cướp chiếc Zeppelin", "status": "final", "note": ""}
+{"key": "events/root:189575/Teaser", "hash": "8b8d8c19233c", "vi": "Máu khỉ bị phản bội và tiếng tru Hoàng Đế ban phước cho tàu...", "status": "final", "note": ""}
+{"key": "events/root:208237/Description", "hash": "eb6dbbab1c63", "vi": "Cách nhanh hơn nhiều để điều khiển hòn đảo. Chỉ dành cho người giữ Chìa Khóa Giấc Mơ!", "status": "final", "note": ""}
+{"key": "events/root:208237/Name", "hash": "783ed4bb4d2f", "vi": "Gỡ Lỗi Pigmote", "status": "final", "note": ""}
+{"key": "events/root:208237/Teaser", "hash": "7064dec04fe7", "vi": "Cách nhanh hơn nhiều để điều khiển hòn đảo...", "status": "final", "note": ""}
+{"key": "events/root:223597/Description", "hash": "670ac7a296f5", "vi": "CẢNH BÁO: Nếu bạn không ở trong bản thử nghiệm Zubmariner Alpha, đi theo một trong các đường dẫn này có thể làm hỏng trò chơi. Hãy cẩn thận!", "status": "final", "note": ""}
+{"key": "events/root:223597/Name", "hash": "14959e551251", "vi": "Thử nghiệm các đảo Zubmariner", "status": "final", "note": ""}
+{"key": "events/root:223597/Teaser", "hash": "a23f4875df86", "vi": "Nếu không ở Zubmariner Alpha, đường dẫn có thể làm hỏng trò chơi...", "status": "final", "note": ""}
+{"key": "events/root:234229/Name", "hash": "e21e684b2864", "vi": "Mẩu Truyện Cơ Bản Zubmariner", "status": "final", "note": ""}
+{"key": "events/root:234981/Description", "hash": "1ea5cc6c4b17", "vi": "Văn bản mẫu.", "status": "final", "note": ""}
+{"key": "events/root:234981/Name", "hash": "e9fb5131c3de", "vi": "Scrimshander", "status": "final", "note": "GIU-NGUYEN"}
+{"key": "events/root:234981/Teaser", "hash": "b11650d7f71a", "vi": "Văn bản mẫu...", "status": "final", "note": ""}
