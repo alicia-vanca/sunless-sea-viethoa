@@ -39,7 +39,7 @@
 {"key": "events/ChildBranches:138797/Description", "hash": "21156058b995", "vi": "Nơi ấy mang tiếng hiểm ác. Cổng Cao chẳng mở ra cho điều gì tốt lành. Động cơ của ông ta rõ ràng chẳng hợp lý. Hãy từ biệt ông ta.", "status": "final", "note": ""}
 {"key": "events/ChildBranches:138797/Name", "hash": "4be60c1c4854", "vi": "Chân Trời Khát Khao ư! Nhất định không.", "status": "final", "note": ""}
 {"key": "events/ChildBranches:138849/Description", "hash": "bed1839e5d1c", "vi": "Bạn đã phạm sai lầm. Vẫn còn kịp sửa.", "status": "final", "note": ""}
-{"key": "events/ChildBranches:138849/Name", "hash": "f39e1e57dfd3", "vi": "Mua thêm Lương Thực cho chuyến đi của Thương Gia", "status": "final", "note": ""}
+{"key": "events/ChildBranches:138849/Name", "hash": "f39e1e57dfd3", "vi": "Mua thêm vật tư cho chuyến đi của Thương Gia", "status": "final", "note": ""}
 {"key": "events/ChildBranches:138850/Description", "hash": "1a9f48549b1a", "vi": "\"Bên kia Cổng, giữa Hoang Vực Trên Cao, cũng có giao thương. Đích thân Chợ đã bảo tôi vậy. Tôi sẽ kiếm về những đồng tiền của trời. Tôi sẽ trở về, hùng mạnh nhờ những của cải lạ kỳ.\"", "status": "final", "note": ""}
 {"key": "events/ChildBranches:138850/Name", "hash": "eb97103da09d", "vi": "Quan sát ông ta hoàn tất kế hoạch", "status": "final", "note": ""}
 {"key": "events/ChildBranches:138851/Description", "hash": "9d70d5ba80c0", "vi": "\"Thuyền trưởng sẽ đi cùng tôi chứ? Tôi không biết bao giờ chúng ta mới trở về. Nhưng khi đó... chúng ta sẽ khoác giáp trụ vinh quang.\" [Lựa chọn này sẽ kết thúc trò chơi, dù nhân vật tiếp theo vẫn giữ lại được một thứ thú vị.]", "status": "final", "note": ""}
@@ -93,7 +93,7 @@
 {"key": "events/ChildBranches:139653/Description", "hash": "9c5919bd3b1e", "vi": "Bạn có thủy thủ đoàn đi cùng, còn Zaira hình như là một nữ tu thì phải. Hẳn bà ta ghét bạo lực. Hẳn vậy.", "status": "final", "note": ""}
 {"key": "events/ChildBranches:139653/Name", "hash": "7ba15c689206", "vi": "Đe dọa Zaira", "status": "final", "note": ""}
 {"key": "events/ChildBranches:139662/Description", "hash": "fad5b6846f1b", "vi": "\"Vậy thì đưa đây. Nhưng phải kín đáo. Không cần thu hút... sự chú ý không mong muốn.\" ", "status": "final", "note": ""}
-{"key": "events/ChildBranches:139662/Name", "hash": "367e8a47edc2", "vi": "Nhận hàng từ Phu Nhân Lồng Son", "status": "final", "note": ""}
+{"key": "events/ChildBranches:139662/Name", "hash": "367e8a47edc2", "vi": "Giao lô hàng của Phu Nhân Lồng Son", "status": "final", "note": ""}
 {"key": "events/ChildBranches:139663/Description", "hash": "041beb962065", "vi": "\"Tôi trả ngay cho thuyền trưởng một nghìn Tiếng Vọng. Cứ báo với Phu Nhân Lồng Son rằng lô hàng thất lạc ngoài biển.\"", "status": "final", "note": ""}
 {"key": "events/ChildBranches:139663/Name", "hash": "5454300e99fa", "vi": "Phản bội Zaira", "status": "final", "note": ""}
 {"key": "events/ChildBranches:143195/Description", "hash": "d41fa8dd7817", "vi": "Đám dân Thuộc Địa Mộ cười toe, nhấp nhổm như lũ trẻ nhỏ. Việc này sẽ rất nguy hiểm. Chắc thế nên họ mới vui đến vậy.", "status": "final", "note": ""}
@@ -160,7 +160,7 @@
 {"key": "events/DefaultEvent:168130/Teaser", "hash": "64187b7872ea", "vi": "Có lẽ sai lầm nằm ở việc đi lên Phương Bắc...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:168132/Description", "hash": "abf67321409a", "vi": "Cổng không mở theo cách những cánh cổng khác mở - chẳng có gì chuyển động - nhưng bề mặt bừng sáng như làn da một vì sao. Ánh sáng giống luồng rực quang hung bạo từ những vết rạn của Cỗ Máy Bình Minh. Thương Gia và cỗ máy của ông ta sáng như thủy tinh - xương cốt bên trong đều hiện rõ - cảnh tượng đẹp đến nỗi thủy thủ kêu lên rồi quỳ sụp xuống. Ánh sáng càng lúc càng chói, đến mức giờ đây mọi sắc màu trong băng quanh bạn đều hiện ra. Chói hơn nữa, rồi bạn chẳng còn thấy gì.\r\n\r\nÁnh sáng tắt dần. Cổng Cao đã đóng. Thương Gia và hàng hóa biến mất vào hư không. Khi mắt bạn dần quen lại, ở rất, rất xa, tận Phương Nam, bạn thoáng thấy một nhịp sáng đỏ sẫm, đầy ghen tị.", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:168132/Name", "hash": "c0beffcec6f1", "vi": "Ánh sáng mê hoặc", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:168132/Teaser", "hash": "e760154c4df2", "vi": "Cổng chẳng mở như cổng khác - mặt cổng bừng sáng như da sao...", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:168132/Teaser", "hash": "e760154c4df2", "vi": "Cổng mở khác thường - không gì lay động - mặt cổng rực như da sao...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:168513/Description", "hash": "54c15ac8c8ea", "vi": "\"Mỗi thứ ở đây đều là một bài học. Từng đường nét của lịch sử. Sẽ có những học giả, những kẻ tròn mắt thán phục... nhưng chuyện đó đủ rồi. Tôi còn việc khác cho thuyền trưởng.\"", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:168513/Teaser", "hash": "f1a16ac2f9c8", "vi": "\"Mỗi thứ ở đây đều là một bài học...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:168514/Description", "hash": "4553d10ea60e", "vi": "\"Màu xanh ấy! Tôi thú thật một điều. Món này chẳng thiết thực chút nào - nhưng tôi muốn có thứ gì đó gợi nhớ sắc xanh kia. Cảm ơn. Giá ấy thật hời. Nhưng còn một thứ nữa - \"", "status": "final", "note": ""}
@@ -185,7 +185,7 @@
 {"key": "events/DefaultEvent:168569/Teaser", "hash": "a3de72c45a8c", "vi": "Isery phái bạn đến Lưỡi Mật, nơi cảm xúc hẳn sẽ dâng cao...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:168570/Description", "hash": "cbddc7f42eca", "vi": "\"Thuyền trưởng chẳng có chút hứng thú gì với khoa học ư? Một chút cũng không?\" Isery có vẻ ngơ ngác. \"Hồi còn ở Khoa Giãn Nở Địa Ngục, tôi có quen một cô tập sự giống thuyền trưởng. Một chiều nọ, người ta thấy cô ta chết đuối trong chiếc bánh mì kẹp dưa chuột. Làm tôi mất cả hứng ăn trưa.\"\r\n\r\nIsery cho bạn lui. Bạn đi ngay tắp lự. Chắc người ấy chẳng còn cần gì đến bạn nữa.", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:168570/Teaser", "hash": "02552434f8ef", "vi": "\"Thuyền trưởng chẳng có chút hứng thú gì với khoa học ư?", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:168578/Description", "hash": "443ae115089a", "vi": "Người Bảo Trợ cho bạn lui, dặn rằng muốn tìm món quà đặc biệt ấy thì nơi nhiều hy vọng nhất là Kênh Cumaean.", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:168578/Description", "hash": "443ae115089a", "vi": "Người Bảo Trợ cho bạn lui, dặn rằng muốn tìm món quà đặc biệt ấy thì nơi nhiều hy vọng nhất là Kênh Cumaean. ", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:168578/Teaser", "hash": "489d0f355eac", "vi": "Người Bảo Trợ dặn bạn nên tìm món quà ấy ở Kênh Cumaean...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:168579/Description", "hash": "6f599a6bc7ad", "vi": "Trong mắt Isery thoáng hiện một vẻ gì hoang dại và nguy hiểm, rồi lập tức chuyển thành vẻ thất vọng hiền hòa. Bạn biết chắc người ấy sẽ chẳng cần gì đến mình nữa. Cũng không sao rũ được cảm giác mình vừa thoát tội trong gang tấc, may đến khó tin.", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:168579/Teaser", "hash": "6629997a7d37", "vi": "Ánh mắt Isery thoáng vẻ hoang dại, nguy hiểm...", "status": "final", "note": ""}
@@ -256,7 +256,7 @@
 {"key": "events/root:166080/Teaser", "hash": "d819ec23dc2e", "vi": "\"Bò sát đồ sộ, chết, đồ sộ, rỗng, đồ sộ, thối, đồ sộ! - ", "status": "final", "note": ""}
 {"key": "events/root:168040/Description", "hash": "79d3942d081a", "vi": "Một đứa trẻ bụi đời kéo tay áo bạn. \"Ông chủ muốn gặp.\" Bên rìa vùng sáng đèn, một bóng người trầm ngâm đang đợi. ", "status": "final", "note": ""}
 {"key": "events/root:168040/Name", "hash": "8148431a263b", "vi": "Thương Gia Mạo Hiểm", "status": "final", "note": ""}
-{"key": "events/root:168040/Teaser", "hash": "1ea96e9ef647", "vi": "Một đứa trẻ kéo tay áo bạn...", "status": "final", "note": ""}
+{"key": "events/root:168040/Teaser", "hash": "1ea96e9ef647", "vi": "Một đứa trẻ bụi đời kéo tay áo bạn...", "status": "final", "note": ""}
 {"key": "events/root:168131/Description", "hash": "49003386f3d7", "vi": "Thủy thủ giúp Thương Gia Mạo Hiểm lắp ráp những thứ lấy từ trong thùng. Trước Cổng dần hiện ra một cái bệ - trông như con chuồn chuồn khổng lồ hay một cỗ xe hoa ngày hội. Ông ta chất hàng lên đó.\r\n\r\n\"Cổng này,\" ông ta bảo bạn, \"là một điều luật, đâu phải một cánh cửa. Chỉ cần lính canh lơ là chốc lát là có thể phá vỡ điều luật ấy.\"", "status": "final", "note": ""}
 {"key": "events/root:168131/Name", "hash": "7e8795e80932", "vi": "Hành trình của Thương Gia", "status": "final", "note": ""}
 {"key": "events/root:168131/Teaser", "hash": "712bfc25838d", "vi": "Thủy thủ giúp Thương Gia Mạo Hiểm lắp ráp đồ lấy trong thùng...", "status": "final", "note": ""}
