@@ -322,7 +322,7 @@ Acolyte	Môn Đồ	nhan-vat	Danh từ gốc của Austere Acolyte; trung tính g
 Austere Acolyte	Môn Đồ Khắc Khổ	nhan-vat	Nữ môn đồ khéo tay mổ xẻ	approved	
 Diplomat	Nhà Ngoại Giao	nhan-vat	Danh từ gốc của các danh hiệu "... Diplomat". Chỉ áp khi viết hoa là danh hiệu	approved	
 Hands-On Diplomat	Nhà Ngoại Giao Xắn Tay	nhan-vat	Nhà ngoại giao nữ thực tế của Đế Quốc Bàn Tay. "Xắn tay" giữ nghĩa hands-on và chữ "Tay" của Bàn Tay. Xưng tôi, gọi thuyền trưởng, lời kể dùng bà ta.	approved	
-Voracious Diplomat	Nhà Ngoại Giao Phàm Ăn	nhan-vat	Nhà ngoại giao tham ăn	approved	
+Voracious Diplomat	Nhà Ngoại Giao Phàm Ăn	nhan-vat	Nhà ngoại giao tham ăn XUNG-HO: Nhà Ngoại Giao Phàm Ăn tự xưng tôi, gọi thuyền trưởng là thuyền trưởng, kể: Nhà Ngoại Giao	approved	
 Scholar	Học Giả	nhan-vat	Danh từ gốc của Alarming Scholar. Chỉ áp khi viết hoa là danh hiệu	approved	
 Alarming Scholar	Học Giả Đáng Ngại	nhan-vat	Học giả có những sở thích đáng ngại. XUNG-HO: Học Giả Đáng Ngại xưng tôi, gọi thuyền trưởng, khi nói về việc nghiên cứu dùng chúng tôi. Không rõ giới tính.	approved	
 Apprentice	Người Học Việc	nhan-vat	Danh từ gốc của Dogged Apprentice. Chỉ áp khi viết hoa là danh hiệu	approved	
@@ -740,7 +740,7 @@ the Financier	Nhà Tài Trợ	nhan-vat		approved
 the Propagandist	Nhà Tuyên Truyền	nhan-vat		approved	
 Bourdain	Bourdain	nhan-vat	XUNG-HO: Bourdain tự xưng tôi, gọi thuyền trưởng là thuyền trưởng, kể: ông ta	approved	
 the Healer	Thầy Thuốc	nhan-vat		approved	
-Banded Prince	Hoàng Tử Vằn	nhan-vat	Vị hoàng tử hổ ở Bờ Biển Carnelian.	approved	
+Banded Prince	Hoàng Tử Vằn	nhan-vat	Vị hoàng tử hổ ở Bờ Biển Carnelian. XUNG-HO: Hoàng Tử Vằn tự xưng ta, gọi thuyền trưởng là thuyền trưởng, kể: ngài	approved	
 the Guide	Người Dẫn Lối	nhan-vat	Vai trò dẫn đường của Bộ Bảy Chống Nidah.	approved	
 the Soldier	Chiến Binh	nhan-vat		approved	
 Arik	Arik	nhan-vat		approved	
@@ -1381,3 +1381,17 @@ New Sequence	Tân Trình Tự	phe	Phe gắn với Cỗ Máy Bình Minh. Dùng c�
 acroamatic	huyền vi	khai-niem	Chỉ khẩu vị bí truyền của Vua Đáy Biển trong lời Đầu Bếp Cá Quấn Băng.	approved	
 Drowning Feasts	Yến Tiệc Chết Đuối	khai-niem	Những yến tiệc do Vua Đáy Biển chủ trì.	approved	
 exile's rose	hoa hồng lưu đày	sinh-vat	Loài hoa mọc ở Địa Ngục. Đầu Bếp Cá Quấn Băng dùng cánh hoa làm gia vị.	approved	
+The Cat's Chiefest Claw	Vuốt Vua	nhan-vat	Danh hiệu của Isery.	approved	
+Well-Travelled Notary	Công Chứng Viên Từng Trải	nhan-vat	Người lưu giữ ký ức về cuộc viễn chinh tới Nidah.	approved	
+Host of Hyenas	Đạo Quân Linh Cẩu	sinh-vat	Đạo quân từ thành Cẩn Trọng kéo đến Nidah.	approved	
+Caution	Cẩn Trọng	dia-danh	Thành phố trên Lục Địa Cổ.	approved	
+Persimmon Gate	Cổng Quả Hồng	dia-danh	Cổng ở Nidah.	approved	
+lamplighter bee	ong thắp đèn	sinh-vat	Ong dùng để thử ký ức.	approved	
+pálinka	rượu pálinka	vat-pham	Rượu trái cây Hungary.	approved	
+Traitor's Bridge	Cầu Kẻ Phản Bội	dia-danh	Nơi xác người đeo bịt mắt dạt vào trong vụ giả chết ở London.	approved	
+Hangman's Arch	Vòm Giá Treo Cổ	dia-danh	Vòm dùng để treo xác làm gương.	approved	
+Heartcross House	Nhà Heartcross	dia-danh	Nhà của Hoàng Tử ở Cảng Carnelian.	approved	
+Madeira cake	bánh Madeira	vat-pham	Bánh ngọt Madeira.	approved	
+lepiota	nấm lepiota	sinh-vat	Loài nấm lớn trong rừng nấm.	approved	
+House of Rods and Chains	Nhà Gậy và Xiềng Xích	dia-danh	Nơi kẻ trùm mạng cân món đồ đựng lời nhắn, dưới ánh mặt trời đen.	approved	
+The Liberation of Night	Cuộc Giải Phóng của Màn Đêm	co-che	Biến cố được nhắc đến trong thông điệp ở mục 260610.	approved	
