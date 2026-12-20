@@ -37,8 +37,8 @@ Số mục và từ dưới đây tính lũy kế từ sau G2. Cột câu trùng
 
 ### Mốc 40
 
-- Mốc đóng băng xác nhận 40 lô, 6.999 khóa và 114.820 từ nguồn đều khớp mã băm với G2. Hai lô đã chốt thêm sau thời điểm mốc được giữ ngoài ảnh chụp để không làm sai số đếm.
-- Đã đọc 330 khóa với 408 lượt cảnh báo thuật ngữ. Các trường hợp thuộc lô đã chốt đều là nghĩa thường, cách gọi rút gọn hoặc thuật ngữ đã có quyết định theo ngữ cảnh.
+- Đối chiếu 40 lô gồm các lô 1–39 và lô 43 theo thứ tự bảng, tổng cộng 6.999 khóa và 114.820 từ nguồn. Tất cả mã băm khớp mốc ban đầu. Lúc kiểm tra đã có 42 lô chốt. Trạng thái hai lô 46 và 47 được tạm đưa về nhóm mở rồi phục hồi để giới hạn phạm vi đối chiếu ở 40 lô. Hai lô này vẫn có trong ảnh chụp kho dịch.
+- Lượt rà bổ sung ngày 20/12 đã đọc đủ 408 cảnh báo thuật ngữ trên 330 khóa. Mục 180458 nói về người em gái nhờ tìm nỗi ân hận của anh mình. Mục 240996 cấp đúng vật phẩm 105976 nên lời kể và dòng mồi cùng dùng Rương Dài. Các dòng mồi 176028, 179008, 239728, 239755, 239988, 245698 và 256266 đã được chỉnh để giữ tên riêng, thế bài và chi tiết nhận diện. Những trường hợp còn lại dùng nghĩa thường, cách gọi rút gọn hoặc cách diễn đạt phù hợp với ngữ cảnh.
 - 16 nhóm `INCONSISTENT_TM`, bốn lỗi xuống dòng, một lỗi thẻ, một dòng mồi quá dài và một chuỗi chưa dịch đều thuộc các lô đang mở. Đã ghi nhận để rà ở G3 của từng lô, chưa sửa chéo tệp đang do nhóm khác sở hữu.
 
 ## Kiểm tra trong game

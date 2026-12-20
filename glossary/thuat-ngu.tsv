@@ -76,7 +76,7 @@ Network	Mạng Lưới	co-che	Mạng lưới tình báo/quen biết ở một c�
 Captain	Thuyền Trưởng	chuc-danh	Người chơi. Viết thường trong câu kể ("thuyền trưởng X"), hoa ở đầu câu và khi hô gọi; "Cap'n", "Skipper" cũng là thuyền trưởng (van-phong 3). Chỉ áp khi là danh xưng/chức danh của thuyền trưởng	approved	
 Officer	Sĩ Quan	chuc-danh	Thành viên chủ chốt của tàu, mỗi người giữ một vị trí và tăng chỉ số. Viết hoa khi gốc hoa (Officers bàn Bí Mật). Chỉ áp khi viết hoa là vị trí trên tàu; viết thường là danh từ thường	approved	
 First Officer	Thuyền Phó	chuc-danh	Sĩ quan đứng thứ hai trên tàu (quality 102769). Nhãn Thuyền Phó vừa một dòng dưới chân dung sĩ quan. Trong lời kể, khi dùng như danh từ chung, viết "thuyền phó".	approved	Đại Phó|Phó Thuyền Trưởng
-First Mate	Thuyền Phó	chuc-danh	Đồng nghĩa với First Officer, kể cả khi nói đến chức danh của nhân vật trong Zubmariner.	approved	Đại Phó|Phó Thuyền Trưởng
+First Mate	Thuyền Phó	chuc-danh	Đồng nghĩa với First Officer, kể cả khi nói đến chức danh của nhân vật trong Zubmariner. XUNG-HO: Thuyền Phó (Fortas Kettle) tự xưng tôi, gọi thuyền trưởng là thuyền trưởng, kể: người đó.	approved	Đại Phó|Phó Thuyền Trưởng
 Chief Engineer	Máy Trưởng	chuc-danh	Sĩ quan phụ trách động cơ. "Máy trưởng" là chức danh hàng hải Việt đúng nghĩa	approved	
 Gunnery Officer	Pháo Thủ	chuc-danh	Sĩ quan phụ trách súng pháo (quality 102775). Cùng cách gọi với Gunner. Danh hiệu riêng của từng nhân vật vẫn theo mục tương ứng.	approved	Sĩ Quan Pháo Thủ
 Surgeon	Bác Sĩ	chuc-danh	Sĩ quan phụ trách y tế trên tàu (quality 102772). Dùng Bác Sĩ trên giao diện và bác sĩ trong câu kể.	approved	Bác Sĩ Tàu
@@ -171,7 +171,7 @@ Gant Pole: The Fading Haruspex	Gant Pole: Thầy Bói Phai Mờ	nhan-vat	Hai qua
 Low Barnet	Low Barnet	dia-danh	Thành dưới nước tên theo một khu London. Giữ nguyên (van-phong 4.1)	approved	
 Rosegate	Cổng Hồng	dia-danh	Thành dưới nước có chợ hoa hồng và các hương vị. Nghĩa rõ, ngắn, giống địa danh: dịch; "Rosegate: The Bitter Flavour" → "Cổng Hồng: Vị Đắng"	approved	
 Hideaway	Chốn Ẩn Náu	dia-danh	Thành dưới nước bí mật. Nghĩa rõ, gợi không khí: dịch. Chỉ áp khi viết hoa là tên thành; "hideaway" thường dịch "nơi ẩn náu" viết thường	approved	
-Aigul	Aigul	dia-danh	Thành làm bằng kim. Tên bịa, giữ	approved	
+Aigul	Aigul	dia-danh	Thành làm bằng kim. Tên bịa, giữ. XUNG-HO: Aigul tự xưng chúng ta, gọi thuyền trưởng là ngươi, kể: nó.	approved	
 Anthe	Anthe	dia-danh	Thành dưới nước của những người nở hoa. Tên bịa, giữ; dân Anthean → "dân Anthe"	approved	
 Anthean	dân Anthe	phe	Dân Anthe (dạng khác của Anthe)	approved	
 Scrimshander	Scrimshander	dia-danh	Thành kiểm duyệt lịch sử. Từ hiếm (thợ khắc xương), giữ	approved	
@@ -191,10 +191,10 @@ Copper Quarter	Khu Phố Đồng	dia-danh	Một khu phố được nhắc trong 
 Mirrored Gates	Cổng Gương	dia-danh	Cổng gương của Varchas	approved	
 Mahogany Hall	Sảnh Gỗ Gụ	dia-danh	Nhà hát tạp kỹ nổi tiếng ở London	approved	
 Cock and Magpie	Cock and Magpie	dia-danh	Quán rượu làng trên một hòn đảo. Bản dịch nghĩa "Quán Gà Trống và Ác Là" dài 6 âm tiết, quá giới hạn 4.2, nên giữ tên gốc, trong câu thêm "quán" ("quán Cock and Magpie")	approved	
-Honeyed Tongue	Lưỡi Mật	dia-danh	Một chốn ăn chơi ở Varchas (Nữ Tu Mật Ngọt trông coi). Dịch nghĩa ngắn	approved	
+Honeyed Tongue	Lưỡi Mật	dia-danh	Nhà thổ kiêm quán mật do Isery điều hành ở Cảng Cavendish trên Đảo Mèo.	approved	
 Chickenwoods	Chickenwoods	dia-danh	Khu rừng trên Đảo Pigmote. Nước đôi (gợi tên một loại nấm), giữ	approved	
 Nativity	Nativity	dia-danh	Cảng buôn bị nhện giăng tơ chiếm. Từ tôn giáo dùng làm tên, dịch ra lạc nghĩa nên giữ. Chỉ áp khi viết hoa là tên cảng	approved	
-Tree of Ages	Cây Vạn Cổ	dia-danh	Cái cây cổ thụ có ý chí	approved	
+Tree of Ages	Cây Vạn Cổ	dia-danh	Con tàu tám thân của Nhện Sầu. Đã đánh chìm tàu Nocturne và phục kích Lorn-Fluke. Phân biệt với Cây Bốn Mùa.	approved	
 Tree of Seasons	Cây Bốn Mùa	dia-danh	Cái cây mà nhện sầu bắt người làm một phần của nó	approved	
 Principles of Coral	Nguyên Lý San Hô	dia-danh	Vùng san hô quanh Cảng Cecil. Dịch nghĩa (có thể là chơi chữ "principalities")	approved	
 Gullet	Yết Hầu	dia-danh	Đường họng của the Maw ở Nook. Chỉ áp khi viết hoa là tên nơi	approved	
@@ -294,7 +294,7 @@ Indomitable Campaigner	Nhà Vận Động Bất Khuất	nhan-vat	Dạng phát tr
 Magician	Ảo Thuật Gia	nhan-vat	Danh từ gốc của Genial/Urbane Magician (nghệ sĩ ảo thuật sân khấu). Chỉ áp khi viết hoa là danh hiệu	approved	
 Genial Magician	Ảo Thuật Gia Hiền Hòa	nhan-vat	Sĩ quan ảo thuật gia dễ mến. Xưng tôi, gọi thuyền trưởng hoặc bạn tôi, lời kể dùng ông ta.	approved	
 Urbane Magician	Ảo Thuật Gia Lịch Lãm	nhan-vat	Dạng khác của ảo thuật gia, lịch lãm. Giữ lối xưng tôi, gọi thuyền trưởng và lời kể ông ta ngay cả khi thân phận đổi khác.	approved	
-Nacreous Outcast	Kẻ Lạc Loài Xà Cừ	nhan-vat	Kẻ bị ruồng bỏ, da óng ánh xà cừ XUNG-HO: Lời kể gọi Kẻ Lạc Loài Xà Cừ là nó.	approved	
+Nacreous Outcast	Kẻ Lạc Loài Xà Cừ	nhan-vat	Kẻ bị ruồng bỏ, da óng ánh xà cừ. XUNG-HO: nói đớt, thay âm s đầu từ bằng th. Lời kể dùng nó.	approved	
 Mechanic	Thợ Cơ Khí	nhan-vat	Danh từ gốc của Tireless Mechanic; khác Engineer (Thợ Máy). Chỉ áp khi viết hoa là danh hiệu	approved	
 Tireless Mechanic	Thợ Cơ Khí Không Mỏi	nhan-vat	Sĩ quan thợ cơ khí làm không biết mệt XUNG-HO: Thợ Cơ Khí Không Mỏi xưng tôi, gọi thuyền trưởng, lời kể dùng ông ta.	approved	
 Exile	Kẻ Lưu Vong	nhan-vat	Gọi tắt của Carnelian Exile (sĩ quan, tăng Gương và Trang Sách). Chỉ áp khi viết hoa là danh hiệu	approved	
@@ -314,7 +314,7 @@ Exquisite Seneschal	Tổng Quản Thanh Lịch	nhan-vat	Quan tổng quản khỉ
 Tobacconist	Chủ Tiệm Thuốc Lá	nhan-vat	Danh từ gốc của Crotchety Tobacconist. Không dùng "hiệu thuốc" (nghĩa nhà thuốc). Chỉ áp khi viết hoa là danh hiệu	approved	
 Crotchety Tobacconist	Chủ Tiệm Thuốc Lá Cau Có	nhan-vat	Chủ tiệm thuốc lá khó tính (DLC Zubmariner); vừa 24 ký tự	approved	
 Investigator	Thám Tử	nhan-vat	Danh từ gốc của Impolite Investigator. Chỉ áp khi viết hoa là danh hiệu	approved	
-Impolite Investigator	Thám Tử Vô Lễ	nhan-vat	Thám tử nói năng thô lỗ	approved	
+Impolite Investigator	Thám Tử Vô Lễ	nhan-vat	Thám tử nói năng thô lỗ. XUNG-HO: Thám Tử Vô Lễ xưng tôi, gọi thuyền trưởng theo danh xưng, lời kể dùng gã.	approved	
 Deductress	Nữ Thám Tử	nhan-vat	Nữ thám tử suy luận (Debonair Deductress → Nữ Thám Tử Phong Nhã); khác Investigator (Thám Tử)	approved	
 Modiste	Thợ May	nhan-vat	Danh từ gốc của Merciless Modiste. Chỉ áp khi viết hoa là danh hiệu	approved	
 Merciless Modiste	Thợ May Tàn Nhẫn	nhan-vat	Sĩ quan thợ may thời trang, tăng Sắt, Mạng Che, Trái Tim (quality "The Merciless Modiste", bỏ "The") XUNG-HO: Thợ May Tàn Nhẫn xưng tôi, gọi thuyền trưởng, lời kể dùng cô ta.	approved	
@@ -324,18 +324,18 @@ Diplomat	Nhà Ngoại Giao	nhan-vat	Danh từ gốc của các danh hiệu "... 
 Hands-On Diplomat	Nhà Ngoại Giao Xắn Tay	nhan-vat	Nhà ngoại giao nữ thực tế của Đế Quốc Bàn Tay. "Xắn tay" giữ nghĩa hands-on và chữ "Tay" của Bàn Tay. Xưng tôi, gọi thuyền trưởng, lời kể dùng bà ta.	approved	
 Voracious Diplomat	Nhà Ngoại Giao Phàm Ăn	nhan-vat	Nhà ngoại giao tham ăn	approved	
 Scholar	Học Giả	nhan-vat	Danh từ gốc của Alarming Scholar. Chỉ áp khi viết hoa là danh hiệu	approved	
-Alarming Scholar	Học Giả Đáng Ngại	nhan-vat	Học giả có những sở thích đáng ngại	approved	
+Alarming Scholar	Học Giả Đáng Ngại	nhan-vat	Học giả có những sở thích đáng ngại. XUNG-HO: Học Giả Đáng Ngại xưng tôi, gọi thuyền trưởng, khi nói về việc nghiên cứu dùng chúng tôi. Không rõ giới tính.	approved	
 Apprentice	Người Học Việc	nhan-vat	Danh từ gốc của Dogged Apprentice. Chỉ áp khi viết hoa là danh hiệu	approved	
 Dogged Apprentice	Người Học Việc Bền Bỉ	nhan-vat	Người học việc lì lợm (DLC Zubmariner) Nhãn 125664 lược chữ Người để vừa khung.	approved	
-Melliferous Sister	Nữ Tu Mật Ngọt	nhan-vat	Nữ tu trông coi Lưỡi Mật (melliferous = sinh mật)	approved	
-Imperious Sister	Nữ Tu Hống Hách	nhan-vat	Một nữ tu Đá Tu Viện	approved	
+Melliferous Sister	Nữ Tu Mật Ngọt	nhan-vat	Nữ tu thu hoạch mật ở Đảo Mèo. Các tập sinh được đưa từ Đá Tu Viện đến Cảng Cavendish. XUNG-HO: xưng tôi hoặc chúng tôi, gọi thuyền trưởng, lời kể dùng cô ta.	approved	
+Imperious Sister	Người Em Hống Hách	nhan-vat	Em gái của Người Anh Nhạy Cảm. Nhờ thuyền trưởng tìm nỗi ân hận của anh mình ở Aigul. XUNG-HO: xưng tôi, gọi ngài, lời kể dùng bà ta.	approved	
 Scarred Sister	Cô Em Út Mang Sẹo	nhan-vat	Em út trong ba chị em ở Tháp Thợ Săn (109616). Khi tới Đá Tu Viện, cô mới ngỏ ý xin vào tu viện (152492). XUNG-HO: Cô Em Út Mang Sẹo xưng tôi, gọi thuyền trưởng, lời kể dùng cô ta.	approved	
 Hairless Adviser	Cố Vấn Không Lông	nhan-vat	Cố vấn người (không lông) giữa loài khỉ ở Đế Quốc Bàn Tay	approved	
 Blind Bruiser	Tay Đấm Mù	nhan-vat	Kẻ đánh thuê mù đòi nợ	approved	
 Smiling Priest	Thầy Tu Tươi Cười	nhan-vat	Thầy tu luôn mỉm cười XUNG-HO: Thầy Tu Tươi Cười xưng tôi khi trò chuyện, xưng ta trong lời giảng, gọi thuyền trưởng, lời kể dùng ông ta.	approved	
-Wandering Parson	Mục Sư Lang Thang	nhan-vat	Mục sư đi khắp nơi Riêng nhãn 127206 dùng Mục Sư Rong Ruổi. Trong lời kể giữ Mục Sư Lang Thang.	approved	
+Wandering Parson	Mục Sư Lang Thang	nhan-vat	Mục sư đi khắp nơi Riêng nhãn 127206 dùng Mục Sư Rong Ruổi. Trong lời kể giữ Mục Sư Lang Thang. XUNG-HO: Mục Sư Lang Thang tự xưng tôi, gọi thuyền trưởng là thuyền trưởng, kể: ông ta.	approved	
 Last Constable	Cảnh Binh Cuối Cùng	nhan-vat	Viên cảnh binh cuối cùng còn lại. "Cảnh binh" hợp thời đại Trong bốn tên truy tìm theo địa điểm 124616–124619, rút thành Cảnh Binh Cuối. XUNG-HO: Cảnh Binh Cuối Cùng tự xưng tôi, gọi thuyền trưởng là thuyền trưởng, kể: cô ta	approved	
-Cheery Man	Gã Vui Tính	nhan-vat	Ông trùm có thế lực ở London, ngồi bên lò sưởi, què một chân ("his Cheeriness" → "ngài Vui Tính" giọng mỉa); có tin đồn chết rồi lại mời thuyền trưởng. "Gã" theo thái độ truyện XUNG-HO: Gã Vui Tính tự xưng tôi, gọi thuyền trưởng là thuyền trưởng, kể: gã	approved	
+Cheery Man	Gã Vui Tính	nhan-vat	Ông trùm có thế lực ở London, ngồi bên lò sưởi, què một chân ("his Cheeriness" → "ngài Vui Tính" giọng mỉa); có tin đồn chết rồi lại mời thuyền trưởng. "Gã" theo thái độ truyện XUNG-HO: Gã Vui Tính tự xưng tôi, gọi thuyền trưởng là thuyền trưởng, kể: gã. XUNG-HO: người của Gã Vui Tính xưng tôi, gọi thuyền trưởng là thuyền trưởng, kể: hắn.	approved	
 Dapper Chap	Chàng Bảnh Bao	nhan-vat	Một người tình có thể có của thuyền trưởng	approved	
 Likely Lass	Cô Nàng Sáng Giá	nhan-vat	Một người tình có thể có của thuyền trưởng	approved	
 Almost Dead Man	Người Gần Chết	nhan-vat	Ông già khò khè sắp chết (DLC Zubmariner)	approved	
@@ -356,20 +356,20 @@ Maybe's Daughter	Con Gái Maybe	nhan-vat	Con gái của người tên Maybe (đi
 Nobody's Daughter	Con Gái Nobody	nhan-vat	Người tình bí ẩn có thể gặp (quality 115757); tên song song với Maybe's Daughter, coi Nobody là tên người như Maybe (4.3). XUNG-HO: Con Gái Nobody xưng tôi, gọi thuyền trưởng, lời kể dùng cô ta.	approved	
 Your Father's Bones	Hài Cốt Người Cha	khai-niem	Hoài Bão tìm hài cốt cha thuyền trưởng, tiền tố quality "Your Father's Bones: ...". Bỏ "your"	approved	
 Mihir	Mihir	nhan-vat	Vị thần ở Varchas (Temple of Mihir). Tên ngoại lai, giữ	approved	
-Isery	Isery	nhan-vat	Nhân vật quyền thế ở Varchas, ngôi thứ ba "they". Giữ; không gán giới tính	approved	
+Isery	Isery	nhan-vat	Một trong hai người bảo trợ ở Đảo Mèo, điều hành Lưỡi Mật tại Cảng Cavendish. XUNG-HO: xưng tôi, gọi thuyền trưởng. Lời kể lặp tên, lược chủ thể hoặc dùng người ấy, không gán giới.	approved	
 Rosina	Rosina	nhan-vat	Thành viên Bộ Bảy Chống Nidah. Giữ XUNG-HO: Rosina tự xưng tôi, gọi thuyền trưởng là thuyền trưởng, kể: bà ta	approved	
 Lorenzo	Lorenzo	nhan-vat	Nhà thám hiểm từ Mặt Đất, từng là Người Dẫn Lối của Bộ Bảy Chống Nidah. Nay đã biến đổi, mọc cánh. Giữ tên.	approved	
 Batuk	Batuk	nhan-vat	Thành viên Bộ Bảy, giờ thờ ơ. Giữ XUNG-HO: Batuk tự xưng tôi, gọi thuyền trưởng là thuyền trưởng, kể: ông ta	approved	
-Mariam	Mariam	nhan-vat	Người tập hợp lại Bộ Bảy Chống Nidah, giữ tượng các thành viên cũ, cùng thuyền trưởng bày mưu vượt Lục Địa Cổ. Giữ tên	approved	
+Mariam	Mariam	nhan-vat	Người tập hợp lại Bộ Bảy Chống Nidah, giữ tượng các thành viên cũ, cùng thuyền trưởng bày mưu vượt Lục Địa Cổ. Giữ tên. XUNG-HO: Mariam tự xưng tôi, gọi thuyền trưởng là thuyền trưởng, kể: bà ta.	approved	
 Penstock	Penstock	nhan-vat	Người quản lý đất đai ở London, trông Dinh thự. Giữ (van-phong 4.1). Xưng tôi, gọi thuyền trưởng, lời kể dùng ông ta.	approved	
-Zaira	Zaira	nhan-vat	Người bảo trợ trên Đảo Mèo. Giữ	approved	
+Zaira	Zaira	nhan-vat	Người bảo trợ trên Đảo Mèo. Giữ. XUNG-HO: Zaira tự xưng tôi, gọi thuyền trưởng là thuyền trưởng, kể: bà ta.	approved	
 Barnabas	Barnabas	nhan-vat	Vệ sĩ Người Đất Sét đeo mặt nạ của Nữ Phiêu Lưu Duyên Dáng: to lớn, lừ đừ, câm, gương mặt trơn không nét; đi kèm thuyền trưởng và cùng thoát khỏi Hầm mộ. Ngôi thứ ba: "gã" hoặc "Barnabas" (gốc dùng "he"); gần như không nói. Giữ tên	approved	
 Phoebe	Phoebe	nhan-vat	Một trong các chị em (Phoebe the Arsoniste → Phoebe Kẻ Phóng Hỏa). Giữ	approved	
 Lytton	Lytton	nhan-vat	Chồng mất tích của Nhà Từ Thiện Dữ Dằn. Giữ XUNG-HO: Lytton tự xưng tôi, gọi thuyền trưởng là thuyền trưởng, kể: ông ta	approved	
 Arnold	Arnold	nhan-vat	Phụ tá của Nữ Thám Tử ở Nook. Giữ	approved	
-Huffam	Huffam	nhan-vat	Ông John Huffam ở London, sưu tầm chuyện kể. Giữ	approved	
+Huffam	Huffam	nhan-vat	Ông John Huffam ở London, sưu tầm chuyện kể. Giữ. XUNG-HO: Huffam xưng tôi, gọi thuyền trưởng, lời kể dùng ông.	approved	
 Slivvy	Slivvy	nhan-vat	Cậu bé pháp sư nói lắp ở Flit. Giữ. Xưng em hoặc bọn em, gọi thuyền trưởng. Lời kể dùng cậu bé hoặc cậu ta. Nói lắp bằng cách lặp âm đầu.	approved	
-Conodont	Conodont	nhan-vat	Đối thủ chơi Snaplamprey. Tên khoa học, giữ	approved	
+Conodont	Conodont	nhan-vat	Đối thủ chơi Snaplamprey. Tên khoa học, giữ. XUNG-HO: Conodont xưng tôi, gọi thuyền trưởng là thuyền trưởng, kể: ông ta.	approved	
 Fortas Kettle	Fortas Kettle	vat-pham	Tên một con tàu (DLC Zubmariner). Tên tàu giữ nguyên	approved	
 zee	biển	khai-niem	Lối viết lệch của sea, dùng cho biển trong Cõi Ngầm. Viết hoa theo vị trí trong câu. Giữ nguyên tên riêng Unterzee.	approved	
 zailor	thủy thủ	khai-niem	Lối viết lệch của sailor. Dùng cùng một từ cho thủy thủ trên biển ngầm và thủy thủ thông thường.	approved	
@@ -672,8 +672,8 @@ Shepherd's Wash	Vịnh Mục Đồng	dia-danh		approved
 South	Phương Nam	dia-danh	Chỉ áp khi là tên miền, viết hoa. Hướng nam trên hải đồ viết thường.	approved	
 the Replete	Người No Nê	phe	Cư dân Lục Địa Cổ ở Lối Adam.	approved	
 Horizon's Aspect	Diện Mạo Chân Trời	dia-danh		approved	
-Bishop of St Fiacre	Giám Mục Nhà Thờ Thánh Fiacre	nhan-vat		approved	
-Gracious Widow	Góa Phụ Nhã Nhặn	nhan-vat		approved	
+Bishop of St Fiacre	Giám Mục Nhà Thờ Thánh Fiacre	nhan-vat	XUNG-HO: Giám Mục Nhà Thờ Thánh Fiacre xưng ta, gọi con khi người nghe còn là linh mục. Sau khi người nghe bị truất chức, ông xưng tôi, gọi thuyền trưởng, lời kể dùng ông.	approved	
+Gracious Widow	Góa Phụ Nhã Nhặn	nhan-vat	XUNG-HO: Góa Phụ Nhã Nhặn xưng tôi, gọi thuyền trưởng, lời kể dùng bà.	approved	
 Menaces	Hiểm Họa	co-che	Tiền tố các trạng thái bất lợi.	approved	
 Benthic College	Học Viện Benthic	dia-danh		approved	
 Kingdom	Vương Quốc	co-che	Hoài bão lập quốc tại Aestival và các chỉ số liên quan.	approved	
@@ -693,7 +693,7 @@ Stone Pigs	Lợn Đá	sinh-vat		approved
 the Daughter	Cô Con Gái	nhan-vat	Danh hiệu gọi tắt người con gái trong danh sách sĩ quan.	approved	
 Principles' End	Tàn Cuộc Nguyên Lý	co-che	Gợi cả hồi kết của Nguyên Lý và tàn cuộc cờ.	approved	
 Venturer	Thương Gia	nhan-vat	Gọi tắt Thương Gia Mạo Hiểm.	approved	
-Merchant Venturer	Thương Gia Mạo Hiểm	nhan-vat		approved	
+Merchant Venturer	Thương Gia Mạo Hiểm	nhan-vat	XUNG-HO: Thương Gia Mạo Hiểm xưng tôi, gọi thuyền trưởng, lời kể dùng ông ta.	approved	
 Lorn-Fluke Core	Lõi Lorn-Fluke	vat-pham		approved	
 Journal	Nhật Ký	giao-dien	Thẻ trong giao diện, viết thường khi chỉ một cuốn nhật ký bất kỳ.	approved	
 Supremacy	Bá Quyền	co-che	Chỉ áp cho thế lực và ảnh hưởng của một phe.	approved	
@@ -710,7 +710,7 @@ Population	Dân Số	co-che	Chỉ số của thuộc địa tại Aestival.	appr
 Estate	Cơ Nghiệp	co-che	Chỉ số phát triển thuộc địa tại Aestival. Gia sản thông thường dịch theo ngữ cảnh.	approved	
 Bureau	Nha Mật Vụ	phe	Khi chỉ cơ quan tình báo.	approved	
 King's Claw	Vuốt Vua	nhan-vat	Danh hiệu của Isery.	approved	
-Widower	Người Góa Vợ	nhan-vat		approved	
+Widower	Người Góa Vợ	nhan-vat	XUNG-HO: Người Góa Vợ xưng tôi, gọi thuyền trưởng, lời kể dùng ông.	approved	
 At Last	Sau Cùng	co-che	Tiền tố ở cuối hành trình về Phương Đông.	approved	
 Pillared City	Thành Muôn Cột	dia-danh		approved	
 Salt's Song	Khúc Ca Muối	khai-niem	Khúc ca của vị thần mang tên Muối.	approved	
@@ -729,7 +729,7 @@ The Last Constable: Demeaux Island	Cảnh Binh Cuối: Đảo Demeaux	co-che	Ch�
 City of Freedom	Thành Phố Tự Do	dia-danh		approved	
 City of Flowers	Thành Phố Hoa	dia-danh		approved	
 City of Refuge	Thành Phố Nương Thân	dia-danh		approved	
-City of Peace	Thành Phố Bình Yên	dia-danh		approved	
+City of Peace	Thành Phố Bình Yên	dia-danh	Biệt danh Dahut, nơi Người Đuối không tấn công.	approved	
 Death Hath no more Dominion	Tử Thần Hết Quyền Ngự Trị	co-che	Tên hoài bão của Bộ Bảy Chống Nidah.	approved	
 Ivory Archives	Văn Khố Ngà	dia-danh	Văn khố ở Scrimshander.	approved	
 locket	mề đay	vat-pham	Kỷ vật thường có chân dung bên trong.	approved	
@@ -901,13 +901,13 @@ animescence	bệnh cháy hồn	khai-niem	Căn bệnh ở Lục Địa Cổ khi�
 Composer	Nhà Soạn Nhạc	nhan-vat	Tại Wrack.	approved	
 Crypt	Hầm Mộ	dia-danh	Hầm mộ ở Dahut.	approved	
 lungweed	rong phổi	vat-pham		approved	
-Debonair Deductress	Nữ Thám Tử Phong Nhã	nhan-vat		approved	
+Debonair Deductress	Nữ Thám Tử Phong Nhã	nhan-vat	XUNG-HO: Nữ Thám Tử Phong Nhã xưng tôi, gọi thuyền trưởng là thuyền trưởng, kể: cô ta.	approved	
 Cavities	Hốc Răng	dia-danh		approved	
 Nerveless	Hội Vô Cảm	phe	Tổ chức ở Nook.	approved	
-Mrs Collier	bà Collier	nhan-vat		approved	
+Mrs Collier	bà Collier	nhan-vat	XUNG-HO: bà Collier xưng tôi, gọi thuyền trưởng là thuyền trưởng, kể: bà ta.	approved	
 Pulp-Miner	Thợ Mỏ Tủy Răng	chuc-danh		approved	
 Nerveline	Sợi Thần Kinh	vat-pham		approved	
-Anxious University Student	Sinh Viên Viện Đại Học Hay Lo	nhan-vat		approved	
+Anxious University Student	Sinh Viên Viện Đại Học Hay Lo	nhan-vat	XUNG-HO: Sinh Viên Viện Đại Học Hay Lo xưng tôi, gọi thuyền trưởng theo danh xưng, lời kể dùng anh ta.	approved	
 Drownie Postman	Bưu Tá Người Đuối	nhan-vat		approved	
 haruspicy	bói ruột	khai-niem		approved	
 Sixth Witness	Nhân Chứng Thứ Sáu	nhan-vat	XUNG-HO: Nhân Chứng Thứ Sáu xưng tôi, gọi thuyền trưởng, lời kể dùng bà ta.	approved	
@@ -1077,7 +1077,7 @@ Dilmun Club	Hội Dilmun	phe		approved
 Most-Moth	Ngài Chúa	sinh-vat	Bướm đêm thuộc dòng vương giả. Chữ Ngài dùng được cả hai nghĩa.	approved	
 Pale Wastes	Hoang Địa Trắng	dia-danh		approved	
 the Waste	Hoang Địa	dia-danh	Tên gọi tắt Hoang Địa Trắng ở Whither.	approved	
-the White	Đấng Trắng	nhan-vat	Danh xưng trong lời giảng ở Nhà Nguyện.	approved	
+the White	Đấng Trắng	nhan-vat	Danh xưng trong lời giảng ở Nhà Nguyện. XUNG-HO: Đấng Trắng tự xưng ta, gọi thuyền trưởng là ngươi, kể: Đấng Trắng.	approved	
 Mutilated Hunter	Nữ Thợ Săn Thương Tật	nhan-vat	Thợ săn ở Chelonate bị nọc sứa làm liệt nửa mặt.	approved	
 Royal Marines	lính thủy đánh bộ Hoàng Gia	phe		approved	
 Geode	Hốc Tinh Thể	dia-danh	Chỉ khối tinh thể ở căn cứ hải quân Trạm V.	approved	
@@ -1199,164 +1199,165 @@ mandarin	quan khỉ	chuc-danh	Chức danh quan lại trong triều khỉ.	approv
 Violant Ink	Mực violant	vat-pham	Mực màu violant, giữ violant theo thuật ngữ màu.	approved	
 Cinders	Than Hồng	vat-pham	Tên hàng hóa riêng, dịch theo ngữ cảnh là Than Hồng.	approved	
 Second Empire of Hands	Đế Quốc Bàn Tay Thứ Hai	dia-danh	Tên đế quốc hư cấu, giữ quan hệ với Empire of Hands.	approved	
-fluke-rock	đá Fluke	khai-niem	Đá cấu tạo nên thực thể Fluke.	approved	
-Tomb Colonist	dân Thuộc Địa Mộ	phe	Phe dân cư ở Cõi Ngầm.	approved	
-Sensitive Brother	Người Anh Nhạy Cảm	nhan-vat	Nhân vật có mối ân hận trong tuyến Aigul.	approved	
-Purser	quản nhu	chuc-danh	Chức danh phụ trách hàng hóa và tài chính trên tàu.	approved	
-Taste of Freedom	Mùi Vị Tự Do	chi-so	Tên chỉ số của tuyến Nook.	approved	
-going sharp	hóa sắc	khai-niem	Thuật ngữ biến đổi tinh thể ở Anthe.	approved	
-sharp	sắc	khai-niem	Cách nói về sự hóa sắc ở Anthe.	approved	
-sharpness	sắc nhọn	khai-niem	Danh từ chỉ trạng thái sắc nhọn ở Anthe.	approved	
-Femur and Lung	Xương Đùi và Phổi	dia-danh	Tên quán rượu ở Anthe.	approved	
-Bone-Barrow	Gò Xương	dia-danh	Tên khu vực ở Anthe.	approved	
-Garden of the Sharpest	Khu Vườn của Những Người Sắc Nhất	dia-danh	Tên địa danh ở Anthe.	approved	
-Granite Corridor	Hành Lang Đá Hoa Cương	dia-danh	Tên địa danh ở Anthe.	approved	
-Rubbery Companion	người bạn Cao Su	nhan-vat	Nhân vật Người Cao Su.	approved	
-Smokehouse	Nhà Khói	dia-danh	Tên địa điểm ở Anthe.	approved	
-Dauntless Palate	Khẩu Vị Gan Dạ	dia-danh	Tên câu lạc bộ ở Anthe.	approved	
-Travertine Vault	Hầm Vòm Đá Vôi	dia-danh	Tên địa điểm dạng hầm vòm.	approved	
-Cave-Pool	Hồ Trong Hang	dia-danh	Tên địa danh trong hang.	approved	
-Navigation Bat	Dơi Dẫn Đường	giao-dien	Tên sinh vật hỗ trợ dẫn đường.	approved	
-Midnight Whale	Cá Voi Nửa Đêm	sinh-vat	Tên sinh vật ở tầng sâu.	approved	
-The Ivories	Khu Răng Ngà	dia-danh	Tên địa danh ở Nook.	approved	
-The Crowded Mouth	Miệng Chật Ních	dia-danh	Tên quán ở Nook.	approved	
-The Maw-Shrine	Đền Hàm Ngoác	dia-danh	Tên đền ở Nook.	approved	
+fluke-rock	đá Fluke	khai-niem	Đá cấu tạo nên thực thể Fluke ở Aigul.	approved	
+Tomb Colonist	dân Thuộc Địa Mộ	phe	Biến thể không gạch của Tomb-Colonist. Khi đếm dùng một người dân Thuộc Địa Mộ.	approved	
+Sensitive Brother	Người Anh Nhạy Cảm	nhan-vat	Người anh có nỗi ân hận mà thuyền trưởng tìm dưới Aigul, liên quan 125704.	approved	
+Purser	quản nhu	chuc-danh	Viên phụ trách tiền bạc và vật dụng trên tàu.	approved	
+Taste of Freedom	Mùi Vị Tự Do	chi-so	Chỉ số 128350 quyết định thời gian được ở lại Nook.	approved	
+going sharp	hóa sắc	khai-niem	Ở Anthe, dần biến thành tinh thể, giữ cả nghĩa sắc sảo.	approved	
+sharp	sắc	khai-niem	Chỉ áp dụng khi nói về sự kết tinh tại Anthe, tùy bộ phận.	approved	
+sharpness	sắc nhọn	khai-niem	Dùng theo tên 128395 và 128398 ở Anthe, không áp nghĩa thông thường.	approved	
+Femur and Lung	Xương Đùi và Phổi	dia-danh	Quán rượu ở Anthe gần Gò Xương.	approved	
+Bone-Barrow	Gò Xương	dia-danh	Khu của những người xương sắc tại Anthe.	approved	
+Garden of the Sharpest	Khu Vườn của Những Người Sắc Nhất	dia-danh	Nơi những người đã hóa sắc toàn thân mọc thành cây. Giữ Khu Vườn theo tên gọi tắt.	approved	
+Granite Corridor	Hành Lang Đá Hoa Cương	dia-danh	Hành lang nơi tìm gián điệp tại Anthe.	approved	
+Rubbery Companion	người bạn Cao Su	nhan-vat	Nhân vật trong Văn Chương Lãng Mạn thuộc giống Người Cao Su.	approved	
+Smokehouse	Nhà Khói	dia-danh	Nơi người gan và phổi sắc tìm thú tiêu khiển.	approved	
+Dauntless Palate	Khẩu Vị Gan Dạ	dia-danh	Câu lạc bộ thử độc tại Anthe.	approved	
+Travertine Vault	Hầm Vòm Đá Vôi	dia-danh	Hầm vòm bằng đá vôi nơi Người Đất Sét ngồi chờ kết tinh. Khác Hầm Mộ ở Đế Quốc Bàn Tay.	approved	
+Cave-Pool	Hồ Trong Hang	dia-danh	Hồ nước trong hang nơi Người Đuối sống ở Anthe.	approved	
+Navigation Bat	Dơi Dẫn Đường	giao-dien	Dơi giúp dò đường trước khi lặn. Hệ thống máy dò âm thay thế nó dưới nước.	approved	
+Midnight Whale	Cá Voi Nửa Đêm	sinh-vat	Cá voi ở tầng sâu, có tiếng hát lúc hấp hối.	approved	
+The Ivories	Khu Răng Ngà	dia-danh	Bến cảng ở vòng răng ngoài cùng của Nook.	approved	
+The Crowded Mouth	Miệng Chật Ních	dia-danh	Quán rượu ở Nook. Dùng quán trước tên trong lời kể.	approved	
+The Maw-Shrine	Đền Hàm Ngoác	dia-danh	Đền thờ Hàm Ngoác dựng trong một chiếc răng ở Nook.	approved	
 Upper Rings	các Vành Trên	dia-danh	Tên phân tầng ở Nook.	approved	
 lower rings	các Vành Dưới	dia-danh	Tên phân tầng ở Nook.	approved	
-The Cleft	Khe Nứt	dia-danh	Tên địa danh ở Nook.	approved	
-Exarch	Giáo Trưởng	nhan-vat	Chức sắc của Đền Hàm Ngoác.	approved	
+The Cleft	Khe Nứt	dia-danh	Vết xẻ trên vách Yết Hầu dẫn vào vùng khai đào.	approved	
+Exarch	Giáo Trưởng	nhan-vat	Chức sắc ở Đền Hàm Ngoác, dùng như danh xưng khi nói về người giữ chức. XUNG-HO: Giáo Trưởng xưng tôi, gọi thuyền trưởng là thuyền trưởng, kể: ông ta.	approved	
 Spiral Rule	Luật Xoắn Ốc	khai-niem	Tên luật trong trò Snaplamprey.	approved	
-dice-rake	cào gom xúc xắc	vat-pham	Dụng cụ gom xúc xắc.	approved	
+dice-rake	cào gom xúc xắc	vat-pham	Dụng cụ gom xúc xắc trong trò Snaplamprey.	approved	
 House of Bladders	Nhà Bọng Nước	khai-niem	Tên bộ bài trong trò Snaplamprey.	approved	
 Rule of Incisors	Luật Răng Cửa	khai-niem	Tên luật trong trò Snaplamprey.	approved	
-the Empty	Vùng Trống	dia-danh	Tên vùng nước ngoài Nook.	approved	
-double umpire	thế trọng tài kép	khai-niem	Tên thế bài.	approved	
-twelve-armed carpenter	bộ thợ mộc mười hai tay	khai-niem	Tên thế bài.	approved	
-lower House	Nhà Dưới	khai-niem	Tên thế bài.	approved	
-The Orphanage	Viện Mồ Côi	dia-danh	Tên cơ sở ở Nook.	approved	
-The Pulp-Mines	Mỏ Tủy Răng	dia-danh	Tên khu khai thác ở Nook.	approved	
-dentarchitects	nha kiến trúc sư	chuc-danh	Chức danh ghép chỉ thợ xây trong răng.	approved	
-Convention	Hội Nghị Lưu Huỳnh	phe	Tên phe lưu vong, dùng khi viết tắt.	approved	
-Ophidian Candies	Kẹo Rắn	vat-pham	Tên hàng hóa làm từ nọc rắn.	approved	
-Yellow-Eyed Maid	Cô Hầu Mắt Vàng	nhan-vat	Tên nhân vật ở Tháp Thợ Săn.	approved	
-Writhing River	Sông Quằn Quại	dia-danh	Tên dòng sông trong mộng.	approved	
-Brother's Regret	nỗi ân hận của người anh	khai-niem	Tên ký ức của người anh.	approved	
-Nuncian	Nuncio	dia-danh	Tính từ chỉ Nuncio.	approved	
-Unexpurgated London Gazette	Công Báo London Không Cắt Xén	khai-niem	Tên tờ báo ở London.	approved	
-Caligula's	quán Caligula	dia-danh	Tên quán Caligula.	approved	
-Parthenaeum Club	Câu Lạc Bộ Parthenaeum	dia-danh	Tên câu lạc bộ.	approved	
-Truthbreaker Turbine	Tuabin Phá Chân Tướng	vat-pham	Tên thiết bị.	approved	
-Salt-Scarred Navigator	Hoa Tiêu Mang Sẹo Muối	nhan-vat	Tên nhân vật hoa tiêu.	approved	
-Amanita sherry	rượu sherry Amanita	vat-pham	Tên rượu nấm.	approved	
-Brimstone	Lưu Huỳnh	phe	Tên phe Lưu Huỳnh trong ngữ cảnh này.	approved	
-honey-fungus	nấm mật ong	vat-pham	Tên loại nấm.	approved	
-Excruciation Annex	Nhà Phụ Tra Tấn	dia-danh	Tên nhà phụ của Sứ Quán Đồng Thau.	approved	
-Urbane Devil	Quỷ Lịch Thiệp	nhan-vat	Tên nhân vật Quỷ nhận tin.	approved	
-Smiling Devil	Quỷ Mỉm Cười	nhan-vat	Tên nhân vật Quỷ nhận thư.	approved	
-Red Ruin	rượu Tàn Tích Đỏ	vat-pham	Tên rượu ở ổ cướp biển.	approved	
-Bandage-Colony	Quần Thể Băng Vải	sinh-vat	Tên sinh vật băng vải.	approved	
-Cathedral	Đại Giáo Đường	dia-danh	Tên công trình chính ở Dahut.	approved	
-Midsummer Festival	Lễ Hội Giữa Hè	khai-niem	Tên lễ hội mùa hè.	approved	
-Midwinter Emptying of the Prison	Lễ Thả Tù Giữa Đông	khai-niem	Tên lễ thả tù giữa đông.	approved	
-Drownie Counterpoint Song	Khúc Đối Âm Người Đuối	vat-pham	Tên bài hát của Người Đuối.	approved	
-Spring Rites	Nghi Lễ Mùa Xuân	khai-niem	Tên nghi lễ mùa xuân.	approved	
-Liturgy of Souls	Thánh Lễ Linh Hồn	khai-niem	Tên thánh lễ ở Dahut.	approved	
-Feast of All Shrieks	Lễ Hội Mọi Tiếng Thét	khai-niem	Tên ngày lễ của Người Đuối.	approved	
+the Empty	Vùng Trống	dia-danh	Conodont gọi vùng nước bên ngoài Nook bằng tên này. Chỉ dùng khi viết hoa.	approved	
+double umpire	thế trọng tài kép	khai-niem	Tên thế bài hoặc bộ bài trong trò Snaplamprey ở Nook.	approved	
+twelve-armed carpenter	bộ thợ mộc mười hai tay	khai-niem	Tên thế bài hoặc bộ bài trong trò Snaplamprey ở Nook.	approved	
+lower House	Nhà Dưới	khai-niem	Tên thế bài hoặc bộ bài trong trò Snaplamprey ở Nook.	approved	
+The Orphanage	Viện Mồ Côi	dia-danh	Cơ sở do bà Collier trông coi ở Nook, cùng tên trong thuộc tính 126704.	approved	
+The Pulp-Mines	Mỏ Tủy Răng	dia-danh	Khu khai thác tủy răng ở Nook.	approved	
+dentarchitects	nha kiến trúc sư	chuc-danh	Từ ghép đùa chỉ người biến răng khoét rỗng thành nhà ở Nook.	approved	
+Convention	Hội Nghị Lưu Huỳnh	phe	Tên gọi tắt của Hội Nghị Lưu Huỳnh khi Nữ Quỷ nhắc đến phe lưu vong. Không áp cho danh từ thường.	approved	
+Ophidian Candies	Kẹo Rắn	vat-pham	Kẹo chế từ nọc rắn.	approved	
+Yellow-Eyed Maid	Cô Hầu Mắt Vàng	nhan-vat	Hầu gái ở Tháp Thợ Săn.	approved	
+Writhing River	Sông Quằn Quại	dia-danh	Dòng sông trong mộng dưới Tháp Thợ Săn.	approved	
+Brother's Regret	nỗi ân hận của người anh	khai-niem	Ký ức của người anh, có thể trao dưới dạng Mật Đỏ hoặc Kim.	approved	
+Nuncian	Nuncio	dia-danh	Tính từ chỉ Nuncio, như trong đồng phục bưu tá Nuncio.	approved	
+Unexpurgated London Gazette	Công Báo London Không Cắt Xén	khai-niem	Tên tờ báo của chủ bút John Huffam.	approved	
+Caligula's	quán Caligula	dia-danh	Quán cà phê nơi gặp Huffam.	approved	
+Parthenaeum Club	Câu Lạc Bộ Parthenaeum	dia-danh	Câu lạc bộ của Đô Đốc.	approved	
+Truthbreaker Turbine	Tuabin Phá Chân Tướng	vat-pham	Thiết bị của Học Giả Đáng Ngại.	approved	
+Salt-Scarred Navigator	Hoa Tiêu Mang Sẹo Muối	nhan-vat	Hoa tiêu ở quán Người Lái Tàu Mù.	approved	
+Amanita sherry	rượu sherry Amanita	vat-pham	Rượu nấm độc của Nữ Quỷ.	approved	
+Brimstone	Lưu Huỳnh	phe	Dùng cho tên phe Lưu Huỳnh trong truyện ở Palmerston. Nghĩa thường là lưu huỳnh.	approved	
+honey-fungus	nấm mật ong	vat-pham	Thứ nấm Nữ Quỷ đưa cho đầu bếp.	approved	
+Excruciation Annex	Nhà Phụ Tra Tấn	dia-danh	Nhà phụ của Sứ Quán Đồng Thau dùng để tra tấn.	approved	
+Urbane Devil	Quỷ Lịch Thiệp	nhan-vat	Người nhận tin tức ở Sứ Quán Đồng Thau. XUNG-HO: Quỷ Lịch Thiệp xưng tôi, gọi thuyền trưởng, lời kể dùng hắn.	approved	
+Smiling Devil	Quỷ Mỉm Cười	nhan-vat	Người tiếp nhận bức thư thứ hai khi đã biết Nữ Quỷ là gián điệp hai mang.	approved	
+Red Ruin	rượu Tàn Tích Đỏ	vat-pham	Thứ rượu ở ổ cướp biển.	approved	
+Bandage-Colony	Quần Thể Băng Vải	sinh-vat	Tập hợp băng vải sống ở Polythreme có thể đóng giả một người dân Thuộc Địa Mộ. XUNG-HO: Quần Thể Băng Vải xưng chúng tôi, gọi thuyền trưởng, kéo dài tiếng rít ở đầu từ.	approved	
+Cathedral	Đại Giáo Đường	dia-danh	Nhà thờ chính ở Dahut. Áp khi là tên riêng của công trình.	approved	
+Midsummer Festival	Lễ Hội Giữa Hè	khai-niem	Lễ hội mùa hè ở Dahut. Cũng được nhắc trong truyện tại Anthe.	approved	
+Midwinter Emptying of the Prison	Lễ Thả Tù Giữa Đông	khai-niem	Lễ xét lời xin thoát ngục của tù nhân ở Dahut.	approved	
+Drownie Counterpoint Song	Khúc Đối Âm Người Đuối	vat-pham	Cùng bài Drownie Song in Counterpoint, mã 126416.	approved	
+Spring Rites	Nghi Lễ Mùa Xuân	khai-niem	Nghi thức mùa xuân ở Dahut.	approved	
+Liturgy of Souls	Thánh Lễ Linh Hồn	khai-niem	Lễ hát trong Đại Giáo Đường ở Dahut.	approved	
+Feast of All Shrieks	Lễ Hội Mọi Tiếng Thét	khai-niem	Một ngày lễ trong lịch lạ của Người Đuối.	approved	
 Saint Aegidius' Day	Ngày Thánh Aegidius	khai-niem	Tên ngày lễ.	approved	
-Drownie Couturier	Thợ May Người Đuối	nhan-vat	Tên nhân vật thợ may Người Đuối.	approved	
-sapphire blossoms	Hoa Lam Ngọc	vat-pham	Tên vật phẩm hoa.	approved	
+Drownie Couturier	Thợ May Người Đuối	nhan-vat	Người may y phục kiểu London cho khách ở Dahut.	approved	
+sapphire blossoms	Hoa Lam Ngọc	vat-pham	Những đóa hoa mọc từ Scintillack của Vua Mỹ Lệ, theo tên 128968 ở Wrack.	approved	
 hotbar	thanh vật phẩm nhanh	giao-dien	Tên thành phần giao diện chứa vật phẩm nhanh.	approved	
 cave-dory	cá dory hang	sinh-vat	Tên loài cá sống trong hang.	approved	
-parasynthesis	dị tổng hợp	khai-niem	Khái niệm cây cối tạo sự sống ở Cõi Ngầm.	approved	
+parasynthesis	dị tổng hợp	khai-niem	Cách cây cối Cõi Ngầm tạo sự sống thay cho quang hợp.	approved	
 Emland	Emland	dia-danh	Tên địa danh.	approved	
 Long Boxes	Rương Dài	vat-pham	Tên vật phẩm Rương Dài.	approved	
 Wide Zee	Biển Rộng	dia-danh	Tên vùng biển.	approved	
 Pseudomoon	Mặt Trăng Giả	khai-niem	Tên Mặt Trăng Giả.	approved	
 neath-stars	Sao Cõi Ngầm	khai-niem	Cách gọi Sao Cõi Ngầm.	approved	
-Thameshead	Đầu Nguồn Thames	vat-pham	Tên địa danh.	approved	
+Thameshead	Đầu Nguồn Thames	vat-pham	Đầu Nguồn Thames, một măng đá biết nói.	approved	
 flowstone	đá dòng chảy	vat-pham	Tên vật phẩm đá dòng chảy.	approved	
 The Swimmer	Người Bơi	nhan-vat	Tên nhân vật.	approved	
 Rookery	Khu Ổ Chuột	khai-niem	Tên địa danh ở London.	approved	
-quincunx	hình năm chấm	khai-niem	Cách xếp năm điểm.	approved	
+quincunx	hình năm chấm	khai-niem	Cách xếp năm điểm như mặt quân xúc xắc.	approved	
 traitors gate	Cổng Kẻ Phản Bội	dia-danh	Tên địa danh.	approved	
 Cleopatra's Needle	Cây Kim của Cleopatra	dia-danh	Tên địa danh.	approved	
 Mirror City	Thành Phố Gương	dia-danh	Tên địa danh.	approved	
 ZLIMBO	ZLIMBO	giao-dien	Tên giao diện thử nghiệm, giữ nguyên.	approved	
 bo'sun	thủy thủ trưởng	chuc-danh	Chức danh viết tắt.	approved	
 Great Shell	Vỏ Mai Vĩ Đại	sinh-vat	Tên sinh vật.	approved	
-Safe Harbour	Bến An Toàn	dia-danh	Tên địa danh.	approved	
+Safe Harbour	Bến An Toàn	dia-danh	Bến An Toàn trong Hoài Bão Hài Cốt Người Cha.	approved	
 The Widow	Bà Góa	nhan-vat	Tên nhân vật.	approved	
 the Leopard	Báo Hoa Mai	nhan-vat	Tên nhân vật.	approved	
 anarch	người vô chính phủ	phe	Tên phe hoặc người thuộc phe vô chính phủ.	approved	
 Forge of Souls	Lò Rèn Linh Hồn	dia-danh	Tên địa danh.	approved	
 Pigmote	Pigmote	dia-danh	Tên địa danh hoặc phe.	approved	
-Might	Sức Mạnh	chi-so	Tên chỉ số.	approved	
-Civilisation	Văn Minh	chi-so	Tên chỉ số.	approved	
-Spirit	Tinh Thần	chi-so	Tên chỉ số.	approved	
+Might	Sức Mạnh	chi-so	Sức Mạnh, thuộc tính của Pigmote.	approved	
+Civilisation	Văn Minh	chi-so	Văn Minh, thuộc tính của Pigmote.	approved	
+Spirit	Tinh Thần	chi-so	Tinh Thần, thuộc tính của Pigmote.	approved	
 Mellifluous Historian	Nhà Sử Học Du Dương	nhan-vat	Tên nhân vật.	approved	
 Cladery	Cladery	dia-danh	Tên riêng.	approved	
-airlock	khoang khóa khí	co-che	Cơ chế khoang khóa khí.	approved	
-High Exarch	Đại Giáo Trưởng	nhan-vat	Chức sắc cao nhất của đền.	approved	
-Salted	Ngấm Muối	khai-niem	Trạng thái thích nghi với nước Nook.	approved	
-honeysponge	bọt biển mật ong	vat-pham	Tên vật phẩm.	approved	
-fluke-revenant	Fluke sống lại từ cõi chết	sinh-vat	Tên sinh vật.	approved	
+airlock	khoang khóa khí	co-che	Khoang khóa khí của tàu ngầm.	approved	
+High Exarch	Đại Giáo Trưởng	nhan-vat	Chức sắc cao nhất của Đền Hàm Ngoác. XUNG-HO: Đại Giáo Trưởng xưng chúng tôi, gọi thuyền trưởng là thuyền trưởng, kể: ông ta.	approved	
+Salted	Ngấm Muối	khai-niem	Trạng thái đã thích nghi với nước Nook.	approved	
+honeysponge	bọt biển mật ong	vat-pham	Món ăn của dân Nook.	approved	
+fluke-revenant	Fluke sống lại từ cõi chết	sinh-vat	Fluke sống lại từ cõi chết trong chuyện kể.	approved	
 Underwater Entrance to Crow	Lối vào dưới nước của Crow	dia-danh	Tên lối vào.	approved	
 Irrepressible!	Bất Khuất!	giao-dien	Tên giao diện hoặc vật thể.	approved	
 Constant Companion	Bạn Đồng Hành Bền Bỉ	giao-dien	Tên giao diện hoặc vật thể.	approved	
 crystal people	Người Pha Lê	phe	Tên phe.	approved	
 crystal fugitives	Kẻ Đào Tẩu Tinh Thể	phe	Tên phe.	approved	
-coke	than cốc	vat-pham	Tên nhiên liệu.	approved	
-Department of Infernal Rarefactions	Khoa Giãn Nở Địa Ngục	phe	Tên khoa thuộc Viện Đại Học.	approved	
+coke	than cốc	vat-pham	Than cốc làm nhiên liệu.	approved	
+Department of Infernal Rarefactions	Khoa Giãn Nở Địa Ngục	phe	Khoa của Viện Đại Học, giữ sắc thái châm biếm.	approved	
 Wharncliffe	Wharncliffe	vat-pham	Tên vật phẩm hoặc dao.	approved	
-Regret	Hối Tiếc	dia-danh	Tên địa danh.	approved	
-Remembrance	Hồi Ức	dia-danh	Tên địa danh.	approved	
-Refuge	Chốn Nương Náu	dia-danh	Tên địa danh.	approved	
-Delight	Lạc Thú	dia-danh	Tên địa danh.	approved	
-Flowers	Hoa	dia-danh	Tên địa danh.	approved	
-Freedom	Tự Do	dia-danh	Tên địa danh.	approved	
-Peace	Bình Yên	dia-danh	Tên địa danh.	approved	
-scrimshaw	chạm khắc xương	vat-pham	Tên vật phẩm.	approved	
-Unctuous Overseer	Quản Đốc Xun Xoe	nhan-vat	Tên nhân vật trông coi.	approved	
-High Gate	Cổng Cao	dia-danh	Tên địa danh.	approved	
-Watchers	Kẻ Canh Gác	sinh-vat	Tên nhóm canh gác.	approved	
-Storm's Temple	Đền Thờ Bão	dia-danh	Tên đền.	approved	
-angler-crab	Quái Cần Câu	sinh-vat	Tên loài sinh vật.	approved	
-Sniffers	Đội Đánh Hơi	phe	Tên nhóm đánh hơi.	approved	
-Sounders	Đội Dò Âm	phe	Tên nhóm dò âm.	approved	
-hearts-licker spy	gián điệp liếm tim	khai-niem	Cách gọi kẻ do thám.	approved	
-The Rose and Tiger	Hoa Hồng và Hổ	dia-danh	Tên quán.	approved	
-lamplighter bees	ong thắp đèn	sinh-vat	Tên loài ong.	approved	
-Barkeep	Chủ Quán	nhan-vat	Tên nhân vật chủ quán.	approved	
-Catties	dân Đảo Mèo	phe	Tên phe dân Đảo Mèo.	approved	
-Leopold	Leopold	nhan-vat	Tên nhân vật.	approved	
-Patron	Người Bảo Trợ	chuc-danh	Chức danh người bảo trợ.	approved	
-Infernal Rarefactions	Khoa Giãn Nở Địa Ngục	phe	Tên khoa thuộc Viện Đại Học.	approved	
+Regret	Hối Tiếc	dia-danh	Tên địa danh trên hải đồ.	approved	
+Remembrance	Hồi Ức	dia-danh	Tên địa danh trên hải đồ.	approved	
+Refuge	Chốn Nương Náu	dia-danh	Tên địa danh trên hải đồ.	approved	
+Delight	Lạc Thú	dia-danh	Tên địa danh trên hải đồ.	approved	
+Flowers	Hoa	dia-danh	Tên địa danh trên hải đồ.	approved	
+Freedom	Tự Do	dia-danh	Tên địa danh trên hải đồ.	approved	
+Peace	Bình Yên	dia-danh	Tên địa danh trên hải đồ.	approved	
+scrimshaw	chạm khắc xương	vat-pham	Tác phẩm chạm khắc xương.	approved	
+Unctuous Overseer	Quản Đốc Xun Xoe	nhan-vat	Người trông coi thợ đập đá ở Sư Tử Muối. XUNG-HO: Quản Đốc Xun Xoe xưng tôi hoặc chúng tôi khi nói thay đội thợ, lời kể dùng ông ta.	approved	
+High Gate	Cổng Cao	dia-danh	Cánh cổng ở Chân Trời Khát Khao. Khi gọi tắt dùng Cổng.	approved	
+Watchers	Kẻ Canh Gác	sinh-vat	Những kẻ canh Cổng Cao. Cổng mở khi họ không nhìn thấy.	approved	
+Storm's Temple	Đền Thờ Bão	dia-danh	Đền ở Chelonate thờ vị thần Bão.	approved	
+angler-crab	Quái Cần Câu	sinh-vat	Chỉ loài Angler có mai và càng.	approved	
+Sniffers	Đội Đánh Hơi	phe	Nhóm chuyên đánh hơi ở Chelonate.	approved	
+Sounders	Đội Dò Âm	phe	Nhóm dò xét bằng âm thanh ở Chelonate.	approved	
+hearts-licker spy	gián điệp liếm tim	khai-niem	Cách dân Chelonate gọi kẻ do thám của Polythreme.	approved	
+The Rose and Tiger	Hoa Hồng và Hổ	dia-danh	Tên quán rượu có biển hình hổ màu cánh hồng ở Đảo Mèo.	approved	
+lamplighter bees	ong thắp đèn	sinh-vat	Dạng số nhiều của loài ong làm mật từ hoa hồng lưu đày.	approved	
+Barkeep	Chủ Quán	nhan-vat	Chủ quán Hoa Hồng và Hổ, phát trâm cài mắt mèo cho khách. XUNG-HO: Chủ Quán ở quán Hoa Hồng và Hổ xưng tôi, gọi thuyền trưởng, lời kể dùng ông ta.	approved	
+Catties	dân Đảo Mèo	phe	Tên gọi người dân Đảo Mèo.	approved	
+Leopold	Leopold	nhan-vat	Tên riêng của Vua Hải Tặc ở Đảo Mèo.	approved	
+Patron	Người Bảo Trợ	chuc-danh	Dùng khi chỉ người bảo trợ của thuyền trưởng ở Đảo Mèo, kể cả Isery và Zaira.	approved	
+Infernal Rarefactions	Khoa Giãn Nở Địa Ngục	phe	Tên khoa thuộc Viện Đại Học, nơi Isery từng làm việc. Khi có cả Department of chỉ dùng một chữ Khoa.	approved	
 Vortex root	Rễ Xoáy	dia-danh	Tên địa danh trong mạch thử nghiệm.	approved	
 Sporules	Bào Tử Nhỏ	sinh-vat	Tên sinh vật hoặc vật phẩm.	approved	
 Chattering Fang-Miner	Thợ Mỏ Nanh Lắm Lời	nhan-vat	Tên nhân vật.	approved	
-Raven Haired Dotress	Nữ Tu Tóc Quạ	nhan-vat	Tên nhân vật.	approved	
+Raven Haired Dotress	Tình Nương Tóc Quạ	nhan-vat	Người tình tóc đen trong cuộc hoan lạc ở Nook.	approved	
 Mischievous Eyed Gentleman	Quý Ông Mắt Tinh Quái	nhan-vat	Tên nhân vật.	approved	
 Weight	Trọng Lượng	giao-dien	Tên thông số Weight trong lời mách nước, chỉ áp cho thông số tàu.	approved	
-Will	Di Chúc	vat-pham	Vật phẩm di chúc dùng để truyền tài sản cho người thừa kế.	approved	
+a Will	Di Chúc	vat-pham	Tên ngắn của Di Chúc Sắt Đá trên giao diện và trong lời nhắc về gia sản. Chỉ áp dụng khi lập di chúc hoặc để lại tài sản.	approved	
 flensing weapon	Vũ Khí Lóc Thịt	vat-pham	Vũ khí chuyên đối phó quái vật biển.	approved	
 smokes of mind	khói trí tuệ	vat-pham	Tên chất hoặc hàng hóa trong Cộng Hòa Sắt.	approved	
 zeemark	dấu mốc trên biển	giao-dien	Dấu hiệu trên biển do đèn mũi tàu soi thấy.	approved	
-Venous Salon	Phòng Khách Tĩnh Mạch	dia-danh	Tên phòng khách ở Anthe.	approved	
-Salon of Silver Salts	Phòng Khách Muối Bạc	dia-danh	Tên phòng khách ở Anthe.	approved	
-Salon of Incense	Phòng Khách Hương Khói	dia-danh	Tên phòng khách ở Anthe.	approved	
-Chamber of Pillow-cut Rock	Gian Đá Mài Hình Gối	dia-danh	Tên hang ở Anthe.	approved	
-Tongue-point Pinnacle	Đỉnh Lưỡi Nhọn	dia-danh	Tên địa điểm ở Anthe.	approved	
-Blistering Abyss	Vực Bỏng Rộp	dia-danh	Tên địa điểm ở Anthe.	approved	
-the Interior	Nội Địa	dia-danh	Tên vùng sâu trong Lục Địa Cổ.	approved	
-the Schemer	Người Bày Mưu	nhan-vat	Vai trò của Mariam trong Bộ Bảy.	approved	
-Wax-Wind	Gió Sáp	khai-niem	Tên khái niệm ở Lục Địa Cổ.	approved	
-Scrimshander Centre	Trung Tâm Scrimshander	dia-danh	Tên địa điểm.	approved	
-Stygian Repository	Kho U Minh	dia-danh	Tên địa điểm.	approved	
-Hall of Sevens	Sảnh Bộ Bảy	dia-danh	Tên địa điểm.	approved	
-Phosgene Bleaks	Bãi Hoang Phosgene	dia-danh	Tên quần đảo.	approved	
-Mount Nomad	Núi Du Mục	sinh-vat	Tên sinh vật.	approved	
-Hundred-Hearted King	Vua Trăm Tim	nhan-vat	Tên nhân vật.	approved	
-Desert of Eyes	Sa Mạc Mắt	dia-danh	Tên địa danh.	approved	
-Listening Desert	Sa Mạc Lắng Nghe	dia-danh	Tên địa danh.	approved	
-Desert of Delights	Sa Mạc Hoan Lạc	dia-danh	Tên địa danh.	approved	
-Chamber of Sevens	Sảnh Bộ Bảy	dia-danh	Tên địa danh.	approved	
+Venous Salon	Phòng Khách Tĩnh Mạch	dia-danh	Phòng khách ở Anthe.	approved	
+Salon of Silver Salts	Phòng Khách Muối Bạc	dia-danh	Phòng khách ở Anthe.	approved	
+Salon of Incense	Phòng Khách Hương Khói	dia-danh	Phòng khách ở Anthe.	approved	
+Chamber of Pillow-cut Rock	Gian Đá Mài Hình Gối	dia-danh	Hang ở Anthe, tên chỉ lối mài đá quý hình gối.	approved	
+Tongue-point Pinnacle	Đỉnh Lưỡi Nhọn	dia-danh	Địa điểm ở Anthe.	approved	
+Blistering Abyss	Vực Bỏng Rộp	dia-danh	Địa điểm ở Anthe.	approved	
+the Interior	Nội Địa	dia-danh	Vùng sâu trong Lục Địa Cổ.	approved	
+the Schemer	Người Bày Mưu	nhan-vat	Vai trò cũ của Mariam trong Bộ Bảy, sau đến lượt thuyền trưởng.	approved	
+Wax-Wind	Gió Sáp	khai-niem	Ngọn gió ở Lục Địa Cổ, khắc trên tường nơi Mariam trú ngụ.	approved	
+Scrimshander Centre	Trung Tâm Scrimshander	dia-danh	Nút đi thẳng tới nơi gặp Mariam.	approved	
+Stygian Repository	Kho U Minh	dia-danh	Nơi Mariam trông giữ các pho tượng, khác Văn Khố Ngà.	approved	
+Hall of Sevens	Sảnh Bộ Bảy	dia-danh	Sảnh bày tượng các thành viên Bộ Bảy.	approved	
+Phosgene Bleaks	Bãi Hoang Phosgene	dia-danh	Quần đảo trên bàn cờ bản đồ của Mariam.	approved	
+Mount Nomad	Núi Du Mục	sinh-vat	Dạng viết đầy đủ của Mt Nomad.	approved	
+Hundred-Hearted King	Vua Trăm Tim	nhan-vat	Vua của Polythreme.	approved	
+Desert of Eyes	Sa Mạc Mắt	dia-danh	Sa mạc đầu tiên trong kế hoạch của Isery.	approved	
+Listening Desert	Sa Mạc Lắng Nghe	dia-danh	Sa mạc thứ hai, nơi phải dùng tiếng thét.	approved	
+Desert of Delights	Sa Mạc Hoan Lạc	dia-danh	Sa mạc cuối cùng, cát mê hoặc lữ khách.	approved	
+Chamber of Sevens	Sảnh Bộ Bảy	dia-danh	Tên khác của Sảnh Bộ Bảy, cùng địa điểm ở Scrimshander.	approved	
+Judas Captain	Thuyền Trưởng Judas	nhan-vat	Danh xưng gợi sự phản bội trong đoạn kết của Đế Quốc Bàn Tay.	approved	

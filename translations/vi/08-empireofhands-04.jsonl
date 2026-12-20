@@ -204,7 +204,7 @@
 {"key": "events/DefaultEvent:179003/Teaser", "hash": "4fea9d504437", "vi": "Nhờ có bạn, chiếc Zeppelin hoàn tất sớm hơn dự tính rất nhiều...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:179008/Description", "hash": "cc982e922e6d", "vi": "Nay thế lực của Đế Quốc đã rút đi, Hải Tặc Ồn Ào cùng thủ hạ đang chuẩn bị tấn công nơi từng đặt Triều Đình Wildweald. Nhiều con khỉ bị bỏ rơi đã về phe họ trong cuộc nổi loạn kỳ khôi này.\r\n\r\n\"CHÍ ÍT CÓ CHẾT, BỌN TA CŨNG CHẾT TRONG LÚC CHIẾN ĐẤU, ĐÚNG KHÔNG?!\" gã oang oang, vỗ vai bạn một cái khá đau. \"VỚI LẠI AI BIẾT ĐƯỢC? BIẾT ĐÂU RỒI CÓ NGÀY BỌN TA BIẾN ĐƯỢC CHỖ NÀY THÀNH MỘT MÁI NHÀ RA TRÒ!\"\r\n\r\nBạn để mặc họ lo liệu. Gã đã nắm chắc việc này trong tay.", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:179008/Name", "hash": "c2a7e12cae13", "vi": "\"A! ĐẰNG ẤY ĐÂY RỒI! ĐÁNG LẼ PHẢI ĐẾN TỪ LÂU!\"", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:179008/Teaser", "hash": "606274619463", "vi": "Đế Quốc đã rút đi, Hải Tặc Ồn Ào đang chuẩn bị tấn công...", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:179008/Teaser", "hash": "606274619463", "vi": "Hải Tặc Ồn Ào sắp đánh vào chốn cũ của Triều Đình Wildweald...", "status": "final", "note": ""}
 {"key": "events/RareDefaultEvent:178355/Description", "hash": "bf20e57f9383", "vi": "\"Cuộc tìm kiếm đến đâu rồi?\" anh ta hỏi. \"Có tìm thấy gì không?\"\r\n\r\nNghe giọng cũng biết anh ta mong đến thế nào được nghe một tiếng \"Không.\"", "status": "final", "note": ""}
 {"key": "events/RareDefaultEvent:178355/Name", "hash": "712d761d8a08", "vi": "\"Chào thuyền trưởng!\"", "status": "final", "note": ""}
 {"key": "events/RareDefaultEvent:178355/Teaser", "hash": "2fbca889f441", "vi": "\"Cuộc tìm kiếm đến đâu rồi?", "status": "final", "note": ""}
@@ -243,7 +243,7 @@
 {"key": "events/root:175994/Teaser", "hash": "3c5b00a990a1", "vi": "Để đi tìm vàng bạc và vinh quang, anh ta có khối phương tiện...", "status": "final", "note": ""}
 {"key": "events/root:176028/Description", "hash": "5c1e526fea6d", "vi": "\"HỌC VIỆN BENTHIC hân hạnh kính mời QUÝ VỊ dự buổi tối dành riêng cho khách mời, cùng mở mang kiến thức với Phu nhân Agatha Treadgold, NỮ PHIÊU LƯU DUYÊN DÁNG, <i>người kể chuyện tài hoa</i> với những CHUYỆN THẬT LY KỲ về KHÍ PHÁCH và LÒNG QUẢ CẢM.\"\r\n\r\nMặt sau có mấy chữ viết vội. \"Xong buổi nhớ đến nói chuyện với tôi nhé, cưng. Có cơ hội tốt đang vẫy gọi đấy!\"", "status": "final", "note": ""}
 {"key": "events/root:176028/Name", "hash": "963a1e4e1717", "vi": "Lời Mời Duyên Dáng", "status": "final", "note": ""}
-{"key": "events/root:176028/Teaser", "hash": "8ab980a26b4a", "vi": "\"HỌC VIỆN BENTHIC mời QUÝ VỊ nghe <i>người kể chuyện tài hoa</i>...", "status": "final", "note": ""}
+{"key": "events/root:176028/Teaser", "hash": "8ab980a26b4a", "vi": "\"Mời QUÝ VỊ nghe Phu nhân Agatha Treadgold <i>kể chuyện</i>...", "status": "final", "note": ""}
 {"key": "events/root:176037/Description", "hash": "b2e7189e0fd9", "vi": "Chân cô ta từng đặt lên những miền đất mà phần đông dân Cõi Ngầm còn chưa hề nghe tên. Ở những nơi ấy, mắt cô ta chẳng bỏ sót một cơ hội nào để kiếm tìm danh vọng và vinh quang.", "status": "final", "note": ""}
 {"key": "events/root:176037/Name", "hash": "54c76b40f00d", "vi": "Nữ Phiêu Lưu Duyên Dáng", "status": "final", "note": ""}
 {"key": "events/root:176037/Teaser", "hash": "8fbc03143963", "vi": "Chân cô ta từng đặt lên những miền mà dân Cõi Ngầm ít ai nghe tên...", "status": "final", "note": ""}

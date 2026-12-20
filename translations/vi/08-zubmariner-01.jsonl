@@ -18,7 +18,7 @@
 {"key": "events/ChildBranches:180427/Name", "hash": "a0b338fce941", "vi": "Dùng ba chiếc Kim Fortas", "status": "final", "note": ""}
 {"key": "events/ChildBranches:180428/Description", "hash": "0491d26463f4", "vi": "Người ta có thể ôm một cây xương rồng mà vẫn sống.", "status": "final", "note": ""}
 {"key": "events/ChildBranches:180428/Name", "hash": "35bbda58f76d", "vi": "Dùng mười chiếc Kim Fortas", "status": "final", "note": ""}
-{"key": "events/ChildBranches:180429/Description", "hash": "6d455ba47c85", "vi": "Nữ Tu Hống Hách đang chờ câu trả lời; bà đã hẹn gặp tại Tháp Thợ Săn.", "status": "final", "note": ""}
+{"key": "events/ChildBranches:180429/Description", "hash": "6d455ba47c85", "vi": "Người Em Hống Hách đang chờ câu trả lời. Bà ta đã hẹn gặp bạn tại Tháp Thợ Săn.", "status": "final", "note": ""}
 {"key": "events/ChildBranches:180429/Name", "hash": "0c14bc9218d2", "vi": "Nhờ Thuyền Phó giúp tìm nỗi ân hận của Người Anh Nhạy Cảm", "status": "final", "note": ""}
 {"key": "events/ChildBranches:180430/Description", "hash": "5bc47a460057", "vi": "(Cứ hỏi sao cho chúng ta nghe thấy, rồi chúng ta cũng sẽ trả lời.)", "status": "final", "note": ""}
 {"key": "events/ChildBranches:180430/Name", "hash": "39696a21d488", "vi": "Hỏi Thuyền Phó về Thuyền Trưởng", "status": "final", "note": ""}
@@ -57,7 +57,7 @@
 {"key": "events/ChildBranches:184438/Description", "hash": "42629485fc7e", "vi": "Không khí trên <i>Kettle</i> vui vẻ khác thường.", "status": "final", "note": ""}
 {"key": "events/ChildBranches:184438/Name", "hash": "f74288146fce", "vi": "Không khí trăng mật", "status": "final", "note": ""}
 {"key": "events/ChildBranches:184441/Description", "hash": "90f0301c4aa1", "vi": "Bà ta cần biết bạn đã quyết định thế nào.", "status": "final", "note": ""}
-{"key": "events/ChildBranches:184441/Name", "hash": "c780ac3e8ae9", "vi": "Nghĩ xem nên chuyển lời cho Nữ Tu Hống Hách ra sao", "status": "final", "note": ""}
+{"key": "events/ChildBranches:184441/Name", "hash": "c780ac3e8ae9", "vi": "Nghĩ xem nên chuyển lời cho Người Em Hống Hách ra sao", "status": "final", "note": ""}
 {"key": "events/ChildBranches:184447/Description", "hash": "2a2072f66745", "vi": "Biết đâu tìm lại được thế cân bằng thì mọi chuyện sẽ đâu vào đấy.", "status": "final", "note": ""}
 {"key": "events/ChildBranches:184447/Name", "hash": "f37395f29a68", "vi": "Dùng lời ca và sự hiểu biết thuyết phục Thuyền Phó thôi hái gai Aigul", "status": "final", "note": ""}
 {"key": "events/ChildBranches:187082/Description", "hash": "a4ac1cada260", "vi": "(Chúng ta ghét ả! Đưa ả đi ngay!)", "status": "final", "note": ""}
@@ -165,9 +165,9 @@
 {"key": "events/DefaultEvent:258843/Description", "hash": "c981fd34ed48", "vi": "Ông ấy chưa ghé qua. Ít ra bạn có thể gạch cảng này khỏi danh sách. Sang cảng kế. [Xem Nhật Ký để nhớ lại Lytton có thể đang ở đâu.]", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:258843/Name", "hash": "82d777c7d82f", "vi": "Không gặp may", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:258843/Teaser", "hash": "5d86e22e5a88", "vi": "Ông ấy chưa ghé qua...", "status": "final", "note": ""}
-{"key": "events/RareDefaultEvent:240996/Description", "hash": "96a3472c7e93", "vi": "Giữa đống phế thải ở các khoang thấp, bạn tìm thấy một chiếc hộp dài, gần như quan tài. Thuyền Phó có vẻ hơi phật ý khi thấy bạn phát hiện ra. \"Nếu muốn, thuyền trưởng có thể mang nó đi,\" người đó nói. \"Nó từng là hàng trên một tàu ngầm nào đó. Họ bỏ lại đây vì cần trút bớt vật dằn tàu. Không nguy hiểm đâu.\"", "status": "final", "note": ""}
+{"key": "events/RareDefaultEvent:240996/Description", "hash": "96a3472c7e93", "vi": "Giữa đống đồ bỏ dưới khoang, bạn tìm thấy một chiếc Rương Dài, trông chẳng khác nào cỗ quan tài. Thuyền Phó có vẻ hơi phật ý khi thấy bạn tìm ra nó. \"Nếu muốn, thuyền trưởng cứ mang đi,\" người đó nói. \"Trước đây nó là hàng trên một chiếc tàu ngầm nọ. Họ cần trút bớt vật dằn tàu nên bỏ lại đây. Không nguy hiểm đâu.\"", "status": "final", "note": ""}
 {"key": "events/RareDefaultEvent:240996/Name", "hash": "1e2a4cb20292", "vi": "Sau mấy thùng hàng", "status": "final", "note": ""}
-{"key": "events/RareDefaultEvent:240996/Teaser", "hash": "8793ecbc29a6", "vi": "Giữa đống đồ bỏ dưới khoang, bạn thấy một hòm dài tựa quan tài...", "status": "final", "note": ""}
+{"key": "events/RareDefaultEvent:240996/Teaser", "hash": "8793ecbc29a6", "vi": "Giữa đống đồ bỏ dưới khoang, bạn thấy một chiếc Rương Dài...", "status": "final", "note": ""}
 {"key": "events/RareDefaultEvent:240998/Description", "hash": "85f5e033afba", "vi": "Họ kể chuyện mình, rồi chuyện bạn tàu, sau cùng là chuyện bạn tàu của bạn tàu. Có lẽ những người ấy chưa từng tồn tại.\r\n\r\n\"...rồi gương mặt khổng lồ từ mái vòm Unterzee rơi xuống, Visage hôn lấy nó,\" người dân Thuộc Địa Mộ kết chuyện, đặt mạnh ca xuống bàn.\r\n\r\n\"Lần trước tôi nghe kể, thứ ấy có phải một gương mặt khổng lồ đâu,\" bà lão người sực mùi lên tiếng.\r\n\r\nNgười dân Thuộc Địa Mộ và bà lão tranh cãi về từng chi tiết; chuyện càng lúc càng bậy bạ, đến khi một thủy thủ của bạn đòi bằng chứng. Người dân Thuộc Địa Mộ vừa trở lại, ôm cả đống sổ hải trình đánh cắp, thì tiếng chuông dưới khoang ngân lên.\r\n\r\n\"Chắc phải có người xuống xem Thuyền Trưởng thế nào,\" bà lão nói.", "status": "final", "note": ""}
 {"key": "events/RareDefaultEvent:240998/Name", "hash": "9bd53a8e72db", "vi": "Ai cũng từng trải qua", "status": "final", "note": ""}
 {"key": "events/RareDefaultEvent:240998/Teaser", "hash": "5fe00a699bb7", "vi": "Họ kể chuyện mình, chuyện bạn tàu, rồi bạn tàu của bạn tàu...", "status": "final", "note": ""}
