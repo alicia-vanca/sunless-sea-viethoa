@@ -80,21 +80,60 @@ namespace VietHoa
         private static void LoadFont(string name, string file)
         {
             string path = Path.Combine(assets, file);
-            if (!File.Exists(path)) throw new FileNotFoundException(file);
-            var face = new Font(path.Replace('\\', '/'));
             const string probe = "AĐệỠưỳ";
-            if (face.dynamic) face.RequestCharactersInTexture(probe, 18, FontStyle.Normal);
-            foreach (char letter in probe)
-                if (!face.HasCharacter(letter))
-                {
-                    string message = file + " thieu U+" + ((int)letter).ToString("X4")
-                        + ", dynamic=" + face.dynamic + ", ten=" + face.name;
-                    Destroy(face);
-                    throw new InvalidDataException(message);
-                }
+            Font face = null;
+            string failure = null;
+            try
+            {
+                if (!File.Exists(path)) throw new FileNotFoundException(file);
+                face = new Font(path.Replace('\\', '/'));
+                if (face.dynamic) face.RequestCharactersInTexture(probe, 18, FontStyle.Normal);
+                foreach (char letter in probe)
+                    if (!face.HasCharacter(letter))
+                        throw new InvalidDataException("thieu U+" + ((int)letter).ToString("X4"));
+            }
+            catch (Exception ex)
+            {
+                failure = ex.Message;
+                if (face != null) Destroy(face);
+                face = CreateDynamicFace(file, probe);
+                if (face == null) throw new InvalidDataException(file + " khong co du dau tieng Viet: " + failure);
+                log.LogWarning("Dung font Windows cho " + file + ": " + failure);
+            }
             face.name = "VietHoa-" + file;
             face.hideFlags = HideFlags.HideAndDontSave;
             faces.Add(name, face);
+        }
+
+        private static Font CreateDynamicFace(string file, string probe)
+        {
+            string[][] choices;
+            if (file.IndexOf("BoldItalic", StringComparison.OrdinalIgnoreCase) >= 0)
+                choices = new [] { new [] { "Cambria Bold Italic", "Times New Roman Bold Italic", "Arial Bold Italic" } };
+            else if (file.IndexOf("Bold", StringComparison.OrdinalIgnoreCase) >= 0)
+                choices = new [] { new [] { "Cambria Bold", "Times New Roman Bold", "Arial Bold" } };
+            else if (file.IndexOf("Italic", StringComparison.OrdinalIgnoreCase) >= 0)
+                choices = new [] { new [] { "Cambria Italic", "Times New Roman Italic", "Arial Italic" } };
+            else
+                choices = new [] { new [] { "Cambria", "Times New Roman", "Arial" } };
+            foreach (string[] names in choices)
+            {
+                Font face = null;
+                try
+                {
+                    face = Font.CreateDynamicFontFromOSFont(names, 18);
+                    if (face == null) continue;
+                    face.RequestCharactersInTexture(probe, 18, FontStyle.Normal);
+                    foreach (char letter in probe)
+                        if (!face.HasCharacter(letter)) throw new InvalidDataException("thieu ky tu");
+                    return face;
+                }
+                catch
+                {
+                    if (face != null) Destroy(face);
+                }
+            }
+            return null;
         }
 
         private static void SetFace(Text __instance)
