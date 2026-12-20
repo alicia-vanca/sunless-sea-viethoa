@@ -95,6 +95,18 @@ namespace VietHoa
             if (translations == null && patterns.Count == 0) return value;
             string global;
             if (translations != null && translations.TryGetValue("@global", out global)) return global;
+            List<Pattern> globalRules;
+            if (patterns.TryGetValue("@global", out globalRules))
+            {
+                foreach (var rule in globalRules)
+                {
+                    Match match;
+                    try { match = rule.Expression.Match(value); }
+                    catch (RegexMatchTimeoutException) { return value; }
+                    if (match.Success)
+                        return Marker.Replace(rule.Target, m => match.Groups[m.Groups[1].Value].Value);
+                }
+            }
             string scope = path.Replace("(Clone)", "");
             for (int start = 0; start >= 0; )
             {

@@ -76,6 +76,15 @@ def test_global_catalog_skips_prefab_literals():
     assert rows == [] and skipped == []
 
 
+def test_global_catalog_preserves_dynamic_fields():
+    source = "Ready {0}"
+    entry = example(source, "Sẵn sàng {0}")
+    rows, skipped = compile_global_catalog(
+        index_sources([Occurrence("dll/Game:3", source)]), {entry.key: entry},
+        [{"key": entry.key, "location": "dll/Game:3", "category": "ui"}])
+    assert rows == [("@global", source, "Sẵn sàng {0}")] and skipped == []
+
+
 @pytest.mark.parametrize("src,vi", [("A", ""), ("A", "A"), ("a\nb", "a b"),
                                     ("<b>A</b>", "<i>Á</i>"), ("{0} d", "{1} đ"),
                                     ("A", "a\u0301"), ("A {0} {0}", "B {0}"),
