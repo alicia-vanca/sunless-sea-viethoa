@@ -341,7 +341,7 @@ Likely Lass	Cô Nàng Sáng Giá	nhan-vat	Một người tình có thể có c�
 Almost Dead Man	Người Gần Chết	nhan-vat	Ông già khò khè sắp chết (DLC Zubmariner)	approved	
 Gallivant	Lãng Tử	nhan-vat	Danh từ gốc của Gnomic Gallivant. Chỉ áp khi viết hoa là danh hiệu	approved	
 Gnomic Gallivant	Lãng Tử Châm Ngôn	nhan-vat	Kẻ rong chơi hay nói kiểu châm ngôn XUNG-HO: Lãng Tử Châm Ngôn tự xưng tôi, gọi thuyền trưởng là thuyền trưởng, kể: ông ta	approved	
-Unctuous Fellow	Gã Xun Xoe	nhan-vat	Kẻ khúm núm dầu mỡ	approved	
+Unctuous Fellow	Gã Xun Xoe	nhan-vat	Kẻ khúm núm dầu mỡ XUNG-HO: Gã Xun Xoe xưng tôi, gọi ngài, lời kể gọi gã.	approved	
 Avuncular Broker	Tay Môi Giới Hiền Hậu	nhan-vat	Người môi giới có vẻ như ông chú tốt bụng XUNG-HO: Tay Môi Giới Hiền Hậu xưng tôi, gọi thuyền trưởng, lời kể dùng ông ta.	approved	
 Boisterous Pirate	Hải Tặc Ồn Ào	nhan-vat	Một hải tặc ồn ã	approved	
 Blind Helmsman	Người Lái Tàu Mù	nhan-vat	Người lái tàu bị mù. Khi chỉ quán rượu ở London, viết "quán Người Lái Tàu Mù".	approved	
@@ -609,7 +609,7 @@ Ascetic Monkey	Khỉ Khổ Hạnh	sinh-vat		approved
 Parabolan Kitten	Mèo Con Parabola	sinh-vat		approved	
 Comatose Ferret	Chồn Sương Hôn Mê	sinh-vat		approved	
 Longshanks	Cẳng Dài	nhan-vat	Những đứa trẻ vừa rời băng bụi đời. Giữ hình ảnh cẳng dài trong tên pháo thủ.	approved	
-Shady Cook	Đầu Bếp Mờ Ám	nhan-vat	XUNG-HO: Đầu Bếp Mờ Ám xưng tôi, gọi thuyền trưởng, lời kể dùng gã.	approved	
+Shady Cook	Đầu Bếp Mờ Ám	nhan-vat	XUNG-HO: Đầu Bếp Mờ Ám xưng tôi, gọi thuyền trưởng, lời kể dùng gã. XUNG-HO: Đầu Bếp Mờ Ám nói dính tiếng khi phấn khích.	approved	
 Gall-Eyed Engineer	Thợ Máy Mắt Nổi Bướu	nhan-vat	Đôi mắt sưng thành bướu, sắp nở. Không giải thích nguyên nhân trong tên. XUNG-HO: Thợ Máy Mắt Nổi Bướu xưng tôi, gọi thuyền trưởng, lời kể dùng cô ta.	approved	
 Plausible Surgeon	Bác Sĩ Có Vẻ Đáng Tin	nhan-vat	XUNG-HO: Bác Sĩ Có Vẻ Đáng Tin xưng tôi, gọi thuyền trưởng, lời kể dùng ông ta.	approved	
 Prudent Magician	Ảo Thuật Gia Thận Trọng	nhan-vat	XUNG-HO: Ảo Thuật Gia Thận Trọng xưng tôi, gọi thuyền trưởng, lời kể dùng ông ta.	approved	
@@ -1142,3 +1142,12 @@ the Whistling Eye	Con Mắt Huýt Sáo	dia-danh	Tên quán ở Polythreme.	appro
 Unfinished Man	Người Chưa Hoàn Thiện	phe		approved	
 Clay Broker	Tay Môi Giới Đất Sét	nhan-vat	XUNG-HO: Tay Môi Giới Đất Sét gọi thuyền trưởng, lời kể dùng ông ta.	approved	
 House of the Keel	Nhà Sống Tàu	phe	Dòng tộc thờ Quý Bà Áo Đen. Sống tàu là thanh dọc dưới đáy tàu.	approved	
+Greyfields First Sporing	Greyfields Mùa Bào Tử Đầu	vat-pham		approved	
+parasynthetic	dị tổng hợp	khai-niem	Cách cây cỏ sinh trưởng ở Cõi Ngầm. Không mặc định là nhờ ánh sáng.	approved	
+Wary Hermit	Ẩn Sĩ Dè Dặt	nhan-vat	XUNG-HO: Ẩn Sĩ Dè Dặt xưng tôi, lời kể gọi bà.	approved	
+Enigmatic Gentleman	Quý Ông Bí Ẩn	nhan-vat	XUNG-HO: Quý Ông Bí Ẩn xưng tôi, gọi thuyền trưởng, lời kể gọi ông ta.	approved	
+Absent Friend	Người Bạn Vắng Mặt	nhan-vat		approved	
+Prophet of the Unterzee	Nhà Tiên Tri của Unterzee	chuc-danh		approved	
+jillyfish	sứa	sinh-vat		approved	
+Seven Cats	Bảy Con Mèo	khai-niem	Trong lời nguyền của thuyền trưởng chuột.	approved	
+Gap-Toothed Gunner	Pháo Thủ Răng Thưa	nhan-vat		approved	
