@@ -1282,7 +1282,7 @@ traitors gate	Cổng Kẻ Phản Bội	dia-danh	Tên địa danh.	approved
 Cleopatra's Needle	Cây Kim của Cleopatra	dia-danh	Tên địa danh.	approved	
 Mirror City	Thành Phố Gương	dia-danh	Tên địa danh.	approved	
 ZLIMBO	ZLIMBO	giao-dien	Tên giao diện thử nghiệm, giữ nguyên.	approved	
-bo'sun	thủy thủ trưởng	chuc-danh	Chức danh viết tắt.	approved	
+bo'sun	thủy thủ trưởng	chuc-danh	Chức danh viết tắt. XUNG-HO: thủy thủ trưởng xưng tôi, gọi thuyền trưởng là thuyền trưởng, lời kể dùng anh ta	approved	
 Great Shell	Vỏ Mai Vĩ Đại	sinh-vat	Tên sinh vật.	approved	
 Safe Harbour	Bến An Toàn	dia-danh	Bến An Toàn trong Hoài Bão Hài Cốt Người Cha.	approved	
 The Widow	Góa Phụ	nhan-vat	Tên gọi tắt của Góa Phụ Nhã Nhặn trong chuyện người cha nợ tiền bà ở London. Xem mục 230619.	approved	
@@ -1735,3 +1735,6 @@ funger	thợ nấm	chuc-danh	Người làm nghề đốn hoặc hái nấm trên
 Affable Factor	Người Đại Diện Niềm Nở	nhan-vat	Đại diện Công Ty Sắt và Khổ Đau tại Đảo Demeaux, anh em với Lorenzo. XUNG-HO: Người Đại Diện Niềm Nở xưng tôi, gọi thuyền trưởng, lời kể dùng ông ta	approved	
 skirralee	skirralee	sinh-vat	Cách viết trong các nhánh thám hiểm rừng nấm Đảo Demeaux.	approved	
 sproutlings	mầm con	sinh-vat	Những mầm nấm len vào cả thức ăn và thân thể người đốn nấm.	approved	
+Nacribezoar	Nacribezoar	khai-niem	Chữ mà thủy thủ trưởng dùng để giảng về Ngọc Trai Chết Đuối. Giữ nguyên vẻ uyên bác đáng ngờ.	approved	
+lubber	kẻ mù tịt chuyện đi biển	khai-niem	Lời mỉa của thủy thủ về kẻ chẳng biết gì chuyện đi biển.	approved	
+salt-glass	Đồng Hồ Cát Muối	vat-pham	Đồng hồ đo thời gian bằng tinh thể muối của Whither.	approved	
