@@ -138,7 +138,7 @@
 {"key": "events/DefaultEvent:154819/Teaser", "hash": "46a665b9eacb", "vi": "Bạn dè dặt chìa lá bùa cho mấy thuyền trưởng bên chiến hạm...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:154841/Description", "hash": "a63f14003c13", "vi": "\"Thưa [q:Danh Xưng], chúng tôi rất tiếc phải báo rằng tên thuyền trưởng đã được ghi vào danh sách Những Mối Đáng Lo. Xin thứ lỗi.\" Ông ta quay sang nói chuyện với một phụ nữ nghiêm nghị đeo kính đen. Đến lúc đi rồi...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:154841/Name", "hash": "5beaee10f50c", "vi": "Những đôi môi mím chặt", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:154841/Teaser", "hash": "c48c42cb969a", "vi": "\"Thưa [q:Danh Xưng], chúng tôi rất tiếc phải báo rằng...", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:154841/Teaser", "hash": "c48c42cb969a", "vi": "\"Thưa [q:Danh Xưng], tên thuyền trưởng đã vào sổ Những Mối Đáng Lo...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:154997/Description", "hash": "0c2bbb79949a", "vi": "Trái Tim Khả Hãn là một khu vườn sắt. Rồi sẽ có ngày bạn lại dạo bước ở đó. [Hãy đến Vinh Quang Khả Hãn, nơi các thị tộc quý tộc có dinh cơ, cầu xin Thị Tộc Taimen khoan hồng. Có lẽ bạn sẽ cần Ngọc Trai Chết Đuối hoặc Thông Tin Chiến Lược.]", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:154997/Name", "hash": "239b5c47edbc", "vi": "Biển vẫy gọi", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:154997/Teaser", "hash": "34e81cacf520", "vi": "Trái Tim Khả Hãn là một khu vườn sắt...", "status": "final", "note": ""}

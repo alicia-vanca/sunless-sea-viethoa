@@ -14,6 +14,7 @@ Số mục và từ dưới đây tính lũy kế từ sau G2. Cột câu trùng
 | --- | ---: | ---: | ---: | --- |
 | 10 | 1.296 | 14.730 | 0 | Đã đồng bộ Phụ Tá Rattus Faber trong mô tả máy phóng chuột và hai bậc kết quả đấu tay đôi. |
 | 20 | 2.596 | 28.755 | 0 | Đã đồng bộ bốn câu ở các bậc riêng, tên phu trạm ở Nuncio và bọn Phá Tàu ở Wrack. |
+| 30 | 4.705 | 69.031 | 0 | Đã sửa năm dòng mồi và tên Người Bạn Vắng Mặt ở hai bậc kết quả trong cả hai trường. |
 
 ### Mốc 10
 
@@ -26,6 +27,12 @@ Số mục và từ dưới đây tính lũy kế từ sau G2. Cột câu trùng
 - Khớp toàn bộ khóa và mã băm. Không có lỗi, câu lỗi thời, dòng mồi quá dài hay câu trùng lệch bản dịch khi so cả trường. Đã rà 255 cảnh báo thuật ngữ, trong đó 146 lượt thuộc các mục mới hoặc đã thay đổi từ mốc 10.
 - Đã thống nhất hai kết quả trên Đảo Pigmote ở 109947 và 109948, tình trạng thư bị bóc ở 127591 và bóng chập chờn ở 127661. Sau khi sửa, đối chiếu riêng từng bậc không còn câu trùng dịch khác nhau.
 - Cấu hình bản 3.0.0.31 dùng tên `PlayerInit` để tìm persona 3950 khi tạo nhân vật. Cần giữ nguyên trường tên và chỉ dịch mô tả. Bước kiểm tra và đóng gói đều chặn việc đổi tên này hoặc dùng nó cho persona khác. Ba mục liên kết 5239, 5254 và 5275 lấy tên Việt theo vật phẩm mà chúng cấp.
+
+### Mốc 30
+
+- Toàn bộ khóa và mã băm khớp với mốc gốc. Không có lỗi, câu lỗi thời, dòng mồi quá dài hoặc câu trùng lệch bản dịch khi so cả trường. 743 cảnh báo thuật ngữ gồm 54 ở lô thử, 640 ở các lô đã chốt và 49 ở các bản nháp.
+- Đã đọc 451 lượt mới hoặc thay đổi trên 351 khóa thuộc phần đã duyệt. Các dòng mồi 143360, 154733, 154822, 182215 và 154841 nay giữ đủ danh hiệu, địa danh hoặc tên danh sách được nhắc đến trong truyện. Cả năm dòng đều dài tối đa 70 ký tự.
+- Đối chiếu hai nhánh 139907 và 141590 cho thấy người bạn được đưa về Venderbight chính là Người Bạn Vắng Mặt. Đã thống nhất danh hiệu trong lời báo thay đổi và mô tả bậc 150, 160 của mục 109635.
 
 ## Kiểm tra trong game
 
@@ -43,3 +50,9 @@ Cảnh mở đầu vẫn hiện khi game không tìm được thuộc tính đ�
 | 432 | Luck | Vận May | Biểu tượng thử thách và cả hai thông báo kết quả may rủi |
 
 Addon giữ tên tra cứu khi khớp cả mã lẫn tên gốc, kể cả trong tham chiếu. Mô tả và các bậc vẫn được dịch. Bản lô 22 có 3.062 mục đã duyệt, gồm 3.058 mục được áp dụng và bốn tên trên chờ lớp giao diện. Đối chiếu 1.291 đối tượng xuất ra và mã băm của cả mười tệp cài đều khớp. Có 59 mục không làm đổi nội dung gốc, trong đó tám mục thuộc đối tượng không cần xuất.
+
+### Nhà Nguyện Ánh Sáng ở lô 29
+
+Đã tải bản lưu thử tại cảng, chọn hưởng lộc Nhà Nguyện và đọc kết quả trên màn hình 1920 × 1080. Lựa chọn, lời thoại và mô tả hiện đủ dấu. Câu báo thay đổi chỉ số vẫn xen tiếng Anh, cần xử lý ở lớp giao diện. Bản cài có 4.773 mục đủ điều kiện trên 1.309 đối tượng. Đã đối chiếu 4.824 vị trí hiển thị của 4.765 khóa và 75 ngoại lệ.
+
+Khi đóng bằng Alt+F4 trong trình đơn tạm dừng, nhật ký ghi một lỗi ở `HotkeyBar.Update` lúc hủy trình đơn. Lần đối chứng với cùng bản lưu trên dữ liệu gốc trả về một kết quả truyện khác và không có lỗi lúc đóng. Cần kiểm thêm trước khi kết luận nguyên nhân. Sau lần thử đã phục hồi bản lưu tự động và kiểm lại mã băm của cả bốn tệp gốc.

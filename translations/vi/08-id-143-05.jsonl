@@ -111,7 +111,7 @@
 {"key": "events/DefaultEvent:143359/Teaser", "hash": "942a85c42ca5", "vi": "Bạn gặp Viên Quan Vồn Vã trong căn phòng kính xanh và sứ chạm lộng...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:143360/Description", "hash": "c43f16cd5b91", "vi": "Hôm nay theo hầu Viên Quan Vồn Vã có ba gia nhân và một Tư Tế Áo Lam, mỗi người cầm một cây nến khác màu. Ông ta đọc một lời nghi lễ bằng tiếng Hãn Quốc, tiếng Hy Lạp và một thứ tiếng của Lục Địa Cổ. Bạn được xức dầu thơm và tặng một đôi găng da cá mập. Vị Tư Tế Áo Lam thu nhận bạn vào một hạng người ngoại quốc bớt hèn kém hơn chút đỉnh, rồi nhân danh Trời Xanh Thẳm mà ban phước cho bạn.\r\n\r\nXong xuôi, bạn bắt đầu điền giấy tờ...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:143360/Name", "hash": "52520ec02bef", "vi": "Một buổi đại lễ", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:143360/Teaser", "hash": "48b6c0c70c64", "vi": "Hôm nay theo hầu Viên Quan có ba gia nhân và một Tư Tế Áo Lam...", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:143360/Teaser", "hash": "48b6c0c70c64", "vi": "Nay, ba gia nhân và một Tư Tế Áo Lam theo hầu Viên Quan Vồn Vã...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:143362/Description", "hash": "e1e9f6707408", "vi": "Người Gác Cổng mang làn da cá mập. Đôi mắt là của một người đàn bà chết đuối. Tay bà ta thì chẳng ai được phép nhìn. \"Được,\" bà ta cất giọng khàn khàn. \"Chuyện ấy là đủ.\"\r\n\r\nBà ta mở đôi Cánh Van Ngọc Trai, cho phép bạn vào đường dẫn nước.", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:143362/Name", "hash": "70dcd0d421ee", "vi": "Chuyện trò với Người Gác Cổng", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:143362/Teaser", "hash": "356166533651", "vi": "Người Gác Cổng mang làn da cá mập...", "status": "final", "note": ""}
@@ -134,7 +134,7 @@
 {"key": "events/DefaultEvent:154677/Teaser", "hash": "00bb81c1783f", "vi": "Người sống lâu năm ở Cảng Cecil mang từng mảng san hô như vảy bệnh...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:154733/Description", "hash": "bb406aaad07a", "vi": "Trong Phòng Vàng cạnh cửa cung, một Viên Chức Đeo Mặt Nạ soi xét những viên ngọc trai. \"Được,\" bà ta nói. Dù đã có mặt nạ che, bà ta vẫn tránh mắt bạn. Bà ta đứng lên, quay người, bỏ đi.", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:154733/Name", "hash": "08a83eeb8688", "vi": "Lễ vật được nhận", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:154733/Teaser", "hash": "e926ccfbfb8d", "vi": "Trong Phòng Vàng cạnh cửa cung, một viên chức soi xét số ngọc trai...", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:154733/Teaser", "hash": "e926ccfbfb8d", "vi": "Trong Phòng Vàng, một Viên Chức Đeo Mặt Nạ soi kỹ số ngọc trai...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:154734/Description", "hash": "8e735f14ca08", "vi": "Hai Viên Chức Đeo Mặt Nạ nghe bạn thỉnh cầu. Họ bàn bạc chốc lát. Một người đánh dấu lên tờ giấy trước mặt. Họ đợi bạn ra về.", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:154734/Name", "hash": "e490fa7a7224", "vi": "Phòng Thép", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:154734/Teaser", "hash": "54fd1d6274d8", "vi": "Hai Viên Chức Đeo Mặt Nạ nghe bạn thỉnh cầu...", "status": "final", "note": ""}
@@ -152,7 +152,7 @@
 {"key": "events/DefaultEvent:154821/Teaser", "hash": "3883f249d7f5", "vi": "Một Viên Chức Đeo Mặt Nạ nghe bạn thỉnh cầu trong Phòng Xám...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:154822/Description", "hash": "5961dc810759", "vi": "Dưới ánh sáng của một bóng đèn dây tóc độc nhất, một Viên Chức Đeo Mặt Nạ ghi lại tin bạn mang tới. Bà ta hỏi cặn kẽ, câu nào cũng trúng chỗ cần hỏi. Cuối cùng bà ta gật đầu. \"Thị Tộc Taimen sẽ tỏ lòng biết ơn.\" Bà chỉ chiếc ngăn kéo ở phía bàn bên bạn: mở ra, bạn thấy một túi tiền xu London. Bà ta chẳng chào từ biệt. Bạn có cảm tưởng bà ta chẳng ưa gì bọn phản bội, kể cả những kẻ được việc.", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:154822/Name", "hash": "237afa9ab582", "vi": "Buổi tiếp kiến trong Phòng Trắng", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:154822/Teaser", "hash": "301552051f23", "vi": "Dưới ánh một bóng đèn dây tóc, viên chức ghi lại tin bạn mang tới...", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:154822/Teaser", "hash": "301552051f23", "vi": "Dưới ánh đèn dây tóc, Viên Chức Đeo Mặt Nạ ghi lại tin bạn báo...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:158941/Description", "hash": "4314d8d15b24", "vi": "Con Blemmigan chẳng hề do dự. Nó chạy vụt ra lan can, nhảy sang một gò san hô. San hô rùng mình, gập lại rồi chìm xuống nước. Con Blemmigan đã biến mất. Một cái tua nát bét nổi trên mặt nước.", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:158941/Name", "hash": "a7cb4c473875", "vi": "Ánh bạc mê hồn", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:158941/Teaser", "hash": "384412b8b82c", "vi": "Con Blemmigan chẳng hề do dự...", "status": "final", "note": ""}
