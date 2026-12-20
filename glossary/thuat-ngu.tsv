@@ -304,7 +304,7 @@ Sage	Hiền Nhân	nhan-vat	Danh từ gốc của Unsettling Sage	approved
 Unsettling Sage	Hiền Nhân Gây Bất An	nhan-vat	Hiền nhân có vẻ đáng ngại	approved	
 Longshanks Gunner	Pháo Thủ Cẳng Dài	nhan-vat	Pháo thủ nữ xuất thân băng trẻ bụi đời (longshanks). Tránh "chân dài" vì là tiếng lóng đời nay XUNG-HO: Pháo Thủ Cẳng Dài xưng tôi, gọi thuyền trưởng, lời kể dùng cô ta.	approved	
 Cannoneer	Tay Pháo	nhan-vat	Gọi tắt của Irrepressible Cannoneer (sĩ quan pháo tăng mạnh Sắt). Khác Gunner (Pháo Thủ). Chỉ áp khi viết hoa là danh hiệu	approved	
-Irrepressible Cannoneer	Tay Pháo Bất Trị	nhan-vat	Sĩ quan pháo không ai kìm được	approved	
+Irrepressible Cannoneer	Tay Pháo Bất Trị	nhan-vat	Sĩ quan pháo không ai kìm được. XUNG-HO: xưng tôi, gọi thuyền trưởng. Lời kể lặp Tay Pháo hoặc lược chủ ngữ, không gán giới.	approved	
 Incomparable Aurelian	Aurelian Vô Song	nhan-vat	Nghệ sĩ trình diễn có con bướm đêm trong ngực (DLC Zubmariner). Aurelian là tên riêng, giữ; dịch phần tính từ, đặt sau tên XUNG-HO: Aurelian Vô Song xưng tôi, gọi thuyền trưởng, lời kể dùng ông ta. Ngài Chúa là họ hàng vương giả của loài bướm đêm Ngài Bạo Chúa.	approved	
 Visionary	Người Mơ Mộng	nhan-vat	Danh từ gốc của Sprightly Visionary. Chỉ áp khi viết hoa là danh hiệu	approved	
 Sprightly Visionary	Người Mơ Mộng Hoạt Bát	nhan-vat	Sĩ quan đầy ý tưởng lớn (DLC Zubmariner) Trong lời kể gọi ông ta. Người Mơ Mộng Hoạt Bát là một ông lão.	approved	
@@ -615,7 +615,7 @@ Plausible Surgeon	Bác Sĩ Có Vẻ Đáng Tin	nhan-vat	XUNG-HO: Bác Sĩ Có V�
 Prudent Magician	Ảo Thuật Gia Thận Trọng	nhan-vat	XUNG-HO: Ảo Thuật Gia Thận Trọng xưng tôi, gọi thuyền trưởng, lời kể dùng ông ta.	approved	
 Albino Tinkerer	Chuột Thợ Bạch Tạng	nhan-vat	Chuột biết làm nhiều nghề.	approved	
 Guinea Page	Tiểu Đồng Chuột Lang	nhan-vat	Chuột lang, không phải chỉ số Trang Sách.	approved	
-Lady in Lilac	Quý Bà Áo Tím Hoa Cà	nhan-vat	XUNG-HO: Lời kể gọi Quý Bà Áo Tím Hoa Cà là bà ta.	approved	
+Lady in Lilac	Quý Bà Áo Tím Hoa Cà	nhan-vat	XUNG-HO: Quý Bà Áo Tím Hoa Cà xưng tôi, gọi thuyền trưởng, lời kể dùng bà ta.	approved	
 Clathermont	Clathermont	nhan-vat	Thợ xăm ở London. Giữ nguyên tên riêng.	approved	
 Death	Tử Thần	nhan-vat	Khi cái chết được gọi như một nhân vật. Nghĩa thường dịch tự nhiên.	approved	
 Campaigner	Nhà Vận Động	nhan-vat	Tên gọi tắt của Nhà Vận Động Nhanh Nhảu và Nhà Vận Động Bất Khuất.	approved	
@@ -1377,3 +1377,7 @@ gallblighter wasp	ong Gallblighter	sinh-vat	Loài ong có ấu trùng ký sinh t
 the Regiment	Đội Quân	phe	Băng trẻ bụi đời có khẩu pháo trên tháp đồng hồ ở London.	approved	
 the Mountain	Núi	dia-danh	Tên gọi tắt ngọn Núi ở phương nam trong lời Nữ Phiêu Lưu Giáo Quốc.	approved	
 heptycheer	heptycheer	sinh-vat	Cái tên khác thường của con vật khổng lồ nổi lên từ biển trong hồi ức của Nữ Phiêu Lưu.	approved	
+New Sequence	Tân Trình Tự	phe	Phe gắn với Cỗ Máy Bình Minh. Dùng cùng gốc Trình Tự với Tín Đồ Trình Tự.	approved	
+acroamatic	huyền vi	khai-niem	Chỉ khẩu vị bí truyền của Vua Đáy Biển trong lời Đầu Bếp Cá Quấn Băng.	approved	
+Drowning Feasts	Yến Tiệc Chết Đuối	khai-niem	Những yến tiệc do Vua Đáy Biển chủ trì.	approved	
+exile's rose	hoa hồng lưu đày	sinh-vat	Loài hoa mọc ở Địa Ngục. Đầu Bếp Cá Quấn Băng dùng cánh hoa làm gia vị.	approved	
