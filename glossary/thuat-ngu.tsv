@@ -362,7 +362,7 @@ Lorenzo	Lorenzo	nhan-vat	Nhà thám hiểm từ Mặt Đất, từng là Ngườ
 Batuk	Batuk	nhan-vat	Thành viên Bộ Bảy, giờ thờ ơ. Giữ XUNG-HO: Batuk tự xưng tôi, gọi thuyền trưởng là thuyền trưởng, kể: ông ta	approved	
 Mariam	Mariam	nhan-vat	Người tập hợp lại Bộ Bảy Chống Nidah, giữ tượng các thành viên cũ, cùng thuyền trưởng bày mưu vượt Lục Địa Cổ. Giữ tên. XUNG-HO: Mariam tự xưng tôi, gọi thuyền trưởng là thuyền trưởng, kể: bà ta.	approved	
 Penstock	Penstock	nhan-vat	Người quản lý đất đai ở London, trông Dinh thự. Giữ (van-phong 4.1). Xưng tôi, gọi thuyền trưởng, lời kể dùng ông ta.	approved	
-Zaira	Zaira	nhan-vat	Người bảo trợ trên Đảo Mèo. Giữ. XUNG-HO: Zaira tự xưng tôi, gọi thuyền trưởng là thuyền trưởng, kể: bà ta.	approved	
+Zaira	Zaira	nhan-vat	Người bảo trợ trên Đảo Mèo. Giữ. XUNG-HO: Zaira tự xưng tôi, gọi thuyền trưởng là thuyền trưởng, kể: bà ta. XUNG-HO: Zaira xưng ta, gọi ngươi khi giả giọng phán đuổi, sau đó lập tức trở lại tôi và thuyền trưởng.	approved	
 Barnabas	Barnabas	nhan-vat	Vệ sĩ Người Đất Sét đeo mặt nạ của Nữ Phiêu Lưu Duyên Dáng: to lớn, lừ đừ, câm, gương mặt trơn không nét; đi kèm thuyền trưởng và cùng thoát khỏi Hầm mộ. Ngôi thứ ba: "gã" hoặc "Barnabas" (gốc dùng "he"); gần như không nói. Giữ tên	approved	
 Phoebe	Phoebe	nhan-vat	Một trong các chị em (Phoebe the Arsoniste → Phoebe Kẻ Phóng Hỏa). Giữ	approved	
 Lytton	Lytton	nhan-vat	Chồng mất tích của Nhà Từ Thiện Dữ Dằn. Giữ XUNG-HO: Lytton tự xưng tôi, gọi thuyền trưởng là thuyền trưởng, kể: ông ta	approved	
@@ -1146,7 +1146,7 @@ Greyfields First Sporing	Greyfields Mùa Bào Tử Đầu	vat-pham		approved
 parasynthetic	dị tổng hợp	khai-niem	Cách cây cỏ sinh trưởng ở Cõi Ngầm. Không mặc định là nhờ ánh sáng.	approved	
 Wary Hermit	Ẩn Sĩ Dè Dặt	nhan-vat	XUNG-HO: Ẩn Sĩ Dè Dặt xưng tôi, lời kể gọi bà.	approved	
 Enigmatic Gentleman	Quý Ông Bí Ẩn	nhan-vat	XUNG-HO: Quý Ông Bí Ẩn xưng tôi, gọi thuyền trưởng, lời kể gọi ông ta.	approved	
-Absent Friend	Người Bạn Vắng Mặt	nhan-vat		approved	
+Absent Friend	Người Bạn Vắng Mặt	nhan-vat	Người bạn cần đón từ Học Viện Rừng Đước về Venderbight. Dùng như danh hiệu ở hai bậc 150 và 160 của mục 109635.	approved	
 Prophet of the Unterzee	Nhà Tiên Tri của Unterzee	chuc-danh		approved	
 jillyfish	sứa	sinh-vat		approved	
 Seven Cats	Bảy Con Mèo	khai-niem	Trong lời nguyền của thuyền trưởng chuột.	approved	
@@ -1361,3 +1361,13 @@ Listening Desert	Sa Mạc Lắng Nghe	dia-danh	Sa mạc thứ hai, nơi phải d
 Desert of Delights	Sa Mạc Hoan Lạc	dia-danh	Sa mạc cuối cùng, cát mê hoặc lữ khách.	approved	
 Chamber of Sevens	Sảnh Bộ Bảy	dia-danh	Tên khác của Sảnh Bộ Bảy, cùng địa điểm ở Scrimshander.	approved	
 Judas Captain	Thuyền Trưởng Judas	nhan-vat	Danh xưng gợi sự phản bội trong đoạn kết của Đế Quốc Bàn Tay.	approved	
+exile's roses	hoa hồng lưu đày	sinh-vat	Hoa hồng lai với giống hoa ở Địa Ngục, dùng nuôi ong ở Đảo Mèo.	approved	
+frost-moth	bướm sương giá	sinh-vat	Bướm có cánh băng, chui khỏi băng quấn của người chết.	approved	
+Skin-Check	Kiểm Tra Da	co-che	Cuộc kiểm tra da để được nhập cư tại Venderbight.	approved	
+Skin-Check Post	Trạm Kiểm Tra Da	dia-danh	Trạm kiểm tra da tại Venderbight.	approved	
+Confirmation of Consolation	Nghi Thức Xác Nhận An Ủi	co-che	Nghi thức kiểm tra người mới đến Venderbight.	approved	
+Venturer's Executor	Người Thi Hành Di Chúc của Thương Gia	nhan-vat	Người thay mặt Thương Gia nhận hàng và hoàn thành các di nguyện. XUNG-HO: Người Thi Hành Di Chúc của Thương Gia xưng tôi, gọi thuyền trưởng, lời kể dùng bà ta.	approved	
+Executor	Người Thi Hành Di Chúc	nhan-vat	Gọi tắt Người Thi Hành Di Chúc của Thương Gia.	approved	
+Murgatroyd's Fungal Crackers	Bánh Quy Nấm Murgatroyd	vat-pham	Bánh quy nấm mang nhãn Murgatroyd ở trại bỏ hoang trên Sư Tử Muối.	approved	
+Salt's Attention	Muối Để Mắt	co-che	Tên ngắn của trạng thái 109513, thần biển Muối đang để mắt tới thuyền trưởng.	approved	
+Glory's End	Kết Cục của Vinh Quang	khai-niem	Tên chuyện kể về cái chết của Vinh Quang, con thú có mai rùa ở Chelonate.	approved	
