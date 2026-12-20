@@ -41,7 +41,7 @@
 {"key": "qualities/root:109950/Description", "hash": "90a7ac18b6d2", "vi": "Anh em ruột với Người Giữ Gương Chính Phía Tây, mê rượu và mê cả những chàng trai mắt huyền.", "status": "final", "note": ""}
 {"key": "qualities/root:109950/Name", "hash": "c2a568c2059f", "vi": "Varchas: Tay Thắp Đèn Trễ Giờ", "status": "final", "note": ""}
 {"key": "qualities/root:109951/Description", "hash": "04c3a066f924", "vi": "Bạn đã biết đường đến Bệnh Viện, Đồn Gác và đền thờ Mihir.", "status": "final", "note": ""}
-{"key": "qualities/root:109951/Name", "hash": "8560d95b5bf0", "vi": "Varchas: Lời Chỉ Đường của Lính Gác Varchas", "status": "final", "note": ""}
+{"key": "qualities/root:109951/Name", "hash": "8560d95b5bf0", "vi": "Varchas: Lời Chỉ Đường của Đội Vệ Binh", "status": "final", "note": ""}
 {"key": "qualities/root:109952/Description", "hash": "84b0afd9bc3d", "vi": "Xem ra vô hại. Cùng lắm thì xảy ra chuyện gì được chứ?", "status": "final", "note": ""}
 {"key": "qualities/root:109952/Name", "hash": "2514624a54e1", "vi": "Varchas: Lời Mời Chàng Trai Khăn Nạm Ngọc", "status": "final", "note": ""}
 {"key": "qualities/root:109963/Description", "hash": "0b00c6cee470", "vi": "Ở Varchas, người ta thờ mặt trời và đã trục xuất bóng tối khỏi thành.", "status": "final", "note": ""}
@@ -49,7 +49,7 @@
 {"key": "qualities/root:109965/Description", "hash": "968004d29c86", "vi": "Chẳng dễ gì mới được thế.", "status": "final", "note": ""}
 {"key": "qualities/root:109965/Name", "hash": "b062041ebb9e", "vi": "Varchas: Được Y Tá Mặt Lạnh Tán Thành", "status": "final", "note": ""}
 {"key": "qualities/root:109966/Description", "hash": "26e9ed81ca4f", "vi": "Đổi bằng mồ hôi và những vết bầm", "status": "final", "note": ""}
-{"key": "qualities/root:109966/Name", "hash": "e5d4665b6978", "vi": "Varchas: Lính Gác Kính Nể", "status": "final", "note": ""}
+{"key": "qualities/root:109966/Name", "hash": "e5d4665b6978", "vi": "Varchas: Đội Vệ Binh Nể Trọng", "status": "final", "note": ""}
 {"key": "qualities/root:109967/Description", "hash": "943dc8be86ae", "vi": "Thế là tốt. Có lẽ vậy chăng?", "status": "final", "note": ""}
 {"key": "qualities/root:109967/Name", "hash": "4bb1d90b3e8c", "vi": "Varchas: Được Agnihotri Để Mắt", "status": "final", "note": ""}
 {"key": "qualities/root:110309/ChangeDescriptionText", "hash": "27d6c345dea2", "vi": "0|Avernus: đá xám, nước xanh.~1|Naples: phố phường đông đúc và chân trời ngoài khơi~10|Vienna: đâu đâu cũng phảng phất hơi cách mạng", "status": "final", "note": ""}
@@ -259,7 +259,7 @@
 {"key": "qualities/root:115600/Description", "hash": "093bf64edeba", "vi": "Bạn đã thả blemmigan xuống Aestival. Kể cũng tiếc.", "status": "final", "note": ""}
 {"key": "qualities/root:115600/Name", "hash": "522ce75d04f5", "vi": "Gieo Giống: Aestival", "status": "final", "note": ""}
 {"key": "qualities/root:115747/Description", "hash": "bd82e5a18306", "vi": "Bạn đang dần hiểu chuyện ở Nuncio.", "status": "final", "note": ""}
-{"key": "qualities/root:115747/LevelDescriptionText", "hash": "8dfc55c11713", "vi": "3|Đã hỏi chuyện các phu trạm~4|Người đốt thư~5|Người thám hiểm những tầng hầm sâu~7|Khách đến Đá Tâm Điểm~1|Biết chuyện đồ trôi dạt và đồ vứt xuống biển~2|Đã quen với Sức Hút~6|Đã quen với những Lá Thư Bốc Cháy~10|Đã làm hòa với bưu điện~9|Cay cú vì bưu điện bất tài~8|Hiểu công việc nhà bưu điện", "status": "final", "note": ""}
+{"key": "qualities/root:115747/LevelDescriptionText", "hash": "8dfc55c11713", "vi": "3|Đã hỏi chuyện các phu trạm~4|Người đốt thư~5|Người thám hiểm những tầng hầm sâu~7|Khách đến Đá Tâm Điểm~1|Biết chuyện đồ trôi dạt và đồ vứt xuống biển~2|Đã quen với Sức Hút~6|Đã quen với những Lá Thư Bốc Cháy~10|Đã làm hòa với Bưu Vụ~9|Cay cú vì bưu điện bất tài~8|Hiểu công việc nhà bưu điện", "status": "final", "note": ""}
 {"key": "qualities/root:115747/Name", "hash": "54c8af973501", "vi": "Nuncio: Rành Bí Mật Bưu Điện", "status": "final", "note": ""}
 {"key": "qualities/root:115748/Description", "hash": "57d589bea214", "vi": "Bạn đã quen làm theo ca ở Phòng Thư Chết.", "status": "final", "note": ""}
 {"key": "qualities/root:115748/LevelDescriptionText", "hash": "e5a8230c71c6", "vi": "1|Được mời vào làm~2|Làm theo ca~3|Đã thạo việc trực ca~4|Được phép vào phòng sau~5|Người trông coi tầng hầm", "status": "final", "note": ""}

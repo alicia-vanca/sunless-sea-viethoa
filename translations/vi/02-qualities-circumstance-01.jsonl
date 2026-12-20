@@ -11,7 +11,7 @@
 {"key": "qualities/root:108651/ChangeDescriptionText", "hash": "9648c175fff9", "vi": "1|Lúc này, bạn vẫn là một ẩn số~3|Xưa bạn là Thi Sĩ Hàn Vi. Nay là thuyền trưởng~2|Xưa bạn là Trẻ Bụi Đời. Nay là thuyền trưởng~4|Xưa bạn là Người Lính Mỏi Mệt. Nay là thuyền trưởng~5|Xưa bạn là Linh Mục Sa Ngã. Nay là thuyền trưởng~6|Xưa bạn là Nhà Khoa Học Tự Nhiên. Nay là thuyền trưởng", "status": "final", "note": ""}
 {"key": "qualities/root:108651/Description", "hash": "b8ecfce44246", "vi": "Chẳng ai mới lọt lòng đã là thuyền trưởng.", "status": "final", "note": ""}
 {"key": "qualities/root:108651/LevelDescriptionText", "hash": "7353179c82dc", "vi": "1|Quá Khứ Phủ Bóng Đen~2|Trẻ Bụi Đời~3|Thi Sĩ~4|Người Lính~5|Linh Mục Sa Ngã~6|Nhà Khoa Học Tự Nhiên", "status": "final", "note": ""}
-{"key": "qualities/root:108651/Name", "hash": "72feddcdef68", "vi": "Hồi Ký: Thuở Trước", "status": "final", "note": ""}
+{"key": "qualities/root:108651/Name", "hash": "72feddcdef68", "vi": "Hồi Ký: Quá Khứ", "status": "final", "note": ""}
 {"key": "qualities/root:108748/ChangeDescriptionText", "hash": "56246ca34b67", "vi": "0|Bạn đã mở xong một Hòm Của Lạ.", "status": "final", "note": ""}
 {"key": "qualities/root:108748/Description", "hash": "75fc25abaae6", "vi": "Cả một hòm bí ẩn. Mở ra đi!", "status": "final", "note": ""}
 {"key": "qualities/root:108748/Name", "hash": "1032441ecb5a", "vi": "Hòm Của Lạ", "status": "final", "note": ""}

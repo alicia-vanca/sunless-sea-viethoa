@@ -55,6 +55,13 @@ Số mục và từ dưới đây tính lũy kế từ sau G2. Cột câu trùng
 - Trong 26 nhóm câu trùng, bốn nhóm chỉ có mục đã chốt, vẫn là bốn trường hợp có chủ ý ở mốc 50. Đã đối chiếu các lô mở theo từng nhóm. Câu ở 187341 khớp với 185944, tên ở 189569 khớp với 128730. Mục 131657 chỉ người biến mất, còn 181960 nói về người tắt thở.
 - Đã sửa 17 mục trong chín lô và kiểm lại các lô này. Thống nhất Vùng Rìa, cảnh binh và các câu mồi, sửa hai lần chạm trán dưới tàu Nocturne ở 167750 và 167763. Cả hai cảnh báo sót tiếng Anh đều trỏ vào từ “to” trong phép so sánh kích thước. Sáu câu mồi dài thuộc nháp các lô 75, 76 và 85.
 
+### Mốc 70
+
+- 70 lô gồm 14.608 khóa, ứng với 259.560 từ nguồn. Các lô mới là 53, 55, 60–62, 64, 67, 68, 71 và 74. Từ mốc này, bản chụp chỉ gồm những lô đã chốt và 391 khóa G2. Không có lỗi kỹ thuật, khóa lỗi thời hay câu mồi dài.
+- Trong 3.746 cảnh báo thuật ngữ, 2.282 lượt khớp cả mã băm nguồn, bản dịch lẫn danh sách từ đã đối chiếu. Với 1.464 lượt mới trên 975 khóa, đã tách 288 lượt “before” chỉ thời gian, 1.005 lượt từ viết thường và 171 lượt cần xét riêng. Đối chiếu tên hiện trên giao diện xác nhận mục 109635 dùng Đích thay cho Mục Tiêu để vừa khung, vật phẩm 113966 dùng Đầy Nắng.
+- Đã sửa 12 mục trong sáu lô, gồm tên dụng cụ nhà bếp, đá carnelian, ảo ảnh từ rong tơ duyên, người trông nom nhà thờ ở Low Barnet và các nhãn Quá Khứ, Đội Vệ Binh, Bưu Vụ. Kiểm lại từng lô không có lỗi.
+- Sáu nhóm dịch khác nhau đều có chủ ý. Ngoài bốn trường hợp đã ghi ở mốc 50, “Biến mất” ở nút 131657 khác “Tắt thở” ở kết quả 181960. Ở 177175, người mua Ánh Mặt Trời đáp “Vâng” thay vì “Phải”. Hai cảnh báo sót tiếng Anh ở 155184 và 152314 đều là chữ “to” trong câu so sánh của tiếng Việt.
+
 ## Kiểm tra trong game
 
 Ở bản thử đến lô 12, đã đối chiếu 1.734 mục đã duyệt với bản cài và mở bản lưu ở Tháp Thợ Săn. Ở độ phân giải 1920 × 1080, sáu chức vụ, tiêu đề nhóm trong nhật ký, mô tả Hoài Bão và Dặn Dò Thuyền Trưởng đều hiện đủ dấu, không tràn khung. Một số nhãn cố định như tên thẻ vẫn còn tiếng Anh. Bốn tệp lưu và thiết lập giữ nguyên mã băm sau lần thử này.
