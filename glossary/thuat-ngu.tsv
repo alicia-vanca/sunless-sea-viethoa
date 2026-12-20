@@ -295,7 +295,7 @@ Magician	Ảo Thuật Gia	nhan-vat	Danh từ gốc của Genial/Urbane Magician 
 Genial Magician	Ảo Thuật Gia Hiền Hòa	nhan-vat	Sĩ quan ảo thuật gia dễ mến. Xưng tôi, gọi thuyền trưởng hoặc bạn tôi, lời kể dùng ông ta.	approved	
 Urbane Magician	Ảo Thuật Gia Lịch Lãm	nhan-vat	Dạng khác của ảo thuật gia, lịch lãm. Giữ lối xưng tôi, gọi thuyền trưởng và lời kể ông ta ngay cả khi thân phận đổi khác.	approved	
 Nacreous Outcast	Kẻ Lạc Loài Xà Cừ	nhan-vat	Kẻ bị ruồng bỏ, da óng ánh xà cừ. XUNG-HO: nói đớt, thay âm s đầu từ bằng th. Lời kể dùng nó.	approved	
-Mechanic	Thợ Cơ Khí	nhan-vat	Danh từ gốc của Tireless Mechanic; khác Engineer (Thợ Máy). Chỉ áp khi viết hoa là danh hiệu	approved	
+Mechanic	Thợ Cơ Khí	nhan-vat	Danh từ gốc của Tireless Mechanic; khác Engineer (Thợ Máy). Chỉ áp khi viết hoa là danh hiệu XUNG-HO: Thợ Cơ Khí xưng tôi, gọi thuyền trưởng, lời kể dùng ông ta	approved	
 Tireless Mechanic	Thợ Cơ Khí Không Mỏi	nhan-vat	Sĩ quan thợ cơ khí làm không biết mệt XUNG-HO: Thợ Cơ Khí Không Mỏi xưng tôi, gọi thuyền trưởng, lời kể dùng ông ta.	approved	
 Exile	Kẻ Lưu Vong	nhan-vat	Gọi tắt của Carnelian Exile (sĩ quan, tăng Gương và Trang Sách). Chỉ áp khi viết hoa là danh hiệu	approved	
 Carnelian Exile	Kẻ Lưu Vong Carnelian	nhan-vat	Người lưu vong từ vùng Carnelian XUNG-HO: Kẻ Lưu Vong Carnelian xưng tôi, gọi thuyền trưởng, lời kể dùng cô ta.	approved	
@@ -1656,3 +1656,4 @@ The Game	Ván Cờ	khai-niem	Ván cờ liên quan tới Mặt Đất và các v�
 The Courier	Sứ Giả	nhan-vat	Danh hiệu của Chợ Tiếng Vọng trong chuyện về Đại Ấn.	approved	
 the Call	Tiếng Gọi	khai-niem	Điều thôi thúc phu trạm đưa thư đến đúng nơi.	approved	
 Tomb Colony	Thuộc Địa Mộ	dia-danh	Cách viết không gạch nối trong lời các phu trạm Nuncio.	approved	
+Forge	Lò Rèn	dia-danh	Địa điểm trong ký ức ở Frostfound, chỉ dùng khi viết hoa.	approved	
