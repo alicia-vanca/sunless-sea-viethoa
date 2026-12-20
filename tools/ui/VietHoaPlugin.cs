@@ -31,12 +31,22 @@ namespace VietHoa
                 var table = Path.Combine(assets, "display.tsv");
                 var rows = File.ReadAllLines(table, new UTF8Encoding(false, true));
                 catalog = new DisplayMap(rows);
-                LoadFont("DroidSerif_native", "Text-Regular.ttf");
-                LoadFont("DroidSerif-Bold", "Text-Bold.ttf");
-                LoadFont("DroidSerif-Italic", "Text-Italic.ttf");
-                LoadFont("DroidSerif-BoldItalic", "Text-BoldItalic.ttf");
-                LoadFont("TrajanPro_native", "Title-Regular.ttf");
-                LoadFont("TrajanPro-Bold", "Title-Bold.ttf");
+                try
+                {
+                    LoadFont("DroidSerif_native", "Text-Regular.ttf");
+                    LoadFont("DroidSerif-Bold", "Text-Bold.ttf");
+                    LoadFont("DroidSerif-Italic", "Text-Italic.ttf");
+                    LoadFont("DroidSerif-BoldItalic", "Text-BoldItalic.ttf");
+                    LoadFont("TrajanPro_native", "Title-Regular.ttf");
+                    LoadFont("TrajanPro-Bold", "Title-Bold.ttf");
+                }
+                catch (Exception ex)
+                {
+                    // Có thể dùng lớp dịch với bộ chữ gốc nếu không nạp được cả họ phông.
+                    foreach (var font in faces.Values) Destroy(font);
+                    faces.Clear();
+                    log.LogWarning("Dung phong cua tro choi. " + ex.Message);
+                }
                 // Chỉ ghi đường dẫn điều khiển và mã nhận dạng khi kiểm thử cục bộ.
                 if (File.Exists(Path.Combine(assets, "trace.enabled")))
                 {
@@ -71,9 +81,17 @@ namespace VietHoa
         {
             string path = Path.Combine(assets, file);
             if (!File.Exists(path)) throw new FileNotFoundException(file);
-            var face = new Font(path);
-            if (!face.HasCharacter('Đ') || !face.HasCharacter('ệ') || !face.HasCharacter('Ỡ'))
-                throw new InvalidDataException("Khong nap du dau tieng Viet: " + file);
+            var face = new Font(path.Replace('\\', '/'));
+            const string probe = "AĐệỠưỳ";
+            if (face.dynamic) face.RequestCharactersInTexture(probe, 18, FontStyle.Normal);
+            foreach (char letter in probe)
+                if (!face.HasCharacter(letter))
+                {
+                    string message = file + " thieu U+" + ((int)letter).ToString("X4")
+                        + ", dynamic=" + face.dynamic + ", ten=" + face.name;
+                    Destroy(face);
+                    throw new InvalidDataException(message);
+                }
             face.name = "VietHoa-" + file;
             face.hideFlags = HideFlags.HideAndDontSave;
             faces.Add(name, face);
