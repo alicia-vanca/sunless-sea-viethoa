@@ -48,6 +48,13 @@ Số mục và từ dưới đây tính lũy kế từ sau G2. Cột câu trùng
 - Đã hiệu đính 19 mục trong tám lô, gồm cả sáu lần chọn bộc lộ thân phận và hai kết quả trở lại buồng Thợ Cơ Khí. Sau sửa, các mục này đều khớp những câu gốc trùng trong phần đã chốt và không có lỗi kỹ thuật.
 - Trong 15 nhóm câu trùng dịch khác nhau, bốn nhóm chỉ gồm mục đã chốt. Mục 150943 dùng chữ cái đầu trong dòng mồi của danh sách 16 tên. Hai mục 131645 và 131788 giữ nguyên lệnh đổi địa hình ở phần mô tả, dòng mồi diễn đạt ngắn bằng lời. Mục 138796 gọi tên Phương Bắc, còn 176755 và 178365 chỉ hướng đi trong rừng. Các nhóm còn lại có bản nháp, được chuyển về từng lô để đối chiếu trước khi duyệt. Hai cảnh báo sót tiếng Anh và ba dòng mồi dài đều thuộc lô đang mở.
 
+### Mốc 60
+
+- Đã đối chiếu đủ 12.137 khóa, tương ứng 211.965 từ nguồn trong 60 lô. Các lô bổ sung sau mốc 50 là 41, 52, 54, 56–59, 63, 65 và 73. Mã băm nguồn đều khớp. Cộng cả G2 có 12.528 khóa đã chốt.
+- Có 3.380 cảnh báo thuật ngữ, gồm 804 lượt ở nháp, 1.657 lượt đã đối chiếu trước đó và 919 lượt mới trên 635 khóa. Đã phân biệt nghĩa thường của những từ chỉ ánh sáng, đôi mắt, nhóm nghệ sĩ, chức vụ và địa danh. Tên hãng trên nhãn rương ở 152840 dùng cùng dạng rút gọn như vật phẩm 105976 để vừa khung.
+- Trong 26 nhóm câu trùng, bốn nhóm chỉ có mục đã chốt, vẫn là bốn trường hợp có chủ ý ở mốc 50. Đã đối chiếu các lô mở theo từng nhóm. Câu ở 187341 khớp với 185944, tên ở 189569 khớp với 128730. Mục 131657 chỉ người biến mất, còn 181960 nói về người tắt thở.
+- Đã sửa 17 mục trong chín lô và kiểm lại các lô này. Thống nhất Vùng Rìa, cảnh binh và các câu mồi, sửa hai lần chạm trán dưới tàu Nocturne ở 167750 và 167763. Cả hai cảnh báo sót tiếng Anh đều trỏ vào từ “to” trong phép so sánh kích thước. Sáu câu mồi dài thuộc nháp các lô 75, 76 và 85.
+
 ## Kiểm tra trong game
 
 Ở bản thử đến lô 12, đã đối chiếu 1.734 mục đã duyệt với bản cài và mở bản lưu ở Tháp Thợ Săn. Ở độ phân giải 1920 × 1080, sáu chức vụ, tiêu đề nhóm trong nhật ký, mô tả Hoài Bão và Dặn Dò Thuyền Trưởng đều hiện đủ dấu, không tràn khung. Một số nhãn cố định như tên thẻ vẫn còn tiếng Anh. Bốn tệp lưu và thiết lập giữ nguyên mã băm sau lần thử này.

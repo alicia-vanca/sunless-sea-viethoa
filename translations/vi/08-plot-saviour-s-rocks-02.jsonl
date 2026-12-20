@@ -101,7 +101,7 @@
 {"key": "events/DefaultEvent:167502/Name", "hash": "529fe73c49c6", "vi": "\"Một việc đơn giản, với người có khả năng nhận biết...\"", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:167502/Teaser", "hash": "a8b0f2596679", "vi": "Mười tám năm trước, Nocturne mất tích gần Rạn Cứu Thế...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:167504/Description", "hash": "aa28b23f5940", "vi": "Lần này không có xe đẩy. Sẽ phải đi bộ một quãng dài.", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:167504/Name", "hash": "84cfa3c1bd7d", "vi": "Cô ta bảo bạn theo mình vào Rạn", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:167504/Name", "hash": "84cfa3c1bd7d", "vi": "Cô ta bảo bạn theo mình vào Vùng Rìa", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:167504/Teaser", "hash": "a35ac4de5aa1", "vi": "Lần này không có xe đẩy...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:167524/Description", "hash": "acd1030b97bb", "vi": "Thủy thủ chân chính chở ít khách hết mức, trừ phi họ bị đóng kín trong thùng ở khoang hàng như đám dân Thuộc Địa Mộ ngoan ngoãn hơn. Khi gặp nạn, Nocturne có nhạc công, thi sĩ và học giả trên tàu. Hành lý của họ chẳng có gì đáng chú ý; ít nhất cũng chẳng có gì liên quan.", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:167524/Name", "hash": "866037138c4d", "vi": "Nocturne từng chở nhiều hành khách...", "status": "final", "note": ""}
@@ -129,7 +129,7 @@
 {"key": "events/DefaultEvent:167617/Teaser", "hash": "0f4a409dc8c6", "vi": "Vừa rồi là gì?", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:167638/Description", "hash": "8756a461bea4", "vi": "\"Quả là một chiến lợi phẩm tuyệt vời, không nghi ngờ gì,\" Sứ Giả Loài Nhện nói, trao nó cho một Góa Phụ mà chẳng thèm mở trang sách. \"Nhưng con tàu thì sao? Thuyền trưởng có gặp... sự chống cự nào không?\"", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:167638/Name", "hash": "26e03569a552", "vi": "Cảm giác thờ ơ lan khắp nơi", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:167638/Teaser", "hash": "3f5af19902a8", "vi": "\"Quả là chiến lợi phẩm tuyệt vời,\" Sứ Giả trao cho Góa Phụ...", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:167638/Teaser", "hash": "3f5af19902a8", "vi": "\"Quả là một món quý,\" Sứ Giả nói, chẳng buồn giở lấy một trang...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:167646/Description", "hash": "d0a7964606fd", "vi": "'Cây Vạn Cổ!' Sứ Giả Loài Nhện quả quyết với bạn rằng đó chỉ là chuyện bịa: một câu chuyện được dựng lên để dọa trẻ con và đám thủy thủ đầu óc mê muội. Tất nhiên, không có ý xúc phạm những người đang có mặt.\r\n\r\n\"Dù sao, tôi e ngay cả các chủ nhân tí hon cũng khó mà điều khiển được một con tàu như thế. Nếu nó <i>thực sự</i> tồn tại. Còn chúng tôi, những kẻ hân hạnh phụng sự...\" hắn gõ lên chiếc bịt mắt, \"tôi e ở chuyện đó thì thuyền trưởng lại có lợi thế hơn hẳn. Ta lập thỏa thuận chứ?\"", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:167646/Name", "hash": "7bb497579488", "vi": "\"Ồ, trời. Tuyên truyền tràn lan đến vậy sao...\"", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:167646/Teaser", "hash": "6bdaf574b96a", "vi": "'Cây Vạn Cổ! - ", "status": "final", "note": ""}
@@ -304,18 +304,18 @@
 {"key": "events/RareDefaultEvent:169591/Description", "hash": "a0886c6c51e5", "vi": "Cô ta lủi về phòng máy, vẫn còn run rẩy.", "status": "final", "note": ""}
 {"key": "events/RareDefaultEvent:169591/Name", "hash": "479619f9979e", "vi": "\"Bóng thôi, thuyền trưởng. Chỉ là bó... Sẽ không xảy ra nữa đâu.\"", "status": "final", "note": ""}
 {"key": "events/RareDefaultEvent:169591/Teaser", "hash": "154de5bea96f", "vi": "Cô ta lủi về phòng máy, vẫn còn run rẩy...", "status": "final", "note": ""}
-{"key": "events/RareSuccessEvent:167750/Description", "hash": "e9892c285c2f", "vi": "Nỗi kinh hoàng điện giật trong không khí tan vỡ, bị cắt ngang bởi một tiếng thét vượt ngoài khả năng nghe hay hiểu của con người.", "status": "final", "note": ""}
+{"key": "events/RareSuccessEvent:167750/Description", "hash": "e9892c285c2f", "vi": "Nỗi kinh hoàng khiến không khí như tích điện. Rồi một tiếng thét xé tan tất cả. Tai người chẳng thể nghe, trí người chẳng thể hiểu.", "status": "final", "note": ""}
 {"key": "events/RareSuccessEvent:167750/Name", "hash": "f4949846884c", "vi": "Tiếng xương sống nứt gãy!", "status": "final", "note": ""}
-{"key": "events/RareSuccessEvent:167750/Teaser", "hash": "d9329ee422ff", "vi": "Nỗi kinh hoàng điện giật tan vỡ vì tiếng thét vượt tai người...", "status": "final", "note": ""}
+{"key": "events/RareSuccessEvent:167750/Teaser", "hash": "d9329ee422ff", "vi": "Một tiếng thét ngoài tầm tai người xé tan bầu không khí căng thẳng...", "status": "final", "note": ""}
 {"key": "events/RareSuccessEvent:167755/Description", "hash": "82a22efd2453", "vi": "Trước khi một giọt nước kịp lọt qua thân tàu, họ đã sửa xong chỗ hư hại.", "status": "final", "note": ""}
 {"key": "events/RareSuccessEvent:167755/Name", "hash": "93646aa9b711", "vi": "Lorn-Fluke đánh trúng, nhưng thủy thủ đoàn đã sẵn sàng!", "status": "final", "note": ""}
 {"key": "events/RareSuccessEvent:167755/Teaser", "hash": "a8f1cb74487c", "vi": "Họ vá hư hại trước khi nước lọt qua thân tàu...", "status": "final", "note": ""}
 {"key": "events/RareSuccessEvent:167759/Description", "hash": "8b809d4a5d5e", "vi": "Bóng tối của biển cũng là người bạn đồng hành bền bỉ của bạn. Chừng đó chưa đủ để đánh úp bạn đâu.", "status": "final", "note": ""}
 {"key": "events/RareSuccessEvent:167759/Name", "hash": "ad0d9694f994", "vi": "Nó trồi lên, lao thẳng vào một loạt đạn!", "status": "final", "note": ""}
 {"key": "events/RareSuccessEvent:167759/Teaser", "hash": "83bc05d0e071", "vi": "Bóng tối của biển cũng là người bạn đồng hành bền bỉ của bạn...", "status": "final", "note": ""}
-{"key": "events/RareSuccessEvent:167763/Description", "hash": "7bdac3e8bb81", "vi": "Nỗi kinh hoàng điện giật trong không khí tan vỡ, bị cắt ngang bởi một tiếng thét vượt ngoài khả năng nghe hay hiểu của con người. [Sự hiện diện của Thuyền Trưởng Nocturne đang giúp đáng kể cho các phép kiểm tra kỹ năng.]", "status": "final", "note": ""}
+{"key": "events/RareSuccessEvent:167763/Description", "hash": "7bdac3e8bb81", "vi": "Nỗi kinh hoàng khiến không khí như tích điện. Rồi một tiếng thét xé tan tất cả. Tai người chẳng thể nghe, trí người chẳng thể hiểu. [Có Thuyền Trưởng Nocturne bên cạnh, bạn dễ vượt qua các thử thách kỹ năng hơn hẳn.]", "status": "final", "note": ""}
 {"key": "events/RareSuccessEvent:167763/Name", "hash": "f4949846884c", "vi": "Tiếng xương sống nứt gãy!", "status": "final", "note": ""}
-{"key": "events/RareSuccessEvent:167763/Teaser", "hash": "d9329ee422ff", "vi": "Nỗi kinh hoàng điện giật tan vỡ vì tiếng thét vượt tai người...", "status": "final", "note": ""}
+{"key": "events/RareSuccessEvent:167763/Teaser", "hash": "d9329ee422ff", "vi": "Một tiếng thét ngoài tầm tai người xé tan bầu không khí căng thẳng...", "status": "final", "note": ""}
 {"key": "events/RareSuccessEvent:167767/Description", "hash": "8bade2b977d6", "vi": "Trước khi một giọt nước kịp lọt qua thân tàu, họ đã sửa xong chỗ hư hại. [Sự hiện diện của Thuyền Trưởng Nocturne đang giúp đáng kể cho các phép kiểm tra kỹ năng.]", "status": "final", "note": ""}
 {"key": "events/RareSuccessEvent:167767/Name", "hash": "93646aa9b711", "vi": "Lorn-Fluke đánh trúng, nhưng thủy thủ đoàn đã sẵn sàng!", "status": "final", "note": ""}
 {"key": "events/RareSuccessEvent:167767/Teaser", "hash": "a8f1cb74487c", "vi": "Họ vá hư hại trước khi nước lọt qua thân tàu...", "status": "final", "note": ""}
@@ -393,7 +393,7 @@
 {"key": "events/root:167523/Teaser", "hash": "5327d9f38148", "vi": "Mạng nhện và muối bào mòn suốt năm tháng, Nocturne vẫn nguyên vẹn...", "status": "final", "note": ""}
 {"key": "events/root:167539/Description", "hash": "3f4135d860a3", "vi": "Bạn chẳng thể đưa tàu về London Sa Ngã, nhưng có lẽ nó sống sót nổi chuyến đi đến Rạn Cứu Thế.", "status": "final", "note": ""}
 {"key": "events/root:167539/Name", "hash": "297cba280645", "vi": "Chuyến Cuối của Tàu Nocturne", "status": "final", "note": ""}
-{"key": "events/root:167539/Teaser", "hash": "86b5a1133e6f", "vi": "Bạn chẳng thể đưa tàu về London Sa Ngã, nhưng có lẽ nó sống sót nổi...", "status": "final", "note": ""}
+{"key": "events/root:167539/Teaser", "hash": "86b5a1133e6f", "vi": "Tàu chẳng thể về London Sa Ngã, nhưng may ra tới được Rạn Cứu Thế...", "status": "final", "note": ""}
 {"key": "events/root:167637/Description", "hash": "1cff0a0fb3ca", "vi": "Nhện Sầu lại tập hợp để nghe bạn báo cáo tiến triển. Mùi sốt ruột nồng nặc trong không khí.", "status": "final", "note": ""}
 {"key": "events/root:167637/Name", "hash": "19210cbb3c95", "vi": "Một hội đồng vui mừng", "status": "final", "note": ""}
 {"key": "events/root:167637/Teaser", "hash": "250d072fbe68", "vi": "Nhện Sầu lại tập hợp để nghe bạn báo cáo tiến triển...", "status": "final", "note": ""}
