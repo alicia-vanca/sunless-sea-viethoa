@@ -326,7 +326,7 @@ Voracious Diplomat	Nhà Ngoại Giao Phàm Ăn	nhan-vat	Nhà ngoại giao tham �
 Scholar	Học Giả	nhan-vat	Danh từ gốc của Alarming Scholar. Chỉ áp khi viết hoa là danh hiệu	approved	
 Alarming Scholar	Học Giả Đáng Ngại	nhan-vat	Học giả có những sở thích đáng ngại. XUNG-HO: Học Giả Đáng Ngại xưng tôi, gọi thuyền trưởng, khi nói về việc nghiên cứu dùng chúng tôi. Không rõ giới tính.	approved	
 Apprentice	Người Học Việc	nhan-vat	Danh từ gốc của Dogged Apprentice. Chỉ áp khi viết hoa là danh hiệu	approved	
-Dogged Apprentice	Người Học Việc Bền Bỉ	nhan-vat	Người học việc lì lợm (DLC Zubmariner) Nhãn 125664 lược chữ Người để vừa khung.	approved	
+Dogged Apprentice	Người Học Việc Bền Bỉ	nhan-vat	Người học việc lì lợm (DLC Zubmariner) Nhãn 125664 lược chữ Người để vừa khung. XUNG-HO: Người Học Việc Bền Bỉ xưng tôi, gọi thuyền trưởng là thuyền trưởng, lời kể dùng gã	approved	
 Melliferous Sister	Nữ Tu Mật Ngọt	nhan-vat	Nữ tu thu hoạch mật ở Đảo Mèo. Các tập sinh được đưa từ Đá Tu Viện đến Cảng Cavendish. XUNG-HO: xưng tôi hoặc chúng tôi, gọi thuyền trưởng, lời kể dùng cô ta.	approved	
 Imperious Sister	Người Em Hống Hách	nhan-vat	Em gái của Người Anh Nhạy Cảm. Nhờ thuyền trưởng tìm nỗi ân hận của anh mình ở Aigul. XUNG-HO: xưng tôi, gọi ngài, lời kể dùng bà ta.	approved	
 Scarred Sister	Cô Em Út Mang Sẹo	nhan-vat	Em út trong ba chị em ở Tháp Thợ Săn (109616). Khi tới Đá Tu Viện, cô mới ngỏ ý xin vào tu viện (152492). XUNG-HO: Cô Em Út Mang Sẹo xưng tôi, gọi thuyền trưởng, lời kể dùng cô ta.	approved	
@@ -833,9 +833,9 @@ Tardy Lamp-Lighter	Tay Thắp Đèn Trễ Giờ	nhan-vat		approved
 Keeper of the Western Principal Mirror	Người Giữ Gương Chính Phía Tây	nhan-vat		approved	
 Hospital	Bệnh Viện	dia-danh	Địa điểm trong câu chuyện Varchas.	approved	
 Guard-House	Đồn Gác	dia-danh	Địa điểm trong câu chuyện Varchas.	approved	
-Jewel-Turbaned Youth	Chàng Trai Khăn Nạm Ngọc	nhan-vat		approved	
+Jewel-Turbaned Youth	Chàng Trai Khăn Nạm Ngọc	nhan-vat	XUNG-HO: Chàng Trai Khăn Nạm Ngọc xưng tôi, gọi thuyền trưởng là Taamas hoặc thuyền trưởng, lời kể dùng anh ta	approved	
 Mirrored City	Thành Gương	dia-danh	Tên gọi của Varchas.	approved	
-Dour-Faced Nurse	Y Tá Mặt Lạnh	nhan-vat		approved	
+Dour-Faced Nurse	Y Tá Mặt Lạnh	nhan-vat	XUNG-HO: Y Tá Mặt Lạnh xưng tôi, gọi thuyền trưởng là thuyền trưởng, lời kể dùng bà	approved	
 Agnihotri	Agnihotri	nhan-vat		approved	
 Avernus	Avernus	dia-danh		approved	
 White-and-Golds	Áo Trắng Viền Vàng	phe	Đội tuần phòng của Hãn Quốc.	approved	
@@ -1395,3 +1395,14 @@ Madeira cake	bánh Madeira	vat-pham	Bánh ngọt Madeira.	approved
 lepiota	nấm lepiota	sinh-vat	Loài nấm lớn trong rừng nấm.	approved	
 House of Rods and Chains	Nhà Gậy và Xiềng Xích	dia-danh	Nơi kẻ trùm mạng cân món đồ đựng lời nhắn, dưới ánh mặt trời đen.	approved	
 The Liberation of Night	Cuộc Giải Phóng của Màn Đêm	co-che	Biến cố được nhắc đến trong thông điệp ở mục 260610.	approved	
+Fungal Infections Ward	Khu Nhiễm Nấm	dia-danh		approved	
+Lung-Bloom	Nấm Nở Phổi	khai-niem		approved	
+Fungus-Harvester	Người Hái Nấm	chuc-danh	Người thu hái nấm ở Varchas.	approved	
+Mirrorless Room	Phòng Không Gương	dia-danh		approved	
+Mirror-Mad	Kẻ Loạn Gương	nhan-vat	Các bệnh nhân từng đáp lại tiếng thì thầm từ gương.	approved	
+Lamp-Lighters	Người Thắp Đèn	chuc-danh		approved	
+Fire-Keeper	Người Giữ Lửa	chuc-danh	Chức phận trông coi gương và ánh sáng ở Varchas.	approved	
+Southern Tower	Tháp Phương Nam	dia-danh		approved	
+Sacred District	Khu Thiêng	dia-danh		approved	
+Eastern District	Khu Đông	dia-danh		approved	
+Captain Mushroom	Thuyền Trưởng Nấm	nhan-vat	Biệt hiệu thủy thủ Tàu Hải Đăng dùng để chế giễu thuyền trưởng.	approved	
