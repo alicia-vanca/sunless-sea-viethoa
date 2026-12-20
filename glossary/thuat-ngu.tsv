@@ -319,7 +319,7 @@ Deductress	Nữ Thám Tử	nhan-vat	Nữ thám tử suy luận (Debonair Deductr
 Modiste	Thợ May	nhan-vat	Danh từ gốc của Merciless Modiste. Chỉ áp khi viết hoa là danh hiệu	approved	
 Merciless Modiste	Thợ May Tàn Nhẫn	nhan-vat	Sĩ quan thợ may thời trang, tăng Sắt, Mạng Che, Trái Tim (quality "The Merciless Modiste", bỏ "The") XUNG-HO: Thợ May Tàn Nhẫn xưng tôi, gọi thuyền trưởng, lời kể dùng cô ta.	approved	
 Acolyte	Môn Đồ	nhan-vat	Danh từ gốc của Austere Acolyte; trung tính giới. Chỉ áp khi viết hoa là danh hiệu	approved	
-Austere Acolyte	Môn Đồ Khắc Khổ	nhan-vat	Nữ môn đồ khéo tay mổ xẻ	approved	
+Austere Acolyte	Môn Đồ Khắc Khổ	nhan-vat	Nữ môn đồ khéo tay mổ xẻ XUNG-HO: Môn Đồ Khắc Khổ tự xưng tôi, gọi thuyền trưởng, kể: bà ta	approved	
 Diplomat	Nhà Ngoại Giao	nhan-vat	Danh từ gốc của các danh hiệu "... Diplomat". Chỉ áp khi viết hoa là danh hiệu	approved	
 Hands-On Diplomat	Nhà Ngoại Giao Xắn Tay	nhan-vat	Nhà ngoại giao nữ thực tế của Đế Quốc Bàn Tay. "Xắn tay" giữ nghĩa hands-on và chữ "Tay" của Bàn Tay. Xưng tôi, gọi thuyền trưởng, lời kể dùng bà ta.	approved	
 Voracious Diplomat	Nhà Ngoại Giao Phàm Ăn	nhan-vat	Nhà ngoại giao tham ăn XUNG-HO: Nhà Ngoại Giao Phàm Ăn tự xưng tôi, gọi thuyền trưởng là thuyền trưởng, kể: Nhà Ngoại Giao	approved	
@@ -828,7 +828,7 @@ Zero Summer	Zero Summer	khai-niem	Tên riêng của tác phẩm hoặc nền t�
 StoryNexus	StoryNexus	khai-niem	Tên riêng của tác phẩm hoặc nền tảng.	approved	
 Eye	Con Mắt	khai-niem	Con Mắt trong cơn ác mộng, không áp khi chỉ bộ phận cơ thể.	approved	
 Antiquarian	Người Chơi Đồ Cổ	nhan-vat	Khi dùng như một danh hiệu.	approved	
-Heartmetal Smith	Thợ Rèn Tâm Kim	nhan-vat		approved	
+Heartmetal Smith	Thợ Rèn Tâm Kim	nhan-vat	XUNG-HO: Thợ Rèn Tâm Kim tự xưng tôi, gọi thuyền trưởng, kể: anh ta	approved	
 Tardy Lamp-Lighter	Tay Thắp Đèn Trễ Giờ	nhan-vat		approved	
 Keeper of the Western Principal Mirror	Người Giữ Gương Chính Phía Tây	nhan-vat	XUNG-HO: Người Giữ Lửa xưng ta, gọi thuyền trưởng là Taamas (ngươi), lời kể dùng bà ta	approved	
 Hospital	Bệnh Viện	dia-danh	Địa điểm trong câu chuyện Varchas.	approved	
@@ -1579,3 +1579,8 @@ Customs House	Nhà Hải Quan	dia-danh	Nơi khách đến Visage nhận mặt n�
 Library of Parts	Thư Viện Mảnh Rời	dia-danh	Thư viện ở Visage, nơi mỗi quyển sách chỉ còn lại từng phần, cũng gợi các vai diễn.	approved	
 Temple of Apis	Đền Apis	dia-danh	Ngôi đền có con bò đực đen trên mặt mang hình thoi trắng ở Visage.	approved	
 Assigner of Corpses	Người Phân Phát Thi Hài	nhan-vat	Người phân thi hài cho những bên tiếp nhận ở Visage. Đoạn 176410 cho biết một thi hài được phân cho Vua Đáy Biển.	approved	
+Anxious Student	Sinh Viên Hay Lo	nhan-vat	Sinh Viên làm thí nghiệm về trải nghiệm của loài Fluke, gọi thuyền trưởng theo danh xưng. XUNG-HO: Sinh Viên Hay Lo tự xưng tôi, gọi thuyền trưởng theo danh xưng, kể: anh ta	approved	
+Soothe	Soothe	nhan-vat	Thợ làm thuốc của Soothe & Cooper tại Trạm III.	approved	
+Cooper	Cooper	nhan-vat	Người cùng hãng Soothe & Cooper, được nhắc là vắng nhà.	approved	
+Sinning Jenny	Jenny Tội Lỗi	nhan-vat	Tên người trong khúc hát uống rượu ở Wolfstack.	approved	
+Heartsease Tonic	Thuốc Bổ Tâm An	vat-pham	Thuốc của Soothe & Cooper, được kể như thuốc bổ chứa nỗi buồn.	approved	
