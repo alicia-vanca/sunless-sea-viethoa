@@ -216,7 +216,7 @@ Seven Against Nidah	Bộ Bảy Chống Nidah	phe	Bảy người từng tìm các
 Ministry of Public Decency	Bộ Thuần Phong Mỹ Tục	phe	Cơ quan kiểm duyệt của London, đốt sách. Dùng thành ngữ Việt đúng nghĩa	approved	
 Great Game	Ván Cờ Lớn	khai-niem	Cuộc chiến gián điệp giữa London và Hãn Quốc	approved	
 Drownie	Người Đuối	phe	Những người chết đuối mà vẫn sống dưới nước, thờ Vua Đáy Biển. Dạng số nhiều Drownies cũng dùng Người Đuối.	approved	
-Fathomking	Vua Đáy Biển	nhan-vat	Vị vua chết đuối của dân Drownie, có yêu cầu về Hài Cốt Người Cha. Dịch nghĩa (fathom = sải nước sâu)	approved	
+Fathomking	Vua Đáy Biển	nhan-vat	Vị vua chết đuối của dân Drownie, có yêu cầu về Hài Cốt Người Cha. Dịch nghĩa (fathom = sải nước sâu) XUNG-HO: Vua Đáy Biển xưng ta, gọi thuyền trưởng là ngươi, lời kể dùng ông.	approved	
 Snuffer	Kẻ Tắt Nến	phe	Loài ăn nến, đội lốt người ("snuffer" = dụng cụ tắt nến). Dịch nghĩa, giữ hình ảnh	approved	
 Rubbery Man	Người Cao Su	phe	Sinh vật mềm như cao su, hiền, có xúc tu. Dịch nghĩa	approved	
 Rubbery Men	Người Cao Su	phe	Số nhiều bất quy tắc của Rubbery Man, cùng bản Việt	approved	
@@ -1578,7 +1578,7 @@ Bee-Smokers	Lò Hun Ong	vat-pham	Dụng cụ tạo khói để hun ong trong tu 
 Customs House	Nhà Hải Quan	dia-danh	Nơi khách đến Visage nhận mặt nạ và trả lại khi rời đảo.	approved	
 Library of Parts	Thư Viện Mảnh Rời	dia-danh	Thư viện ở Visage, nơi mỗi quyển sách chỉ còn lại từng phần, cũng gợi các vai diễn.	approved	
 Temple of Apis	Đền Apis	dia-danh	Ngôi đền có con bò đực đen trên mặt mang hình thoi trắng ở Visage.	approved	
-Assigner of Corpses	Người Phân Phát Thi Hài	nhan-vat	Người phân thi hài cho những bên tiếp nhận ở Visage. Đoạn 176410 cho biết một thi hài được phân cho Vua Đáy Biển.	approved	
+Assigner of Corpses	Người Phân Phát Thi Hài	nhan-vat	Người phân thi hài cho những bên tiếp nhận ở Visage. Đoạn 176410 cho biết một thi hài được phân cho Vua Đáy Biển. XUNG-HO: Người Phân Phát Thi Hài xưng tôi, gọi thuyền trưởng, lời kể dùng ông ta.	approved	
 Anxious Student	Sinh Viên Hay Lo	nhan-vat	Sinh Viên làm thí nghiệm về trải nghiệm của loài Fluke, gọi thuyền trưởng theo danh xưng. XUNG-HO: Sinh Viên Hay Lo tự xưng tôi, gọi thuyền trưởng theo danh xưng, kể: anh ta	approved	
 Soothe	Soothe	nhan-vat	Thợ làm thuốc của Soothe & Cooper tại Trạm III.	approved	
 Cooper	Cooper	nhan-vat	Người cùng hãng Soothe & Cooper, được nhắc là vắng nhà.	approved	
@@ -1675,3 +1675,10 @@ Poissonnier	Đầu Bếp Cá	nhan-vat	Tên gọi tắt của Đầu Bếp Cá Qu
 boneworm	sâu xương	sinh-vat	Loài sâu đào hang trong xương ở Văn Khố Ngà, dùng làm mồi câu.	approved	
 honey-den	quán mật	khai-niem	Chỗ dùng mật để nằm mộng, theo cách gọi quán mật ở Đảo Mèo.	approved	
 CHIEF NAVIGATOR	Hoa Tiêu Trưởng	chuc-danh	Chức vụ khắc trên trán người của tàu Fortas Kettle. Chữ trên xương viết toàn hoa.	approved	
+the Word that compels attention	Lời Khiến Mọi Người Chú Ý	khai-niem	Gọi tên một Lời có sức mạnh buộc người khác chú ý.	approved	
+Peligin Wash	Vùng Nước Peligin	dia-danh	Vùng nước trong câu hỏi của Vua Đầu Bếp.	approved	
+Mr Voluminous	Ngài Đồ Sộ	nhan-vat	Tên trong lời hỏi Vua Đáy Biển.	approved	
+Serpent-Image	Hình Rắn	vat-pham	Cách viết có gạch nối của Serpent Image trong truyện Ảo Thuật Gia. Trong lời kể có thể gọi pho tượng rắn.	approved	
+Skin of the Sun	Lớp Da Mặt Trời	khai-niem	Tên gọi trong lời con rắn trước khi chết.	approved	
+Where the Wood Was	Nơi Rừng Xưa	chi-so	Tên rút gọn của chỉ số 118971.	approved	
+Chef-Paramount	Vua Đầu Bếp	nhan-vat	Cách gọi tắt của Vua Đầu Bếp Quấn Băng.	approved	
