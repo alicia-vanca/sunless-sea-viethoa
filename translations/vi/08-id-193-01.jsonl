@@ -1,0 +1,13 @@
+{"key": "events/ChildBranches:154549/Description", "hash": "e19016531ea1", "vi": "Bạn thắng rồi. Đưa cô ta đến chỗ bác sĩ thôi.", "status": "final", "note": ""}
+{"key": "events/ChildBranches:154549/Name", "hash": "82b84b6d09cc", "vi": "Đỡ Thợ May dậy", "status": "final", "note": ""}
+{"key": "events/ChildBranches:154550/Description", "hash": "9ae8ca40f1a0", "vi": "Rạch toang người cô ta. Lấy trái tim cô ta.", "status": "final", "note": ""}
+{"key": "events/ChildBranches:154550/Name", "hash": "aab4980b0644", "vi": "Kết liễu Thợ May", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:193946/Description", "hash": "370d1a27f182", "vi": "Thợ May chầm chậm mở đôi mắt đỏ ngầu. Một nụ cười rộng ngoác dần trải ra trên gương mặt cô ta. \"Thật sảng khoái,\" cô ta khàn giọng. \"Thuyền trưởng đã hạ được tôi... thuyền trưởng của tôi! Ôi, giá mà ở London tôi từng có một đối thủ ngang tài với thuyền trưởng. Hai ta hẳn đã là đôi đối thủ đáng gờm.\"", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:193946/Name", "hash": "d1b33ce22deb", "vi": "Một phen suýt chạm trán người lái đò", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:193946/Teaser", "hash": "76636f81a076", "vi": "Thợ May chầm chậm mở đôi mắt đỏ ngầu...", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:193947/Description", "hash": "f163503dc410", "vi": "Lưỡi dao răng cưa của Thợ May dễ dàng cắt xuyên da thịt cô ta, mở toang lồng ngực. Đập vỡ lồng ngực. Dùng tay ép nó mở ra, gắng sức khi xương nhường bước và nứt gãy.\r\n\r\nTrái tim cô ta giữa những ngón tay bạn mong manh biết bao. Còn mong manh hơn khi bạn xé nó khỏi cái nôi bằng mỡ và cơ bắp.\r\n\r\nGiờ đây nó là chiến lợi phẩm của bạn. Bạn đã giành được nó.", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:193947/Name", "hash": "fe5120d28ea7", "vi": "Một chiến lợi phẩm ghê rợn", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:193947/Teaser", "hash": "d080b961f6ba", "vi": "Lưỡi dao răng cưa của Thợ May mở toang lồng ngực cô ta...", "status": "final", "note": ""}
+{"key": "events/root:193086/Description", "hash": "488a9b2de307", "vi": "Mùi nước hoa của cô ta bị lấn át bởi... mùi sắt? Hay đồng?", "status": "final", "note": ""}
+{"key": "events/root:193086/Name", "hash": "5c88c74074a2", "vi": "Thợ May Gục Ngã!", "status": "final", "note": ""}
+{"key": "events/root:193086/Teaser", "hash": "50d43cab70e8", "vi": "Mùi nước hoa của cô ta bị lấn át bởi...", "status": "final", "note": ""}
