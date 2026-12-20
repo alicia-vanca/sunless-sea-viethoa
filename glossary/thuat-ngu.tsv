@@ -1068,7 +1068,7 @@ Angler	Quái Cần Câu	sinh-vat	Loài mang cần câu phát sáng, có mai.	app
 the Birth	Sự Chào Đời	khai-niem	Một trong ba tên được nữ tư tế nhắc đến ở Lối Adam.	approved	
 the Heart	Trái Tim	khai-niem	Một trong ba tên được nữ tư tế nhắc đến ở Lối Adam.	approved	
 the Chain	Sợi Xích	khai-niem	Một trong ba tên được nữ tư tế nhắc đến ở Lối Adam.	approved	
-Sober Showman	Ông Bầu Đứng Đắn	nhan-vat		approved	
+Sober Showman	Ông Bầu Đứng Đắn	nhan-vat	XUNG-HO: Ông Bầu Đứng Đắn xưng tôi khi nói riêng, chúng tôi khi giới thiệu buổi diễn, lời kể dùng ông ta.	approved	
 Mithridate Office	Nha Mithridate	phe		approved	
 Thief-of-Faces	Kẻ Trộm Mặt	nhan-vat		approved	
 the Garden	Khu Vườn	dia-danh		approved	
@@ -1657,3 +1657,18 @@ The Courier	Sứ Giả	nhan-vat	Danh hiệu của Chợ Tiếng Vọng trong chu
 the Call	Tiếng Gọi	khai-niem	Điều thôi thúc phu trạm đưa thư đến đúng nơi.	approved	
 Tomb Colony	Thuộc Địa Mộ	dia-danh	Cách viết không gạch nối trong lời các phu trạm Nuncio.	approved	
 Forge	Lò Rèn	dia-danh	Địa điểm trong ký ức ở Frostfound, chỉ dùng khi viết hoa.	approved	
+Sapphire Chamber	Phòng Lam Ngọc	dia-danh	Gian phòng xanh ở Frostfound.	approved	
+Amethyst Gallery	Phòng Trưng Bày Thạch Anh Tím	dia-danh	Một gian ở Frostfound.	approved	
+Cavity	Khoang Rỗng	dia-danh	Khu hành lang đỏ ở Frostfound, chỉ áp cho tên riêng.	approved	
+Emerald Vista	Cảnh Sắc Lục Bảo	dia-danh		approved	
+Iridescence	Vầng Óng Ánh	dia-danh		approved	
+Grotesquery	Gian Quái Dị	dia-danh	Gian trưng bày của Ông Bầu Đứng Đắn.	approved	
+Shapeling Arts	Nghệ Thuật Đổi Hình	khai-niem		approved	
+Cabinet of Curiosities	Phòng Kỳ Vật	dia-danh		approved	
+Covenant	Khế Ước	khai-niem	Nhãn hiện vật của Giáo Quốc.	approved	
+Chapel of Pyres	Nhà Nguyện Giàn Thiêu	dia-danh		approved	
+The Courier's Wish	Ước Nguyện của Sứ Giả	khai-niem	Nhan đề bài thơ.	approved	
+Plummy Anthropologist	Nhà Nhân Học Sang Cả	nhan-vat	XUNG-HO: Nhà Nhân Học Sang Cả xưng tôi, gọi thuyền trưởng, lời kể dùng bà ta.	approved	
+Great Work	Đại Công Trình	khai-niem	Trong lời Hiền Nhân Gây Bất An.	approved	
+Broker's Commission	lời ủy thác của Tay Môi Giới	khai-niem	Tại Lối Adam.	approved	
+Poissonnier	Đầu Bếp Cá	nhan-vat	Tên gọi tắt của Đầu Bếp Cá Quấn Băng.	approved	
