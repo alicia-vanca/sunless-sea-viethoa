@@ -721,7 +721,7 @@ Murinia	Murinia	phe		approved
 His Complexity	Đức Phức Tạp	nhan-vat	Cách tôn xưng có ý giễu nhại.	approved	
 Sacks and Snow	Bao Tải và Tuyết	co-che	Tuyến truyện Ngài Bao Tải và Đứa Trẻ Tuyết.	approved	
 Bruiser	Tay Đấm	nhan-vat	Gọi tắt Tay Đấm Mù.	approved	
-Once-Great Poet	Thi Hào Một Thuở	nhan-vat	Nhà thơ ở Bóng Khả Hãn.	approved	
+Once-Great Poet	Thi Hào Một Thuở	nhan-vat	Nhà thơ ở Bóng Khả Hãn. XUNG-HO: Thi Hào Một Thuở xưng tôi, gọi thuyền trưởng, lời kể dùng ông ta	approved	
 The Last Constable: Venderbight	Cảnh Binh Cuối: Venderbight	co-che	Chỉ rút Cảnh Binh Cuối Cùng trong bốn tên truy tìm nhân vật theo địa điểm.	approved	
 The Last Constable: Khan's Heart	Cảnh Binh Cuối: Trái Tim Khả Hãn	co-che	Chỉ rút Cảnh Binh Cuối Cùng trong bốn tên truy tìm nhân vật theo địa điểm.	approved	
 The Last Constable: Gaider's Mourn	Cảnh Binh Cuối: Gaider's Mourn	co-che	Chỉ rút Cảnh Binh Cuối Cùng trong bốn tên truy tìm nhân vật theo địa điểm.	approved	
@@ -1517,3 +1517,29 @@ Lamplighters' Arcade	Dãy Phố Vòm Người Thắp Đèn	dia-danh	Dãy phố c
 Last Tour Operator	Người Điều Hành Chuyến Du Ngoạn Cuối Cùng	nhan-vat	Người tổ chức các chuyến du ngoạn của dân Thuộc Địa Mộ. XUNG-HO: Người Điều Hành Chuyến Du Ngoạn Cuối Cùng xưng tôi, gọi thuyền trưởng, lời kể dùng cô ta.	approved	
 Change	Biến Đổi	khai-niem	Sự biến đổi ở cuối đời dân Thuộc Địa Mộ. Chỉ dùng khi viết hoa trong mạch truyện này.	approved	
 killing jar	lọ tẩm độc	vat-pham	Lọ dùng để giết côn trùng trước khi bảo quản mẫu vật.	approved	
+Artificer	Thợ Chế Tác	nhan-vat		approved	
+Scarred Buccaneer	Hải Tặc Mang Sẹo	nhan-vat		approved	
+White-and-Gold	Áo Trắng Viền Vàng	nhan-vat		approved	
+One-Eyed Scrimshander	Thợ Khắc Xương Một Mắt	nhan-vat	Người thợ khắc xương nhận chiến tích săn bắn ở Bóng Khả Hãn.	approved	
+Stone Turtle	Rùa Đá	khai-niem	Tên một con tàu đã loại biên.	approved	
+Fire-Keepers	Người Giữ Lửa	chuc-danh	Số nhiều của Người Giữ Lửa ở Varchas.	approved	
+mirror-vapours	hơi gương	khai-niem		approved	
+Lake-Dredgers	Người Nạo Hồ	chuc-danh		approved	
+Fungus-Collectors	Người Hái Nấm	chuc-danh		approved	
+Wine-Mazed Lamp-Lighter	Người Thắp Đèn Mê Rượu	nhan-vat		approved	
+arc-jewels	ngọc vòng cung	vat-pham		approved	
+Guard	Đội Vệ Binh	phe	Chỉ Đội Vệ Binh của Varchas. Cá nhân có thể gọi là vệ binh hoặc người gác.	approved	
+Artisan	Nghệ Nhân	chuc-danh		approved	
+Novice Priest	Tu Sĩ Tập Sự	chuc-danh		approved	
+Stone-Carver	Thợ Khắc Đá	chuc-danh		approved	
+Mantras	Thần Chú	khai-niem		approved	
+Varchas's Fall	Varchas Rơi Xuống Cõi Ngầm	khai-niem		approved	
+onyx	mã não đen	vat-pham		approved	
+jet	hắc ngọc	vat-pham		approved	
+Sun-Seer	Nhà Tiên Tri Mặt Trời	nhan-vat		approved	
+Tyrant-Prince	Hoàng Tử Bạo Chúa	nhan-vat		approved	
+pectoral	món đeo ngực	vat-pham		approved	
+junior Seer	Nhà Tiên Tri Tập Sự	chuc-danh		approved	
+Fungus-Carters	Người Chở Nấm	chuc-danh		approved	
+Master-at-Arms	Võ Quan	chuc-danh	Võ quan phụ trách tân binh và kỷ luật ở Varchas.	approved	
+Sergeant	Trung Sĩ	chuc-danh		approved	
