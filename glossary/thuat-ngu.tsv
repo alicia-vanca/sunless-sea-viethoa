@@ -949,7 +949,7 @@ Lost Pilgrim	Khách Hành Hương Lạc Lối	nhan-vat	Riêng nhãn 128505 dùng
 Unsettled Salvager	Nữ Thợ Trục Vớt Bất An	nhan-vat		approved	
 Royal Bethlehem	Khách Sạn Bethlehem Hoàng Gia	dia-danh	Nơi chăm nom Nữ Thợ Trục Vớt Bất An.	approved	
 Severe Chemist	Nhà Hóa Học Nghiêm Nghị	nhan-vat	XUNG-HO: Nhà Hóa Học Nghiêm Nghị tự xưng tôi, gọi thuyền trưởng là thuyền trưởng, kể: ông ta	approved	
-Chelonate Chronologist	Nhà Biên Niên Sử Chelonate	nhan-vat		approved	
+Chelonate Chronologist	Nhà Biên Niên Sử Chelonate	nhan-vat	XUNG-HO: Nhà Biên Niên Sử Chelonate xưng tôi, gọi thuyền trưởng, kể: ông ta	approved	
 Endings	Kết Cục	co-che	Tiền tố hai chỉ số Tia Sáng và Bóng Tối.	approved	
 Gloom	Bóng Tối	co-che	Chỉ số kết cục ảm đạm. Trong câu thường dịch theo ngữ cảnh.	approved	
 Cabinet Noir	Phòng Đen	khai-niem	Tên tác phẩm.	approved	
@@ -1611,3 +1611,12 @@ heart-taker	kẻ moi tim	sinh-vat	Đạo quân chống lại loài hổ.	approve
 Smoking Shore	Bờ Biển Bốc Khói	dia-danh	Địa danh trong tước hiệu gốc của Hoàng Tử Vằn.	approved	
 Humbled Satraps	Tổng Trấn Bị Khuất Phục	phe	Những Tổng Trấn mất đất vào tay loài hổ.	approved	
 Worm-fates	giun số mệnh	sinh-vat	Hình ảnh trong thị kiến về Cỗ Máy Bình Minh.	approved	
+bone-scribe	thợ khắc xương	chuc-danh	Thợ khắc xương ở Scrimshander, được dùng như chức danh.	approved	
+Wan Archivist	Nhà Lưu Trữ Nhợt Nhạt	nhan-vat	Nhà lưu trữ tái nhợt ở Scrimshander, lúng túng trước Thùng Hàng Lời Đáp. XUNG-HO: Nhà Lưu Trữ Nhợt Nhạt xưng tôi, gọi thuyền trưởng, kể: bà ta	approved	
+Drownie Paleographer	Nhà Cổ Văn Người Đuối	nhan-vat	Nhà cổ văn Người Đuối đọc và phân loại những hình chạm. XUNG-HO: Nhà Cổ Văn Người Đuối xưng tôi, gọi Kẻ Xâm Nhập, kể: bà ta	approved	
+Muscular Monk	Nhà Sư Lực Lưỡng	nhan-vat	Nhà sư hộ tống Thùng Hàng vào Văn Khố sâu.	approved	
+Glib Historian	Nhà Sử Học Lẻo Mép	nhan-vat	Nhà sử học phục vụ rượu và dẫn dắt các vở diễn ở hí trường. XUNG-HO: Nhà Sử Học Lẻo Mép xưng tôi, gọi thuyền trưởng, kể: ông ta	approved	
+Marrow Protocols	Nghị Định Tủy Xương	khai-niem	Nghị định cấm đổ máu lên xương ở Scrimshander.	approved	
+throne-cyst	nang ngai	vat-pham	Nang ngai nơi Vua Đáy Biển phán quyết.	approved	
+Stage of History	Sân Khấu Lịch Sử	dia-danh	Sân khấu hí trường bằng xương ở Scrimshander.	approved	
+First Skeleton	Bộ Xương Đầu Tiên	dia-danh	Bộ Xương Đầu Tiên của Scrimshander.	approved	
