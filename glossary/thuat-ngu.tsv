@@ -331,7 +331,7 @@ Melliferous Sister	Nữ Tu Mật Ngọt	nhan-vat	Nữ tu thu hoạch mật ở �
 Imperious Sister	Người Em Hống Hách	nhan-vat	Em gái của Người Anh Nhạy Cảm. Nhờ thuyền trưởng tìm nỗi ân hận của anh mình ở Aigul. XUNG-HO: xưng tôi, gọi ngài, lời kể dùng bà ta.	approved	
 Scarred Sister	Cô Em Út Mang Sẹo	nhan-vat	Em út trong ba chị em ở Tháp Thợ Săn (109616). Khi tới Đá Tu Viện, cô mới ngỏ ý xin vào tu viện (152492). XUNG-HO: Cô Em Út Mang Sẹo xưng tôi, gọi thuyền trưởng, lời kể dùng cô ta.	approved	
 Hairless Adviser	Cố Vấn Không Lông	nhan-vat	Cố vấn người (không lông) giữa loài khỉ ở Đế Quốc Bàn Tay	approved	
-Blind Bruiser	Tay Đấm Mù	nhan-vat	Kẻ đánh thuê mù đòi nợ	approved	
+Blind Bruiser	Tay Đấm Mù	nhan-vat	Kẻ đánh thuê mù đòi nợ XUNG-HO: Tay Đấm Mù xưng tôi, gọi thuyền trưởng, lời kể dùng hắn.	approved	
 Smiling Priest	Thầy Tu Tươi Cười	nhan-vat	Thầy tu luôn mỉm cười XUNG-HO: Thầy Tu Tươi Cười xưng tôi khi trò chuyện, xưng ta trong lời giảng, gọi thuyền trưởng, lời kể dùng ông ta.	approved	
 Wandering Parson	Mục Sư Lang Thang	nhan-vat	Mục sư đi khắp nơi Riêng nhãn 127206 dùng Mục Sư Rong Ruổi. Trong lời kể giữ Mục Sư Lang Thang. XUNG-HO: Mục Sư Lang Thang tự xưng tôi, gọi thuyền trưởng là thuyền trưởng, kể: ông ta.	approved	
 Last Constable	Cảnh Binh Cuối Cùng	nhan-vat	Viên cảnh binh cuối cùng còn lại. "Cảnh binh" hợp thời đại Trong bốn tên truy tìm theo địa điểm 124616–124619, rút thành Cảnh Binh Cuối. XUNG-HO: Cảnh Binh Cuối Cùng tự xưng tôi, gọi thuyền trưởng là thuyền trưởng, kể: cô ta	approved	
@@ -1790,3 +1790,21 @@ Shell-Slayers	Kẻ Diệt Vỏ	phe	Tên nhóm thợ săn Chelonate.	approved
 Jackal	Chó Rừng	sinh-vat	Vai mặt nạ Chó Rừng tại Visage.	approved	
 Face	Gương Mặt	dia-danh	Tên Gương Mặt ở Visage.	approved	
 Lion	Sư Tử	sinh-vat	Vai mặt nạ Sư Tử tại Visage.	approved	
+Campaign of '68	Chiến Dịch Năm '68	khai-niem	Chiến dịch của quân London đánh vào Địa Ngục trong quá khứ cựu binh.	approved	
+Harbourmaster's Office	Văn Phòng Cảng Trưởng	phe	Cơ quan giữ hồ sơ danh xưng khi thuyền trưởng mới nhận tàu.	approved	
+Customs Service	Sở Hải Quan	phe	Cơ quan kiểm tra hàng trên tàu ở London.	approved	
+Prickfinger Wastes	Bãi Hoang Châm Tay	dia-danh	Bãi hoang gần khu biệt thự ở London.	approved	
+Carnival	Hội Chợ	dia-danh	Hội chợ ở London. Chỉ áp dụng khi là địa điểm.	approved	
+Dante's Grill	Quán Nướng Dante	dia-danh	Quán ăn nơi chủ dinh thự đến dùng bữa tối.	approved	
+Unexpurgated Gazette	Công Báo Không Kiểm Duyệt	vat-pham	Tên báo dùng cùng bản đã duyệt ở 209.	approved	
+Magazine Formerly Known as the London Magazine	Tạp Chí Trước Kia Mang Tên Tạp Chí London	vat-pham	Tên dài cố ý của tạp chí trong mục điểm báo.	approved	
+Spiteful Trumpeter	Tay Kèn Cay Độc	vat-pham	Tên một tờ báo trong mục tin sáng ở Nhà Trọ.	approved	
+Mrs Plenty's Provisioners	Hiệu Tiếp Tế Bà Sung Túc	dia-danh	Tên gọi ngắn hiệu tiếp tế của Bà Sung Túc.	approved	
+Comprehensive Port Report	Báo Cáo Cảng Tường Tận	vat-pham	Tên rút gọn của vật phẩm 114668 về Đế Quốc Bàn Tay.	approved	
+Whispering Trophy-Cabinet	Tủ Chiến Tích Thì Thầm	vat-pham	Biến thể của Whispering Trophy-Case, vật phẩm 117229.	approved	
+Crimson Beast of Winter	Mãnh Thú Đỏ Thẫm của Mùa Đông	nhan-vat	Biệt danh mùa đông của Ngài Bao Tải, theo tên trong mô tả đã duyệt.	approved	
+Mr Wines	Ngài Rượu Vang	nhan-vat	Cách viết không có dấu chấm của Mr. Wines.	approved	
+Broken Giant	Broken Giant	vat-pham	Tên rượu vang niên vụ 1844 trong quà gửi tới Nhà Trọ.	approved	
+Navigator's Boon	Ơn Hoa Tiêu	khai-niem	Lời ban ơn trong cuộc trò chuyện với một thuyền trưởng khác.	approved	
+Harbourmaster	Cảng Trưởng	chuc-danh	Người giữ lời nhắn ở bến London.	approved	
+Adjudicator	Nữ Thanh Tra	chuc-danh	Chức vụ của nữ viên chức đi khám xét hàng cấm cho Bộ Thuần Phong Mỹ Tục.	approved	
