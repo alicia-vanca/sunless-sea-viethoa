@@ -242,7 +242,7 @@ Storm	Bão	khai-niem	Một vị thần trên trần Cõi Ngầm (Storm's curse �
 Sun	Mặt Trời	khai-niem	Mặt Trời như một thế lực (Phán Quan); Sun-Priest → Tư Tế Mặt Trời. Viết hoa khi là thế lực	approved	
 Sun-Priest	Tư Tế Mặt Trời	chuc-danh	Tư tế thờ Mặt Trời	approved	
 Judgements	Phán Quan	khai-niem	Các mặt trời/vì sao cai quản luật lệ vũ trụ. Chỉ áp khi viết hoa là thực thể	approved	
-Seven-Serpent	Thất Xà	khai-niem	Thực thể/chòm sao rắn bảy đầu trong thần thoại game	approved	
+Seven-Serpent	Thất Xà	khai-niem	Thực thể/chòm sao rắn bảy đầu trong thần thoại game XUNG-HO: Thất Xà xưng ta, gọi ngươi, lời kể dùng Thất Xà.	approved	
 Correspondence	Ấn Ngữ	khai-niem	Thứ ngôn ngữ ký hiệu bốc cháy, nguy hiểm. Chỉ áp khi viết hoa là ngôn ngữ ấy; "correspondence" thường (thư từ) dịch tự nhiên	approved	
 Name-Which-Burns	Tên Bốc Cháy	khai-niem	Một danh xưng huyền bí, nguy hiểm. Bỏ gạch nối	approved	
 Great Signs	Đại Ấn	khai-niem	Những hình xăm không ai mang, học từ Chợ	approved	
@@ -1714,3 +1714,13 @@ Faustic Corsair	Tàu Hải Tặc Faustic	vat-pham	Loại tàu hải tặc gắn 
 Elder Angler Crab	Quái Cần Câu Cổ Đại	sinh-vat	Biến thể cổ đại của Quái Cần Câu.	approved	
 The Mountain's Blood	Máu Núi	khai-niem	Tên gọi máu của Núi, gắn với những kẻ hành hương.	approved	
 Pilgrim-Wakers	Người Đánh Thức Khách Hành Hương	nhan-vat	Những người đánh thức khách hành hương ở Núi. XUNG-HO: Người Đánh Thức Khách Hành Hương xưng chúng tôi, gọi thuyền trưởng, kể họ.	approved	
+Bound Shark	Cá Mập Bị Trói	sinh-vat	Loài cá mập bị trói trong lồng.	approved	
+Angler Crab	Quái Cần Câu	sinh-vat	Tên loài, dùng chung với các biến thể phương đông và cổ đại.	approved	
+mithridacy	thuật Mithridate	khai-niem	Thuật đánh lạc hướng người ngoại quốc ở Lục Địa Cổ.	approved	
+Enigma	Bí Ẩn	vat-pham	Vật dùng trả giá cho Thất Xà.	approved	
+Treasure	Báu Vật	vat-pham	Báu vật đem đổi lấy khúc ca.	approved	
+Nemesis	Kẻ Thù Truyền Kiếp	co-che	Loại địch đặc biệt nguy hiểm được nêu trong chỉ dẫn chiến đấu.	approved	
+Bat-Swarm	Đàn Dơi	sinh-vat	Tên đối thủ trong trận chiến trên biển.	approved	
+Small Tramp-Steamer	Tàu Hơi Nước Chở Thuê Cỡ Nhỏ	vat-pham	Tàu chở thuê chạy hơi nước loại nhỏ.	approved	
+Medium Tramp-Steamer	Tàu Hơi Nước Chở Thuê Cỡ Vừa	vat-pham	Tàu chở thuê chạy hơi nước loại vừa.	approved	
+Imperial Frigate	Khinh Hạm Đế Quốc	vat-pham	Khinh hạm của hải quân Đế Quốc.	approved	
