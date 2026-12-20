@@ -1,0 +1,231 @@
+"""Trích chữ giao diện từ bản game cục bộ và biên dịch bảng hiển thị đã duyệt."""
+import argparse
+import base64
+from collections import Counter, defaultdict, deque
+from dataclasses import asdict, dataclass, field
+import json
+from pathlib import Path
+import re
+import unicodedata
+from typing import Iterable
+
+from common import GAME_DIR, UNITY_VERSION
+from store import Entry, load_store
+from units import unit_hash
+
+ROOT = Path(__file__).resolve().parents[1]
+BASELINE = ROOT / "translations/metadata/ui-baseline-30031.json"
+ASSETS = ("resources.assets", "level0", "level1", "level2", "level3")
+ASSEMBLIES = ("Sunless.Game.dll", "Failbetter.Core.dll", "Assembly-CSharp.dll")
+TAG_NAMES = "b|i|s|u|color|size|material|quad|strong|em|underline|br|a|div|p|h1|font|script|span|img|ul|li"
+VOID_TAGS = {"br", "img", "quad"}
+CONTACT_FIELDS = {"{email}", "{url}"}
+URL = r"(?:https?|ftp)://[^\s<>{}]+"
+EMAIL = r"[\w.+-]+@[\w.-]+\.\w+"
+CONTACT = re.compile(rf"{URL}|{EMAIL}", re.I)
+MARKUP = re.compile(
+    rf"(?P<tag></?(?P<tag_name>{TAG_NAMES})(?:[=\s][^<>]*|/)?\s*>)"
+    r"|(?P<escaped>\{\{|\}\})"
+    r"|(?P<field>\{(?:\d+[ \t]*(?:,[ \t]*[+-]?\d+[ \t]*)?(?::[^{}\r\n]*)?|[^\W\d]\w*(?:\.\w+)*)\})"
+    rf"|(?P<url>{URL})"
+    rf"|(?P<email>{EMAIL})"
+    r"|(?P<control>\r\n|[\r\n\t])",
+    re.I,
+)
+
+
+@dataclass(frozen=True)
+class Occurrence:
+    location: str
+    src: str
+
+
+@dataclass
+class Source:
+    src: str
+    locations: list[str] = field(default_factory=list)
+
+
+def index_sources(occurrences: Iterable[Occurrence]) -> dict[str, Source]:
+    result, seen = {}, set()
+    for item in occurrences:
+        if item.location in seen:
+            raise ValueError(f"Vị trí trùng {item.location}")
+        seen.add(item.location)
+        key = "ui/" + unit_hash(item.src)
+        group = result.setdefault(key, Source(item.src))
+        if group.src != item.src:
+            raise ValueError(f"Mã băm trùng {key}")
+        group.locations.append(item.location)
+    return result
+
+
+def extract_sources(game: Path) -> Iterable[Occurrence]:
+    import dnfile
+    import UnityPy
+    from UnityPy.helpers.TypeTreeGenerator import TypeTreeGenerator
+    from dump_user_strings import read_user_strings
+
+    assets = game / "Sunless Sea_Data"
+    managed = assets / "Managed"
+    for path in [*(assets / name for name in ASSETS), *(managed / name for name in ASSEMBLIES)]:
+        if not path.is_file():
+            raise FileNotFoundError(f"Thiếu tệp trò chơi {path}. Chỉ định --game hoặc SUNLESS_GAME_DIR.")
+    gen = TypeTreeGenerator(UNITY_VERSION)
+    gen.load_local_dll_folder(str(managed))
+    for name in ASSETS:
+        env = UnityPy.load(str(assets / name))
+        env.typetree_generator = gen
+        for obj in env.objects:
+            if obj.type.name != "MonoBehaviour":
+                continue
+            tree = obj.read_typetree()
+            value = tree.get("m_Text") if isinstance(tree, dict) else None
+            if isinstance(value, str) and value.strip():
+                yield Occurrence(f"asset/{name}:{obj.path_id}", value)
+    for name in ASSEMBLIES:
+        pe = dnfile.dnPE(str(managed / name))
+        try:
+            # Ordinal trong #US dùng để nhận diện literal. Nơi gọi được rà riêng theo lệnh IL.
+            for i, text in enumerate(read_user_strings(pe)):
+                if text.strip():
+                    yield Occurrence(f"dll/{name}:{i}", text)
+        finally:
+            pe.close()
+
+
+def verify_baseline(path: Path, sources: dict[str, Source], selected_keys: Iterable[str]) -> None:
+    def unique_locations(pairs):
+        result = {}
+        for location, key in pairs:
+            if location in result:
+                raise ValueError(f"Vị trí trùng trong mốc UI: {location}")
+            result[location] = key
+        return result
+
+    expected = json.loads(path.read_text(encoding="utf-8"), object_pairs_hook=unique_locations)
+    if not isinstance(expected, dict) or not expected or any(
+        not location.startswith(("asset/", "dll/")) or not isinstance(key, str)
+        or re.fullmatch(r"ui/[0-9a-f]{12}", key) is None
+        for location, key in expected.items()
+    ):
+        raise ValueError(f"Mốc UI không hợp lệ: {path}")
+    actual = {loc: key for key, unit in sources.items() for loc in unit.locations}
+    selected = set(selected_keys)
+    changes = [
+        location for location in sorted(expected.keys() | actual.keys())
+        if (location.startswith("asset/") or expected.get(location) in selected
+            or actual.get(location) in selected)
+        and expected.get(location) != actual.get(location)
+    ]
+    if changes:
+        first = changes[0]
+        raise ValueError(f"Lệch mốc UI tại {len(changes)} vị trí. Bắt đầu ở {first} "
+                         f"({expected.get(first, 'thiếu')} → {actual.get(first, 'thiếu')}).")
+
+
+def translate_tokens(src: str, vi: str, key: str) -> str:
+    def signature(text, allow_contacts):
+        stack = []
+        fields = Counter()
+        parts = []
+        contacts = defaultdict(deque)
+        for match in MARKUP.finditer(text):
+            token = match[0]
+            kind = match.lastgroup
+            if kind in ("email", "url"):
+                if not allow_contacts:
+                    raise ValueError(f"{key} phải dùng {{{kind}}} từ bản gốc")
+                marker = "{" + kind + "}"
+                contacts[marker].append(token)
+                fields[marker] += 1
+            elif kind == "field":
+                if token in CONTACT_FIELDS:
+                    contacts[token].append(token)
+                fields[token] += 1
+            else:
+                if kind == "tag":
+                    if CONTACT.search(token):
+                        raise ValueError(f"{key} chưa hỗ trợ địa chỉ nằm trong thuộc tính thẻ")
+                    name = match["tag_name"].lower()
+                    if token.startswith("</"):
+                        if not stack or stack.pop() != name:
+                            raise ValueError(f"{key} thẻ đóng sai thứ tự: {token}")
+                    elif name not in VOID_TAGS and not token.endswith("/>"):
+                        stack.append(name)
+                parts.extend((fields, token))
+                fields = Counter()
+        if stack:
+            raise ValueError(f"{key} thiếu thẻ đóng: {stack[-1]}")
+        parts.append(fields)
+        return parts, contacts
+
+    original, contacts = signature(src, allow_contacts=True)
+    translated, _ = signature(vi, allow_contacts=False)
+    original_blank = [not line.strip() for line in re.split(r"\r\n|[\r\n]", src)]
+    translated_blank = [not line.strip() for line in re.split(r"\r\n|[\r\n]", vi)]
+    if original != translated or original_blank != translated_blank:
+        raise ValueError(f"{key} thay đổi thẻ, tham số hoặc vị trí dòng trống")
+    return MARKUP.sub(
+        lambda match: contacts[match[0]].popleft() if match[0] in CONTACT_FIELDS else match[0], vi
+    )
+
+
+def compile_catalog(sources: dict[str, Source], store: dict[str, Entry]) -> dict[str, str]:
+    """Mọi chuỗi prefab phải có quyết định. Chỉ đưa literal được chọn vào bảng chữ."""
+    result = {}
+    for key, e in store.items():
+        unit = sources.get(key)
+        if unit is None or unit_hash(unit.src) != e.hash or key != e.key:
+            raise ValueError(f"{key} thiếu nguồn hoặc sai mã băm")
+        if e.status not in {"reviewed", "final"} or "TERM?" in e.note:
+            raise ValueError(f"{key} chưa duyệt")
+        if not e.vi.strip() or unicodedata.normalize("NFC", e.vi) != e.vi:
+            raise ValueError(f"{key} trống hoặc chưa chuẩn hoá NFC")
+        if e.vi == unit.src:
+            if "GIU-NGUYEN" not in e.note.split("; "):
+                raise ValueError(f"{key} chưa dịch")
+            continue
+        result[unit.src] = translate_tokens(unit.src, e.vi, key)
+    missing = [key for key, unit in sources.items() if key not in store
+               and any(loc.startswith("asset/") for loc in unit.locations)]
+    if missing:
+        raise ValueError(f"Prefab thiếu {len(missing)} mục, bắt đầu ở {missing[0]}")
+    return result
+
+
+def write_catalog(path: Path, mapping: dict[str, str]) -> None:
+    path.parent.mkdir(exist_ok=True, parents=True)
+    def encode(text):
+        return base64.b64encode(text.encode("utf-8"))
+    data = b"".join(encode(src) + b"\t" + encode(vi) + b"\n" for src, vi in sorted(mapping.items()))
+    path.write_bytes(data)
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("command", choices=["extract", "build"])
+    parser.add_argument("--game", type=Path, default=GAME_DIR,
+                        help="thư mục cài Sunless Sea, mặc định dùng SUNLESS_GAME_DIR nếu đã đặt")
+    parser.add_argument("--baseline", type=Path, default=BASELINE, help="mốc mã băm UI theo vị trí")
+    parser.add_argument("--store", type=Path, default=ROOT / "translations/ui")
+    parser.add_argument("--work", type=Path, default=ROOT / "work/ui")
+    parser.add_argument("--out", type=Path, default=ROOT / "build/ui/labels.tsv")
+    args = parser.parse_args()
+    sources = index_sources(extract_sources(args.game))
+    store = load_store(args.store)
+    verify_baseline(args.baseline, sources, store)
+    if args.command == "extract":
+        args.work.mkdir(exist_ok=True, parents=True)
+        entries = [{"key": key, **asdict(source)} for key, source in sources.items()]
+        (args.work / "sources.jsonl").write_text(
+            "".join(json.dumps(e, ensure_ascii=False) + "\n" for e in entries), encoding="utf-8", newline="\n")
+        print(f"{len(entries)} chuỗi, {sum(len(e['locations']) for e in entries)} vị trí")
+    else:
+        result = compile_catalog(sources, store)
+        write_catalog(args.out, result)
+        print(f"Đã ghi {len(result)} bản dịch tại {args.out}")
+
+
+if __name__ == "__main__":
+    main()
