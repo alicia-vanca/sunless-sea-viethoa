@@ -1081,7 +1081,7 @@ the White	Đấng Trắng	nhan-vat	Danh xưng trong lời giảng ở Nhà Nguy�
 Mutilated Hunter	Nữ Thợ Săn Thương Tật	nhan-vat	Thợ săn ở Chelonate bị nọc sứa làm liệt nửa mặt.	approved	
 Royal Marines	lính thủy đánh bộ Hoàng Gia	phe		approved	
 Geode	Hốc Tinh Thể	dia-danh	Chỉ khối tinh thể ở căn cứ hải quân Trạm V.	approved	
-Bright-Eyed Sequencer	Tín Đồ Trình Tự Mắt Sáng	nhan-vat		approved	
+Bright-Eyed Sequencer	Tín Đồ Trình Tự Mắt Sáng	nhan-vat	XUNG-HO: Tín Đồ Trình Tự Mắt Sáng xưng tôi, gọi thuyền trưởng, lời kể dùng cô ta.	approved	
 Sequencer	Tín Đồ Trình Tự	phe		approved	
 Riddlefisher	Người Câu Đố	nhan-vat	Câu vừa gợi việc thả cần vừa gợi câu đố.	approved	
 Game of Truths	Cuộc Chơi Sự Thật	khai-niem		approved	
@@ -1585,3 +1585,19 @@ Cooper	Cooper	nhan-vat	Người cùng hãng Soothe & Cooper, được nhắc là
 Sinning Jenny	Jenny Tội Lỗi	nhan-vat	Tên người trong khúc hát uống rượu ở Wolfstack.	approved	
 Heartsease Tonic	Thuốc Bổ Tâm An	vat-pham	Thuốc của Soothe & Cooper, được kể như thuốc bổ chứa nỗi buồn.	approved	
 Usual Customers	Khách Hàng Thường Lệ	nhan-vat	Nhóm khách quen của người thợ rèn, chưa lộ danh tính.	approved	
+glim	glim	vat-pham	Chất phát sáng dùng cho phao hoa tiêu và đèn glim.	approved	
+Blumenbach Quarantine	Lệnh Cách Ly Blumenbach	khai-niem	Lệnh cách ly phong tỏa Đế Quốc Bàn Tay.	approved	
+Shell Beach	Bãi Vỏ Sò	dia-danh	Bãi xác ven Cảng Stanton.	approved	
+Calculating Mayor	Thị Trưởng Tính Toán	nhan-vat	Thị trưởng có bốn linh hồn, luôn kiếm cơ hội làm ăn.	approved	
+Esteemed Mayor	Thị Trưởng Đáng Kính	nhan-vat	Dạng năm linh hồn đã vào được Triều Đình Wildweald. XUNG-HO: Thị Trưởng Đáng Kính xưng ta, gọi người chơi là con người thân yêu nhất của ta, lời kể dùng ông ta.	approved	
+Civilised Mayor	Thị Trưởng Văn Minh	nhan-vat	Mang linh hồn Nữ Phiêu Lưu Duyên Dáng. XUNG-HO: Thị Trưởng Văn Minh xưng tôi, gọi thuyền trưởng là cưng, lời kể dùng ông ta.	approved	
+Elderwick	Elderwick	dia-danh	Nơi có những dinh thự kiểu cách ở London.	approved	
+Murgatroyd's Imperial Tea Shop	Quán Trà Đế Quốc Murgatroyd	dia-danh	Quán trà thuộc địa ở Cảng Carnelian.	approved	
+Blue Bazaar	Chợ Xanh	dia-danh	Khu chợ có mái vòm ở Cảng Carnelian.	approved	
+Heartscross House	Nhà Heartscross	dia-danh	Dinh Thống Đốc ở Cảng Carnelian.	approved	
+Galatea Incident	Sự Cố Galatea	khai-niem	Vụ việc khiến các nhà ngoại giao Hãn Quốc bị trục xuất.	approved	
+bowler hat	mũ quả dưa	vat-pham	Mũ vòm vành nhỏ, khác mũ ống cao sau khi đổi vận.	approved	
+Taiman clan	Thị Tộc Taimen	phe	Cách viết khác của Thị Tộc Taimen, cờ hình cá nhảy.	approved	
+Restitution Committee	Ủy Ban Hoàn Trả	phe	Tổ chức ở Cảng Carnelian trước khi Hoàng Tử Vằn lên nắm quyền.	approved	
+Healer	Thầy Thuốc	chuc-danh	Vai trò trong Bộ Bảy, theo khóa 194286 và 193326 đã duyệt.	approved	
+Progress	Tiến Bộ	khai-niem	Quan niệm của Tín Đồ Trình Tự Mắt Sáng, chỉ dùng khi viết hoa.	approved	
