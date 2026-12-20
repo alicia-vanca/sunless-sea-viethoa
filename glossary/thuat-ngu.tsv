@@ -278,7 +278,7 @@ Unfinished Pirates	Hải Tặc Dở Dang	phe	Đám hải tặc thây ma chưa ch
 Adventuress	Nữ Phiêu Lưu	nhan-vat	Gọi tắt của Delightful Adventuress (sĩ quan pháo, tăng Sắt và Mạng Che). Danh từ gốc cho các danh hiệu "... Adventuress". Chỉ áp khi viết hoa là danh hiệu	approved	
 Delightful Adventuress	Nữ Phiêu Lưu Duyên Dáng	nhan-vat	Sĩ quan nữ phiêu lưu, lắm mưu. Danh hiệu mô tả: danh từ trước, viết hoa từng âm tiết (4.1 bước 3) XUNG-HO: Nữ Phiêu Lưu xưng tôi, gọi Kapitano đầy thân tình ngay cả lúc đe dọa. Khi thân mật còn gọi thuyền trưởng là cưng. Lời kể dùng cô ta.	approved	
 Presbyterate Adventuress	Nữ Phiêu Lưu Giáo Quốc	nhan-vat	Nữ phiêu lưu người Giáo Quốc XUNG-HO: Nữ Phiêu Lưu Giáo Quốc xưng tôi, gọi thuyền trưởng, lời kể dùng cô ta.	approved	
-Cladery Heir	Người Thừa Kế Cladery	nhan-vat	Sĩ quan thuộc dòng họ Cladery, mê mổ xẻ. Cladery là tên họ, giữ	approved	
+Cladery Heir	Người Thừa Kế Cladery	nhan-vat	Sĩ quan thuộc dòng họ Cladery, mê mổ xẻ. Cladery là tên họ, giữ XUNG-HO: Người Thừa Kế Cladery xưng tôi, gọi thuyền trưởng, lời kể dùng cô ta.	approved	
 Pirate-Poet	Thi Sĩ Hải Tặc	nhan-vat	Sĩ quan thi sĩ kiêm hải tặc (quality "The Pirate-Poet", bỏ "The"). Theo ví dụ van-phong 4.1 bước 3	approved	
 Snow Child	Đứa Trẻ Tuyết	nhan-vat	Đứa trẻ bằng tuyết do Ngài Bao Tải tạo ra (quality "The Snow Child", bỏ "The") XUNG-HO: Đứa Trẻ Tuyết xưng em, gọi thuyền trưởng, lời kể dùng nó.	approved	
 Sacks and Snow: The Snow Child's Name	Bao Tải và Tuyết: Tên Đứa Trẻ Tuyết	nhan-vat	Quality dùng làm token hiển thị tên do người chơi đặt cho Đứa Trẻ Tuyết; giữ dấu hai chấm, không dài hơn gốc	approved	
@@ -1487,3 +1487,12 @@ Abbot-Captain	Viện Trưởng-Thuyền Trưởng	nhan-vat		approved
 Abbot-Commander	Viện Trưởng-Chỉ Huy	nhan-vat		approved	
 Shouting Monks	Tu Sĩ La Hét	phe		approved	
 supplicant	Kẻ Khẩn Cầu	nhan-vat	Danh hiệu ông lão cầu xin được phục tùng ở Godfall.	approved	
+Past	Quá Khứ	khai-niem	Lựa chọn quá khứ khi bộc lộ thân phận.	approved	
+First City	Thành Phố Đầu Tiên	dia-danh	Thành phố đầu tiên bị Chợ kéo xuống.	approved	
+chiton	chiton	sinh-vat	Tên loài có vỏ dùng để ghim các miếng thịt. Giữ chính tả gốc.	approved	
+Cladery Souvenir	Kỷ Vật Cladery	vat-pham	Theo tên vật phẩm 127691.	approved	
+cladent lobe	thùy cladent	khai-niem	Phần của Chợ bị cắt bỏ, nay nằm trong Trái Tim Cladery.	approved	
+ichor	thần huyết	khai-niem	Chất dịch từ Chợ và cỗ máy sống của Trái Tim Cladery.	approved	
+Master	Chủ Nhân	chuc-danh	Khi chỉ một Chủ Nhân Chợ. Không áp cho danh từ chung.	approved	
+spreader	kẹp banh	vat-pham	Dụng cụ để giữ vết mổ mở.	approved	
+ventral chamber	buồng bụng	khai-niem	Khoang phía bụng của con tàu sống.	approved	
