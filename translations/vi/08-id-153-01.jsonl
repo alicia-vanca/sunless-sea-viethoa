@@ -159,7 +159,7 @@
 {"key": "events/DefaultEvent:155738/Teaser", "hash": "b2542014f76e", "vi": "Chúng chẳng biết mấy chuyện, nhưng riêng ngón đánh bẩn thì thạo...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:155742/Description", "hash": "e8b1791a2a1b", "vi": "Chúng hẳn lấy món này từ vùng biển gần Gant Pole, nơi thu hút những quái vật hấp hối. Ký ức về cái chết chậm rãi dưới đáy sâu bám vào nó như mảnh da dính trên xương. Có lẽ bạn sẽ tìm ra cách dùng nó.", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:155742/Name", "hash": "59048efecff9", "vi": "Di Vật Ghê Rợn", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:155742/Teaser", "hash": "7bb158949384", "vi": "Chúng hẳn lấy món này gần Gant Pole, nơi quái vật hấp hối tìm đến...", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:155742/Teaser", "hash": "7bb158949384", "vi": "Chắc chúng lấy ở biển gần Gant Pole, nơi quái vật tìm về chờ chết...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:155744/Description", "hash": "0d6753f96770", "vi": "Nó đã di chuyển thế nào? Làm sao nó có thể di chuyển? Những hình thù nó tạo thành - những cú nhảy nó thực hiện - những vòng vặn không thể có - cứ như nỗi đau buộc - cho phép - nó chuyển động theo những hướng mắt ta thường không nhận ra. Mong rằng đây không phải là những <i>sự thật</i> bạn đã khám phá, mà chỉ là những ước lượng hữu ích.", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:155744/Name", "hash": "cd1d8feca160", "vi": "Hình học của thống khổ", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:155744/Teaser", "hash": "98bb47039562", "vi": "Nó đã di chuyển thế nào?", "status": "final", "note": ""}
@@ -263,7 +263,7 @@
 {"key": "events/root:153582/Teaser", "hash": "35be53ec252d", "vi": "Lũ sâu đang la hét...", "status": "final", "note": ""}
 {"key": "events/root:153584/Description", "hash": "942132874cdd", "vi": "Ai ngờ lũ quái gở ấy lại có lắm thần huyết đến vậy?", "status": "final", "note": ""}
 {"key": "events/root:153584/Name", "hash": "68e6d279a81b", "vi": "Một đống mai vỡ nát", "status": "final", "note": ""}
-{"key": "events/root:153584/Teaser", "hash": "942132874cdd", "vi": "Ai ngờ lũ thứ kinh tởm ấy lại có lắm thần huyết đến vậy?", "status": "final", "note": ""}
+{"key": "events/root:153584/Teaser", "hash": "942132874cdd", "vi": "Ai ngờ lũ quái gở ấy lại có lắm thần huyết đến vậy?", "status": "final", "note": ""}
 {"key": "events/root:153586/Description", "hash": "b01d31e53eb8", "vi": "Chết rồi, trông chúng vẫn xấu xí chẳng kém lúc sống.", "status": "final", "note": ""}
 {"key": "events/root:153586/Name", "hash": "d892b4172d11", "vi": "Những tên hải tặc sa ngã", "status": "final", "note": ""}
 {"key": "events/root:153586/Teaser", "hash": "fc0360e95e93", "vi": "Chết rồi, trông chúng vẫn xấu xí chẳng kém lúc sống...", "status": "final", "note": ""}

@@ -109,7 +109,7 @@
 {"key": "qualities/root:110189/Name", "hash": "a3fae7f5fcd4", "vi": "Hiểm Họa: Tình Thế Nguy Nan", "status": "final", "note": ""}
 {"key": "qualities/root:110310/ChangeDescriptionText", "hash": "6b924cabe2be", "vi": "1|Bạn đã gây dựng được mối giao hảo hữu ích với một quán cà phê ở Vienna.~2|Bạn đã bán cà phê cho mối quen ở Vienna.", "status": "final", "note": ""}
 {"key": "qualities/root:110310/Description", "hash": "63ab82a5c667", "vi": "Bạn có mối giao hảo hữu ích với một quán cà phê ở Vienna.", "status": "final", "note": ""}
-{"key": "qualities/root:110310/LevelDescriptionText", "hash": "f7f3904d0337", "vi": "1|Bạn đã gây dựng được mối giao hảo hữu ích với một quán cà phê ở Vienna.~300|Mối giao hảo với Café Ferstel đã chấm dứt.", "status": "final", "note": ""}
+{"key": "qualities/root:110310/LevelDescriptionText", "hash": "f7f3904d0337", "vi": "1|Bạn đã gây dựng được mối giao hảo hữu ích với một quán cà phê ở Vienna.~300|Mối giao hảo với Quán Cà Phê Ferstel đã chấm dứt.", "status": "final", "note": ""}
 {"key": "qualities/root:110310/Name", "hash": "68b9c4d415b7", "vi": "Ân Huệ: Một Giọt Tối Tăm", "status": "final", "note": ""}
 {"key": "qualities/root:110362/ChangeDescriptionText", "hash": "f7d4b11dc103", "vi": "0|Việc giữa bạn và Học Giả Đáng Ngại tạm xong.~1|Học Giả Đáng Ngại mời bạn ghé thăm bà ta (ông ta chăng?) ở Viện Đại Học", "status": "final", "note": ""}
 {"key": "qualities/root:110362/Description", "hash": "a8263dfc8a39", "vi": "Giấy viết thư của Học Viện Benthic. Ông ta muốn nói chuyện với bạn.", "status": "final", "note": ""}

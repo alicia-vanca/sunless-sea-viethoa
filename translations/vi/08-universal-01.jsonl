@@ -342,7 +342,7 @@
 {"key": "events/DefaultEvent:176549/Teaser", "hash": "9125407bbdb8", "vi": "Thêm hiệu ứng ngoại lai cho chắc...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:182156/Description", "hash": "e8b1791a2a1b", "vi": "Chúng hẳn lấy món này từ vùng biển gần Gant Pole, nơi thu hút những quái vật hấp hối. Ký ức về cái chết chậm rãi dưới đáy sâu bám vào nó như mảnh da dính trên xương. Có lẽ bạn sẽ tìm ra cách dùng nó.", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:182156/Name", "hash": "59048efecff9", "vi": "Di Vật Ghê Rợn", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:182156/Teaser", "hash": "7bb158949384", "vi": "Chúng hẳn lấy món này gần Gant Pole, nơi quái vật hấp hối tìm đến...", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:182156/Teaser", "hash": "7bb158949384", "vi": "Chắc chúng lấy ở biển gần Gant Pole, nơi quái vật tìm về chờ chết...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:187629/Description", "hash": "b7ac64f8566c", "vi": "Đầu ngón tay bạn sẽ mãi mang sẹo, nhưng Tên ấy đã mất.", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:187629/Name", "hash": "2e503251443f", "vi": "Bàn Tay Rũ Xuống", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:187629/Teaser", "hash": "d26d0297d2a7", "vi": "Đầu ngón tay bạn sẽ mãi mang sẹo, còn Tên ấy đã biến mất...", "status": "final", "note": ""}
