@@ -171,6 +171,11 @@ def _read_table(path, columns):
         return rows
 
 
+def closed_batch_ids(path: Path) -> set[str]:
+    """Lô đã chốt trong bảng tiến độ. Kho chưa chia lô có thể chưa có bảng."""
+    return {code for code, row in _read_table(path, COLUMNS).items() if row["trang_thai"] == "xong"}
+
+
 def _write_tracker(path, rows):
     path.parent.mkdir(parents=True, exist_ok=True)
     tmp = path.with_suffix(".tsv.tmp")

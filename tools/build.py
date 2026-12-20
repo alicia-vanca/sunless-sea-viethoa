@@ -31,6 +31,7 @@ from collections import Counter
 from dataclasses import dataclass, field
 from pathlib import Path
 
+from batches import closed_batch_ids
 from check import (BUILD_STATUSES, group_translations, listed, player_init_name_problem, quality_name_map,
                    shared_name_groups, token_counts)
 from common import CONTENT_FILES, NAME_KEYED, iter_content_files, load_json
@@ -298,11 +299,16 @@ def _print_report(report: BuildReport, statuses: frozenset[str]) -> None:
         print("Cảnh báo: build gồm cả bản dịch nháp (draft), chỉ để xem thử.")
 
 
+def load_build_store(root: Path) -> dict[str, Entry]:
+    """Chặn bản nháp ghi đè sau bàn giao trước khi thay gói đang dùng."""
+    return load_store(root, final_batches=closed_batch_ids(root.parent / "batches.tsv"))
+
+
 def _run(include_draft: bool) -> tuple[BuildReport, frozenset[str]]:
     """Đọc dữ liệu vào theo đường dẫn mặc định rồi build; lỗi dữ liệu vào là ValueError/OSError."""
     if not STORE_ROOT.is_dir():
         raise FileNotFoundError(f"không có thư mục bản dịch: {STORE_ROOT}")
-    store = load_store(STORE_ROOT)
+    store = load_build_store(STORE_ROOT)
     base = {name: load_json(path) for _, name, path in iter_content_files()}
     if not base:
         raise FileNotFoundError("không tìm thấy dữ liệu game (kiểm tra SUNLESS_DATA_DIR)")

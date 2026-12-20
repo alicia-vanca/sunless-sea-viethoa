@@ -17,6 +17,38 @@ DRAFT_TOO = frozenset({"draft", "reviewed", "final"})
 DANH_XUNG = "Danh xưng"
 
 
+@pytest.mark.parametrize("problem", ["missing", "empty", "draft", "reviewed", "term"])
+def test_closed_batch_cannot_silently_disappear(tmp_path, problem):
+    root = tmp_path / "vi"
+    root.mkdir()
+    (tmp_path / "batches.tsv").write_text(
+        "id\tnhom\twords\ttrang_thai\tdiem\tghi_chu\n"
+        "lo-80\tnhom\t2\txong\t4/4/4/4/5\t\n", encoding="utf-8")
+    if problem != "missing":
+        row = dict(key="a", hash="0", vi="Đã dịch", status="final", note="")
+        if problem == "term":
+            row["note"] = "TERM? Garden => Khu Vườn"
+        elif problem in ("reviewed", "draft"):
+            row["status"] = problem
+        (root / "lo-80.jsonl").write_text(
+            "" if problem == "empty" else json.dumps(row) + "\n", encoding="utf-8")
+    with pytest.raises(ValueError, match="lo-80"):
+        build.load_build_store(root)
+
+
+def test_only_closed_batches_need_all_final_rows(tmp_path):
+    root = tmp_path / "vi"
+    root.mkdir()
+    (tmp_path / "batches.tsv").write_text(
+        "id\tnhom\twords\ttrang_thai\tdiem\tghi_chu\n"
+        "chot\tA\t2\txong\t4/4/4/4/5\t\n"
+        "mo\tB\t2\tdang-dich\t\t\n", encoding="utf-8")
+    for key, status in [("chot", "final"), ("mo", "draft"), ("thu-01", "final")]:
+        (root / (key + ".jsonl")).write_text(
+            json.dumps(dict(key=key, hash="0", vi="Đã dịch", status=status)), encoding="utf-8")
+    assert set(build.load_build_store(root)) == {"chot", "mo", "thu-01"}
+
+
 def load(name):
     return load_json(FIXTURES / name)
 

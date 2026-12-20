@@ -60,19 +60,27 @@ def _read_file(path: Path):
             yield line_no, _parse_line(raw, f"{path}:{line_no}")
 
 
-def load_store(root: Path) -> dict[str, Entry]:
+def load_store(root: Path, *, final_batches: set[str] | None = None) -> dict[str, Entry]:
     """Đọc mọi `root/**/*.jsonl` thành `{key: Entry}`; khoá trùng (kể cả giữa hai file) → ValueError."""
     entries: dict[str, Entry] = {}
     origin: dict[str, str] = {}
+    required = set(final_batches or ())
     for path in sorted(Path(root).rglob("*.jsonl")):
         if not path.is_file():
             continue
+        closed = path.parent == Path(root) and path.stem in required
         for line_no, entry in _read_file(path):
             where = f"{path}:{line_no}"
+            if closed:
+                if entry.status != "final" or not entry.vi.strip() or "TERM?" in entry.note:
+                    raise ValueError(f"{where}: lô đã chốt nhưng mục {entry.key} chưa hoàn tất")
+                required.discard(path.stem)
             if entry.key in entries:
                 raise ValueError(f"khoá '{entry.key}' trùng: {origin[entry.key]} và {where}")
             entries[entry.key] = entry
             origin[entry.key] = where
+    if required:
+        raise ValueError("Thiếu tệp hoặc tệp trống ở lô đã chốt: " + ", ".join(sorted(required)))
     return entries
 
 
