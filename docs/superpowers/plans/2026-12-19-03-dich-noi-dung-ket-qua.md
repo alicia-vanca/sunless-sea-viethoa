@@ -62,6 +62,12 @@ Số mục và từ dưới đây tính lũy kế từ sau G2. Cột câu trùng
 - Đã sửa 12 mục trong sáu lô, gồm tên dụng cụ nhà bếp, đá carnelian, ảo ảnh từ rong tơ duyên, người trông nom nhà thờ ở Low Barnet và các nhãn Quá Khứ, Đội Vệ Binh, Bưu Vụ. Kiểm lại từng lô không có lỗi.
 - Sáu nhóm dịch khác nhau đều có chủ ý. Ngoài bốn trường hợp đã ghi ở mốc 50, “Biến mất” ở nút 131657 khác “Tắt thở” ở kết quả 181960. Ở 177175, người mua Ánh Mặt Trời đáp “Vâng” thay vì “Phải”. Hai cảnh báo sót tiếng Anh ở 155184 và 152314 đều là chữ “to” trong câu so sánh của tiếng Việt.
 
+### Mốc 80
+
+- Bản chụp 80 lô có 16.587 khóa, tương ứng 296.048 từ nguồn. Mười lô mới là 66, 72, 75–77, 79–82 và 85. Cả sáu nhóm câu trùng và hai cảnh báo sót tiếng Anh vẫn là các trường hợp đã xác minh ở mốc 70. Không có lỗi kỹ thuật, khóa lỗi thời hay câu mồi dài.
+- Trong 4.285 cảnh báo thuật ngữ, 3.722 lượt đã đối chiếu. Có 563 lượt mới ở 421 khóa, gồm 51 lượt “before” chỉ thời gian, 398 lượt từ viết thường và 114 lượt xét riêng. Trò chơi ở Nook và Cuộc Chơi Sự Thật đều khác Ván Cờ trong lời kể của Cô Con Gái. Người Dẫn Vũ ở Chốn Ẩn Náu được gọi tắt theo vai trò.
+- Đã sửa 14 mục trong bốn lô. Ba nhánh nhận diện Thuyền Trưởng của Bộ Bảy qua pho tượng của Mariam đều đã trả lại tên Arik. Đoạn đọc thư của Lorenzo giữ tên đầy đủ của Người Mơ Mộng Hoạt Bát. Câu mồi của Lính Đánh Thuê Tận Tâm tả đúng cử chỉ ôm má. Đã phân biệt ánh đèn glim với ánh sáng mờ, sửa tên Scintillack Xanh Lam và cách diễn đạt nỗi buồn của Bác Sĩ. Kiểm lại từng lô đạt.
+
 ## Kiểm tra trong game
 
 Ở bản thử đến lô 12, đã đối chiếu 1.734 mục đã duyệt với bản cài và mở bản lưu ở Tháp Thợ Săn. Ở độ phân giải 1920 × 1080, sáu chức vụ, tiêu đề nhóm trong nhật ký, mô tả Hoài Bão và Dặn Dò Thuyền Trưởng đều hiện đủ dấu, không tràn khung. Một số nhãn cố định như tên thẻ vẫn còn tiếng Anh. Bốn tệp lưu và thiết lập giữ nguyên mã băm sau lần thử này.
