@@ -15,6 +15,7 @@ Số mục và từ dưới đây tính lũy kế từ sau G2. Cột câu trùng
 | 10 | 1.296 | 14.730 | 0 | Đã đồng bộ Phụ Tá Rattus Faber trong mô tả máy phóng chuột và hai bậc kết quả đấu tay đôi. |
 | 20 | 2.596 | 28.755 | 0 | Đã đồng bộ bốn câu ở các bậc riêng, tên phu trạm ở Nuncio và bọn Phá Tàu ở Wrack. |
 | 30 | 4.705 | 69.031 | 0 | Đã sửa năm dòng mồi và tên Người Bạn Vắng Mặt ở hai bậc kết quả trong cả hai trường. |
+| 40 | 6.999 | 114.820 | 0 ở các lô đã chốt | Đã đối chiếu 330 khóa và 408 lượt cảnh báo. Các cảnh báo kỹ thuật và 16 nhóm câu trùng còn lại đều nằm ở lô đang mở. |
 
 ### Mốc 10
 
@@ -33,6 +34,12 @@ Số mục và từ dưới đây tính lũy kế từ sau G2. Cột câu trùng
 - Toàn bộ khóa và mã băm khớp với mốc gốc. Không có lỗi, câu lỗi thời, dòng mồi quá dài hoặc câu trùng lệch bản dịch khi so cả trường. 743 cảnh báo thuật ngữ gồm 54 ở lô thử, 640 ở các lô đã chốt và 49 ở các bản nháp.
 - Đã đọc 451 lượt mới hoặc thay đổi trên 351 khóa thuộc phần đã duyệt. Các dòng mồi 143360, 154733, 154822, 182215 và 154841 nay giữ đủ danh hiệu, địa danh hoặc tên danh sách được nhắc đến trong truyện. Cả năm dòng đều dài tối đa 70 ký tự.
 - Đối chiếu hai nhánh 139907 và 141590 cho thấy người bạn được đưa về Venderbight chính là Người Bạn Vắng Mặt. Đã thống nhất danh hiệu trong lời báo thay đổi và mô tả bậc 150, 160 của mục 109635.
+
+### Mốc 40
+
+- Mốc đóng băng xác nhận 40 lô, 6.999 khóa và 114.820 từ nguồn đều khớp mã băm với G2. Hai lô đã chốt thêm sau thời điểm mốc được giữ ngoài ảnh chụp để không làm sai số đếm.
+- Đã đọc 330 khóa với 408 lượt cảnh báo thuật ngữ. Các trường hợp thuộc lô đã chốt đều là nghĩa thường, cách gọi rút gọn hoặc thuật ngữ đã có quyết định theo ngữ cảnh.
+- 16 nhóm `INCONSISTENT_TM`, bốn lỗi xuống dòng, một lỗi thẻ, một dòng mồi quá dài và một chuỗi chưa dịch đều thuộc các lô đang mở. Đã ghi nhận để rà ở G3 của từng lô, chưa sửa chéo tệp đang do nhóm khác sở hữu.
 
 ## Kiểm tra trong game
 
