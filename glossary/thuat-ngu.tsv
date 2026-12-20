@@ -88,7 +88,7 @@ Engineer	Thợ Máy	chuc-danh	Thợ máy thường (Gall-Eyed Engineer). Chief E
 Helmsman	Người Lái Tàu	chuc-danh	Người cầm lái (Blind Helmsman). Chỉ áp khi viết hoa là chức danh/danh hiệu	approved	
 Admiral	Đô Đốc	chuc-danh	Chức của Bộ Hải Quân; viết hoa khi đi với tên hay danh hiệu. Chỉ áp khi viết hoa là chức danh	approved	
 Governor	Thống Đốc	chuc-danh	Người cai trị một thuộc địa (Port Carnelian). Chỉ áp khi viết hoa là chức danh	approved	
-Mayor	Thị Trưởng	chuc-danh	Người đứng đầu một thị trấn, cảng. Chỉ áp khi viết hoa là chức danh	approved	
+Mayor	Thị Trưởng	chuc-danh	Người đứng đầu một thị trấn, cảng. Chỉ áp khi viết hoa là chức danh XUNG-HO: Thị Trưởng gọi thuyền trưởng, lịch sự đến mức muốn đuổi khách.	approved	
 Abbess	Mẹ Bề Trên	chuc-danh	Người đứng đầu tu viện nữ ở Abbey Rock. Cách gọi Công giáo quen ở Việt Nam	approved	
 Seneschal	Tổng Quản	chuc-danh	Quan coi việc triều đình (Đế Quốc Bàn Tay, Vương quốc Cavia). Chỉ áp khi viết hoa là chức danh	approved	
 Prester	Giáo Vương	nhan-vat	Vua-giáo chủ bất tử cai trị Giáo Quốc ở Lục Địa Cổ (gợi Prester John). "Giáo Vương" đúng nghĩa vua kiêm giáo chủ	approved	
@@ -276,7 +276,7 @@ Postal Rat	Chuột Đưa Thư	sinh-vat	Chuột làm nghề đưa thư	approved
 Pirate-King	Vua Hải Tặc	chuc-danh	Danh hiệu kẻ cầm đầu hải tặc ở Đảo Mèo (Leopold, Pirate-King of the Isle of Cats)	approved	
 Unfinished Pirates	Hải Tặc Dở Dang	phe	Đám hải tặc thây ma chưa chết hẳn, đối thủ giao chiến	approved	
 Adventuress	Nữ Phiêu Lưu	nhan-vat	Gọi tắt của Delightful Adventuress (sĩ quan pháo, tăng Sắt và Mạng Che). Danh từ gốc cho các danh hiệu "... Adventuress". Chỉ áp khi viết hoa là danh hiệu	approved	
-Delightful Adventuress	Nữ Phiêu Lưu Duyên Dáng	nhan-vat	Sĩ quan nữ phiêu lưu, lắm mưu. Danh hiệu mô tả: danh từ trước, viết hoa từng âm tiết (4.1 bước 3)	approved	
+Delightful Adventuress	Nữ Phiêu Lưu Duyên Dáng	nhan-vat	Sĩ quan nữ phiêu lưu, lắm mưu. Danh hiệu mô tả: danh từ trước, viết hoa từng âm tiết (4.1 bước 3) XUNG-HO: Nữ Phiêu Lưu xưng tôi, gọi Kapitano đầy thân tình ngay cả lúc đe dọa.	approved	
 Presbyterate Adventuress	Nữ Phiêu Lưu Giáo Quốc	nhan-vat	Nữ phiêu lưu người Giáo Quốc XUNG-HO: Nữ Phiêu Lưu Giáo Quốc xưng tôi, gọi thuyền trưởng, lời kể dùng cô ta.	approved	
 Cladery Heir	Người Thừa Kế Cladery	nhan-vat	Sĩ quan thuộc dòng họ Cladery, mê mổ xẻ. Cladery là tên họ, giữ	approved	
 Pirate-Poet	Thi Sĩ Hải Tặc	nhan-vat	Sĩ quan thi sĩ kiêm hải tặc (quality "The Pirate-Poet", bỏ "The"). Theo ví dụ van-phong 4.1 bước 3	approved	
@@ -343,7 +343,7 @@ Gallivant	Lãng Tử	nhan-vat	Danh từ gốc của Gnomic Gallivant. Chỉ áp 
 Gnomic Gallivant	Lãng Tử Châm Ngôn	nhan-vat	Kẻ rong chơi hay nói kiểu châm ngôn XUNG-HO: Lãng Tử Châm Ngôn tự xưng tôi, gọi thuyền trưởng là thuyền trưởng, kể: ông ta	approved	
 Unctuous Fellow	Gã Xun Xoe	nhan-vat	Kẻ khúm núm dầu mỡ XUNG-HO: Gã Xun Xoe xưng tôi, gọi ngài, lời kể gọi gã.	approved	
 Avuncular Broker	Tay Môi Giới Hiền Hậu	nhan-vat	Người môi giới có vẻ như ông chú tốt bụng XUNG-HO: Tay Môi Giới Hiền Hậu xưng tôi, gọi thuyền trưởng, lời kể dùng ông ta.	approved	
-Boisterous Pirate	Hải Tặc Ồn Ào	nhan-vat	Một hải tặc ồn ã	approved	
+Boisterous Pirate	Hải Tặc Ồn Ào	nhan-vat	Một hải tặc ồn ã XUNG-HO: Hải Tặc Ồn Ào xưng ta, gọi đằng ấy, lúc nào cũng hét.	approved	
 Blind Helmsman	Người Lái Tàu Mù	nhan-vat	Người lái tàu bị mù. Khi chỉ quán rượu ở London, viết "quán Người Lái Tàu Mù".	approved	
 Hempen Man	Người Dây Thừng	nhan-vat	Kẻ bằng dây gai, cầm đầu đám Nerveless ở Nook, đòi giết the Maw. "Hempen" gợi dây thừng treo cổ	approved	
 Haruspex	Thầy Bói	nhan-vat	Người xem điềm bằng nội tạng, ở Gant Pole. Chỉ áp khi viết hoa là danh hiệu	approved	
@@ -1151,3 +1151,10 @@ Prophet of the Unterzee	Nhà Tiên Tri của Unterzee	chuc-danh		approved
 jillyfish	sứa	sinh-vat		approved	
 Seven Cats	Bảy Con Mèo	khai-niem	Trong lời nguyền của thuyền trưởng chuột.	approved	
 Gap-Toothed Gunner	Pháo Thủ Răng Thưa	nhan-vat		approved	
+Singing Mandrake	Mạn Đà La Hát	dia-danh	Tên quán rượu ở London.	approved	
+Ghost of the Ash Isthmus	Bóng Ma Eo Đất Tro	nhan-vat		approved	
+Great Exodus	Cuộc Đại Di Cư	khai-niem	Cuộc rời đi theo lời hứa của Hoàng Đế.	approved	
+Lost Treasure Hunter	Người Săn Kho Báu Lạc Đường	nhan-vat	XUNG-HO: Người Săn Kho Báu xưng tôi, gọi thuyền trưởng.	approved	
+Silent Gallery	Hành Lang Tĩnh Lặng	dia-danh		approved	
+Chandler of Souls	Lái Buôn Linh Hồn	nhan-vat	Chức vụ buôn bán linh hồn trong Đế Quốc Bàn Tay.	approved	
+Flea-Ridden Mayor	Thị Trưởng Đầy Bọ Chét	nhan-vat	XUNG-HO: Thị Trưởng Đầy Bọ Chét nói cụt từng nhịp, lược đại từ.	approved	
