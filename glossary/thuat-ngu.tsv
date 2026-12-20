@@ -349,7 +349,7 @@ Hempen Man	Người Dây Thừng	nhan-vat	Kẻ bằng dây gai, cầm đầu đ�
 Haruspex	Thầy Bói	nhan-vat	Người xem điềm bằng nội tạng, ở Gant Pole. Chỉ áp khi viết hoa là danh hiệu	approved	
 Fading Haruspex	Thầy Bói Phai Mờ	nhan-vat	Thầy bói đang mờ dần XUNG-HO: Thầy Bói Phai Mờ xưng tôi, gọi thuyền trưởng là thuyền trưởng, kể: bà ta	approved	
 King Gracegnaw	Vua Gracegnaw	nhan-vat	Vua của Vương quốc Cavia trên Đảo Pigmote. Tước hiệu + tên (4.1)	approved	
-Fair King	Vua Mỹ Lệ	nhan-vat	Vị vua tiên ở Triều Đình Wildweald. "Fair" lấy nghĩa đẹp (cổ)	approved	
+Fair King	Vua Mỹ Lệ	nhan-vat	Vị vua tiên ở Triều Đình Wildweald. "Fair" lấy nghĩa đẹp (cổ) XUNG-HO: Vua Mỹ Lệ tự xưng ta, gọi thuyền trưởng là ngài, kể: nhà vua hoặc ngài	approved	
 Wildweald Court	Triều Đình Wildweald	phe	Triều đình tiên của Vua Mỹ Lệ. Wildweald là từ ghép cổ, giữ	approved	
 Dark-Spectacled Admiral	Đô Đốc Đeo Kính Đen	nhan-vat	Vị đô đốc giao việc ở Bộ Hải Quân	approved	
 Maybe's Daughter	Con Gái Maybe	nhan-vat	Con gái của người tên Maybe (đi tìm mẹ ở Whither). Coi Maybe là tên người, giữ (4.3); cùng cách xử lý với Nobody's Daughter (Con Gái Nobody) để cặp tên song song XUNG-HO: Con Gái Maybe xưng tôi, gọi thuyền trưởng, lời kể dùng cô ta.	approved	
@@ -922,7 +922,7 @@ the Salted	Những Kẻ Ngấm Muối	phe	Trong lời tiên tri tại Gant Pole.
 Avaricious Theologist	Nhà Thần Học Tham Lam	nhan-vat		approved	
 Parson	Mục Sư	nhan-vat	Khi dùng làm cách gọi tắt Mục Sư Lang Thang.	approved	
 tether	rong tơ duyên	vat-pham	Loại rong ở Wrack, gợi mối ràng buộc của tình nhân.	approved	
-Vibrant Lady	Tiểu Thư Rạng Rỡ	nhan-vat		approved	
+Vibrant Lady	Tiểu Thư Rạng Rỡ	nhan-vat	XUNG-HO: Tiểu Thư Rạng Rỡ tự xưng em, gọi thuyền trưởng là ngài, kể: nàng	approved	
 Wreckers	bọn Phá Tàu	phe	Chỉ nhóm người dụ tàu mắc nạn ở Wrack.	approved	
 Port Cavendish	Cảng Cavendish	dia-danh		approved	
 Drownie Chorus	Dàn Đồng Ca Người Đuối	phe		approved	
@@ -948,7 +948,7 @@ Her Ladyship	Quý Bà	nhan-vat	Danh xưng của Quý Bà Áo Đen.	approved
 Lost Pilgrim	Khách Hành Hương Lạc Lối	nhan-vat	Riêng nhãn 128505 dùng Khách Lạc Lối. Thông báo ghi đủ danh hiệu.	approved	
 Unsettled Salvager	Nữ Thợ Trục Vớt Bất An	nhan-vat		approved	
 Royal Bethlehem	Khách Sạn Bethlehem Hoàng Gia	dia-danh	Nơi chăm nom Nữ Thợ Trục Vớt Bất An.	approved	
-Severe Chemist	Nhà Hóa Học Nghiêm Nghị	nhan-vat		approved	
+Severe Chemist	Nhà Hóa Học Nghiêm Nghị	nhan-vat	XUNG-HO: Nhà Hóa Học Nghiêm Nghị tự xưng tôi, gọi thuyền trưởng là thuyền trưởng, kể: ông ta	approved	
 Chelonate Chronologist	Nhà Biên Niên Sử Chelonate	nhan-vat		approved	
 Endings	Kết Cục	co-che	Tiền tố hai chỉ số Tia Sáng và Bóng Tối.	approved	
 Gloom	Bóng Tối	co-che	Chỉ số kết cục ảm đạm. Trong câu thường dịch theo ngữ cảnh.	approved	
@@ -1497,3 +1497,15 @@ Master	Chủ Nhân	chuc-danh	Khi chỉ một Chủ Nhân Chợ. Không áp cho d
 spreader	kẹp banh	vat-pham	Dụng cụ để giữ vết mổ mở.	approved	
 ventral chamber	buồng bụng	khai-niem	Khoang phía bụng của con tàu sống.	approved	
 Hell-droppings	Phân Địa Ngục	vat-pham	Tên người thợ máy đặt cho đám hạt như sáp còn lại sau sự cố động cơ.	approved	
+Massey's Shaft	Trụ Massey	dia-danh	Địa danh trên mặt biển gần Bournvadus Pillar. Trong chuyện bịa, con thú quật gãy ngọn trụ.	approved	
+Mordicalia	Mordicalia	khai-niem	Tên lễ hội trong chuyện dân Nook chơi đàn bằng răng của Hàm Ngoác.	approved	
+gut-moths	bướm trong ruột	sinh-vat	Loài bướm được cho là nguồn gốc bản năng đi biển trong một chuyện bịa.	approved	
+verger	người trông nom nhà thờ	chuc-danh	Người canh giữ tháp chuông, trông nom nhà thờ ở Low Barnet.	approved	
+bladder beetles	bọ bong bóng	sinh-vat	Loài bọ giống sứa, dễ bị lầm với chỗ rò nước.	approved	
+Sanctum	Thánh Điện	dia-danh	Nơi khô ráo có bệ bày những món đồ để chọn.	approved	
+Stony Matron	Bà Mẹ Đá	nhan-vat	Người canh Thánh Điện, nhận sắt vụn làm lễ vật. XUNG-HO: Bà Mẹ Đá tự xưng ta, gọi thuyền trưởng là ngươi, kể: bà ta	approved	
+tether-vision	ảo ảnh từ rong tơ duyên	khai-niem	Những kiếp khác hiện ra nhờ rong tơ duyên của Wrack.	approved	
+Glass Garden	Khu Vườn Kính	dia-danh	Vườn trong cung Khả Hãn, hiện lên trong ảo ảnh.	approved	
+Ten Thousand Minds' Repository	Kho Vạn Trí	dia-danh	Kho trong cung Khả Hãn, nơi cất những thứ học giả muốn đánh cắp.	approved	
+City of Pleasures	Thành Phố Khoái Lạc	dia-danh	Biệt hiệu của Wrack trong lời Nhà Hóa Học Nghiêm Nghị.	approved	
+Royal Hull	Tàu Hoàng Gia	dia-danh	Nơi ngự của Vua Mỹ Lệ ở Wrack, trên thân tàu.	approved	
