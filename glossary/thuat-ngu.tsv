@@ -1082,7 +1082,7 @@ Mutilated Hunter	Nữ Thợ Săn Thương Tật	nhan-vat	Thợ săn ở Chelonat
 Royal Marines	lính thủy đánh bộ Hoàng Gia	phe		approved	
 Geode	Hốc Tinh Thể	dia-danh	Chỉ khối tinh thể ở căn cứ hải quân Trạm V.	approved	
 Bright-Eyed Sequencer	Tín Đồ Trình Tự Mắt Sáng	nhan-vat	XUNG-HO: Tín Đồ Trình Tự Mắt Sáng xưng tôi, gọi thuyền trưởng, lời kể dùng cô ta.	approved	
-Sequencer	Tín Đồ Trình Tự	phe		approved	
+Sequencer	Tín Đồ Trình Tự	phe	XUNG-HO: Tín Đồ Trình Tự xưng chúng tôi, gọi thuyền trưởng và bạn tôi, lời kể dùng anh ta.	approved	
 Riddlefisher	Người Câu Đố	nhan-vat	Câu vừa gợi việc thả cần vừa gợi câu đố.	approved	
 Game of Truths	Cuộc Chơi Sự Thật	khai-niem		approved	
 Helpful Riddlefisher	Người Câu Đố Tốt Bụng	nhan-vat	XUNG-HO: Người Câu Đố Tốt Bụng xưng chúng tôi, kể cô ta.	approved	
@@ -1601,3 +1601,13 @@ Taiman clan	Thị Tộc Taimen	phe	Cách viết khác của Thị Tộc Taimen, 
 Restitution Committee	Ủy Ban Hoàn Trả	phe	Tổ chức ở Cảng Carnelian trước khi Hoàng Tử Vằn lên nắm quyền.	approved	
 Healer	Thầy Thuốc	chuc-danh	Vai trò trong Bộ Bảy, theo khóa 194286 và 193326 đã duyệt.	approved	
 Progress	Tiến Bộ	khai-niem	Quan niệm của Tín Đồ Trình Tự Mắt Sáng, chỉ dùng khi viết hoa.	approved	
+Blue Emporium	Chợ Xanh	dia-danh	Tên gọi khác của Chợ Xanh, khu chợ mái vòm bán Lam Ngọc, đồ sứ và nấm ở Cảng Carnelian.	approved	
+Civet	Cầy Hương	nhan-vat	Biệt hiệu điệp viên có danh thiếp hình con vật mình dài lông đốm.	approved	
+Slender Factotum	Gã Sai Vặt Mảnh Khảnh	nhan-vat	Người bị lợi dụng làm mồi nhử ở Cảng Carnelian.	approved	
+Miss Jenny's Diary	Nhật ký cô Jenny	vat-pham	Nhan đề một tiểu thuyết câu khách.	approved	
+The Footman's Ghost	Hồn ma người hầu	vat-pham	Cuốn sách ái tình tặng con hổ ở Cảng Carnelian.	approved	
+Satrap	Tổng Trấn	chuc-danh	Tước hiệu các quan cai trị trong truyện tổ tiên Hoàng Tử Vằn.	approved	
+heart-taker	kẻ moi tim	sinh-vat	Đạo quân chống lại loài hổ.	approved	
+Smoking Shore	Bờ Biển Bốc Khói	dia-danh	Địa danh trong tước hiệu gốc của Hoàng Tử Vằn.	approved	
+Humbled Satraps	Tổng Trấn Bị Khuất Phục	phe	Những Tổng Trấn mất đất vào tay loài hổ.	approved	
+Worm-fates	giun số mệnh	sinh-vat	Hình ảnh trong thị kiến về Cỗ Máy Bình Minh.	approved	
