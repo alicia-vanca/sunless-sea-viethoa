@@ -690,7 +690,7 @@ Naples	Naples	dia-danh		approved
 Heir	Người Thừa Kế	co-che	Chỉ áp khi chỉ người thừa kế. Khi là danh hiệu của dòng Cladery, giữ tên đầy đủ.	approved	
 Mute Exiles	Kẻ Lưu Vong Câm	phe	Những người đày mình trong im lặng tại Codex.	approved	
 Stone Pigs	Lợn Đá	sinh-vat		approved	
-the Daughter	Cô Con Gái	nhan-vat	Danh hiệu gọi tắt người con gái trong danh sách sĩ quan.	approved	
+the Daughter	Cô Con Gái	nhan-vat	Danh hiệu gọi tắt người con gái trong danh sách sĩ quan. XUNG-HO: Cô Con Gái xưng tôi, gọi thuyền trưởng, lời kể dùng cô ta.	approved	
 Principles' End	Tàn Cuộc Nguyên Lý	co-che	Gợi cả hồi kết của Nguyên Lý và tàn cuộc cờ.	approved	
 Venturer	Thương Gia	nhan-vat	Gọi tắt Thương Gia Mạo Hiểm.	approved	
 Merchant Venturer	Thương Gia Mạo Hiểm	nhan-vat	XUNG-HO: Thương Gia Mạo Hiểm xưng tôi, gọi thuyền trưởng, lời kể dùng ông ta.	approved	
@@ -1652,3 +1652,7 @@ First Minister	Đại Thần	chuc-danh	chức danh quan đứng đầu	approved
 Lady's Eye	Mắt của Quý Bà	vat-pham	vật phẩm Mắt của Quý Bà	approved	
 Once-Moth	Bướm Đêm Một Thuở	sinh-vat	tên sinh vật/biểu tượng	approved	
 The Impossible Lamb	Chiên Bất Khả Thi	sinh-vat	tên riêng sinh vật	approved	
+The Game	Ván Cờ	khai-niem	Ván cờ liên quan tới Mặt Đất và các vì sao trong lời Cô Con Gái.	approved	
+The Courier	Sứ Giả	nhan-vat	Danh hiệu của Chợ Tiếng Vọng trong chuyện về Đại Ấn.	approved	
+the Call	Tiếng Gọi	khai-niem	Điều thôi thúc phu trạm đưa thư đến đúng nơi.	approved	
+Tomb Colony	Thuộc Địa Mộ	dia-danh	Cách viết không gạch nối trong lời các phu trạm Nuncio.	approved	
