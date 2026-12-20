@@ -289,7 +289,7 @@ Sigil-Ridden Navigator	Hoa Tiêu Nhiễm Ấn Chú	nhan-vat	Hoa tiêu bị các 
 Sigil-Eaten Navigator	Hoa Tiêu Bị Ấn Chú Gặm	nhan-vat	Hoa tiêu khi ấn chú đã ăn sâu (giai đoạn sau của Sigil-Ridden Navigator) XUNG-HO: Hoa Tiêu Bị Ấn Chú Gặm xưng tôi, gọi thuyền trưởng, lời kể dùng anh ta.	approved	
 Sly Navigator	Hoa Tiêu Ranh Mãnh	nhan-vat	Một hoa tiêu có thể thuê XUNG-HO: Hoa Tiêu Ranh Mãnh gọi thuyền trưởng, kể anh ta.	approved	
 Bandaged Poissonnier	Đầu Bếp Cá Quấn Băng	nhan-vat	Đầu bếp người Thuộc Địa Mộ, quấn băng (poissonnier = đầu bếp món cá). Tên quality gốc có khoảng trắng thừa ở cuối, glossary đã bỏ XUNG-HO: Đầu Bếp Cá Quấn Băng xưng tôi, gọi thuyền trưởng, lời kể dùng ông ta.	approved	
-Brisk Campaigner	Nhà Vận Động Nhanh Nhảu	nhan-vat	Sĩ quan nữ, người vận động cho các lý tưởng, tháo vát XUNG-HO: Nhà Vận Động Nhanh Nhảu xưng tôi, gọi thuyền trưởng, lời kể dùng bà ta.	approved	
+Brisk Campaigner	Nhà Vận Động Nhanh Nhảu	nhan-vat	Sĩ quan nữ, người vận động cho các lý tưởng, tháo vát XUNG-HO: Nhà Vận Động Nhanh Nhảu xưng tôi, gọi thuyền trưởng, lời kể dùng bà ta. Bà gọi Hoa Tiêu Nhiễm Ấn Chú là anh.	approved	
 Indomitable Campaigner	Nhà Vận Động Bất Khuất	nhan-vat	Dạng phát triển của Brisk Campaigner XUNG-HO: Nhà Vận Động Bất Khuất xưng tôi, gọi thuyền trưởng, lời kể dùng bà ta.	approved	
 Magician	Ảo Thuật Gia	nhan-vat	Danh từ gốc của Genial/Urbane Magician (nghệ sĩ ảo thuật sân khấu). Chỉ áp khi viết hoa là danh hiệu	approved	
 Genial Magician	Ảo Thuật Gia Hiền Hòa	nhan-vat	Sĩ quan ảo thuật gia dễ mến. Xưng tôi, gọi thuyền trưởng hoặc bạn tôi, lời kể dùng ông ta.	approved	
@@ -1434,3 +1434,11 @@ Scuttering Reaches	Vùng Chạy Rậm Rịch	dia-danh	Vùng biển giăng tơ đ
 Emissary of Secrets	Sứ Giả Bí Mật	nhan-vat	Biến thể danh xưng của Sứ Giả Loài Nhện trong lời kể.	approved	
 Perfidious Composer	Nhà Soạn Nhạc Bội Tín	nhan-vat	Danh hiệu nhân vật trong ký sự tàu Nocturne.	approved	
 A Detailed Study of the Lost Creatures of the Deeper Uncharted Unterzee	Khảo Luận Chi Tiết về Những Sinh Vật Thất Lạc trong Vùng Nước Sâu Chưa Có trên Hải Đồ của Unterzee	khai-niem	Nhan đề khảo cứu về các sinh vật thất lạc ở phần sâu chưa được khảo sát của Unterzee.	approved	
+Axile	Axile	dia-danh	Nơi Kẻ Lưu Vong nguyền rủa trong cuộc thẩm vấn Kẻ Lạc Loài Xà Cừ.	approved	
+Set	Nhóm	phe	Nhóm nghệ sĩ nổi loạn của Thợ May Tàn Nhẫn. Chỉ áp khi là danh xưng.	approved	
+Art	Nghệ Thuật	khai-niem	Chỉ áp cho Nghệ Thuật theo quan niệm của Nhóm.	approved	
+Museum of Mistakes	Bảo Tàng Sai Lầm	dia-danh	Bảo tàng ở London có tượng ushabti Thợ May muốn tìm.	approved	
+Knife and Candle	Dao và Nến	khai-niem	Trò chơi ám sát ở London mà Thợ May ưa thích.	approved	
+Ender of Critics	Kẻ Kết Liễu Nhà Phê Bình	nhan-vat	Một thành viên trong Nhóm nghệ sĩ dưới sóng, được Thợ May nhắc tới.	approved	
+Silent Sculptress	Nữ Điêu Khắc Gia Câm Lặng	nhan-vat	Một thành viên trong Nhóm nghệ sĩ dưới sóng, được Thợ May nhắc tới.	approved	
+Pianolist	Nghệ Sĩ Dương Cầm	nhan-vat	Một thành viên trong Nhóm nghệ sĩ dưới sóng, được Thợ May nhắc tới.	approved	
