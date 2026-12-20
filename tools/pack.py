@@ -8,7 +8,7 @@ from dataclasses import asdict
 from pathlib import Path
 from tempfile import TemporaryDirectory
 
-from batches import RESULTS, Batch, story_order
+from batches import RESULTS, Batch, load_batch_context, story_order
 from check import BUILD_STATUSES, current_vi, group_translations, quality_name_map, shared_name_groups, token_counts
 from common import iter_content_files, load_json
 from glossary import Term, load_glossary, terms_in
@@ -234,7 +234,7 @@ def _tree_rows(batch: Batch, data: dict[str, list], units: dict[str, Unit]) -> l
             for row in story_order(events.get(context, {}), by_context[context])]
 
 
-def _run(batch_id: str) -> Path:
+def _run(batch_id: str, *, closed_context: bool = False) -> Path:
     if not re.fullmatch(r"[a-z0-9-]+", batch_id):
         raise ValueError(f"mã lô không hợp lệ: {batch_id}")
     batch = _load_batch(batch_id, ROOT / "work" / "batches" / "index.json")
@@ -252,8 +252,8 @@ def _run(batch_id: str) -> Path:
               "Gói dùng chữ gốc và hash hiện tại.", file=sys.stderr)
 
     store_root = ROOT / "translations" / "vi"
-    store = load_store(store_root)
     own_file = store_root / f"{batch.id}.jsonl"
+    store = load_batch_context(store_root, own_file) if closed_context else load_store(store_root)
     own_keys = set(load_file(own_file)) if own_file.is_file() else set()
     terms = load_glossary(ROOT / "glossary" / "thuat-ngu.tsv")
     rows = _tree_rows(batch, data, units)
@@ -273,9 +273,11 @@ def main(argv: list[str] | None = None) -> int:
             stream.reconfigure(encoding="utf-8")
     parser = argparse.ArgumentParser(description="Dựng gói ngữ cảnh Markdown cho một lô.")
     parser.add_argument("batch_id", metavar="batch-id")
+    parser.add_argument("--closed-context", action="store_true",
+                        help="dùng kho đã chốt và lô hiện tại, cách ly các bản nháp khác")
     args = parser.parse_args(argv)
     try:
-        output = _run(args.batch_id)
+        output = _run(args.batch_id, closed_context=args.closed_context)
     except (OSError, ValueError) as exc:
         print(f"Lỗi: {exc}", file=sys.stderr)
         return 1

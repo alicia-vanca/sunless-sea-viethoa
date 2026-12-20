@@ -29,6 +29,7 @@ from dataclasses import asdict, dataclass
 from pathlib import Path
 from typing import Collection, Iterable, Mapping
 
+from batches import load_batch_context
 from glossary import Term, load_glossary, terms_in
 from runtime_names import retains_runtime_name
 from store import STATUSES, Entry, load_file, load_store
@@ -447,14 +448,16 @@ def check_all(units: dict[str, Unit], store: dict[str, Entry], terms: list[Term]
 
 # ---------------------------------------------------------------- CLI
 
-def _run(batch: Path | None) -> list[Issue]:
+def _run(batch: Path | None, *, closed_context: bool = False) -> list[Issue]:
     """Đọc dữ liệu vào theo đường dẫn mặc định rồi kiểm; lỗi dữ liệu vào là ValueError/OSError."""
     if not STORE_ROOT.is_dir():
         raise FileNotFoundError(f"không có thư mục bản dịch: {STORE_ROOT}")
     if batch is not None and not batch.is_file():
         raise FileNotFoundError(f"không có file batch: {batch}")
+    if closed_context and batch is None:
+        raise ValueError("--closed-context cần --batch để không thu hẹp kiểm tra toàn kho")
     terms = load_glossary(GLOSSARY_PATH)
-    store = load_store(STORE_ROOT)
+    store = load_batch_context(STORE_ROOT, batch) if closed_context else load_store(STORE_ROOT)
     only = None
     if batch is not None:
         batch_entries = load_file(batch)
@@ -473,10 +476,12 @@ def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(prog="check.py", description="Kiểm tra bản dịch trong translations/vi.")
     parser.add_argument("--batch", type=Path, metavar="FILE.jsonl",
                         help="chỉ báo các mục của file này (kiểm tra toàn cục vẫn tính trên cả kho dịch)")
+    parser.add_argument("--closed-context", action="store_true",
+                        help="khi kiểm một lô, loại nháp của các lô khác trong bảng tiến độ")
     parser.add_argument("--json", action="store_true", help="in danh sách vấn đề dạng JSON")
     args = parser.parse_args(argv)
     try:
-        issues = _run(args.batch)
+        issues = _run(args.batch, closed_context=args.closed_context)
     except (ValueError, OSError) as exc:
         print(f"Lỗi: {exc}", file=sys.stderr)
         return 1

@@ -742,6 +742,50 @@ def test_cli_batch_inside_the_store_is_not_a_duplicate(cli, capsys):
     assert check.main(["--batch", str(cli.root / "a.jsonl"), "--json"]) == 0
 
 
+def test_closed_context_keeps_final_names_and_ignores_other_open_batches(cli, capsys):
+    (cli.root.parent / "batches.tsv").write_text(
+        "id\tnhom\twords\ttrang_thai\tdiem\tghi_chu\n"
+        "names\tq\t1\txong\t\t\nwork\te\t1\tdang-dich\t\t\n"
+        "other\te\t1\tcho-dich\t\t\n", encoding="utf-8")
+    save_batch(cli.root / "names.jsonl", [entry(cli.q, "Danh xưng", "final")])
+    batch = cli.root / "work.jsonl"
+    save_batch(batch, [entry(cli.ev, "Bạn là [q:Danh xưng].")])
+    other = cli.root / "other.jsonl"
+    other.write_text('{"key":', encoding="utf-8")
+    args = ["--batch", str(batch), "--closed-context", "--json"]
+    assert check.main(args) == 0
+    assert json.loads(capsys.readouterr().out) == []
+    for full in (["--json"], ["--batch", str(batch)], ["--batch", str(other), "--closed-context"]):
+        assert check.main(full) == 1
+        assert "other.jsonl:1" in capsys.readouterr().err
+    save_batch(cli.root / "names.jsonl", [entry(cli.q, "Danh xưng", "draft")])
+    assert check.main(args) == 1
+    assert "names.jsonl:1" in capsys.readouterr().err
+    (cli.root / "names.jsonl").unlink()
+    assert check.main(args) == 1
+    assert "names" in capsys.readouterr().err
+
+
+def test_closed_context_cannot_silently_narrow_a_full_check(cli, capsys):
+    assert check.main(["--closed-context"]) == 1
+    assert "--batch" in capsys.readouterr().err
+    target = cli.root / "unit.jsonl"
+    save_batch(target, [entry(cli.other, "Kế tiếp")])
+    assert check.main(["--batch", str(target), "--closed-context"]) == 1
+    assert "batches.tsv" in capsys.readouterr().err
+
+
+def test_closed_context_still_checks_unlisted_trial_and_duplicate_keys(cli, capsys):
+    (cli.root.parent / "batches.tsv").write_text(
+        "id\tnhom\twords\ttrang_thai\tdiem\tghi_chu\n"
+        "work\te\t1\tdang-dich\t\t\n", encoding="utf-8")
+    save_batch(cli.root / "thu-01.jsonl", [entry(cli.other, "Kế tiếp", "final")])
+    target = cli.root / "work.jsonl"
+    save_batch(target, [entry(cli.other, "Tiếp theo")])
+    assert check.main(["--batch", str(target), "--closed-context"]) == 1
+    assert "trùng" in capsys.readouterr().err
+
+
 # ---------------------------------------------------------------- dữ liệu thật
 
 @pytest.mark.game

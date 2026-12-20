@@ -208,6 +208,14 @@ def test_cli_loads_root_tree_and_excludes_already_done_keys_from_own_memory(tmp_
     assert md.count("**Chỉ để tham khảo**") == 3
     assert choice2.key not in md.split("## Bản dịch có sẵn", 1)[1].split("\n## ", 1)[0]
 
+    (tmp_path / "translations" / "batches.tsv").write_text(
+        "id\tnhom\twords\ttrang_thai\tdiem\tghi_chu\n"
+        f"{batch.id}\te\t1\tdang-dich\t\t\nother\te\t1\tdang-ra\t\t\n", encoding="utf-8")
+    (tmp_path / "translations" / "vi" / "other.jsonl").write_text('{"key":', encoding="utf-8")
+    assert pack.main([batch.id]) == 1
+    assert pack.main([batch.id, "--closed-context"]) == 0
+    assert (tmp_path / "work" / "packs" / f"{batch.id}.md").read_text(encoding="utf-8") == md
+
 
 def test_cli_rejects_removed_index_key(tmp_path, monkeypatch, capsys):
     missing = event_unit("root:1", "Name", "An obsolete title")

@@ -30,6 +30,13 @@ Chọn model rẻ nhất làm được việc; việc cần phán đoán văn ch
 Mỗi agent nhận brief gồm: mục tiêu, file được sửa, file chỉ đọc, lệnh kiểm tra và tiêu chí xong.
 Agent không sửa file ngoài phạm vi brief. Hai agent không bao giờ cùng sửa một file.
 
+Khi các nhóm làm song song, dùng `pack.py <id> --closed-context` và
+`check.py --batch translations/vi/<id>.jsonl --closed-context --json`.
+Hai lệnh vẫn đọc lô hiện tại, các lô đã chốt và kho thử G2. Bản nháp của lô khác
+trong bảng tiến độ có thể đang ghi dở nên được tách khỏi lượt này.
+Lúc gộp, chạy kiểm tra nhất quán trên bản chụp các lô đã chốt.
+Lần kiểm toàn kho trước phát hành vẫn đọc mọi tệp.
+
 ## 3. Cổng kiểm soát (gate)
 
 | Cổng | Khi nào | Ai duyệt | Điều kiện qua |

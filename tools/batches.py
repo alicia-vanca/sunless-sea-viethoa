@@ -176,6 +176,19 @@ def closed_batch_ids(path: Path) -> set[str]:
     return {code for code, row in _read_table(path, COLUMNS).items() if row["trang_thai"] == "xong"}
 
 
+def load_batch_context(root: Path, current: Path):
+    """Chỉ cách ly những lô khác đang mở. Giữ kho G2 và kiểm chặt mọi lô đã chốt."""
+    path = root.parent / "batches.tsv"
+    if not path.is_file():
+        raise FileNotFoundError(f"Thiếu bảng tiến độ: {path}")
+    rows = _read_table(path, COLUMNS)
+    closed = {code for code, row in rows.items() if row["trang_thai"] == "xong"}
+    exclude = set(rows) - closed
+    if current.resolve().parent == root.resolve():
+        exclude.discard(current.stem)
+    return load_store(root, final_batches=closed, exclude_batches=exclude)
+
+
 def _write_tracker(path, rows):
     path.parent.mkdir(parents=True, exist_ok=True)
     tmp = path.with_suffix(".tsv.tmp")

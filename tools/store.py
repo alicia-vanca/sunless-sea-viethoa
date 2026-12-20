@@ -60,12 +60,18 @@ def _read_file(path: Path):
             yield line_no, _parse_line(raw, f"{path}:{line_no}")
 
 
-def load_store(root: Path, *, final_batches: set[str] | None = None) -> dict[str, Entry]:
-    """Đọc mọi `root/**/*.jsonl` thành `{key: Entry}`; khoá trùng (kể cả giữa hai file) → ValueError."""
+def load_store(root: Path, *, final_batches: set[str] | None = None,
+               exclude_batches: set[str] | None = None) -> dict[str, Entry]:
+    """Đọc kho và bắt khoá trùng. Chỉ loại được tệp lô ở ngay thư mục gốc."""
     entries: dict[str, Entry] = {}
     origin: dict[str, str] = {}
     required = set(final_batches or ())
+    excluded = exclude_batches or set()
+    if required & excluded:
+        raise ValueError("Không được bỏ qua lô đã chốt")
     for path in sorted(Path(root).rglob("*.jsonl")):
+        if path.parent == Path(root) and path.stem in excluded:
+            continue
         if not path.is_file():
             continue
         closed = path.parent == Path(root) and path.stem in required
