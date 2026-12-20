@@ -301,7 +301,7 @@ Exile	Kẻ Lưu Vong	nhan-vat	Gọi tắt của Carnelian Exile (sĩ quan, tăng
 Carnelian Exile	Kẻ Lưu Vong Carnelian	nhan-vat	Người lưu vong từ vùng Carnelian XUNG-HO: Kẻ Lưu Vong Carnelian xưng tôi, gọi thuyền trưởng, lời kể dùng cô ta.	approved	
 Wistful Deviless	Nữ Quỷ Bâng Khuâng	nhan-vat	Nữ quỷ u buồn có thể làm sĩ quan XUNG-HO: Nữ Quỷ Bâng Khuâng xưng tôi, gọi thuyền trưởng, lời kể dùng cô ta.	approved	
 Sage	Hiền Nhân	nhan-vat	Danh từ gốc của Unsettling Sage	approved	
-Unsettling Sage	Hiền Nhân Gây Bất An	nhan-vat	Hiền nhân có vẻ đáng ngại	approved	
+Unsettling Sage	Hiền Nhân Gây Bất An	nhan-vat	Hiền nhân có vẻ đáng ngại XUNG-HO: Hiền Nhân Gây Bất An xưng tôi, gọi thuyền trưởng, lời kể dùng ông ta. Ông ta kéo dài nguyên âm.	approved	
 Longshanks Gunner	Pháo Thủ Cẳng Dài	nhan-vat	Pháo thủ nữ xuất thân băng trẻ bụi đời (longshanks). Tránh "chân dài" vì là tiếng lóng đời nay XUNG-HO: Pháo Thủ Cẳng Dài xưng tôi, gọi thuyền trưởng, lời kể dùng cô ta.	approved	
 Cannoneer	Tay Pháo	nhan-vat	Gọi tắt của Irrepressible Cannoneer (sĩ quan pháo tăng mạnh Sắt). Khác Gunner (Pháo Thủ). Chỉ áp khi viết hoa là danh hiệu	approved	
 Irrepressible Cannoneer	Tay Pháo Bất Trị	nhan-vat	Sĩ quan pháo không ai kìm được. XUNG-HO: xưng tôi, gọi thuyền trưởng. Lời kể lặp Tay Pháo hoặc lược chủ ngữ, không gán giới.	approved	
@@ -1620,3 +1620,13 @@ Marrow Protocols	Nghị Định Tủy Xương	khai-niem	Nghị định cấm đ�
 throne-cyst	nang ngai	vat-pham	Nang ngai nơi Vua Đáy Biển phán quyết.	approved	
 Stage of History	Sân Khấu Lịch Sử	dia-danh	Sân khấu hí trường bằng xương ở Scrimshander.	approved	
 First Skeleton	Bộ Xương Đầu Tiên	dia-danh	Bộ Xương Đầu Tiên của Scrimshander.	approved	
+Observatory	Đài Quan Sát	dia-danh	Nơi Nhện Sầu làm tổ.	approved	
+Lady	Quý Bà	nhan-vat	Chỉ Quý Bà sống cùng Nhện Sầu ở Đài Quan Sát trong hồi ức Bác Sĩ Bị Ám. Không áp cho tước hiệu thông thường.	approved	
+Bright Bird	Chim Sáng	nhan-vat	Người dẫn tới Người Sưu Tầm.	approved	
+Collector	Người Sưu Tầm	nhan-vat	Người sưu tầm gương soi trong truyện Ảo Thuật Gia.	approved	
+Khaganian Navy	Hải Quân Hãn Quốc	phe	Hải quân của Hãn Quốc.	approved	
+Seventh Sensation	Cảm Giác Thứ Bảy	khai-niem	Cảm giác nếm bằng trái tim.	approved	
+College Assassins	Sát Thủ Học Viện	phe	Sát thủ của Học Viện.	approved	
+Penstock's Land Agency	Sở Địa Ốc Penstock	dia-danh	Văn phòng của Penstock ở Chợ.	approved	
+Sundered Sea	Biển Tan Vỡ	dia-danh	Biển trong mạch truyện Cô Con Gái.	approved	
+Ender-Of-Critics	Kẻ Kết Liễu Nhà Phê Bình	nhan-vat	Danh hiệu gắn với pho tượng ushabti.	approved	
