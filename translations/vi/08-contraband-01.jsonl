@@ -8,7 +8,7 @@
 {"key": "events/DefaultEvent:167910/Name", "hash": "e032183b9ec6", "vi": "Nhện Sầu có biết bơi không?", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:167910/Teaser", "hash": "03a4e6f351a8", "vi": "Nếu vậy, chúng sẽ phải bơi rất lâu mới tới nơi...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:167911/Description", "hash": "2b57e3584e1d", "vi": "Thủy thủ đoàn sẽ chấp nhận. Miễn là lấy túi nọc độc ra trước. Họ đã thấy chuyện gì xảy ra với một thủy thủ bị Nhện Sầu chích.", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:167911/Name", "hash": "808dd86cebcb", "vi": "Nếu có ai hỏi, cứ bảo là món ăn ngoại quốc.", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:167911/Name", "hash": "808dd86cebcb", "vi": "Nếu có ai hỏi, cứ bảo là món ngoại quốc", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:167911/Teaser", "hash": "6bc231436129", "vi": "Thủy thủ đoàn sẽ chấp nhận...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:168213/Description", "hash": "595a25d66af2", "vi": "Địa chỉ trên thùng là gì nhỉ? Cung Điện Đóng Cửa à? Nghĩ lại thì cũng chẳng quan trọng.", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:168213/Name", "hash": "042f091b333b", "vi": "Giờ là chuyện của người khác rồi", "status": "final", "note": ""}

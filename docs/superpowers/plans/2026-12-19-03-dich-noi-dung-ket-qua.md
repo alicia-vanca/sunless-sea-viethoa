@@ -75,6 +75,12 @@ Số mục và từ dưới đây tính lũy kế từ sau G2. Cột câu trùng
 - Đã sửa 140 mục trong 12 lô, gồm 118 mục có dấu nháy cong. Đối chiếu các tên Cá Mập Bị Trói, Con Kênh, Nghệ Thuật Đổi Hình, Quán Cà Phê Ferstel và hai câu mồi chỉ đường đến chỗ Người Thừa Kế Cladery. Kiểm riêng các khóa sửa không có lỗi.
 - Trong 12 nhóm câu trùng, đã thống nhất hai cặp dấu nháy, đoạn tả máu ánh lân tinh và câu mồi ở 153584. Ngoài sáu nhóm khác nhau có chủ ý ở mốc 70, lựa chọn 140724 nói về con tàu còn 137100 nói về một người. Dòng mồi 144201 rút gọn mô tả của chính kết quả đó.
 
+### Mốc 100
+
+- Đối chiếu bản lưu ở `ab9e6e2` với mốc G2, đủ 19.893 khóa và 354.336 từ nguồn. Không có lỗi kỹ thuật, khóa lỗi thời hay câu mồi dài. Hai cảnh báo tiếng Anh vẫn là chữ “to” ở 155184 và 152314.
+- Trong 5.328 lượt cảnh báo thuật ngữ, 4.911 lượt khớp các quyết định trước. Xét thêm 417 lượt trên 285 khóa, gồm 37 liên từ chỉ thời gian, 287 lượt nghĩa thường và 93 lượt cần xem riêng. Đã sửa tên kho cất hàng, Con Kênh, loại tàu chở thuê, bánh nướng xốp, nấm bolet, thợ nấm và tên Người Học Việc Bền Bỉ. Thi Hào trong giấc mơ là Thi Hào Một Thuở.
+- Trong 11 nhóm câu trùng, đã thống nhất tiêu đề hai kết quả 167911 và 167913. Giữ khác biệt giữa việc tìm thú tiêu khiển ở 180643 và cố tình đánh lạc hướng ở 259032. Câu mồi 187748 rút gọn động tác với tay về phía hộp. Tám nhóm còn lại giữ cách xử lý đã ghi ở các mốc trước.
+
 ## Kiểm tra trong game
 
 Ở bản thử đến lô 12, đã đối chiếu 1.734 mục đã duyệt với bản cài và mở bản lưu ở Tháp Thợ Săn. Ở độ phân giải 1920 × 1080, sáu chức vụ, tiêu đề nhóm trong nhật ký, mô tả Hoài Bão và Dặn Dò Thuyền Trưởng đều hiện đủ dấu, không tràn khung. Một số nhãn cố định như tên thẻ vẫn còn tiếng Anh. Bốn tệp lưu và thiết lập giữ nguyên mã băm sau lần thử này.
