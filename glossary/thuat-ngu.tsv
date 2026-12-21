@@ -351,7 +351,7 @@ Fading Haruspex	Thầy Bói Phai Mờ	nhan-vat	Thầy bói đang mờ dần XUNG
 King Gracegnaw	Vua Gracegnaw	nhan-vat	Vua của Vương quốc Cavia trên Đảo Pigmote. Tước hiệu + tên (4.1)	approved	
 Fair King	Vua Mỹ Lệ	nhan-vat	Vị vua tiên ở Triều Đình Wildweald. "Fair" lấy nghĩa đẹp (cổ) XUNG-HO: Vua Mỹ Lệ tự xưng ta, gọi thuyền trưởng là ngài, kể: nhà vua hoặc ngài	approved	
 Wildweald Court	Triều Đình Wildweald	phe	Triều đình tiên của Vua Mỹ Lệ. Wildweald là từ ghép cổ, giữ	approved	
-Dark-Spectacled Admiral	Đô Đốc Đeo Kính Đen	nhan-vat	Vị đô đốc giao việc ở Bộ Hải Quân	approved	
+Dark-Spectacled Admiral	Đô Đốc Đeo Kính Đen	nhan-vat	Vị đô đốc giao việc ở Bộ Hải Quân. XUNG-HO: xưng tôi, gọi thuyền trưởng, lời kể dùng ông ta.	approved
 Maybe's Daughter	Con Gái Maybe	nhan-vat	Con gái của người tên Maybe (đi tìm mẹ ở Whither). Coi Maybe là tên người, giữ (4.3); cùng cách xử lý với Nobody's Daughter (Con Gái Nobody) để cặp tên song song XUNG-HO: Con Gái Maybe xưng tôi, gọi thuyền trưởng, lời kể dùng cô ta.	approved	
 Nobody's Daughter	Con Gái Nobody	nhan-vat	Người tình bí ẩn có thể gặp (quality 115757); tên song song với Maybe's Daughter, coi Nobody là tên người như Maybe (4.3). XUNG-HO: Con Gái Nobody xưng tôi, gọi thuyền trưởng, lời kể dùng cô ta.	approved	
 Your Father's Bones	Hài Cốt Người Cha	khai-niem	Hoài Bão tìm hài cốt cha thuyền trưởng, tiền tố quality "Your Father's Bones: ...". Bỏ "your"	approved	
@@ -1840,3 +1840,17 @@ The Man in the Well	Người Trong Giếng	nhan-vat	Tên bài hát dân gian v�
 Custodial Chef	Đầu Bếp Trông Kho	nhan-vat	Đầu Bếp Trông Kho xưng ta, gọi dân đảo là các anh chị em, lời kể dùng hắn.	approved	
 Recalcitrant Lookout	Lính Gác Bướng Bỉnh	nhan-vat	Lính Gác Bướng Bỉnh, mất trong cuộc truy đuổi.	approved	
 Fruits of the Zee	Sản Vật Biển	khai-niem	Tên lễ hội Sản Vật Biển, dùng thống nhất trong các nhánh.	approved	
+Deputy Recorder	Phó Văn Thư	chuc-danh	Viên chức Phòng Khảo Sát mở tủ rượu sau khi nghe chuyện về Khả Hãn.	approved
+Mansion's Pyre	Giàn Hỏa Dinh Thự	dia-danh	Địa danh ở London, gần văn phòng Đô Đốc Đeo Kính Đen.	approved
+Court Eternal	Triều Đình Bất Tận	dia-danh	Một tên cũ của Triều Đình Wildweald trong hồ sơ Bộ Hải Quân.	approved
+Amaranthine Palace	Cung Điện Trường Tồn	dia-danh	Tên của Triều Đình Wildweald sau thời mang tên Triều Đình Bất Tận.	approved
+Soulharbour	Bến Linh Hồn	dia-danh	Một tên cũ của Triều Đình Wildweald, sau Cung Điện Trường Tồn.	approved
+Station Six	Trạm Sáu	dia-danh	Cách viên chức Phòng Khảo Sát gọi Aigul khi nhận Báo Cáo Cảng.	approved
+Agent	Đặc Vụ	chuc-danh	Dùng khi viết hoa để chỉ người của Nhà Ngoại Giao giúp lập hoặc mở rộng Mạng Lưới. Trong lời kể thông thường dùng theo ngữ cảnh.	approved
+The Sapphire Affair	Vụ Lam Ngọc	khai-niem	Vụ việc Nhà Ngoại Giao nhắc đến khi được mời gia nhập Bộ Bảy Chống Nidah.	approved
+Cliency Act	Đạo Luật Chư Hầu	khai-niem	Đạo luật Quốc Hội thông qua để London nhận sự bảo hộ của Hãn Quốc.	approved
+The Great Light	Ánh Sáng Vĩ Đại	khai-niem	Đối tượng được thờ phụng trong các nhà thờ khi Tân Trình Tự nắm quyền. Chỉ áp dụng cho danh xưng viết hoa.	approved
+Murgatroyd's Inestimable Frontier Supplies	Lương Thực Tiền Tuyến Vô Giá của Murgatroyd	vat-pham	Nhãn hàng Nữ Lái Tàu Sắc Sảo rao đùa trong thị kiến ở Hoang Vực Trên Cao.	approved	
+Prim Lady	Quý Bà Chỉnh Tề	nhan-vat	Người tù ngồi thẳng lưng trong ngục Dahut. XUNG-HO: xưng tôi, gọi thuyền trưởng, lời kể dùng bà.	approved	
+Primly Dressed Lady	Quý Bà Chỉnh Tề	nhan-vat	Cùng người tù ở Dahut được gọi là Prim Lady.	approved	
+Nomen	Nomen	phe	Dân tộc được nhắc đến trong chuyện nặn hình người bằng tuyết ở Chân Trời Khát Khao. Dùng người Nomen trong lời kể.	approved	
