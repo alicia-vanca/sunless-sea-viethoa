@@ -101,6 +101,11 @@ Số mục và từ dưới đây tính lũy kế từ sau G2. Cột câu trùng
 - Bản lưu có 25.830 khóa và 465.090 từ nguồn. Không có lỗi kỹ thuật, mục lỗi thời hay câu mồi quá dài. Đã đọc thêm 582 lượt cảnh báo thuật ngữ trên 337 trường có nội dung hoặc cách đối chiếu mới.
 - Khôi phục hai câu bị lược ở 159503 về lũ cá sấu hai đầu rút lui và việc không ai bị thương. Sửa lời xác nhận tên, cách gặng hỏi, lớp lót trong ổ và lời kể về đám rước. Giữ “Zhuyện Biển” theo cách chơi chữ đã duyệt. Cảnh bị ong đốt đã được sửa riêng cùng Dơi Biển. Đã sửa 19 trường trong 14 lô và kiểm lại từng lô.
 
+### Mốc 150
+
+- Bản lưu có 26.349 khóa và 474.253 từ nguồn. Không có lỗi kỹ thuật, mục lỗi thời hay câu mồi quá dài. Đã đọc thêm 177 lượt cảnh báo thuật ngữ trên 126 trường có nội dung hoặc cách đối chiếu mới.
+- Rà động tác cúi chào của Sư Tử và lời thì thầm bên lễ vật. Đối chiếu ba nhánh Low Barnet, giữ lời ngập ngừng về tư cách giáo sĩ và chi tiết bộ âu phục được cắt may khéo. Đã sửa 8 trường trong 3 lô và kiểm lại từng lô.
+
 ## Kiểm tra trong game
 
 Ở bản thử đến lô 12, đã đối chiếu 1.734 mục đã duyệt với bản cài và mở bản lưu ở Tháp Thợ Săn. Ở độ phân giải 1920 × 1080, sáu chức vụ, tiêu đề nhóm trong nhật ký, mô tả Hoài Bão và Dặn Dò Thuyền Trưởng đều hiện đủ dấu, không tràn khung. Một số nhãn cố định như tên thẻ vẫn còn tiếng Anh. Bốn tệp lưu và thiết lập giữ nguyên mã băm sau lần thử này.
