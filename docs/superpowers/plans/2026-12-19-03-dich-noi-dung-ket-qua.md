@@ -111,6 +111,11 @@ Số mục và từ dưới đây tính lũy kế từ sau G2. Cột câu trùng
 - Bản lưu có 26.479 khóa và 476.317 từ nguồn. Không có lỗi kỹ thuật, mục lỗi thời hay câu mồi quá dài. Đã đọc thêm 172 lượt cảnh báo thuật ngữ trên 102 trường có nội dung hoặc cách đối chiếu mới.
 - Thống nhất chức danh Tư Tế ở các nghi lễ Nhà Nguyện Ánh Sáng. Giữ tên riêng Thầy Tu Tươi Cười khi xác định rõ nhân vật. So các nhánh lặp của Chủ Tiệm Thuốc Lá Cau Có, Arik, bác sĩ, Kẻ Tắt Nến và Máy Trưởng. Những câu ngắn như “Kia kìa!” được xét theo từng tình huống. Đã sửa 35 trường trong 14 lô và kiểm lại từng lô.
 
+### Mốc 170
+
+- Bản lưu có 26.922 khóa và 484.310 từ nguồn. Không có lỗi kỹ thuật, mục lỗi thời hay câu mồi quá dài. Đã đọc thêm 126 lượt cảnh báo thuật ngữ trên 89 trường có nội dung hoặc cách đối chiếu mới.
+- Đối chiếu bốn nhánh ngọn lửa trong đèn tàu và tiếng kêu của thủy thủ với tên lửa Thánh Brendan. Sửa lời kể về nhà thờ Low Barnet, bệnh cháy hồn, mẩu tin của Vị Khách Đeo Kính và những mảnh xương được trưng bày. Giữ chi tiết đánh vào đầu Nhà Sư trong câu mồi ngắn. Đã sửa 11 trường trong 5 lô và kiểm lại từng lô.
+
 ## Kiểm tra trong game
 
 Ở bản thử đến lô 12, đã đối chiếu 1.734 mục đã duyệt với bản cài và mở bản lưu ở Tháp Thợ Săn. Ở độ phân giải 1920 × 1080, sáu chức vụ, tiêu đề nhóm trong nhật ký, mô tả Hoài Bão và Dặn Dò Thuyền Trưởng đều hiện đủ dấu, không tràn khung. Một số nhãn cố định như tên thẻ vẫn còn tiếng Anh. Bốn tệp lưu và thiết lập giữ nguyên mã băm sau lần thử này.

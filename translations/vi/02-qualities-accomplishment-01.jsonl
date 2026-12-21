@@ -95,7 +95,7 @@
 {"key": "qualities/root:115187/Description", "hash": "e51cb2fb2be7", "vi": "Một chiếc chặn giấy hình quái vật biển, chạm trổ tinh xảo từ Ngà U Minh. [Một thuyền trưởng đời trước trong dòng họ bạn hóa ra là con của quái vật biển]", "status": "final", "note": ""}
 {"key": "qualities/root:115187/Name", "hash": "ea697e99013f", "vi": "Kỷ Vật: Tượng Thủy Quái", "status": "final", "note": ""}
 {"key": "qualities/root:115188/ChangeDescriptionText", "hash": "928cb798e659", "vi": "1|Nay bạn có Kỷ Vật: Dao San Hô Vỡ Nát.", "status": "final", "note": ""}
-{"key": "qualities/root:115188/Description", "hash": "a1f72efdfef3", "vi": "Những mảnh vỡ ấy, niềm kiêu hãnh của chủ nhân, được bày trên một tấm bảng sơn mài. [Một thuyền trưởng đời trước trong dòng họ bạn đã tìm thấy xương ở Lâu Đài Kẻ Ăn Vua]", "status": "final", "note": ""}
+{"key": "qualities/root:115188/Description", "hash": "a1f72efdfef3", "vi": "Những mảnh vỡ được bày trang trọng trên một tấm bảng sơn mài. [Một thuyền trưởng đời trước trong dòng họ bạn đã tìm thấy xương ở Lâu Đài Kẻ Ăn Vua]", "status": "final", "note": ""}
 {"key": "qualities/root:115188/Name", "hash": "7deafee2695c", "vi": "Kỷ Vật: Dao San Hô Vỡ Nát", "status": "final", "note": ""}
 {"key": "qualities/root:115189/ChangeDescriptionText", "hash": "65532ba50dd7", "vi": "1|Nay bạn có Kỷ Vật: Bội Tinh Truy Tặng.", "status": "final", "note": ""}
 {"key": "qualities/root:115189/Description", "hash": "d64a6cc11d69", "vi": "Hội Người Đi Biển đã đứng ra quyên tiền đúc tấm bội tinh này. [Một thuyền trưởng đời trước trong dòng họ bạn đã biết chuyện cha mình hy sinh để cứu thủy thủ đoàn.]", "status": "final", "note": "CHOI-CHU: giữ tên hội trang trọng, bỏ lối thay phụ âm bằng chữ z theo quy ước về người đi biển."}
