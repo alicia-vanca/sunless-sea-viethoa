@@ -1,0 +1,8 @@
+{"key": "events/ChildBranches:167672/Description", "hash": "e19699eaa3e4", "vi": "Đã từng là một con tàu ra trò. Lấy được gì thì lấy rồi đi tiếp.", "status": "final", "note": ""}
+{"key": "events/ChildBranches:167672/Name", "hash": "f22cfc1622f1", "vi": "Đánh đắm tàu", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:214579/Description", "hash": "303fe1883081", "vi": "Có thứ gì ở cuối khoang hàng kìa...", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:214579/Name", "hash": "b0c0b74c5c49", "vi": "Cái gì đây?", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:214579/Teaser", "hash": "303fe1883081", "vi": "Có thứ gì ở cuối khoang hàng kìa...", "status": "final", "note": ""}
+{"key": "events/root:214576/Description", "hash": "1808ebfd269d", "vi": "Tàu đã về tay bạn! Bạn định làm gì với nó?", "status": "final", "note": ""}
+{"key": "events/root:214576/Name", "hash": "51e2967199ee", "vi": "Đã đánh bại một tàu lớp Alcaeus", "status": "final", "note": ""}
+{"key": "events/root:214576/Teaser", "hash": "9aff31fbcf08", "vi": "Tàu đã về tay bạn! - ", "status": "final", "note": ""}
