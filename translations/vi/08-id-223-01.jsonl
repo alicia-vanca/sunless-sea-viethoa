@@ -1,0 +1,48 @@
+{"key": "events/ChildBranches:173292/Description", "hash": "9edc6d4d9866", "vi": "Tên cổ điển chẳng bao giờ lỗi thời.", "status": "final", "note": ""}
+{"key": "events/ChildBranches:173292/Name", "hash": "02be5d637f78", "vi": "Chione", "status": "final", "note": "GIU-NGUYEN"}
+{"key": "events/ChildBranches:173293/Description", "hash": "f1eee93c30e4", "vi": "Chưa ra dáng người khổng lồ băng giá lắm, nhưng lớn lên thì biết đâu.", "status": "final", "note": ""}
+{"key": "events/ChildBranches:173293/Name", "hash": "479c52ab9ee2", "vi": "Loki", "status": "final", "note": "GIU-NGUYEN"}
+{"key": "events/ChildBranches:173294/Description", "hash": "a2d61501031b", "vi": "Cái tên hợp với đứa con của gió Phương Bắc.", "status": "final", "note": ""}
+{"key": "events/ChildBranches:173294/Name", "hash": "d77260ffa1b8", "vi": "Boreas", "status": "final", "note": "GIU-NGUYEN"}
+{"key": "events/ChildBranches:173295/Description", "hash": "8eab933172fa", "vi": "Một cái tên rất hợp mùa.", "status": "final", "note": ""}
+{"key": "events/ChildBranches:173295/Name", "hash": "24615d93d230", "vi": "Winter", "status": "final", "note": "GIU-NGUYEN"}
+{"key": "events/ChildBranches:173536/Description", "hash": "91ad70b16683", "vi": "Nàng công chúa tuyết trong một câu chuyện bạn từng đọc.", "status": "final", "note": ""}
+{"key": "events/ChildBranches:173536/Name", "hash": "03615d40b117", "vi": "Snegurochka", "status": "final", "note": "GIU-NGUYEN"}
+{"key": "events/ChildBranches:173537/Description", "hash": "ef239d65e80f", "vi": "Một cái tên hay cho mọi dịp.", "status": "final", "note": ""}
+{"key": "events/ChildBranches:173537/Name", "hash": "c9c7dc2b9e1d", "vi": "Elliot", "status": "final", "note": "GIU-NGUYEN"}
+{"key": "events/ChildBranches:173538/Description", "hash": "b459915d7b30", "vi": "Một cái tên hay cho sinh mệnh bắt đầu như một đóa hoa đỏ.", "status": "final", "note": ""}
+{"key": "events/ChildBranches:173538/Name", "hash": "51ad0eae3f66", "vi": "Rose", "status": "final", "note": "GIU-NGUYEN"}
+{"key": "events/ChildBranches:173836/Description", "hash": "0203a05b8862", "vi": "Nó nhớ quãng đời lang thang trên phố London ư?", "status": "final", "note": ""}
+{"key": "events/ChildBranches:173836/Name", "hash": "5e10eb249e0f", "vi": "Hỏi Đứa Trẻ Tuyết về quê nhà", "status": "final", "note": ""}
+{"key": "events/ChildBranches:173837/Description", "hash": "e5d892679245", "vi": "Đó không phải chuyện bạn cần bận tâm.", "status": "final", "note": ""}
+{"key": "events/ChildBranches:173837/Name", "hash": "bdf044d1755c", "vi": "Để nó lại đây", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:223613/Description", "hash": "3a45d01d392f", "vi": "Bạn đưa tay nắm lấy bàn tay lạnh buốt của nó, bỏ lại Mãnh Thú Đỏ Thẫm phía sau.", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:223613/Name", "hash": "7564912d54e4", "vi": "Chione mỉm cười. \"Em thích cái tên đó!\"", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:223613/Teaser", "hash": "9d7d80cc7b24", "vi": "Bạn nắm bàn tay lạnh buốt của nó, bỏ Mãnh Thú Đỏ Thẫm lại...", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:223614/Description", "hash": "3a45d01d392f", "vi": "Bạn đưa tay nắm lấy bàn tay lạnh buốt của nó, bỏ lại Mãnh Thú Đỏ Thẫm phía sau.", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:223614/Name", "hash": "00ff030b15ad", "vi": "Loki nhếch mép. \"Vậy thì em tên đó!\"", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:223614/Teaser", "hash": "9d7d80cc7b24", "vi": "Bạn nắm bàn tay lạnh buốt của nó, bỏ Mãnh Thú Đỏ Thẫm lại...", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:223615/Description", "hash": "3a45d01d392f", "vi": "Bạn đưa tay nắm lấy bàn tay lạnh buốt của nó, bỏ lại Mãnh Thú Đỏ Thẫm phía sau.", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:223615/Name", "hash": "931803b46738", "vi": "Boreas cười tươi. \"Được thôi.\"", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:223615/Teaser", "hash": "9d7d80cc7b24", "vi": "Bạn nắm bàn tay lạnh buốt của nó, bỏ Mãnh Thú Đỏ Thẫm lại...", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:223616/Description", "hash": "3a45d01d392f", "vi": "Bạn đưa tay nắm lấy bàn tay lạnh buốt của nó, bỏ lại Mãnh Thú Đỏ Thẫm phía sau.", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:223616/Name", "hash": "4b921d295391", "vi": "Winter cười hớn hở. \"Em thích cái tên đó!\"", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:223616/Teaser", "hash": "9d7d80cc7b24", "vi": "Bạn nắm bàn tay lạnh buốt của nó, bỏ Mãnh Thú Đỏ Thẫm lại...", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:223919/Description", "hash": "3a45d01d392f", "vi": "Bạn đưa tay nắm lấy bàn tay lạnh buốt của nó, bỏ lại Mãnh Thú Đỏ Thẫm phía sau.", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:223919/Name", "hash": "88e5a37f71b4", "vi": "Snegurochka ngẫm nghĩ. \"Em thích cái tên này!\"", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:223919/Teaser", "hash": "9d7d80cc7b24", "vi": "Bạn nắm bàn tay lạnh buốt của nó, bỏ Mãnh Thú Đỏ Thẫm lại...", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:223920/Description", "hash": "3a45d01d392f", "vi": "Bạn đưa tay nắm lấy bàn tay lạnh buốt của nó, bỏ lại Mãnh Thú Đỏ Thẫm phía sau.", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:223920/Name", "hash": "769390678be6", "vi": "Elliot ngẩng cao đầu. \"Tên đó hay lắm.\"", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:223920/Teaser", "hash": "9d7d80cc7b24", "vi": "Bạn nắm bàn tay lạnh buốt của nó, bỏ Mãnh Thú Đỏ Thẫm lại...", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:223921/Description", "hash": "3a45d01d392f", "vi": "Bạn đưa tay nắm lấy bàn tay lạnh buốt của nó, bỏ lại Mãnh Thú Đỏ Thẫm phía sau.", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:223921/Name", "hash": "f8c9dfa323d5", "vi": "Rose cười tươi. \"Tên đẹp thật. Em thích!\"", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:223921/Teaser", "hash": "9d7d80cc7b24", "vi": "Bạn nắm bàn tay lạnh buốt của nó, bỏ Mãnh Thú Đỏ Thẫm lại...", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:224383/Description", "hash": "a4683abfb689", "vi": "\"London? London! Đúng rồi! Em muốn chơi trên mái nhà, nhưng chuyện đó làm mẹ khóc. Mẹ hay khóc lắm, nhưng mẹ bảo lỗi không phải tại em. Mẹ sẽ lo mất. Khoan - thuyền trưởng không phải quỷ đấy chứ? Mẹ bảo em phải coi chừng quỷ.\" Nó ngửi ngửi bạn với vẻ nghi ngờ. \"Không. Không có mùi trứng. Thuyền trưởng đưa em về nhà được chứ? Em vẫn luôn muốn đi biển.\"\r\n\r\nĐứa Trẻ Tuyết ngước nhìn bạn. Nó chẳng chiếm bao nhiêu chỗ đâu. Có điều, nó cũng cần một cái tên, ít ra là cho tới khi nhớ ra trước kia mình từng có tên hay không.", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:224383/Name", "hash": "213ee1ad9753", "vi": "Một ký ức xa xăm", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:224383/Teaser", "hash": "9767572135b2", "vi": "\"London?", "status": "final", "note": "GIU-NGUYEN"}
+{"key": "events/DefaultEvent:224384/Description", "hash": "fbe48e2198b8", "vi": "Nó tì cằm lên gối, nhìn đăm đăm Mãnh Thú Đỏ Thẫm của Mùa Đông. Nếu bạn không làm gì, chắc chắn Ngài Bao Tải sẽ ra tay khi xong việc.", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:224384/Name", "hash": "4deeac720b11", "vi": "Mắt Đứa Trẻ Tuyết cụp xuống", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:224384/Teaser", "hash": "99a1f0145749", "vi": "Nó tì cằm lên gối, nhìn đăm đăm Mãnh Thú Đỏ Thẫm của Mùa Đông...", "status": "final", "note": ""}
+{"key": "events/root:223608/Description", "hash": "d8059785fd04", "vi": "Nó ngước nhìn bạn, sợ hãi, run rẩy dù chẳng phải vì lạnh. Máu bạn vằn đỏ trong lớp băng của nó. \"B-bây giờ thuyền trưởng đưa em về nhà ạ?\"", "status": "final", "note": ""}
+{"key": "events/root:223608/Name", "hash": "12dfb2edc411", "vi": "Đứa Trẻ Tuyết", "status": "final", "note": ""}
+{"key": "events/root:223608/Teaser", "hash": "e87426ce1f2f", "vi": "Nó ngước nhìn bạn, sợ hãi, run rẩy chẳng phải vì lạnh...", "status": "final", "note": ""}
