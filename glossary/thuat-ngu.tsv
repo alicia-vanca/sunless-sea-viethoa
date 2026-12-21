@@ -408,7 +408,7 @@ zider	rượu záo	vat-pham	Rượu táo của Đảo Thịt Cừu. Giữ trò �
 zong	khúc za	khai-niem	Dạng chơi chữ của song. Dùng "khúc za" thay "khúc ca" và ghi CHOI-CHU.	approved	
 Zong of the Zee	Khúc Za Biển Cả	vat-pham	Trường ca về biển do thuyền trưởng viết. Dùng "Khúc Za" để giữ cách chơi chữ của zong.	approved	
 zonar	máy zò âm	vat-pham	Máy dò âm của tàu ngầm. Dùng "máy zò âm" khi gốc chèn z và ghi CHOI-CHU.	approved	
-Old Zailors	Lão Thủy Thủ	phe	Tên nhóm thủy thủ già ngồi thiền ở một thành dưới nước. Viết hoa như tên riêng.	approved	
+Old Zailors	Lão Thủy Thủ	phe	Tên nhóm thủy thủ già ngồi thiền ở một thành dưới nước. Viết hoa như tên riêng. XUNG-HO: Lão Thủy Thủ trẻ nhất tự xưng tôi, gọi thuyền trưởng là thuyền trưởng, kể: ông lão	approved	
 Sunless Sea	Sunless Sea	giao-dien	Tên trò chơi, tiền tố một số quality. Giữ nguyên	approved	
 Souls	Linh Hồn	vat-pham	Hàng hoá linh hồn (Crate of Human Souls → Thùng Linh Hồn Người). Chỉ áp khi viết hoa là hàng hoá Trong hai tên thùng hàng chưa đóng dấu (109679, 112904), dùng Hồn để giữ đủ loại hàng và tình trạng hải quan.	approved	
 Romantic Literature	Văn Chương Lãng Mạn	vat-pham	Sách truyện tình, hàng bị Bộ Thuần Phong Mỹ Tục để ý	approved	
@@ -1998,3 +1998,4 @@ laudanum	cồn thuốc phiện	vat-pham	Dung dịch thuốc phiện pha cồn, �
 shell-hull	lớp vỏ ngoài thân tàu	khai-niem	Lớp vỏ tàu bung ra nhờ cần gạt cạnh bánh lái.	approved	
 zea-coal	than biển	vat-pham	Than biển thu ở thuộc địa. Cách viết zea-coal là lối chơi chữ của nguyên bản.	approved	
 Very Angry Dream-Snakes	Rắn Mộng Rất Giận Dữ	sinh-vat	Những con rắn trong hộp do lỗi trò chơi, được nhắc trong sự kiện hoàn tiền.	approved	
+Gant Pool	Hồ Gant	dia-danh	Hồ trong trái tim ở Gant Pole. Trong mô tả màu sắc vẫn dùng gant.	approved	
