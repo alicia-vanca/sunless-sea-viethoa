@@ -86,6 +86,11 @@ Số mục và từ dưới đây tính lũy kế từ sau G2. Cột câu trùng
 - Bản lưu có 22.297 khóa và 397.928 từ nguồn. Không có lỗi kỹ thuật, mục lỗi thời hay câu mồi quá dài. Đã đọc thêm 1190 lượt cảnh báo thuật ngữ trên 787 trường có nội dung hoặc cách đối chiếu mới.
 - Sửa công suất máy, Báo Cáo Cảng Tường Tận, quan khỉ, nghề thợ lặn Nook, tên Lorenzo và hai nút thả Blemmigan vào Undercrow. Giữ tên Con Gái Maybe. “Yên Bình” tả cảnh trên vách đá ở Đảo Thịt Cừu, không chỉ địa danh trên hải đồ. Các nhánh có cùng yêu cầu mười điều quan sát được xử lý chung ở mốc 130. Đã sửa 18 trường trong 12 lô và kiểm lại từng lô.
 
+### Mốc 120
+
+- Bản lưu có 23.805 khóa và 425.763 từ nguồn. Không có lỗi kỹ thuật, mục lỗi thời hay câu mồi quá dài. Đã đọc thêm 539 lượt cảnh báo thuật ngữ trên 374 trường có nội dung hoặc cách đối chiếu mới.
+- Đối chiếu người của Nhà Ngoại Giao với tên Đặc Vụ, câu nói về cơ hội thoát thân, cách gọi Đế chế của những Bàn tay và hai trường lèn băng quanh giường đứa trẻ tuyết. Giữ chữ thường khi nhắc chung đến hai đế quốc đối địch. Đã sửa 7 trường trong 4 lô và kiểm lại từng lô.
+
 ## Kiểm tra trong game
 
 Ở bản thử đến lô 12, đã đối chiếu 1.734 mục đã duyệt với bản cài và mở bản lưu ở Tháp Thợ Săn. Ở độ phân giải 1920 × 1080, sáu chức vụ, tiêu đề nhóm trong nhật ký, mô tả Hoài Bão và Dặn Dò Thuyền Trưởng đều hiện đủ dấu, không tràn khung. Một số nhãn cố định như tên thẻ vẫn còn tiếng Anh. Bốn tệp lưu và thiết lập giữ nguyên mã băm sau lần thử này.
