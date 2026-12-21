@@ -4,7 +4,7 @@
 {"key": "events/ChildBranches:131532/Name", "hash": "f47dc0c0711b", "vi": "Bỏ Chạy!", "status": "final", "note": ""}
 {"key": "events/ChildBranches:131537/Description", "hash": "49df2c93792d", "vi": "Bọn bất lương này đã cướp được của báu gì?", "status": "final", "note": ""}
 {"key": "events/ChildBranches:131537/Name", "hash": "169f6c908a54", "vi": "Khám xét khoang hàng", "status": "final", "note": ""}
-{"key": "events/ChildBranches:131991/Description", "hash": "8c85a66f441b", "vi": "Nếu đã góp nhặt ít nhất 10 điều quan sát, có lẽ bạn sẽ học được điều gì đó...", "status": "final", "note": ""}
+{"key": "events/ChildBranches:131991/Description", "hash": "8c85a66f441b", "vi": "Nếu đã thu thập ít nhất 10 điều quan sát, bạn có thể học được điều gì đó...", "status": "final", "note": ""}
 {"key": "events/ChildBranches:131991/Name", "hash": "d387c62ec6f1", "vi": "Ghi lại những điều quan sát được", "status": "final", "note": ""}
 {"key": "events/ChildBranches:132102/Description", "hash": "0ea82f2c9ebe", "vi": "Một, hai - sáu, bảy, tám - một đám hình thù như xác ướp, da khô quắt, miệng há hốc, ùn ùn tràn ra từ các kẽ nứt. Những cánh tay chân cong queo vươn về phía bạn.", "status": "final", "note": ""}
 {"key": "events/ChildBranches:132102/Name", "hash": "cc52a061c87c", "vi": "Chống trả cuộc tập kích cuồng loạn", "status": "final", "note": ""}
@@ -43,7 +43,7 @@
 {"key": "events/DefaultEvent:155007/Description", "hash": "611f621ec4ae", "vi": "Chúng tới rồi! Đại bác gầm vang. Những chiến binh bằng đất sét đầy sẹo, mỗi tay cầm một thanh kiếm cong.", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:155007/Name", "hash": "7d9f0139a20a", "vi": "Quá gần", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:155007/Teaser", "hash": "2fb7b8c16cac", "vi": "Chúng tới rồi! - ", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:155743/Description", "hash": "9f3ed17d79a5", "vi": "Một Người Chưa Hoàn Thiện thiếu một thứ mà những Người Đất Sét khác cũng thiếu. Mỗi kẻ thù vừa rồi của bạn thiếu thứ gì? Một con mắt. Một bàn tay. Lòng thương xót. Tính vâng lời. Nỗi sợ. Cảm giác đau. Một cái bóng. Óc biết chừng mực. Từng ấy đủ làm đề tài bàn triết học, hoặc bàn chiến thuật.", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:155743/Description", "hash": "9f3ed17d79a5", "vi": "Người Chưa Hoàn Thiện thiếu một thứ mà những Người Đất Sét khác cũng thiếu. Mỗi kẻ thù vừa rồi của bạn thiếu thứ gì? Một con mắt. Một bàn tay. Lòng thương xót. Tính vâng lời. Nỗi sợ. Cảm giác đau. Một cái bóng. Óc biết chừng mực. Từng ấy đủ làm đề tài bàn triết học, hoặc bàn chiến thuật.", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:155743/Name", "hash": "4aa72a6a0f3e", "vi": "Trăm điều thiếu khuyết", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:155743/Teaser", "hash": "176562cf0789", "vi": "Người Chưa Hoàn Thiện cũng thiếu thứ Người Đất Sét khác thiếu...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:155889/Description", "hash": "1c77e728e849", "vi": "Thủy thủ đoàn tan tác. Những tàn dư bọc da này không mạnh, nhưng bám riết khủng khiếp. Chúng chưa hẳn đã chết - chỉ là ký ức nửa sống, tồn tại nhờ phản xạ và lòng căm hận. Lùi lại. Lùi lại!", "status": "final", "note": ""}
@@ -85,7 +85,7 @@
 {"key": "events/DefaultEvent:156419/Teaser", "hash": "1f56c00115ad", "vi": "Những cái xác bên gốc thạch nhũ vẫn còn đó, nhưng tư thế đã khác...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:156526/Description", "hash": "2049bafc92cd", "vi": "Có lẽ bạn sẽ tìm được thứ cần thiết ở đâu đó trên biển - nếu còn về được Tu Viện nguyên vẹn, đầu óc tỉnh táo.", "status": "final", "note": "CHOI-CHU: chuyển cặp từ biến âm thành lời bình nguyên vẹn, đầu óc tỉnh táo"}
 {"key": "events/DefaultEvent:156526/Name", "hash": "420ca8a7b076", "vi": "Trở vào đường hầm ngoằn ngoèo", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:156526/Teaser", "hash": "988024fbef94", "vi": "Có lẽ bạn sẽ tìm được thứ cần trên biển...", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:156526/Teaser", "hash": "988024fbef94", "vi": "Có lẽ ngoài biển có thứ bạn cần - nếu còn về được Tu Viện...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:156528/Description", "hash": "0740b029f0d6", "vi": " - nhưng bạn vẫn thoát ra còn sống.", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:156528/Teaser", "hash": "22e3e73b86b2", "vi": " - nhưng bạn vẫn thoát ra còn sống...", "status": "final", "note": ""}
 {"key": "events/SuccessEvent:155011/Description", "hash": "56be01056fcb", "vi": "Khoảng cách giữa tàu bạn và chúng ngày một nới rộng. Một phần tám dặm. Một phần tư dặm. Nửa dặm. Sắp thoát rồi!", "status": "final", "note": ""}

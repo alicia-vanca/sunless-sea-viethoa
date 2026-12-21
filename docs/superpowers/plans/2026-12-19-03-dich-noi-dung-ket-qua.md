@@ -91,6 +91,11 @@ Số mục và từ dưới đây tính lũy kế từ sau G2. Cột câu trùng
 - Bản lưu có 23.805 khóa và 425.763 từ nguồn. Không có lỗi kỹ thuật, mục lỗi thời hay câu mồi quá dài. Đã đọc thêm 539 lượt cảnh báo thuật ngữ trên 374 trường có nội dung hoặc cách đối chiếu mới.
 - Đối chiếu người của Nhà Ngoại Giao với tên Đặc Vụ, câu nói về cơ hội thoát thân, cách gọi Đế chế của những Bàn tay và hai trường lèn băng quanh giường đứa trẻ tuyết. Giữ chữ thường khi nhắc chung đến hai đế quốc đối địch. Đã sửa 7 trường trong 4 lô và kiểm lại từng lô.
 
+### Mốc 130
+
+- Bản lưu có 25.132 khóa và 452.575 từ nguồn. Không có lỗi kỹ thuật, mục lỗi thời hay câu mồi quá dài. Đã đọc thêm 656 lượt cảnh báo thuật ngữ trên 416 trường có nội dung hoặc cách đối chiếu mới.
+- Kiểm các biển chỉ đường, Năm Ngọn Tháp, Gương Chính, ngày về thăm con, lời Tay Đấm Mù và các nhánh thu thập điều quan sát. Đối chiếu các bản trùng khi đi lên khỏi Hàm Ngoác. Giữ hai cách diễn đạt ở 139575 do hai nhánh lần lượt nhắc tới tiền xu và cuộn giấy. Đã sửa 36 trường trong 15 lô và kiểm lại từng lô.
+
 ## Kiểm tra trong game
 
 Ở bản thử đến lô 12, đã đối chiếu 1.734 mục đã duyệt với bản cài và mở bản lưu ở Tháp Thợ Săn. Ở độ phân giải 1920 × 1080, sáu chức vụ, tiêu đề nhóm trong nhật ký, mô tả Hoài Bão và Dặn Dò Thuyền Trưởng đều hiện đủ dấu, không tràn khung. Một số nhãn cố định như tên thẻ vẫn còn tiếng Anh. Bốn tệp lưu và thiết lập giữ nguyên mã băm sau lần thử này.

@@ -76,9 +76,9 @@
 {"key": "events/ChildBranches:130342/Name", "hash": "c2e941ca987c", "vi": "Tống khứ xác đi", "status": "final", "note": ""}
 {"key": "events/ChildBranches:130665/Description", "hash": "5513deae5a19", "vi": "Đừng liều thêm nữa. Bạn còn mạng, còn tàu.", "status": "final", "note": ""}
 {"key": "events/ChildBranches:130665/Name", "hash": "81d8d99ea2c4", "vi": "Rút lui", "status": "final", "note": ""}
-{"key": "events/ChildBranches:131983/Description", "hash": "8c85a66f441b", "vi": "Nếu đã góp nhặt ít nhất 10 Quan Sát, có lẽ bạn sẽ học được điều gì đó...", "status": "final", "note": ""}
+{"key": "events/ChildBranches:131983/Description", "hash": "8c85a66f441b", "vi": "Nếu đã thu thập ít nhất 10 điều quan sát, bạn có thể học được điều gì đó...", "status": "final", "note": ""}
 {"key": "events/ChildBranches:131983/Name", "hash": "d387c62ec6f1", "vi": "Ghi lại những điều quan sát được", "status": "final", "note": ""}
-{"key": "events/ChildBranches:131984/Description", "hash": "8c85a66f441b", "vi": "Nếu đã góp nhặt ít nhất 10 Quan Sát, có lẽ bạn sẽ học được điều gì đó...", "status": "final", "note": ""}
+{"key": "events/ChildBranches:131984/Description", "hash": "8c85a66f441b", "vi": "Nếu đã thu thập ít nhất 10 điều quan sát, bạn có thể học được điều gì đó...", "status": "final", "note": ""}
 {"key": "events/ChildBranches:131984/Name", "hash": "d387c62ec6f1", "vi": "Ghi lại những điều quan sát được", "status": "final", "note": ""}
 {"key": "events/ChildBranches:131988/Description", "hash": "878e850f8b7e", "vi": "Nếu đã thu thập 30 điều quan sát, bạn có thể học được điều gì đó...", "status": "final", "note": ""}
 {"key": "events/ChildBranches:131988/Name", "hash": "d387c62ec6f1", "vi": "Ghi lại những điều quan sát được", "status": "final", "note": ""}
@@ -160,7 +160,7 @@
 {"key": "events/DefaultEvent:144252/Name", "hash": "d12bee076040", "vi": "Không hồi âm", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:144252/Teaser", "hash": "dbc199f3933b", "vi": "Bạn gửi quà kèm lời nhắn...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:144277/Description", "hash": "f1759c56e157", "vi": "Đèn mũi tàu chập chờn rồi tắt ngấm. Một thủy thủ phá lên cười tuyệt vọng, cười điên dại, cười mãi không thôi.", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:144277/Name", "hash": "7d9f0139a20a", "vi": "Suýt nữa thì...", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:144277/Name", "hash": "7d9f0139a20a", "vi": "Quá gần", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:144277/Teaser", "hash": "d5e75616ec5c", "vi": "Đèn mũi tàu chập chờn rồi tắt ngấm...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:144291/Description", "hash": "3acbbcb25ba0", "vi": "Xương dăm hơi phiền, thịt cũng hơi nặng mùi thú rừng, nhưng cứ ướp đủ muối thì ăn được cả.", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:144291/Name", "hash": "e21c733fa215", "vi": "Một chế độ ăn không chính thống", "status": "final", "note": ""}

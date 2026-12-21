@@ -1,6 +1,6 @@
 {"key": "events/ChildBranches:177572/Description", "hash": "d6e00818c074", "vi": "Việc này chỉ tổ phí công.", "status": "final", "note": ""}
 {"key": "events/ChildBranches:177572/Name", "hash": "3eb80c1e8645", "vi": "Từ chối", "status": "final", "note": ""}
-{"key": "events/ChildBranches:177573/Description", "hash": "31f1afbea7bf", "vi": "Báo Tay Đấm Mù rằng nợ đã trả hết, từ đây không còn ràng buộc.", "status": "final", "note": ""}
+{"key": "events/ChildBranches:177573/Description", "hash": "31f1afbea7bf", "vi": "Báo cho Tay Đấm Mù rằng khoản nợ đã trả hết, từ đây không còn ràng buộc.", "status": "final", "note": ""}
 {"key": "events/ChildBranches:177573/Name", "hash": "3eb80c1e8645", "vi": "Từ chối", "status": "final", "note": ""}
 {"key": "events/ChildBranches:177574/Description", "hash": "b8e2d896ca0d", "vi": "Gã Vui Tính đợi trong phòng làm việc, bên lò sưởi rực lửa và bình rượu mạnh hảo hạng.", "status": "final", "note": ""}
 {"key": "events/ChildBranches:177574/Name", "hash": "512bc2953ab6", "vi": "Bàn về Cảnh Binh Cuối Cùng", "status": "final", "note": ""}
@@ -34,12 +34,12 @@
 {"key": "events/ChildBranches:177953/Name", "hash": "254784d98116", "vi": "Đưa thuốc hồi sức cho gã", "status": "final", "note": ""}
 {"key": "events/ChildBranches:177954/Description", "hash": "3cb5b6e535a9", "vi": "Bạn tìm được nó ở một cửa hàng có tiếng tăm lâu đời. Nó trắng như cây gậy trong giấc mơ mật ong của bạn.", "status": "final", "note": ""}
 {"key": "events/ChildBranches:177954/Name", "hash": "a34e653ab541", "vi": "Đưa cây gậy cho gã", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:230551/Description", "hash": "21c1200b8caa", "vi": "Tay Đấm Mù lắc ngón tay đầy sẹo. \"Dĩ nhiên tôi hiểu chứ. Unterzee nguy hiểm khủng khiếp, thủy thủ nào cũng rõ; thuyền trưởng nên dè chừng những hệ quả khó lường.\" Gã gật đầu thật chậm. \"Hệ quả khó lường,\" gã nhắc lại. \"Thôi, chúc thuyền trưởng một ngày tốt lành.\"", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:230551/Description", "hash": "21c1200b8caa", "vi": "Tay Đấm Mù lắc ngón tay đầy sẹo. \"Dĩ nhiên tôi hiểu. Unterzee nguy hiểm chết người, thủy thủ nào cũng biết; thuyền trưởng phải dè chừng những hậu quả khó lường.\" Hắn gật đầu trịnh trọng. \"Hậu quả khó lường,\" hắn nhắc lại. \"Thôi, chúc thuyền trưởng một ngày tốt lành.\"", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:230551/Name", "hash": "4b8a2f0fe362", "vi": "\"Phải nói thật, thuyền trưởng làm tôi buồn lắm.\"", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:230551/Teaser", "hash": "2e3442f530d8", "vi": "Tay Đấm Mù lắc ngón tay đầy sẹo...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:230553/Description", "hash": "6826ab611a1f", "vi": "\"Tôi sẽ không giả vờ rằng chuyện này khiến buổi tối của tôi vui hơn. Trái lại, lòng tôi chỉ thêm nặng trĩu. Dù thế nào đi nữa, tôi cũng phải nói thuyền trưởng đã hành xử phải phép, và tôi không nghĩ Người Bảo Trợ sẽ còn muốn theo đuổi chuyện này. Ít nhất là lúc này. Miễn là thuyền trưởng ngậm chặt miệng...\" - gã ghé sát - \"ngậm chặt vào. Chúc ngủ ngon.\"", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:230553/Name", "hash": "e115e8b7c108", "vi": "Nỗi thất vọng cao quý", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:230553/Teaser", "hash": "4a43b828f9cc", "vi": "\"Tôi chẳng thể nói chuyện này khiến tối nay vui hơn...", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:230553/Name", "hash": "e115e8b7c108", "vi": "Nỗi thất vọng cao thượng", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:230553/Teaser", "hash": "4a43b828f9cc", "vi": "\"Tôi sẽ không giả vờ rằng chuyện này khiến buổi tối dễ chịu hơn...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:230555/Description", "hash": "ef974da9e091", "vi": "Gã Vui Tính ngả người trên ghế, lửa cháy rực. Trên bàn giữa hai người là bình rượu, hai chiếc ly và dùi cui của Cảnh Binh Cuối Cùng. \"Mừng cô ta về nhà. Cô ta ở trong phòng. Tôi đã sửa soạn hết sức mình. Còn thêm chút dấu ấn riêng nữa.\" Gã mỉm cười. \"Bước chập chững. Hồi cô ta còn nhỏ, tôi đã thấy những bước ấy; giờ lại thấy.\" Gã nhấc dùi cui lên. \"Cầm chắc tay thật. Có cả một lịch sử trong đó.\" Gã nhún vai rồi ném nó vào lửa. \"Nhưng chắc tôi sẽ tìm cho cô ta thứ tốt hơn.\" \r\n\r\nNó xém đen vì sức nóng, rồi bùng cháy. Lửa bốc cao. Gã Vui Tính nghiêng người, dùng gậy chống bẻ gãy nó làm đôi.", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:230555/Name", "hash": "ab376a6c06c3", "vi": "Cô ta đang ở trong phòng.", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:230555/Teaser", "hash": "3daece8db994", "vi": "Gã Vui Tính ngả người trên ghế, lửa cháy rực...", "status": "final", "note": ""}
@@ -96,7 +96,7 @@
 {"key": "events/root:230552/Teaser", "hash": "d2b247f523bf", "vi": "\"[q:Danh Xưng], phải nói - thuyền trưởng khéo xử lý chuyện tế nhị...", "status": "final", "note": ""}
 {"key": "events/root:230554/Description", "hash": "237f36f9c872", "vi": "Tối nay, bạn sẽ uống thứ rượu ngon nhất ở quán Đầu Medusa cùng chính ông chủ quán: Gã Vui Tính.", "status": "final", "note": ""}
 {"key": "events/root:230554/Name", "hash": "32b162c5b18f", "vi": "Uống rượu cùng Gã Vui Tính", "status": "final", "note": ""}
-{"key": "events/root:230554/Teaser", "hash": "d21aacc54ef2", "vi": "Tối nay, bạn sẽ uống rượu cùng Gã Vui Tính...", "status": "final", "note": ""}
+{"key": "events/root:230554/Teaser", "hash": "d21aacc54ef2", "vi": "Tối nay, cùng Gã Vui Tính uống rượu ngon nhất quán Đầu Medusa...", "status": "final", "note": ""}
 {"key": "events/root:230580/Description", "hash": "6b2cdf1affbb", "vi": "\"Nghe nói thuyền trưởng mang tin vui về, [q:Danh Xưng], nên tôi càng vui mừng được đón thuyền trưởng trở lại London sau chuyến hải trình hẳn là hiểm nguy. Giờ vào việc chính.\"", "status": "final", "note": ""}
 {"key": "events/root:230580/Name", "hash": "c5fc20f17291", "vi": "Đến lúc chúc mừng", "status": "final", "note": ""}
 {"key": "events/root:230580/Teaser", "hash": "d5098aa5c4b0", "vi": "\"[q:Danh Xưng], thật mừng khi thuyền trưởng trở lại London...", "status": "final", "note": ""}

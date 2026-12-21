@@ -164,9 +164,9 @@
 {"key": "events/DefaultEvent:258158/Teaser", "hash": "21563e2771ae", "vi": "Thủy thủ trưởng lầm rầm khấn vội Muối...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:258159/Description", "hash": "6316f3cfac04", "vi": "Thủy thủ trưởng lầm rầm khấn vội Muối. Phước lành lẫn lời nguyền đều trượt khỏi Muối. Dĩ nhiên, lời khấn chẳng có tác dụng gì. Nhưng đêm ấy, bạn không mơ thấy người phụ nữ áo đen. Bà ta vắng bóng, dễ nhận ra chẳng kém gì một chiếc răng bị mất.", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:258159/Teaser", "hash": "21563e2771ae", "vi": "Thủy thủ trưởng lầm rầm khấn vội Muối...", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:258160/Description", "hash": "edb7076a6914", "vi": "Bạn đều đặn trôi lên và ra khỏi Hàm Ngoác.", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:258160/Description", "hash": "edb7076a6914", "vi": "Bạn trôi dần lên khỏi Hàm Ngoác.", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:258160/Name", "hash": "4fae89296662", "vi": "Rời đi", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:258160/Teaser", "hash": "f118a82758fc", "vi": "Bạn đều đặn trôi lên và ra khỏi Hàm Ngoác...", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:258160/Teaser", "hash": "f118a82758fc", "vi": "Bạn trôi dần lên khỏi Hàm Ngoác...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:258183/Description", "hash": "eb3c73fe2bf9", "vi": "Ánh sáng lấp lánh nơi những vì sao giả chiếu trên mặt biển, viền quanh là những chiếc răng đang ngủ của Hàm Ngoác. Sinh vật này cổ xưa đến đâu? Sẽ ra sao nếu nó nuốt?", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:258183/Name", "hash": "c46e53ce2d42", "vi": "Vẻ đẹp nghiền nát, quằn quại", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:258183/Teaser", "hash": "cacc3b7358bc", "vi": "Vì sao giả lấp lánh trên mặt biển, viền quanh là răng Hàm Ngoác...", "status": "final", "note": ""}

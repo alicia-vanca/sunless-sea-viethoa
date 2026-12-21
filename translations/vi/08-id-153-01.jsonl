@@ -51,11 +51,11 @@
 {"key": "events/ChildBranches:131981/Name", "hash": "b048378ee8f5", "vi": "Học hỏi", "status": "final", "note": ""}
 {"key": "events/ChildBranches:131982/Description", "hash": "9571d412b8fa", "vi": "Nếu đã góp nhặt đủ, có lẽ bạn sẽ vỡ ra điều gì đó...", "status": "final", "note": ""}
 {"key": "events/ChildBranches:131982/Name", "hash": "d387c62ec6f1", "vi": "Ghi lại những điều quan sát được", "status": "final", "note": ""}
-{"key": "events/ChildBranches:131986/Description", "hash": "8c85a66f441b", "vi": "Nếu đã góp nhặt ít nhất 10 Quan Sát, có lẽ bạn sẽ học được điều gì đó...", "status": "final", "note": ""}
+{"key": "events/ChildBranches:131986/Description", "hash": "8c85a66f441b", "vi": "Nếu đã thu thập ít nhất 10 điều quan sát, bạn có thể học được điều gì đó...", "status": "final", "note": ""}
 {"key": "events/ChildBranches:131986/Name", "hash": "d387c62ec6f1", "vi": "Ghi lại những điều quan sát được", "status": "final", "note": ""}
 {"key": "events/ChildBranches:131990/Description", "hash": "7c78c8329a98", "vi": "Màu của nó là gant: sắc màu còn lại khi mọi thứ khác đã bị nuốt chửng.", "status": "final", "note": ""}
 {"key": "events/ChildBranches:131990/Name", "hash": "e687f30b9b30", "vi": "Chiếm lấy tượng mũi tàu", "status": "final", "note": ""}
-{"key": "events/ChildBranches:131992/Description", "hash": "8c85a66f441b", "vi": "Nếu đã góp nhặt ít nhất 10 Quan Sát, có lẽ bạn sẽ học được điều gì đó...", "status": "final", "note": ""}
+{"key": "events/ChildBranches:131992/Description", "hash": "8c85a66f441b", "vi": "Nếu đã thu thập ít nhất 10 điều quan sát, bạn có thể học được điều gì đó...", "status": "final", "note": ""}
 {"key": "events/ChildBranches:131992/Name", "hash": "d387c62ec6f1", "vi": "Ghi lại những điều quan sát được", "status": "final", "note": ""}
 {"key": "events/ChildBranches:133909/Description", "hash": "9f0d39dcfd55", "vi": "Dù nơi này chẳng hiếu khách chút nào...", "status": "final", "note": ""}
 {"key": "events/ChildBranches:133909/Name", "hash": "0df5293ae4a2", "vi": "Đưa một con Blemmigan lên bờ", "status": "final", "note": ""}

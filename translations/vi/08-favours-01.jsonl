@@ -14,7 +14,7 @@
 {"key": "events/ChildBranches:130186/Name", "hash": "0a5ca4974646", "vi": "Giao hàng", "status": "final", "note": ""}
 {"key": "events/ChildBranches:131000/Description", "hash": "254ab94d3e62", "vi": "\"Dĩ nhiên, nếu thuyền trưởng trở về London mà không có gói hàng nhỏ, tôi e mình sẽ phải nói vài lời khó nghe.\"", "status": "final", "note": ""}
 {"key": "events/ChildBranches:131000/Name", "hash": "ee68d3496bb4", "vi": "Đồng ý", "status": "final", "note": ""}
-{"key": "events/ChildBranches:131001/Description", "hash": "31f1afbea7bf", "vi": "Báo cho Tay Đấm Mù rằng khoản nợ đã trả xong, mọi chuyện chấm dứt.", "status": "final", "note": ""}
+{"key": "events/ChildBranches:131001/Description", "hash": "31f1afbea7bf", "vi": "Báo cho Tay Đấm Mù rằng khoản nợ đã trả hết, từ đây không còn ràng buộc.", "status": "final", "note": ""}
 {"key": "events/ChildBranches:131001/Name", "hash": "b60de6c35dc2", "vi": "Từ chối", "status": "final", "note": ""}
 {"key": "events/ChildBranches:131051/Description", "hash": "2edbc6736804", "vi": "Có lẽ vẫn còn thoát được mà không chuốc lấy hậu quả nặng nề hơn.", "status": "final", "note": ""}
 {"key": "events/ChildBranches:131051/Name", "hash": "c8df677ec095", "vi": "Trả lại tiền đã nhận và tiền lãi", "status": "final", "note": ""}
@@ -31,7 +31,7 @@
 {"key": "events/DefaultEvent:150380/Description", "hash": "1547129a65b9", "vi": "\"Nếu thuyền trưởng vui lòng đem món quà nhỏ này tới cho bạn bè chúng tôi ở Núi Palmerston, họ sẽ lo cho tin ấy đến tai chúng tôi. Khi thuyền trưởng quay lại, chúng tôi sẽ lo chi phí. Bomb vwoyi-arge, như bà dì tôi vẫn thích nói. Bà sinh ra là người Pháp, dù lòng dạ chẳng Pháp chút nào.\" [Núi Palmerston thường ở đâu đó về phía đông bắc London.]", "status": "final", "note": "CHOI-CHU: giữ cách nói chệch \"Bon voyage\" thành \"Bomb vwoyi-arge\" để giữ giọng người nói"}
 {"key": "events/DefaultEvent:150380/Teaser", "hash": "30272b71fe0c", "vi": "\"Nếu thuyền trưởng vui lòng mang món quà nhỏ tới Núi Palmerston...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:150381/Description", "hash": "21c1200b8caa", "vi": "Tay Đấm Mù lắc ngón tay đầy sẹo. \"Dĩ nhiên tôi hiểu. Unterzee nguy hiểm chết người, thủy thủ nào cũng biết; thuyền trưởng phải dè chừng những hậu quả khó lường.\" Hắn gật đầu trịnh trọng. \"Hậu quả khó lường,\" hắn nhắc lại. \"Thôi, chúc thuyền trưởng một ngày tốt lành.\"", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:150381/Name", "hash": "4b8a2f0fe362", "vi": "\"Thuyền trưởng làm tôi buồn lắm, phải nói thật.\"", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:150381/Name", "hash": "4b8a2f0fe362", "vi": "\"Phải nói thật, thuyền trưởng làm tôi buồn lắm.\"", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:150381/Teaser", "hash": "2e3442f530d8", "vi": "Tay Đấm Mù lắc ngón tay đầy sẹo...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:151290/Description", "hash": "03dfef7442cd", "vi": "\"Đây là tiền bồi thường, thêm chút nhiên liệu và vài thùng bánh quy mà một thuyền trưởng nọ đã rộng lượng nhường lại vì lợi ích chung. Tôi sẽ nói tốt về thuyền trưởng với Người Bảo Trợ của tôi; nếu quả thực là người giữ lời, chúng ta sẽ còn gặp lại. Trừ phi cá voi ăn thịt thuyền trưởng; nếu vậy, mong thuyền trưởng đừng trách tôi vì đã mong chúng ta chẳng còn dịp gặp lại.\"", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:151290/Name", "hash": "6e6c26ea0093", "vi": "Cái nhìn nham nhở đầy khích lệ", "status": "final", "note": ""}
