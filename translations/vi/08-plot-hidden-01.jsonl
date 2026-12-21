@@ -1,0 +1,40 @@
+{"key": "events/ChildBranches:124456/Description", "hash": "fdde8bb0bbee", "vi": "Ngoài khơi, thuyền trưởng cần mọi sự trợ giúp có thể tìm được. Kể cả từ những vị thần xa lạ, u sầu của lời từ biệt.", "status": "final", "note": ""}
+{"key": "events/ChildBranches:124456/Name", "hash": "990510cfe863", "vi": "Cho phép", "status": "final", "note": ""}
+{"key": "events/ChildBranches:124457/Description", "hash": "616f1e88d62a", "vi": "Trên tàu này không có chỗ cho thứ mê tín nhảm nhí ấy. Nếu Muối thật sự tồn tại, thu hút sự chú ý của vị thần ấy sẽ rất nguy hiểm.", "status": "final", "note": ""}
+{"key": "events/ChildBranches:124457/Name", "hash": "9ee229c86d83", "vi": "Cấm chuyện đó", "status": "final", "note": ""}
+{"key": "events/ChildBranches:124459/Description", "hash": "7424090253a2", "vi": "Ai nấy liếc xéo nhau. Bác sĩ của tàu có thể đưa ra đánh giá chuyên môn hơn.", "status": "final", "note": ""}
+{"key": "events/ChildBranches:124459/Name", "hash": "0c58c1951be0", "vi": "Nhờ bác sĩ trên tàu khám thủy thủ đoàn", "status": "final", "note": ""}
+{"key": "events/ChildBranches:124460/Description", "hash": "b5ed3007c9bf", "vi": "Nghe kể loài Kẻ Tắt Nến ăn nến. Chúng ranh lắm, mồi bằng nến thường chẳng nhử được đâu, nhưng nếu bạn nấu chảy thứ gì quý hiếm...", "status": "final", "note": ""}
+{"key": "events/ChildBranches:124460/Name", "hash": "66720495fdfd", "vi": "Dùng mưu", "status": "final", "note": ""}
+{"key": "events/ChildBranches:147715/Description", "hash": "be0a38dd0286", "vi": "Kẻ Tắt Nến là bậc thầy ẩn mình. Có lẽ nó còn chưa cướp mặt ai khác trong thủy thủ đoàn - có lẽ nó đang chờ trong bóng tối -", "status": "final", "note": ""}
+{"key": "events/ChildBranches:147715/Name", "hash": "8828f2e778b9", "vi": "Tìm cho ra kẻ thù", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:143943/Description", "hash": "40108c0e3f2e", "vi": "Bạn để anh ta giữ vòng muối và mũi tên vẽ bằng phấn. Đêm ấy, khi bạn đứng trên boong trước, một làn gió nhẹ từ Phương Đông, hướng của Muối, khẽ làm rối tóc rồi lướt qua.", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:143943/Name", "hash": "030d32499b06", "vi": "Một làn gió thoảng", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:143943/Teaser", "hash": "1dee46a519db", "vi": "Bạn để anh ta giữ vòng muối và mũi tên vẽ phấn...", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:143944/Description", "hash": "404863b1a134", "vi": "Thủy thủ đoàn không phải ai cũng hài lòng. Nhưng phần lớn đều hiểu chuyện.", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:143944/Name", "hash": "28ba892c64d7", "vi": "Gợn sóng bất mãn", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:143944/Teaser", "hash": "36123ff57baf", "vi": "Thủy thủ đoàn không phải ai cũng hài lòng...", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:143947/Description", "hash": "42c3fa448f62", "vi": "Bác sĩ báo rằng tất cả đều là người. Có lẽ Kẻ Tắt Nến đã nhảy qua mạn tàu trốn thoát. Trừ phi nó còn nấp đâu đó trên tàu. Trừ phi chính bác sĩ là kẻ... không. Bạn phải tin ai đó chứ. Mà bác sĩ thì bạn đã quá quen.", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:143947/Name", "hash": "7db0c32ee650", "vi": "Không thấy dấu vết", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:143947/Teaser", "hash": "a88d75e0bc16", "vi": "Bác sĩ báo rằng ai cũng là người...", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:143948/Description", "hash": "7da55a4bec33", "vi": "Bạn thử nấu chảy mỡ của loài gần như lưỡng cư màu tím hoa cà để làm nến. Chẳng suôn sẻ. Bác sĩ bôi thuốc mỡ, băng bó cho bạn, miệng tặc lưỡi buồn bã.", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:143948/Name", "hash": "e0c20e109795", "vi": "Tai nạn!", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:143948/Teaser", "hash": "c259df709abd", "vi": "Bạn thử nấu chảy mỡ của loài gần như lưỡng cư màu tím hoa cà...", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:182603/Description", "hash": "8fe77518e2ef", "vi": "Kẻ Tắt Nến đã rời hẳn khỏi tàu chưa? Hay nó đang chờ thời cơ?", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:182603/Name", "hash": "7db0c32ee650", "vi": "Không thấy dấu vết", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:182603/Teaser", "hash": "b5ae3fa4a3b3", "vi": "Kẻ Tắt Nến đã rời hẳn khỏi tàu chưa?", "status": "final", "note": ""}
+{"key": "events/SuccessEvent:149070/Description", "hash": "4b10d912be59", "vi": "Loài Kẻ Tắt Nến dễ uốn nắn hơn con người. Con này đã tự dời nội tạng đi cho tiện. Bác sĩ phát hiện một lá phổi lạc chỗ, liền hô hoán! Đám thủy thủ đánh con quái vật đang rít lên ấy ngã lăn ra boong. \"Đấy là Hilary mà!\" thủy thủ trưởng kêu lên. Vừa sợ vừa điên tiết, họ sắp xếp lại nội tạng nó một cách thô bạo và triệt để hơn. Kẻ Tắt Nến đã chết.", "status": "final", "note": ""}
+{"key": "events/SuccessEvent:149070/Name", "hash": "462369fc8e88", "vi": "Lộ mặt!", "status": "final", "note": ""}
+{"key": "events/SuccessEvent:149070/Teaser", "hash": "caea11761ad5", "vi": "Loài Kẻ Tắt Nến dễ uốn nắn hơn con người...", "status": "final", "note": ""}
+{"key": "events/SuccessEvent:149071/Description", "hash": "c11f656c0766", "vi": "Bạn lấy sáp trong khoang não của Mẻ Lưới Lạ, nặn thành cây nến hơi rũ xuống nhưng khá chắc. Mùi hương thật đặc biệt - như hoa hồng phủ tro. Bạn thắp nến trong buồng, rồi nấp trong tủ áo, hé cửa buồng chờ đợi.\r\n\r\nKẻ Tắt Nến đây rồi. Nó rón rén bước vào buồng. Qua hai hốc mắt trên gương mặt đánh cắp, đôi mắt nó rực lên như hai ngọn đèn tham lam. Lẻn ra sau lưng nó. Dùng móc sào đập nát cái sọ gớm ghiếc. Bảo thủy thủ quăng xác nó xuống biển, phòng khi nó sống lại. Thế là xong.\r\n\r\n(Trừ phi còn một Kẻ Tắt Nến thứ hai trên tàu.)", "status": "final", "note": ""}
+{"key": "events/SuccessEvent:149071/Name", "hash": "366315022bb8", "vi": "Cái bẫy nhử khéo", "status": "final", "note": ""}
+{"key": "events/SuccessEvent:149071/Teaser", "hash": "f5ba9fccc10b", "vi": "Bạn nặn nến từ sáp trong khoang não của Mẻ Lưới Lạ...", "status": "final", "note": ""}
+{"key": "events/SuccessEvent:182604/Description", "hash": "4c35413f34ce", "vi": "Chính người này! Có gì đó ở anh ta -\r\n\r\nKhi anh ta quay người bỏ chạy, bạn biết mình đã tóm được anh ta, hay đúng hơn là nó. Đập nát cái sọ gớm ghiếc của nó bằng móc sào. Bảo thủy thủ quăng xác nó xuống biển, phòng khi nó sống lại. Thế là xong.\r\n\r\n(Trừ phi trên tàu còn một Kẻ Tắt Nến thứ hai.)", "status": "final", "note": ""}
+{"key": "events/SuccessEvent:182604/Name", "hash": "717eb87ecb2d", "vi": "Một thoáng sáng tỏ", "status": "final", "note": ""}
+{"key": "events/SuccessEvent:182604/Teaser", "hash": "447b09e48024", "vi": "Chính người này! - ", "status": "final", "note": ""}
+{"key": "events/root:143942/Description", "hash": "8e5136a42989", "vi": "Đây là thủy thủ từng nài nỉ bạn cho một chỗ trên tàu. Anh ta làm việc khá tốt. Nhưng ở cuối Khoang Hàng, anh ta vẫn chăm chút một bàn thờ nhỏ kính Muối, vị thần vô danh nơi chân trời.", "status": "final", "note": ""}
+{"key": "events/root:143942/Name", "hash": "1c863ccab74f", "vi": "Một thủy thủ lành nghề", "status": "final", "note": ""}
+{"key": "events/root:143942/Teaser", "hash": "31415354639a", "vi": "Đây là thủy thủ từng nài nỉ bạn cho lên tàu...", "status": "final", "note": ""}
+{"key": "events/root:143946/Description", "hash": "e495a21c04f5", "vi": "\"Thuyền trưởng! Tôi tìm thấy thứ này trôi nổi trong khoang đáy tàu.\" Thủy thủ chìa nó ra, nhăn mặt: một tấm da người đục lỗ chỗ mắt, mũi, miệng...\r\n\r\nBạn nhận ra bộ ria mép còn dính ở môi rách nham nhở: bộ ria của gã thủy thủ rách rưới bạn đã cứu! Hẳn gã là một trong lũ quái vật cướp mặt người ta gọi là Kẻ Tắt Nến. Nhưng giờ Kẻ Tắt Nến đang đeo gương mặt của ai?", "status": "final", "note": ""}
+{"key": "events/root:143946/Name", "hash": "b06b433bfeca", "vi": "Khuôn Mặt Bị Vứt Bỏ", "status": "final", "note": ""}
+{"key": "events/root:143946/Teaser", "hash": "45c4df749476", "vi": "\"Thuyền trưởng! - ", "status": "final", "note": ""}
