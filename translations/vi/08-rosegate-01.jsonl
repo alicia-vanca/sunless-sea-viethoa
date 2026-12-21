@@ -51,7 +51,7 @@
 {"key": "events/ChildBranches:181499/Description", "hash": "878d7671adb4", "vi": "Cổng Hồng không phải cảng lớn nhất, nhưng có rất nhiều ngóc ngách cho một cây nấm ẩn náu.", "status": "final", "note": ""}
 {"key": "events/ChildBranches:181499/Name", "hash": "0df5293ae4a2", "vi": "Đưa một con Blemmigan lên bờ", "status": "final", "note": ""}
 {"key": "events/ChildBranches:181531/Description", "hash": "018b7dcd0c92", "vi": "Ông ta không hút thuốc.", "status": "final", "note": ""}
-{"key": "events/ChildBranches:181531/Name", "hash": "026132580fa4", "vi": "Xem liệu Chủ Tiệm Thuốc Lá Cau Có khỏe không?", "status": "final", "note": ""}
+{"key": "events/ChildBranches:181531/Name", "hash": "026132580fa4", "vi": "Chủ Tiệm Thuốc Lá Cau Có vẫn khỏe chứ?", "status": "final", "note": ""}
 {"key": "events/ChildBranches:182711/Description", "hash": "bd4e862c1e04", "vi": "Cô ta từng trên đường tới đây trước khi chuyến đi bị gián đoạn. Niềm ham thích xì gà nhỏ của cô ta vẫn không suy giảm.", "status": "final", "note": ""}
 {"key": "events/ChildBranches:182711/Name", "hash": "f369b14378e3", "vi": "Cho người lữ hành từ Dahut xuống bờ", "status": "final", "note": ""}
 {"key": "events/ChildBranches:183597/Description", "hash": "35ccd51864ad", "vi": "Không hẳn như cô mong đợi.", "status": "final", "note": ""}
@@ -110,7 +110,7 @@
 {"key": "events/DefaultEvent:236584/Teaser", "hash": "8a78f4162533", "vi": "Con Blemmigan uốn éo đầy phấn khích...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:236585/Description", "hash": "dfdd0f742903", "vi": "Cây nấm uốn éo đầy phấn khích. Những tua cuốn phất ra thụt vào như thể đang nếm không khí Cổng Hồng. Bất chợt, nó chạy lẩn sau một hộp xì gà lòe loẹt rồi biến mất vào bóng tối.", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:236585/Teaser", "hash": "1a90aac600bc", "vi": "Cây nấm uốn éo đầy phấn khích...", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:236637/Description", "hash": "af423ed16470", "vi": "Ông ta cúi gập người trên quầy kính, nhìn chằm chằm hình phản chiếu của mình. \"Không thể chờ thêm. Ta sẽ dùng những gì có. Quay lại sau.\"", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:236637/Description", "hash": "af423ed16470", "vi": "Ông ta cúi gập người trên quầy kính, nhìn chằm chằm hình phản chiếu của mình. \"Không thể chờ thêm. Chúng tôi sẽ dùng những gì có. Quay lại sau.\"", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:236637/Teaser", "hash": "e1384eddb8f1", "vi": "Ông ta cúi gập người trên quầy kính, nhìn chằm chằm hình phản chiếu...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:238436/Description", "hash": "705bd217998a", "vi": "Cô ta nói Người Đuối đã dụ cô bằng một điếu xì gà giả: nhưng đây mới là nguồn xì gà thật, hoàn toàn không thể so sánh. Cô ta đi dọc các lối, mê mẩn chẳng khác ai dưới sức quyến rũ của Dahut.\r\n\r\nCô ta nói mình không thể thưởng gì cho bạn. Nhưng có lẽ Nhà Soạn Nhạc ở Wrack, người đã sắp đặt cho cô được tự do, sẽ vui khi biết cô đã thoát.", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:238436/Name", "hash": "4002c5dd14ca", "vi": "Lại Đi Mua Sắm", "status": "final", "note": ""}

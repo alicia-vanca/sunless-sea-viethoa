@@ -11,7 +11,7 @@
 {"key": "events/ChildBranches:131663/Description", "hash": "37cdd3b67016", "vi": "Nếu muốn khắc ký ức lên da, hẳn bạn phải là một con mực rồi. [Một lần duy nhất, giảm Kinh Hãi xuống 0.]", "status": "final", "note": ""}
 {"key": "events/ChildBranches:131663/Name", "hash": "919376e168ee", "vi": "Giữ làn da không tì vết", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:155195/Description", "hash": "d764f12737d8", "vi": "Mũi kim vàng châm vào da. Lily Clathermont khe khẽ ngân nga. Hình xăm đã xong: những lớp vảy phủ các ngón tay như một chiếc găng tay. Cứ tự hào mà mang nó.", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:155195/Name", "hash": "596e7c37e0b7", "vi": "Một Con Người Mới", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:155195/Name", "hash": "596e7c37e0b7", "vi": "Một con người mới", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:155195/Teaser", "hash": "c84fb72215b3", "vi": "Mũi kim vàng châm vào da...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:155196/Description", "hash": "0d6b66b7dbf2", "vi": "Mũi kim vàng châm vào da. Lily Clathermont khe khẽ ngân nga. Hình xăm đã xong: một bánh lái tàu với hoa văn biến tấu kỳ lạ, nom như ảo ảnh quang học. \"Chúng ta không phải sứ giả, mà chính là thông điệp,\" Lily cất giọng. Bạn cau mày. Cô cười, má lúm đồng tiền hiện lên. \"Thôi được, đó chỉ là câu ông C. hay nói cho nghe kêu thôi. Tôi chẳng biết nghĩa là gì. Nhưng tôi thích hình xăm này.\"", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:155196/Teaser", "hash": "c84fb72215b3", "vi": "Mũi kim vàng châm vào da...", "status": "final", "note": ""}
