@@ -70,7 +70,7 @@
 {"key": "events/ChildBranches:183345/Name", "hash": "7b34ae19db26", "vi": "Rời lễ hội sớm", "status": "final", "note": ""}
 {"key": "events/ChildBranches:183346/Description", "hash": "6579d0e11d5f", "vi": "Đứng dậy khỏi bàn rồi bỏ đi. Cố đừng nôn trên đường về tàu ngầm.", "status": "final", "note": ""}
 {"key": "events/ChildBranches:183346/Name", "hash": "14c486663d45", "vi": "Gạt tim cá mập ra vì ghê tởm", "status": "final", "note": ""}
-{"key": "events/ChildBranches:183347/Description", "hash": "0cc25d77bdef", "vi": "Dù không sống ở Chốn Ẩn Náu, dân thành vẫn cho phép bạn dự lễ hội nếu giúp chuẩn bị. Nhưng họ không thích Kẻ Xâm Nhập học tập tục của mình - mỗi lần tham dự sẽ tốn kém hơn.", "status": "final", "note": ""}
+{"key": "events/ChildBranches:183347/Description", "hash": "0cc25d77bdef", "vi": "Dù không sống ở Chốn Ẩn Náu, bạn vẫn được dân thành cho dự lễ hội nếu góp sức chuẩn bị. Nhưng họ không thích để Kẻ Xâm Nhập biết phong tục của mình - mỗi lần dự hội, bạn sẽ phải bỏ ra nhiều hơn.", "status": "final", "note": ""}
 {"key": "events/ChildBranches:183347/Name", "hash": "06374d058cf1", "vi": "Tham gia lễ hội", "status": "final", "note": ""}
 {"key": "events/ChildBranches:183348/Description", "hash": "f8c344316989", "vi": "Dù không sống ở Chốn Ẩn Náu, dân thành vẫn cho phép bạn dự lễ hội nếu giúp chuẩn bị. Đã lâu kể từ lần cuối bạn tham dự, nên họ thấy thoải mái khi bạn nhập hội lần nữa.", "status": "final", "note": ""}
 {"key": "events/ChildBranches:183348/Name", "hash": "f74c0c8f8ab6", "vi": "Tham dự lại các lễ hội", "status": "final", "note": ""}
