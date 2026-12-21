@@ -1,0 +1,21 @@
+{"key": "events/ChildBranches:142159/Description", "hash": "ab0be7558e3a", "vi": "Những hoa văn khảm trên cánh nó. Chúng có hàm ý gì không?", "status": "final", "note": ""}
+{"key": "events/ChildBranches:142159/Name", "hash": "598aec698033", "vi": "Xem xét nó trước khi tan rã hẳn", "status": "final", "note": ""}
+{"key": "events/ChildBranches:142160/Description", "hash": "9dee2dc94538", "vi": "Có một câu chuyện xưa...", "status": "final", "note": ""}
+{"key": "events/ChildBranches:142160/Name", "hash": "de62b6af7dfc", "vi": "Tìm ngọc quý", "status": "final", "note": ""}
+{"key": "events/ChildBranches:142161/Description", "hash": "64372386fc74", "vi": "Nếu đã thu thập ít nhất 10 điều quan sát, bạn có thể phát hiện ra điều gì đó...\r\n [NHÁNH VÔ NGHĨA, DÙNG LẠI]", "status": "final", "note": ""}
+{"key": "events/ChildBranches:142161/Name", "hash": "d387c62ec6f1", "vi": "Ghi lại những điều quan sát được", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:173744/Description", "hash": "07f72891c545", "vi": "Bạn nhìn kỹ hơn. Trong thoáng chốc, một lời giải run rẩy trong khoảng không sau đôi mắt, rồi sụp đổ thành nỗi bất lực. Con bướm đêm là bản đồ của bầu trời chẳng chịu thuận theo ý ai. Bạn mò mẫm tìm sao. Chỉ thấy vài đốm sáng le lói. Bóng đêm tràn vào.\r\n\r\n\"Thuyền trưởng!\" thuyền phó đang gọi thất thanh. \"Thuyền trưởng!\" Bạn chớp mắt. Con bướm đêm chỉ còn là một vệt tối loang trên mặt nước còn tối hơn. Chẳng còn gì.", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:173744/Name", "hash": "90e18397211e", "vi": "Hỏi rồi cũng chẳng ai trả lời", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:173744/Teaser", "hash": "0582edb5a0ba", "vi": "Bạn nhìn kỹ hơn...", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:173746/Description", "hash": "5f1ded4612eb", "vi": "Những viên ngọc xanh găm trong phần thân đang mục rữa của con bướm đêm. Bạn hì hục trên xuồng, nước bắn tung tóe, gom được bao nhiêu ngọc hay bấy nhiêu trước khi xác nó tan rã hẳn, khiến số còn lại mất theo.", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:173746/Name", "hash": "7d9be4f0e778", "vi": "Lam Ngọc!", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:173746/Teaser", "hash": "4cbb63f2090b", "vi": "Ngọc xanh găm trong phần thân mục rữa của con bướm đêm...", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:173747/Description", "hash": "6d06cebba21c", "vi": "Giữa một màu băng trắng trơn, những mảnh đen bóng lóe lên đầy ác ý. Bạn dám chắc nó đã xoay chúng về phía bạn. Một thứ giác quan chăng? Sắc đen bóng như thủy tinh gợi nhớ đến Núi Du Mục, thứ địa hình săn mồi vẫn lởn vởn trong bóng tối ở Lối Vào Hư Không. Hai thứ có liên can gì đến nhau?", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:173747/Name", "hash": "2f21b3811c58", "vi": "Lấp lánh như mắt", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:173747/Teaser", "hash": "d0bf9850db63", "vi": "Giữa một màu băng trắng trơn, những mảnh đen bóng lóe lên đầy ác ý...", "status": "final", "note": ""}
+{"key": "events/SuccessEvent:173745/Description", "hash": "0e8ec571c001", "vi": "Khi nó rã ra, trước mắt bạn hiện lên những khu vườn chập chờn. Hoa văn trên cánh còn khắc họa những sinh vật có cánh khác: bướm trên hoa, bướm sương giá có cánh mang hình chữ cái, những con ong tràn đầy ký ức đỏ. Phía sau tất cả là một ngọn núi nhô lên. Ánh sáng lớn dần trong lòng núi.\r\n\r\n\"Thuyền trưởng!\" thuyền phó đang gọi thất thanh. \"Thuyền trưởng!\" Bạn chớp mắt. Con bướm đêm chỉ còn là một vệt xoáy màu bùn trên sóng.", "status": "final", "note": ""}
+{"key": "events/SuccessEvent:173745/Name", "hash": "b396409b340f", "vi": "Tấm Gương Vảy", "status": "final", "note": ""}
+{"key": "events/SuccessEvent:173745/Teaser", "hash": "09aad2667381", "vi": "Khi nó rã ra, những khu vườn chập chờn hiện lên...", "status": "final", "note": ""}
+{"key": "events/root:173743/Description", "hash": "531faa303622", "vi": "Nó đang rã thành một khối nhão nhoét như một vệt lá mục trơn nhẫy.", "status": "final", "note": ""}
+{"key": "events/root:173743/Name", "hash": "1235f236fde1", "vi": "Bạn đã tiêu diệt một Ngài Bạo Chúa", "status": "final", "note": ""}
+{"key": "events/root:173743/Teaser", "hash": "d3f59c2b0f0f", "vi": "Nó đang rã thành một khối nhão nhoét như vệt lá mục trơn...", "status": "final", "note": ""}
