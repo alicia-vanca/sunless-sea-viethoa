@@ -81,6 +81,11 @@ Số mục và từ dưới đây tính lũy kế từ sau G2. Cột câu trùng
 - Trong 5.328 lượt cảnh báo thuật ngữ, 4.911 lượt khớp các quyết định trước. Xét thêm 417 lượt trên 285 khóa, gồm 37 liên từ chỉ thời gian, 287 lượt nghĩa thường và 93 lượt cần xem riêng. Đã sửa tên kho cất hàng, Con Kênh, loại tàu chở thuê, bánh nướng xốp, nấm bolet, thợ nấm và tên Người Học Việc Bền Bỉ. Thi Hào trong giấc mơ là Thi Hào Một Thuở.
 - Trong 11 nhóm câu trùng, đã thống nhất tiêu đề hai kết quả 167911 và 167913. Giữ khác biệt giữa việc tìm thú tiêu khiển ở 180643 và cố tình đánh lạc hướng ở 259032. Câu mồi 187748 rút gọn động tác với tay về phía hộp. Tám nhóm còn lại giữ cách xử lý đã ghi ở các mốc trước.
 
+### Mốc 110
+
+- Bản lưu có 22.297 khóa và 397.928 từ nguồn. Không có lỗi kỹ thuật, mục lỗi thời hay câu mồi quá dài. Đã đọc thêm 1190 lượt cảnh báo thuật ngữ trên 787 trường có nội dung hoặc cách đối chiếu mới.
+- Sửa công suất máy, Báo Cáo Cảng Tường Tận, quan khỉ, nghề thợ lặn Nook, tên Lorenzo và hai nút thả Blemmigan vào Undercrow. Giữ tên Con Gái Maybe. “Yên Bình” tả cảnh trên vách đá ở Đảo Thịt Cừu, không chỉ địa danh trên hải đồ. Các nhánh có cùng yêu cầu mười điều quan sát được xử lý chung ở mốc 130. Đã sửa 18 trường trong 12 lô và kiểm lại từng lô.
+
 ## Kiểm tra trong game
 
 Ở bản thử đến lô 12, đã đối chiếu 1.734 mục đã duyệt với bản cài và mở bản lưu ở Tháp Thợ Săn. Ở độ phân giải 1920 × 1080, sáu chức vụ, tiêu đề nhóm trong nhật ký, mô tả Hoài Bão và Dặn Dò Thuyền Trưởng đều hiện đủ dấu, không tràn khung. Một số nhãn cố định như tên thẻ vẫn còn tiếng Anh. Bốn tệp lưu và thiết lập giữ nguyên mã băm sau lần thử này.

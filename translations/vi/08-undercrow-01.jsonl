@@ -15,7 +15,7 @@
 {"key": "events/ChildBranches:186750/Description", "hash": "1dd124ca32e3", "vi": "Chỉ là một hang đá và ngọn lửa hải đăng, nhưng Bộ Hải Quân coi trọng sự chu đáo.", "status": "final", "note": ""}
 {"key": "events/ChildBranches:186750/Name", "hash": "69b8e386d54b", "vi": "Lập Báo Cáo Cảng", "status": "final", "note": ""}
 {"key": "events/ChildBranches:186751/Description", "hash": "d064dd199f89", "vi": "Ở một nơi hoang vắng thế này, có bạn đồng hành hẳn sẽ được hoan nghênh.", "status": "final", "note": ""}
-{"key": "events/ChildBranches:186751/Name", "hash": "e9521062e2b3", "vi": "Đưa một con Blemmigan lên bờ", "status": "final", "note": ""}
+{"key": "events/ChildBranches:186751/Name", "hash": "e9521062e2b3", "vi": "Thả một con Blemmigan vào Undercrow", "status": "final", "note": ""}
 {"key": "events/ChildBranches:186969/Description", "hash": "72fee7707ae0", "vi": "Một giọng nói rỗng không vọng xuống qua sương. \"Không tiếp khách!\" Nhưng trường hợp của bạn chắc có thể được miễn chứ?", "status": "final", "note": ""}
 {"key": "events/ChildBranches:186969/Name", "hash": "4fcd6e576856", "vi": "Khám phá màn sương", "status": "final", "note": ""}
 {"key": "events/ChildBranches:187009/Description", "hash": "3b8f5d10b1ea", "vi": "Hơi thở Người Gần Chết đã nhạt dần thành tiếng khò khè. Aurelian Vô Song buồn bã nói: \"Đến lúc rồi.\"", "status": "final", "note": ""}
@@ -63,7 +63,7 @@
 {"key": "events/ChildBranches:188330/Description", "hash": "223169a06d86", "vi": "Giờ chỉ còn hang tối đầy bướm và nấm. Nhưng vẫn đáng khảo sát cho kỹ.", "status": "final", "note": ""}
 {"key": "events/ChildBranches:188330/Name", "hash": "69b8e386d54b", "vi": "Lập Báo Cáo Cảng", "status": "final", "note": ""}
 {"key": "events/ChildBranches:188331/Description", "hash": "00c20fc901e5", "vi": "Ở một nơi hoang vắng thế này, có bạn đồng hành hẳn sẽ được hoan nghênh.", "status": "final", "note": ""}
-{"key": "events/ChildBranches:188331/Name", "hash": "e9521062e2b3", "vi": "Đưa một con Blemmigan lên bờ", "status": "final", "note": ""}
+{"key": "events/ChildBranches:188331/Name", "hash": "e9521062e2b3", "vi": "Thả một con Blemmigan vào Undercrow", "status": "final", "note": ""}
 {"key": "events/ChildBranches:188332/Description", "hash": "2d0a8111ab41", "vi": "Ông ta hầu như chỉ có bướm làm bạn. Thế cũng đủ, nhưng ông ta vẫn vui khi bạn ghé thăm.", "status": "final", "note": ""}
 {"key": "events/ChildBranches:188332/Name", "hash": "49ae90972269", "vi": "Chia sẻ chuyện với Aurelian Vô Song", "status": "final", "note": ""}
 {"key": "events/ChildBranches:188333/Description", "hash": "02a61e18f135", "vi": "Nấm hang động dồi dào nơi đây từng được dùng để đốt lửa hải đăng. Có lẽ nó cũng đốt được động cơ của bạn - nếu chịu nổi mùi.", "status": "final", "note": ""}
@@ -74,7 +74,7 @@
 {"key": "events/ChildBranches:190392/Name", "hash": "cff496c70767", "vi": "Xử lý phần còn lại", "status": "final", "note": ""}
 {"key": "events/ChildBranches:190584/Description", "hash": "79c28003aaf9", "vi": "Lá thư không dành cho bạn. Bạn đã được tin tưởng.", "status": "final", "note": ""}
 {"key": "events/ChildBranches:190584/Name", "hash": "25284fbebe17", "vi": "Để nguyên lá thư, không chạm tới", "status": "final", "note": ""}
-{"key": "events/ChildBranches:194257/Description", "hash": "d2fd584a9e09", "vi": "Một thời, ông ta là Người Dẫn Lối của họ. Liệu giờ ông ta có trở lại như xưa?", "status": "final", "note": ""}
+{"key": "events/ChildBranches:194257/Description", "hash": "d2fd584a9e09", "vi": "Ông ta từng là Lorenzo, Người Dẫn Lối của họ. Liệu ông ta có thể trở lại làm Lorenzo như xưa?", "status": "final", "note": ""}
 {"key": "events/ChildBranches:194257/Name", "hash": "ef141ffa4c0b", "vi": "Đề nghị Người Gần Chết trở lại Bộ Bảy Chống Nidah", "status": "final", "note": ""}
 {"key": "events/ChildBranches:209830/Description", "hash": "1dd124ca32e3", "vi": "Chỉ là một hang đá và ngọn lửa hải đăng, nhưng Bộ Hải Quân coi trọng sự chu đáo.", "status": "final", "note": ""}
 {"key": "events/ChildBranches:209830/Name", "hash": "69b8e386d54b", "vi": "Lập Báo Cáo Cảng", "status": "final", "note": ""}

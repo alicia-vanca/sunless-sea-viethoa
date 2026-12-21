@@ -8,7 +8,7 @@
 {"key": "events/ChildBranches:177526/Name", "hash": "50f6159da078", "vi": "Khám phá bờ biển", "status": "final", "note": ""}
 {"key": "events/ChildBranches:177527/Description", "hash": "128d19f83b4d", "vi": "Đêm ấm trên Đảo Thịt Cừu. Từ Phương Đông, gió dịu thổi về, mang theo bao hứa hẹn. Ánh đuốc nhấp nhô trên đường lên đồi. Chuyện gì thì cũng chỉ dành cho dân đảo, nhưng bạn vẫn có thể bám theo họ.", "status": "final", "note": ""}
 {"key": "events/ChildBranches:177527/Name", "hash": "ce89f81283cb", "vi": "Lễ tế nửa đêm?", "status": "final", "note": ""}
-{"key": "events/ChildBranches:177528/Description", "hash": "9976c5558ed1", "vi": "Trên Unterzee vốn chẳng mấy khi có gió. Vậy mà Đảo Thịt Cừu thỉnh thoảng hứng những cơn gió giật và lùa kỳ quái, như một mảnh thời tiết chỉ quanh quẩn nơi này; không khí trên đồi đôi khi mang theo những mùi hương đáng chú ý...", "status": "final", "note": ""}
+{"key": "events/ChildBranches:177528/Description", "hash": "9976c5558ed1", "vi": "Unterzee hiếm khi có gió. Vậy mà riêng Đảo Thịt Cừu lại hay hứng những cơn gió giật kỳ quái, chẳng ai hiểu vì sao. Đôi khi, trên đỉnh đồi, gió còn mang theo những mùi hương đáng chú ý...", "status": "final", "note": ""}
 {"key": "events/ChildBranches:177528/Name", "hash": "83083bef121f", "vi": "Đến đồi cao phía trên thị trấn", "status": "final", "note": ""}
 {"key": "events/ChildBranches:177529/Description", "hash": "7b56e3edc269", "vi": "Đi dọc bờ biển một đoạn từ bến tàu.", "status": "final", "note": ""}
 {"key": "events/ChildBranches:177529/Name", "hash": "50f6159da078", "vi": "Khám phá bờ biển", "status": "final", "note": ""}
@@ -63,7 +63,7 @@
 {"key": "events/ChildBranches:177558/Name", "hash": "e66b5c16b9ac", "vi": "Trò chuyện với ngư dân", "status": "final", "note": ""}
 {"key": "events/ChildBranches:177559/Description", "hash": "7b56e3edc269", "vi": "Đi dọc bờ biển một đoạn từ bến tàu.", "status": "final", "note": ""}
 {"key": "events/ChildBranches:177559/Name", "hash": "af64caf50da8", "vi": "Khám phá bờ biển", "status": "final", "note": ""}
-{"key": "events/ChildBranches:177560/Description", "hash": "9976c5558ed1", "vi": "Trên Unterzee vốn chẳng mấy khi có gió. Vậy mà Đảo Thịt Cừu thỉnh thoảng hứng những cơn gió giật và lùa kỳ quái, như một mảnh thời tiết chỉ quanh quẩn nơi này; không khí trên đồi đôi khi mang theo những mùi hương đáng chú ý...", "status": "final", "note": ""}
+{"key": "events/ChildBranches:177560/Description", "hash": "9976c5558ed1", "vi": "Unterzee hiếm khi có gió. Vậy mà riêng Đảo Thịt Cừu lại hay hứng những cơn gió giật kỳ quái, chẳng ai hiểu vì sao. Đôi khi, trên đỉnh đồi, gió còn mang theo những mùi hương đáng chú ý...", "status": "final", "note": ""}
 {"key": "events/ChildBranches:177560/Name", "hash": "83083bef121f", "vi": "Đến đồi cao phía trên thị trấn", "status": "final", "note": ""}
 {"key": "events/ChildBranches:177562/Description", "hash": "1aa359594044", "vi": "Người của Gã Vui Tính đang uống rượu trong quán.", "status": "final", "note": ""}
 {"key": "events/ChildBranches:177562/Name", "hash": "7242e3b437e5", "vi": "Giao hàng cho Ngài Bao Tải", "status": "final", "note": ""}
