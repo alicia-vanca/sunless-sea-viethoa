@@ -1,0 +1,31 @@
+{"key": "events/ChildBranches:131682/Description", "hash": "86cb3dd69357", "vi": "Thành Trì nằm nghiêng. Các sảnh đường và đường hầm đều nghiêng ngả đến chóng mặt. Cứ rón rén lần đường qua đó, như kiến bò qua chiếc hộp giải đố đã vỡ.", "status": "final", "note": ""}
+{"key": "events/ChildBranches:131682/Name", "hash": "eb4d3e9794c0", "vi": "Tiến sâu hơn", "status": "final", "note": ""}
+{"key": "events/ChildBranches:131683/Description", "hash": "a4b5de24bd48", "vi": "Lùi lại - ra ngoài? Lên trên? Phía trước? Chẳng mấy chốc, ở đây chẳng thể nào xác định được phương hướng nữa.", "status": "final", "note": ""}
+{"key": "events/ChildBranches:131683/Name", "hash": "7ef4d14756fe", "vi": "Lần lại đường cũ", "status": "final", "note": ""}
+{"key": "events/ChildBranches:131684/Description", "hash": "18043fce84bf", "vi": "Đâu đó - đâu đó quanh đây có lối ra. Bóng tối ép sát lấy bạn. Hơi thở nóng của nó phả vào gáy.", "status": "final", "note": ""}
+{"key": "events/ChildBranches:131684/Name", "hash": "3b415319b110", "vi": "Lần mò trong bóng tối", "status": "final", "note": ""}
+{"key": "events/ChildBranches:131694/Description", "hash": "d0c8a4d2b330", "vi": "Đây rồi, khe nứt trên tường dẫn xuống hầm tu viện.", "status": "final", "note": ""}
+{"key": "events/ChildBranches:131694/Name", "hash": "7e3520a97331", "vi": "Rời đi", "status": "final", "note": ""}
+{"key": "events/ChildBranches:132484/Description", "hash": "149471f8d84e", "vi": "Chẳng còn ai ở lại. Còn ai đọc dòng này nữa?", "status": "final", "note": ""}
+{"key": "events/ChildBranches:132484/Name", "hash": "0d18b4610c43", "vi": "Im lặng", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:155228/Description", "hash": "c618ebb29110", "vi": "Quay về. Đây đâu phải nơi bạn định đến. Bạn chẳng tiến sâu thêm chút nào, nhưng kia là gì?", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:155228/Name", "hash": "9946535e547c", "vi": "Khoan đã - ", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:155228/Teaser", "hash": "d108865b59cf", "vi": "Quay về...", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:155229/Description", "hash": "917346f256a4", "vi": "Bạn đang đi đúng hướng - nhưng vừa rẽ nhầm lối. Giờ bạn đang ở đâu?", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:155229/Name", "hash": "03e52f227cc8", "vi": "Đường vòng", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:155229/Teaser", "hash": "cf8355d1a9b0", "vi": "Bạn đang đi đúng hướng - nhưng vừa rẽ nhầm lối...", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:155230/Description", "hash": "a754c47c1896", "vi": "Bạn vừa hét đấy à? Đi tiếp. Mau lên. Biết đâu bạn vẫn kịp thoát ra.", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:155230/Name", "hash": "655fb25189e4", "vi": "Có người hét lên", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:155230/Teaser", "hash": "e9ea862f2a56", "vi": "Bạn vừa hét đấy à?", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:155249/Description", "hash": "803a153866ec", "vi": "Tiền đổi chủ giữa các tu sĩ khi bạn bước ra, chớp mắt trước ánh đèn của họ. Họ có lệ cá cược xem số phận những lữ khách bước vào Thành Trì sẽ ra sao. Không phải ai cũng reo mừng.", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:155249/Name", "hash": "ae5d5492ad9a", "vi": "Một tiếng reo!", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:155249/Teaser", "hash": "55d2b9f0857d", "vi": "Tiền đổi chủ giữa các tu sĩ khi bạn bước ra, chớp mắt trước ánh đèn...", "status": "final", "note": ""}
+{"key": "events/SuccessEvent:155905/Description", "hash": "97ad6f2177f4", "vi": "Bạn đã tìm được lối đi sâu hơn vào Thành Trì...", "status": "final", "note": ""}
+{"key": "events/SuccessEvent:155905/Name", "hash": "ce357122041d", "vi": "Tiến lên!", "status": "final", "note": ""}
+{"key": "events/SuccessEvent:155905/Teaser", "hash": "97ad6f2177f4", "vi": "Bạn đã tìm được lối đi sâu hơn vào Thành Trì...", "status": "final", "note": ""}
+{"key": "events/SuccessEvent:155907/Description", "hash": "4ae54a7da74c", "vi": "Đấy rồi. Dấu chân quen thuộc trên nền bụi.", "status": "final", "note": ""}
+{"key": "events/SuccessEvent:155907/Name", "hash": "a36ced0c8582", "vi": "Tiến Gần Chốn An Toàn", "status": "final", "note": ""}
+{"key": "events/SuccessEvent:155907/Teaser", "hash": "22235bdad090", "vi": "Đấy rồi...", "status": "final", "note": ""}
+{"key": "events/root:155227/Description", "hash": "1709a3333b7a", "vi": "Cõi Ngầm tối đen. Thành Trì chìm trong thứ bóng tối chỉ một nơi từng rực sáng mới có. Nó từng lơ lửng trên kia, giữa những vì sao giả, chìm trong ánh sáng xanh biếc suốt... bao lâu rồi? Giờ nó ở đây. Bạn cũng vậy. [Nếu hết nến, những chuyện rất tồi tệ sẽ xảy ra.]", "status": "final", "note": ""}
+{"key": "events/root:155227/Name", "hash": "fe7d20e8cc9d", "vi": "Khám Phá Thành Trì Đổ Nát", "status": "final", "note": ""}
+{"key": "events/root:155227/Teaser", "hash": "a38986c9410b", "vi": "Cõi Ngầm tối đen...", "status": "final", "note": ""}
