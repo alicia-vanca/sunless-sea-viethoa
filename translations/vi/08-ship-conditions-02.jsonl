@@ -278,9 +278,9 @@
 {"key": "events/SuccessEvent:150682/Description", "hash": "9cca31b65f28", "vi": "Máu và khói súng mịt mù. Tiếng thét. Tiếng nguyền rủa. Một gương mặt thân quen, con dao của bạn cắm giữa tim người ấy. Mọi chuyện kết thúc khá nhanh. Bạn đẫm máu, đau đớn vì thương tích, bao thủy thủ đã chết - nhưng bạn vẫn đứng vững, phần thắng thuộc về bạn. Đẩy xác bọn phản loạn xuống biển đi. Cứ đi tiếp, dẫu chẳng còn được bao lâu.", "status": "final", "note": ""}
 {"key": "events/SuccessEvent:150682/Name", "hash": "bc16539858c4", "vi": "Chiến thắng đắt giá", "status": "final", "note": ""}
 {"key": "events/SuccessEvent:150682/Teaser", "hash": "83c783d1a686", "vi": "Máu và khói súng mịt mù...", "status": "final", "note": ""}
-{"key": "events/SuccessEvent:151253/Description", "hash": "24efead7c5fb", "vi": "\"Dơi đem may đến đấy!\" một tay thợ lò răng thưa quả quyết. Ai nấy đều tán thành. Da thì dai, nhưng được cái đem may.", "status": "final", "note": ""}
+{"key": "events/SuccessEvent:151253/Description", "hash": "24efead7c5fb", "vi": "\"Dơi là điềm lành đấy!\" một tay thợ lò răng thưa quả quyết. Ai nấy đều tán thành. Da thì dai, nhưng được cái mang lại may mắn.", "status": "final", "note": ""}
 {"key": "events/SuccessEvent:151253/Name", "hash": "fff2c33429b3", "vi": "Dơi Biển", "status": "final", "note": ""}
-{"key": "events/SuccessEvent:151253/Teaser", "hash": "314d293f1f74", "vi": "\"Dơi đem may đến đấy! - ", "status": "final", "note": ""}
+{"key": "events/SuccessEvent:151253/Teaser", "hash": "314d293f1f74", "vi": "\"Dơi là điềm lành đấy! - ", "status": "final", "note": ""}
 {"key": "events/SuccessEvent:151461/Description", "hash": "c21f4fd64041", "vi": "Đám thủy thủ quật ngã cô ta, cả bọn ngã dúi dụi vào nhau giữa những tiếng thét. Bạn lôi cô ta xuống dưới boong. \"Ta chính là cơn cuồng nộ thuở nào!\" cô ta gào lên. Trong ánh đèn glim, thoáng thấy trong mắt cô ta cuồn cuộn một màu xám mây giông...", "status": "final", "note": ""}
 {"key": "events/SuccessEvent:151461/Name", "hash": "f9f7c8af039d", "vi": "Gần như không khống chế nổi", "status": "final", "note": ""}
 {"key": "events/SuccessEvent:151461/Teaser", "hash": "984e20085a68", "vi": "Đám thủy thủ quật ngã cô ta giữa những tiếng thét...", "status": "final", "note": ""}

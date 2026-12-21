@@ -376,6 +376,7 @@ Reviewer trừ điểm "Tự nhiên" khi gặp các lỗi sau.
 | Chuỗi "của" lặp | Chìa khoá của cánh cửa của căn hầm của ông ta. | Chìa khoá cửa hầm nhà ông ta. |
 | "Anh ấy/Cô ấy" thừa, đại từ lặp | Cô ấy cầm ly. Cô ấy uống. Cô ấy cười. | Cô ta cầm ly, uống cạn, rồi cười. |
 | Dịch sát thành ngữ tiếng Anh | Trời mưa như chó với mèo. / Đó là một miếng bánh. | Trời mưa như trút. / Dễ như trở bàn tay. |
+| Rút cụt danh từ chỉ vận may | Dơi đem may đến đấy! | Dơi là điềm lành đấy! / Dơi mang lại may mắn đấy! |
 | Dấu thời "đã/đang/sẽ" dày đặc | Bạn đã đi đến bến và đã thấy một con tàu đang neo. | Bạn ra bến, thấy một con tàu đang neo. |
 | Mệnh đề quan hệ dịch sát "cái mà, người mà" | Con cá mà bạn đã bắt thì đang nhìn bạn. | Con cá bạn vừa bắt đang nhìn bạn. |
 | "Có thể" cho mọi "can" | Bạn có thể nghe thấy tiếng hát. | Văng vẳng tiếng hát. |
@@ -411,4 +412,5 @@ Dùng kèm rubric quy-trinh.md mục 4.
 - [ ] Nháy thẳng, ` - `, `...`, số như gốc; token, thẻ, `\r\n`, dạng `N|chữ~N|chữ` giữ chính xác (mục 7).
 - [ ] Chơi chữ, thơ, câu đố giữ hiệu ứng; câu đố khớp đáp án ở mọi nhánh; đổi nghĩa có `CHOI-CHU` (mục 8).
 - [ ] Không lỗi trong danh sách tránh (mục 9).
+- [ ] Đọc liền lời thoại và câu chốt bằng tiếng Việt. Khi nói về vận số, phân biệt “điềm lành”, “vận may”, “may mắn” với các cách nói như “gặp may”, “may mà”, “trong cái rủi có cái may”.
 - [ ] `note` đúng dấu, không chứa câu tiếng Anh dài (mục 10).

@@ -45,6 +45,23 @@ def test_clean_translation_has_no_issues():
     assert check_vi("The sea is [q:Fuel] wide.\r\n<i>Go.</i> {x}", "Biển rộng [q:Fuel].\r\n<i>Đi.</i> {x}") == []
 
 
+@pytest.mark.parametrize("vi", [
+    "Nó đem may đến đấy!", "Được cái đem may.", "Mang lại <i>may</i> cho ta.",
+    "Một chút may thôi.", "Bảy là số may.", "Kẻ kém may nhất.",
+])
+def test_warn_about_clipped_luck_phrases(vi):
+    assert only(check_vi("Good luck.", vi), "CLIPPED_LUCK").level == "warn"
+
+
+@pytest.mark.parametrize("vi", [
+    "Dơi mang lại may mắn.", "Nó đem vận may đến.", "Đó là điềm may.",
+    "Gặp may, may mà còn sống.", "Trong cái rủi có cái may.", "Thợ may đem vải đi may.",
+    "Có chút may mắn.", "Bảy là con số may mắn.", "Mang may mắn về.", "Đem may áo.",
+])
+def test_natural_luck_and_sewing_phrases(vi):
+    assert "CLIPPED_LUCK" not in codes(check_vi("Good luck.", vi))
+
+
 def test_issue_is_a_plain_dataclass():
     issue = Issue("k", "error", "EMPTY", "msg")
     assert (issue.key, issue.level, issue.code, issue.msg) == ("k", "error", "EMPTY", "msg")

@@ -52,6 +52,12 @@ _TOKEN = re.compile(r"\[(qb|q|d):([^\]]*)\]")
 _TAG = re.compile(r"<[^<>]*>")
 _PLACEHOLDER = re.compile(r"\{[^{}]*\}")
 _ENGLISH = re.compile(r"(?<!\w)(?:" + "|".join(ENGLISH_WORDS) + r")(?!\w)", re.IGNORECASE)
+# Chỉ nhắc người rà ở các cụm có nguy cơ rút cụt "may mắn".
+# "gặp may", "lấy làm may", "đem may áo" và "trong cái rủi có cái may" đều hợp lệ.
+_CLIPPED_LUCK = re.compile(
+    r"\b(?:(?:đem|mang)(?:\s+lại)?\s+may\b(?=\s*(?:đến\b|tới\b|cho\b|[.,!?…:;]|$))"
+    r"|(?:chút|kém|số)\s+may\b(?!\s+(?:mắn|rủi)\b))"
+)
 _QUALITY_NAME_KEY = re.compile(r"qualities/root:[^/]+/Name")
 _ROOT_PERSONA_NAME_KEY = re.compile(r"personas/root:[^/]+/Name(?:~[0-9]+)?")
 LEVEL_FIELDS = frozenset({"LevelDescriptionText", "ChangeDescriptionText"})  # dạng `N|chữ~N|chữ…`
@@ -227,6 +233,8 @@ def _check_entry(unit: Unit, entry: Entry, approved: list[Term], name_map: dict[
             + ", ".join(f"{_show_token(token)} (duyệt {listed(draft_names[token[1]])})" for token in pending))
 
     folded = _fold(_prose(vi))
+    if _CLIPPED_LUCK.search(folded):
+        add(WARN, "CLIPPED_LUCK", "đọc lại cụm có “may” theo ngữ cảnh, cân nhắc “vận may”, “điềm lành” hoặc “may mắn”")
     for term in terms_in(_prose(src), approved):
         if term.vi and _fold(term.vi) not in folded:
             add(WARN, "GLOSSARY_MISS", f"thiếu thuật ngữ '{term.vi}' (en: '{term.en}')")
