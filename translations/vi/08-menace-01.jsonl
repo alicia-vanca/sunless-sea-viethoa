@@ -1,0 +1,113 @@
+{"key": "events/ChildBranches:127750/Description", "hash": "be43bc25e79c", "vi": "Quay bánh lái, bỏ chạy qua biển sáng trắng như sữa. [Việc này làm giảm sức mạnh của Ác Mộng. Nếu sức mạnh về 0, Ác Mộng sẽ tan biến hoàn toàn. Nếu còn Đêm Yên Giấc, chúng sẽ giảm độ khó.]", "status": "final", "note": ""}
+{"key": "events/ChildBranches:127750/Name", "hash": "77fc8aec19af", "vi": "Trốn khỏi Ác Mộng", "status": "final", "note": ""}
+{"key": "events/ChildBranches:129712/Description", "hash": "cd57e954f8a7", "vi": "Ở đâu đó, băng và đá khắc câu đố vươn lên phía những vì sao giả.", "status": "final", "note": ""}
+{"key": "events/ChildBranches:129712/Name", "hash": "51abaa96e573", "vi": "...những ngọn tháp sáng rực", "status": "final", "note": ""}
+{"key": "events/ChildBranches:129717/Description", "hash": "cd6721c4252f", "vi": "Có thứ gì đó lấp lánh trong nước.", "status": "final", "note": ""}
+{"key": "events/ChildBranches:129717/Name", "hash": "93cb30fbe303", "vi": "...một ánh sáng dưới kia", "status": "final", "note": ""}
+{"key": "events/ChildBranches:129718/Description", "hash": "6b0e30cb5dca", "vi": "Đá che chở bạn khỏi tia nắng ấy, nhưng chẳng được mãi.", "status": "final", "note": ""}
+{"key": "events/ChildBranches:129718/Name", "hash": "7369f5ed1ad3", "vi": "...Mặt Trời", "status": "final", "note": ""}
+{"key": "events/ChildBranches:131525/Description", "hash": "4c3d2ac40ba7", "vi": "Có lẽ bạn trốn được họ trong những con hẻm, rồi vòng về tàu.", "status": "final", "note": ""}
+{"key": "events/ChildBranches:131525/Name", "hash": "f47dc0c0711b", "vi": "Bỏ Chạy!", "status": "final", "note": ""}
+{"key": "events/ChildBranches:131665/Description", "hash": "e2763ba52d9b", "vi": "<i>Đúng là</i> nơi bạn nên nằm. [Việc này sẽ chữa lành một Vết Thương.]", "status": "final", "note": ""}
+{"key": "events/ChildBranches:131665/Name", "hash": "e2acae78cecf", "vi": "Dành thời gian nằm nghỉ", "status": "final", "note": ""}
+{"key": "events/ChildBranches:131666/Description", "hash": "676267851b8c", "vi": "Nhảm nhí! Cứ đi vòng quanh boong mà hô vang đầy khí thế! [Việc này sẽ giảm nhẹ Kinh Hãi, nhưng đôi khi có thể khiến bạn bị thương thêm.]", "status": "final", "note": ""}
+{"key": "events/ChildBranches:131666/Name", "hash": "213ea1c51a4c", "vi": "Cắn răng chịu đựng", "status": "final", "note": ""}
+{"key": "events/ChildBranches:131667/Description", "hash": "cd846fcab169", "vi": "Người ta sẽ thương tiếc bạn.", "status": "final", "note": ""}
+{"key": "events/ChildBranches:131667/Name", "hash": "bfc48eab43c7", "vi": "Vào bóng tối", "status": "final", "note": ""}
+{"key": "events/ChildBranches:131689/Description", "hash": "57d2411b87dd", "vi": "Con Mắt muốn tìm hiểu bạn. Được thôi, cứ để nó làm vậy. Rồi bạn cũng sẽ tìm hiểu Con Mắt. [Tăng sức mạnh của Ác Mộng. Nếu lên tới 5, bạn sẽ đối mặt với Ác Mộng: việc này nguy hiểm, nhưng có thể giúp bạn nhận một Bí Mật.]", "status": "final", "note": ""}
+{"key": "events/ChildBranches:131689/Name", "hash": "5772a182609f", "vi": "Lún sâu hơn vào Ác Mộng", "status": "final", "note": ""}
+{"key": "events/ChildBranches:131690/Description", "hash": "5e0b51d04283", "vi": "Nước quanh bạn đang bốc hơi, sôi sùng sục. Con Mắt trồi lên. Nó tới rồi. Đến lượt bạn. [Nếu thất bại, Ác Mộng sẽ mạnh hơn nữa và bạn sẽ chịu Kinh Hãi đáng kể.]", "status": "final", "note": ""}
+{"key": "events/ChildBranches:131690/Name", "hash": "8f7e9bfaa2fa", "vi": "Đối mặt với Ác Mộng", "status": "final", "note": ""}
+{"key": "events/ChildBranches:131691/Description", "hash": "e2b398e0fb7b", "vi": "Nó biết bạn. Bạn không thể tránh ánh nhìn của nó.", "status": "final", "note": ""}
+{"key": "events/ChildBranches:131691/Name", "hash": "387032693708", "vi": "Một Con Mắt khổng lồ", "status": "final", "note": ""}
+{"key": "events/ChildBranches:131692/Description", "hash": "c9c6d280ef01", "vi": "Mừng rồi.", "status": "final", "note": ""}
+{"key": "events/ChildBranches:131692/Name", "hash": "c8e90ccf7a49", "vi": "Giấc mơ của bạn đã qua", "status": "final", "note": ""}
+{"key": "events/ChildBranches:132098/Description", "hash": "223b3506a28e", "vi": "Người ta sẽ thương tiếc bạn - nhưng bạn đã lo liệu cho người thừa kế.", "status": "final", "note": ""}
+{"key": "events/ChildBranches:132098/Name", "hash": "bfc48eab43c7", "vi": "Vào bóng tối", "status": "final", "note": ""}
+{"key": "events/ChildBranches:146769/Description", "hash": "a041d81f3d51", "vi": "Có lẽ bạn còn đủ tiền dành dụm để gây dựng lại từ đầu. Có lẽ bạn chưa muốn bỏ cuộc. Mượn một tàu hơi nước cổ, thử tìm đường tới London.", "status": "final", "note": ""}
+{"key": "events/ChildBranches:146769/Name", "hash": "2e02623966f9", "vi": "Tiếp tục", "status": "final", "note": ""}
+{"key": "events/ChildBranches:146770/Description", "hash": "54a7657ed480", "vi": "Con Kênh trồi lên Mặt Đất. Có lẽ bạn sẽ chết ở đó. Dù sao, bạn cũng tránh được nỗi nhục. [Việc này sẽ kết thúc trò chơi của bạn.]", "status": "final", "note": ""}
+{"key": "events/ChildBranches:146770/Name", "hash": "6b6032c43f08", "vi": "Biến mất", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:148987/Description", "hash": "10f64db250fc", "vi": "Sức hút của Con Mắt như nam châm, như trọng lực, không sao cưỡng lại. Bạn chìm vào cơn mơ màng, háo hức. Được biết đến! Được biết đến! Nhưng tỉnh giấc cứu bạn, lúc này -", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:148987/Name", "hash": "fc3253c5ae66", "vi": "Khó lòng rời đi", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:148987/Teaser", "hash": "2608fd666a3f", "vi": "Sức hút của Con Mắt không sao cưỡng lại...", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:152177/Description", "hash": "a45749125f0c", "vi": "Sau lớp băng là ánh sáng. Sau ánh sáng là màu sắc. Sau màu sắc là bóng tối. Sau những màu sắc ấy, một Cái Tên đang bừng cháy, cháy mãi.", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:152177/Name", "hash": "e53444c1d984", "vi": "Nhắm mắt lại và nhìn thấy chúng", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:152177/Teaser", "hash": "2e8611cb0c01", "vi": "Sau lớp băng là ánh sáng...", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:152182/Description", "hash": "f57ffd208ee7", "vi": "Con đường chạy về phía đông qua những con sóng. Hình ảnh loang lổ như dấu chân, một lớp ánh sáng óng lên. Một lữ khách trở về.", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:152182/Name", "hash": "051aceb1ed04", "vi": "Một Mặt Trời chìm dưới đáy", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:152182/Teaser", "hash": "b93f0158c202", "vi": "Con đường chạy về phía đông qua những con sóng...", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:152183/Description", "hash": "48170cf9fbc4", "vi": "\"Cuối cùng,\" bạn từng đọc từ lâu, \"một linh hồn trở về trời, để các Phán Quan hấp thụ, thưởng thức rồi thêm vào bản thể của họ. Tôi không xem đó là thăng thiên. Tôi xem đó là tiêu hóa. Nhưng e rằng điều ấy chờ tất cả chúng ta.\"", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:152183/Name", "hash": "f215ca94d50e", "vi": "Khát khao, rực cháy", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:152183/Teaser", "hash": "e3209c7d356a", "vi": "\"Cuối cùng,\" bạn đọc, \"một linh hồn về trời, để Phán Quan hấp thụ...", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:154995/Description", "hash": "4da7439a94ac", "vi": "Chúng sắp tóm được bạn! Trong cơn tuyệt vọng, bạn lao qua một nắp cống đang mở, xuống mạng lưới cống rãnh chằng chịt dưới Trái Tim. Áo Trắng Viền Vàng vẫn đuổi theo đến tận đó, nhưng bộ đồng phục sạch sẽ khiến họ ngại lục soát kỹ đến nơi đến chốn.\r\n\r\nPhải hai ngày tròn sau bạn mới dám ngoi lên. Trong lúc ấy, bạn vật lộn với lũ quái vật lai giữa cua và chuột, run rẩy ẩn mình trước các đội bảo trì, chỉ kiếm được những thứ ăn uống ít ỏi và tệ hại nhất. Khi lẻn về bến tàu, thủy thủ đoàn gần như sắp nhổ neo bỏ bạn lại. Họ mừng rỡ khi thấy bạn, nhưng vẻ nhẹ nhõm ấy bị át đi bởi bộ dạng thảm hại của bạn. [Lần tới, tình thế có thể còn tệ hơn. Hãy ghé Vinh Quang Khả Hãn, cầu xin Thị Tộc Taimen tha thứ trước khi quay lại đây.]", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:154995/Name", "hash": "eee99c931c41", "vi": "Một thuyền trưởng nặng mùi", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:154995/Teaser", "hash": "ed8bda72b2d3", "vi": "Chúng sắp tóm được bạn! - ", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:155203/Description", "hash": "c2850052c461", "vi": "Tiếng tàu lướt trên biển. Tiếng chuông điểm canh. Mắt bạn khép dần.", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:155203/Name", "hash": "25439404bd8b", "vi": "Thời gian chữa lành mọi thứ", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:155203/Teaser", "hash": "3257590fedb1", "vi": "Tiếng tàu lướt trên biển...", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:155204/Description", "hash": "574c9ef49ec9", "vi": "Thủy thủ vốn nể cái khí phách cướp biển ngang tàng, trừ khi chính nó giết chết thuyền trưởng của họ ngay tại chỗ. Lần này, bạn chưa chết.", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:155204/Teaser", "hash": "f740a7812c44", "vi": "Thủy thủ nể khí phách cướp biển, trừ lúc nó giết chết thuyền trưởng...", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:155207/Description", "hash": "272673434b1f", "vi": "Mọi chuyện tạm kết thúc - nhưng -", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:155207/Name", "hash": "8960fa62d196", "vi": "Bình minh ảm đạm", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:155207/Teaser", "hash": "272673434b1f", "vi": "Mọi chuyện tạm kết thúc - nhưng -", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:155238/Description", "hash": "12ed96031d25", "vi": "Bạn đã đến gần hơn. Biển đóng băng, nhưng lớp băng trong suốt.", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:155238/Name", "hash": "c8cbe0469d97", "vi": "Không tiến xa hơn", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:155238/Teaser", "hash": "88af3723c0a6", "vi": "Bạn đã đến gần hơn...", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:155239/Description", "hash": "d32ba569d2bd", "vi": "Con Mắt nhô lên như mặt trăng. Bạn nhìn thẳng, không nao núng, chừng nào còn chịu được. Ánh nhìn ấy lột sạch mọi thứ che chở bạn - lòng kiêu hãnh, lòng can đảm, làn da, thớ thịt. Khi nó rọi tới bộ xương trơ trọi, nỗi kinh hoàng đánh thức bạn bằng tiếng thét.\r\n\r\nThủy thủ đoàn dõi theo bạn đầy dè chừng. Họ bắt đầu mất lòng tin vào bạn. [Bạn đã thất bại trước Ác Mộng. Nó đã mạnh lên.]", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:155239/Name", "hash": "068d94407a68", "vi": "Quá sáng", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:155239/Teaser", "hash": "7eebe26e0233", "vi": "Con Mắt nhô lên như mặt trăng...", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:155244/Description", "hash": "456e4dbcbfc9", "vi": "Hết lần này đến lần khác, bạn đơn độc giữa biển đen mênh mông. Con Mắt đang dõi theo... [Ác Mộng sẽ thỉnh thoảng tìm đến, khơi dậy Kinh Hãi. Hãy tìm lấy những Đêm Yên Giấc tại Nhà Trọ để chống lại nó. Nếu đánh bại nó, bạn có thể nhận một Bí Mật.]", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:155244/Name", "hash": "3b6c897860a6", "vi": "Một vị đen ngòm chẳng bao giờ ngủ", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:155244/Teaser", "hash": "dcf2528b5b22", "vi": "Hết lần này đến lần khác, bạn đơn độc giữa biển đen...", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:155246/Description", "hash": "e5b4377fa2e3", "vi": "...phải không?", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:155246/Name", "hash": "c9c6d280ef01", "vi": "Mừng rồi.", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:155246/Teaser", "hash": "6eae3a5b062c", "vi": "...", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:155884/Description", "hash": "272673434b1f", "vi": "Mọi chuyện tạm kết thúc - nhưng -", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:155884/Name", "hash": "8960fa62d196", "vi": "Bình minh ảm đạm", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:155884/Teaser", "hash": "272673434b1f", "vi": "Mọi chuyện tạm kết thúc - nhưng -", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:181236/Description", "hash": "19f0ebed630f", "vi": "(Bạn sẽ cần đấy.)", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:181236/Name", "hash": "481bebe8a5d3", "vi": "Chúc may mắn", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:181236/Teaser", "hash": "64a79063ac4b", "vi": "(Bạn sẽ cần đấy...", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:181237/Description", "hash": "e8507158faa6", "vi": "Hơi ấm ấy, lần cuối cùng...", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:181237/Name", "hash": "3ea9ae28bc14", "vi": "Mặt trời; mặt trời", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:181237/Teaser", "hash": "e8507158faa6", "vi": "Hơi ấm ấy, lần cuối cùng...", "status": "final", "note": ""}
+{"key": "events/RareDefaultEvent:155205/Description", "hash": "6b3d1cae005a", "vi": "Một mũi khâu bục ra. Bạn vịn lan can cho vững. Trước mắt, mọi thứ chao đảo.", "status": "final", "note": ""}
+{"key": "events/RareDefaultEvent:155205/Name", "hash": "003b74d3e6c1", "vi": "(Ái chà.)", "status": "final", "note": ""}
+{"key": "events/RareDefaultEvent:155205/Teaser", "hash": "3b3f753343d1", "vi": "Một mũi khâu bục ra...", "status": "final", "note": ""}
+{"key": "events/SuccessEvent:154996/Description", "hash": "b768cfe4ac49", "vi": "Họ thuộc đường phố này hơn bạn nhiều. Bạn rẽ vào hẻm - đầu kia đã bị chặn. Bạn trèo vội lên tường - họ đã ở sẵn trên mái. Cao hơn nữa. Cứ lên mãi. Lên Tháp Vườn phía trên công viên. Bạn có dám nhảy không? Họ nghĩ bạn không dám. Họ chẳng chừa cho bạn lựa chọn nào khác. Nước đen ập xuống, dập tắt ánh sáng trong bạn.\r\n\r\nBạn tỉnh dậy, thở khò khè trên boong tàu, thủy thủ đoàn đang ép nước khỏi phổi bạn. Mất một lúc bạn mới chắc mình còn sống. Sao bạn lại ở đây? Thủy thủ đoàn đã vớt bạn khỏi nước, nhưng liệu bạn có tự bơi xa đến thế? Hay có ân nhân nào cứu bạn? [Lần tới, tình thế có thể còn tệ hơn. Hãy ghé Vinh Quang Khả Hãn, cầu xin Thị Tộc Taimen tha thứ trước khi quay lại đây.]", "status": "final", "note": ""}
+{"key": "events/SuccessEvent:154996/Name", "hash": "7a91af0085ff", "vi": "Rẽ tiếp, rồi lại rẽ", "status": "final", "note": ""}
+{"key": "events/SuccessEvent:154996/Teaser", "hash": "9f3bccde18a3", "vi": "Họ thuộc đường phố này tường tận hơn bạn...", "status": "final", "note": ""}
+{"key": "events/SuccessEvent:155240/Description", "hash": "da1a75bb193a", "vi": "Con Mắt dưới chân bạn mở rộng. Nước bắt đầu ấm lên, bốc hơi. Cởi quần áo đi: chẳng mấy chốc có thể bạn sẽ phải bơi.", "status": "final", "note": ""}
+{"key": "events/SuccessEvent:155240/Name", "hash": "729c5c939e16", "vi": "Đi tiếp qua biển", "status": "final", "note": ""}
+{"key": "events/SuccessEvent:155240/Teaser", "hash": "27e25cd013f2", "vi": "Con Mắt dưới chân bạn mở rộng...", "status": "final", "note": ""}
+{"key": "events/SuccessEvent:155241/Description", "hash": "ba72330691ad", "vi": "Bạn lặn thẳng xuống nước! Nóng bỏng đến mức da bong ra như giấy cũ. Con Mắt trồi lên bên dưới. Bạn sẽ lao thẳng vào con ngươi tối đen, phi lý của nó. Phổi bạn như muốn nổ tung. Bạn sẽ tỉnh lại, chết đi, hoặc cả hai. Con Mắt mở hết cỡ, và trong tâm nó long lanh, bạn thấy hình phản chiếu của vị thần sống trên vòm hang: một sinh thể của ánh chớp, lạc lõng, cô quạnh, giận dữ, một kẻ lưu vong đơn độc -\r\n\r\nBạn tỉnh giấc. Bạn đã xuyên qua Ác Mộng và thoát ra phía bên kia.", "status": "final", "note": ""}
+{"key": "events/SuccessEvent:155241/Name", "hash": "44221a991860", "vi": "Thứ gì đó phía trên", "status": "final", "note": ""}
+{"key": "events/SuccessEvent:155241/Teaser", "hash": "c295c794ee3e", "vi": "Bạn lặn thẳng xuống nước! - ", "status": "final", "note": ""}
+{"key": "events/SuccessEvent:155242/Description", "hash": "5a533dfaf6a5", "vi": "Biển cuộn xoáy phía sau. Bạn thoát khỏi Con Mắt, tiến vào vùng nước nông hơn của cõi tỉnh thức, nhưng nỗi sợ vẫn bám theo.", "status": "final", "note": ""}
+{"key": "events/SuccessEvent:155242/Name", "hash": "2425fb07caf4", "vi": "Trốn thoát ư?", "status": "final", "note": ""}
+{"key": "events/SuccessEvent:155242/Teaser", "hash": "2e74584c9674", "vi": "Biển cuộn xoáy phía sau...", "status": "final", "note": ""}
+{"key": "events/root:147411/Description", "hash": "5e7bb6b6244a", "vi": "Biển sáng trắng như sữa: phía trên, những vì sao giả đen sì trên nền đen đặc như hắc ín. Có thứ gì đó đang dõi theo bạn. Ánh mắt nó bao trùm con thuyền. Bạn trong suốt như thủy tinh.", "status": "final", "note": ""}
+{"key": "events/root:147411/Name", "hash": "68846dd75313", "vi": "Ác Mộng tái diễn: Bị dõi theo", "status": "final", "note": ""}
+{"key": "events/root:147411/Teaser", "hash": "0f05b81c2de9", "vi": "Biển sáng trắng như sữa: những vì sao giả đen sì trên nền hắc ín...", "status": "final", "note": ""}
+{"key": "events/root:152176/Description", "hash": "2e3aac46531e", "vi": "Cơn mê sảng vì ánh mặt trời ngày càng mạnh trong bạn. Giấc mơ này cứ trở lại, hết lần này đến lần khác. Một luồng sáng lớn, một kết thúc, một kiểu viên mãn. Bạn khao khát điều gì?", "status": "final", "note": ""}
+{"key": "events/root:152176/Name", "hash": "b809058cea87", "vi": "Cơn Sốt Ánh Mặt Trời", "status": "final", "note": ""}
+{"key": "events/root:152176/Teaser", "hash": "976806b2f4e7", "vi": "Cơn mê sảng vì ánh mặt trời ngày càng mạnh...", "status": "final", "note": ""}
+{"key": "events/root:154994/Description", "hash": "358f1d279140", "vi": "Tiếng kèn ai oán, tiếng xe ngựa sơn trắng lạch cạch! Hãn Quốc xem bạn là kẻ không được chào đón. Áo Trắng Viền Vàng đang kéo đến tìm bạn!", "status": "final", "note": ""}
+{"key": "events/root:154994/Name", "hash": "e51b776d72d0", "vi": "Áo Trắng Viền Vàng", "status": "final", "note": ""}
+{"key": "events/root:154994/Teaser", "hash": "dbfdaeae786b", "vi": "Tiếng kèn ai oán, tiếng xe ngựa sơn trắng lạch cạch! - ", "status": "final", "note": ""}
+{"key": "events/root:155202/Description", "hash": "cb7756384c01", "vi": "Bạn bị thương. Đáng lẽ giờ bạn phải nằm trên giường.", "status": "final", "note": ""}
+{"key": "events/root:155202/Name", "hash": "2ac34fa050d9", "vi": "Đợi chết rồi hẵng ngủ?", "status": "final", "note": ""}
+{"key": "events/root:155202/Teaser", "hash": "5482f525e06c", "vi": "Bạn bị thương...", "status": "final", "note": ""}
+{"key": "events/root:155206/Description", "hash": "4dd2e8517ba9", "vi": "Bóng tối như giấc ngủ. Tim bạn ngừng đập. Mọi hành trình đều kết thúc ở đây. [Ba Vết Thương sẽ giết chết bạn.]", "status": "final", "note": ""}
+{"key": "events/root:155206/Name", "hash": "71edcedb9dbb", "vi": "Đòn cuối cùng", "status": "final", "note": ""}
+{"key": "events/root:155206/Teaser", "hash": "2817caea2cb2", "vi": "Bóng tối như giấc ngủ...", "status": "final", "note": ""}
+{"key": "events/root:155243/Description", "hash": "1e3af9973add", "vi": "Bạn bắt đầu mơ về...", "status": "final", "note": ""}
+{"key": "events/root:155243/Name", "hash": "403f514e7cf9", "vi": "Ác Mộng tái diễn", "status": "final", "note": ""}
+{"key": "events/root:155243/Teaser", "hash": "1e3af9973add", "vi": "Bạn bắt đầu mơ về...", "status": "final", "note": ""}
+{"key": "events/root:155245/Description", "hash": "5137bb20ecb6", "vi": "Gánh nặng vừa trút khỏi vai.", "status": "final", "note": ""}
+{"key": "events/root:155245/Name", "hash": "2a24225ba157", "vi": "Ác Mộng kết thúc", "status": "final", "note": ""}
+{"key": "events/root:155245/Teaser", "hash": "f903911d3d29", "vi": "Gánh nặng vừa trút khỏi vai...", "status": "final", "note": ""}
+{"key": "events/root:181235/Description", "hash": "8d4e6ee6eef8", "vi": "Bạn chật vật lắm mới về đến nơi an toàn. Tàu mất rồi. Thủy thủ đoàn mất tích hoặc bỏ đi. Các sĩ quan vẫn trung thành, nhưng chỉ vừa đủ.", "status": "final", "note": ""}
+{"key": "events/root:181235/Name", "hash": "fa276b6ffac2", "vi": "Thoát hiểm trong gang tấc", "status": "final", "note": ""}
+{"key": "events/root:181235/Teaser", "hash": "dd3249a99199", "vi": "Bạn chỉ vừa trở về an toàn...", "status": "final", "note": ""}
