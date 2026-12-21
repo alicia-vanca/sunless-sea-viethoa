@@ -810,7 +810,7 @@ A Song of Broken Hulls	Khúc Ca Thân Tàu Vỡ	vat-pham		approved
 Phosphorescent Nodule	Hạch Lân Quang	vat-pham		approved	
 City of Memory	Thành Phố Ký Ức	dia-danh	Một biệt danh của Scrimshander. Tên gọi khác là Thành Phố Tưởng Niệm.	approved	
 Anthean Romance	Truyện Tình Anthe	vat-pham	Truyện tình do dân Anthe nhuận sắc.	approved	
-Lady Black	Quý Bà Áo Đen	nhan-vat	Thực thể ở vực thẳm dưới biển.	approved	
+Lady Black	Quý Bà Áo Đen	nhan-vat	Thực thể ở vực thẳm dưới biển. XUNG-HO: Quý Bà Áo Đen xưng ta, gọi thuyền trưởng là ngươi, lời kể dùng bà	approved	
 Price Unpaid	Cái Giá Chưa Trả	co-che		approved	
 Torpedo Protection	Chống Ngư Lôi	co-che	Tỷ lệ bảo vệ trước đòn đánh bằng ngư lôi.	approved	
 spider-council	Hội Đồng Nhện	phe	Tập thể nhện cai quản Rạn Cứu Thế.	approved	
@@ -1987,3 +1987,5 @@ Emergency Repairs	Sửa chữa khẩn cấp	giao-dien	Lệnh sửa chữa khẩn
 tartar	cao răng	vat-pham	Tên rượu rum nấu từ tủy răng, bán tại quán Miệng Chật Ních ở Nook.	approved	
 plaque	mảng bám	vat-pham	Tên đồ uống chơi chữ với mảng bám trên răng, khác món cao răng trong cùng quán.	approved	
 eelpipe	tẩu lươn	vat-pham	Tẩu lươn làm bằng lõi ngô, nhả khói mực khi hút.	approved	
+Elemental	Thực Thể Nguyên Tố	sinh-vat	Thực thể của vực thẳm trong nhánh Quý Bà Áo Đen.	approved	
+St Brendan's fire	lửa Thánh Brendan	khai-niem	Ánh lửa mang tên vị thánh, soi nến trong Nhà Trọ dưới nước.	approved	

@@ -1,0 +1,46 @@
+{"key": "events/ChildBranches:126183/Description", "hash": "783017d243cd", "vi": "Có thứ gì đó trong bóng tối. Không, có <i>ai đó</i> trong bóng tối.", "status": "final", "note": ""}
+{"key": "events/ChildBranches:126183/Name", "hash": "ebfeac3759db", "vi": "Vươn tay ra", "status": "final", "note": ""}
+{"key": "events/ChildBranches:191508/Description", "hash": "16f2c889a610", "vi": "Thám hiểm vực thẳm.", "status": "final", "note": ""}
+{"key": "events/ChildBranches:191508/Name", "hash": "559d8e1dda32", "vi": "Lặn xuống", "status": "final", "note": ""}
+{"key": "events/ChildBranches:192608/Description", "hash": "16f2c889a610", "vi": "Thám hiểm vực thẳm.", "status": "final", "note": ""}
+{"key": "events/ChildBranches:192608/Name", "hash": "559d8e1dda32", "vi": "Lặn xuống", "status": "final", "note": ""}
+{"key": "events/ChildBranches:192609/Description", "hash": "16f2c889a610", "vi": "Thám hiểm vực thẳm.", "status": "final", "note": ""}
+{"key": "events/ChildBranches:192609/Name", "hash": "559d8e1dda32", "vi": "Lặn xuống", "status": "final", "note": ""}
+{"key": "events/ChildBranches:192610/Description", "hash": "16f2c889a610", "vi": "Thám hiểm vực thẳm.", "status": "final", "note": ""}
+{"key": "events/ChildBranches:192610/Name", "hash": "559d8e1dda32", "vi": "Lặn xuống", "status": "final", "note": ""}
+{"key": "events/ChildBranches:192611/Description", "hash": "d3a5546ce545", "vi": "Cứ để vực sâu giữ kín những bí mật của nó.", "status": "final", "note": ""}
+{"key": "events/ChildBranches:192611/Name", "hash": "1f672f2123bb", "vi": "Tiếp tục đi biển", "status": "final", "note": ""}
+{"key": "events/ChildBranches:194153/Description", "hash": "c55878830987", "vi": "Bà sẽ không còn đơn độc nữa. [Điều này sẽ kết thúc ván chơi của bạn. Nhưng các thuyền trưởng tương lai sẽ nhận được phần thưởng.]", "status": "final", "note": ""}
+{"key": "events/ChildBranches:194153/Name", "hash": "bde78eb34529", "vi": "Bước vào vòng tay bà", "status": "final", "note": ""}
+{"key": "events/ChildBranches:194154/Description", "hash": "b2fd621c64ab", "vi": "Có bao nhiêu thủy thủ dám nhận mình từng thoát khỏi Quý Bà Áo Đen?", "status": "final", "note": ""}
+{"key": "events/ChildBranches:194154/Name", "hash": "fc1c399196e7", "vi": "Giật dây! Trồi lên!", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:146634/Description", "hash": "a567ce58f3f5", "vi": "Bạn khẽ chạm vào gấu chiếc váy đen. Ngước lên: một gương mặt nhợt nhạt. Nét mặt bà dường như bị nước gột mờ, mềm nhòe như tà váy mực.\r\n\r\n\"Ta chẳng nhớ đã bao lâu rồi mình không có người bầu bạn.\" Giọng bà run lên. Bà vươn tay ôm lấy bạn, đôi tay dài hơn lẽ thường rất nhiều.", "status": "final", "note": "XUNG-HO: Quý Bà Áo Đen xưng ta, gọi thuyền trưởng là ngươi, lời kể dùng bà"}
+{"key": "events/DefaultEvent:146634/Name", "hash": "be7b850fa029", "vi": "Quý Bà", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:146634/Teaser", "hash": "05a696b0a6c7", "vi": "Bạn khẽ chạm vào gấu chiếc váy đen...", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:255586/Description", "hash": "18be7307cc92", "vi": "Người lái tàu nhìn bạn như muốn hỏi. Bạn chẳng nói gì; vốn không quen phải nhắc lại lời mình. Bàn tay run rẩy, cô cho tàu lặn xuống.\r\n\r\nTàu chìm vào vực thẳm như quan tài hạ xuống huyệt mộ. Vách đá dựng lên quanh tàu. Ánh đèn tàu soi rõ những đám hải quỳ lay động.", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:255586/Name", "hash": "148667d9bdf5", "vi": "Sâu Hơn", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:255586/Teaser", "hash": "3c2a28f8ab27", "vi": "Người lái tàu nhìn bạn như muốn hỏi...", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:258152/Description", "hash": "18be7307cc92", "vi": "Người lái tàu nhìn bạn như muốn hỏi. Bạn chẳng nói gì; vốn không quen phải nhắc lại lời mình. Bàn tay run rẩy, cô cho tàu lặn xuống.\r\n\r\nTàu chìm vào vực thẳm như quan tài hạ xuống huyệt mộ. Vách đá dựng lên quanh tàu. Ánh đèn tàu soi rõ những đám hải quỳ lay động.", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:258152/Name", "hash": "148667d9bdf5", "vi": "Sâu Hơn", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:258152/Teaser", "hash": "3c2a28f8ab27", "vi": "Người lái tàu nhìn bạn như muốn hỏi...", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:258153/Description", "hash": "18be7307cc92", "vi": "Người lái tàu nhìn bạn như muốn hỏi. Bạn chẳng nói gì; vốn không quen phải nhắc lại lời mình. Bàn tay run rẩy, cô cho tàu lặn xuống.\r\n\r\nTàu chìm vào vực thẳm như quan tài hạ xuống huyệt mộ. Vách đá dựng lên quanh tàu. Ánh đèn tàu soi rõ những đám hải quỳ lay động.", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:258153/Name", "hash": "148667d9bdf5", "vi": "Sâu Hơn", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:258153/Teaser", "hash": "3c2a28f8ab27", "vi": "Người lái tàu nhìn bạn như muốn hỏi...", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:258154/Description", "hash": "18be7307cc92", "vi": "Người lái tàu nhìn bạn như muốn hỏi. Bạn chẳng nói gì; vốn không quen phải nhắc lại lời mình. Bàn tay run rẩy, cô cho tàu lặn xuống.\r\n\r\nTàu chìm vào vực thẳm như quan tài hạ xuống huyệt mộ. Vách đá dựng lên quanh tàu. Ánh đèn tàu soi rõ những đám hải quỳ lay động.", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:258154/Name", "hash": "148667d9bdf5", "vi": "Sâu Hơn", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:258154/Teaser", "hash": "3c2a28f8ab27", "vi": "Người lái tàu nhìn bạn như muốn hỏi...", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:258155/Description", "hash": "e71768e4945c", "vi": "Miệng vực dần khuất trong bóng tối.", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:258155/Name", "hash": "4fae89296662", "vi": "Rời đi", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:258155/Teaser", "hash": "b79c46ed366e", "vi": "Miệng vực dần khuất trong bóng tối...", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:260316/Description", "hash": "743f895bcae5", "vi": "Những nếp váy phủ quanh bạn. Chúng ôm sát và thân thuộc như tấm trải giường. Cơn buồn ngủ ập đến.\r\n\r\nTỉnh giấc, bạn đã về Nhà Trọ. Trên trần là vết nứt bạn đã quá quen, còn cọc giường thì sứt một mảnh. Chăn đắp lững lờ trôi khỏi người. Bóng tối sâu thăm thẳm, nhưng nến cháy sáng nhờ lửa Thánh Brendan. Bạn bơi tới cửa sổ. Đường phố London vắng tanh, chẳng giống trong ký ức. Những nơi bạn thường lui tới nay liền thành một dãy, đi bộ qua lại đâu cũng tiện. Lặng lẽ, vắng người; chỉ dành riêng cho bạn. Phía ngoài là những ngôi nhà cổ hơn chúng hàng thế kỷ, tất cả đều bị bỏ hoang.\r\n\r\nMột luồng nước tinh nghịch níu lấy bạn. Một giọng nói thân quen. Bạn mở cửa sổ, để dòng nước đưa mình tới cung điện có hàng cột của Quý Bà Áo Đen. Có lẽ hôm nay, Quý Bà muốn chuyện trò, hoặc cùng bạn bơi qua những khu vườn phát sáng của bà. Có lẽ (bạn rùng mình) bà đã quyết định chơi vĩ cầm trở lại. Hoặc có lẽ bà chỉ muốn ngồi bên bếp lửa dưới nước, lặng lẽ bầu bạn.\r\n\r\nKhông có bạn, bà sẽ làm gì đây?\r\n\r\n[Thủy thủ đoàn bị những giấc mơ kỳ lạ quấy nhiễu sau khi bạn vĩnh viễn biến mất vào biển. Ghi chép về những giấc mơ ấy được gom thành một tập sách. Bộ Thuần Phong Mỹ Tục đã đốt gần hết. Gần hết.]", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:260316/Name", "hash": "3cd064c955cf", "vi": "Bao Trùm", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:260316/Teaser", "hash": "29634103b8e3", "vi": "Những nếp váy phủ quanh bạn...", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:260317/Description", "hash": "11212d2879b7", "vi": "Chiếc quan tài lao vút lên. Quý Bà Áo Đen lặng lẽ theo sau. Bà chẳng cần gắng sức để theo kịp. Qua tấm kính che mặt, bà chăm chú nhìn bạn với vẻ quan tâm mãnh liệt, như muốn khắc ghi từng đường nét vào trí nhớ.\r\n\r\nSau bảy phút, bà thở dài.\r\n\r\nSau mười bốn phút, bà bứt một sợi tóc xoăn, buộc vào dây của bạn.\r\n\r\nSau hai mươi mốt phút, khi tàu ngầm hiện ra, bà nắm lấy tay bạn. Bà siết ngón tay bạn đầy khẩn thiết. Rồi tay bà trượt khỏi tay bạn, và bà biến mất.", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:260317/Name", "hash": "66f00f40e0ce", "vi": "Tưởng Niệm", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:260317/Teaser", "hash": "79289ec1e799", "vi": "Chiếc quan tài lao vút lên...", "status": "final", "note": ""}
+{"key": "events/root:146633/Description", "hash": "37c8f71cd100", "vi": "Dòng nước quanh bạn khẽ trôi. Có sinh khí. Tò mò. Đầy trìu mến.", "status": "final", "note": ""}
+{"key": "events/root:146633/Name", "hash": "5871bb361901", "vi": "Thực Thể Nguyên Tố", "status": "final", "note": ""}
+{"key": "events/root:146633/Teaser", "hash": "6dfec9ca455c", "vi": "Dòng nước quanh bạn khẽ trôi...", "status": "final", "note": ""}
+{"key": "events/root:255585/Description", "hash": "9289ffac9204", "vi": "Một vực thẳm há miệng dưới tàu ngầm, hun hút xuống những tầng nước chưa ai biết.", "status": "final", "note": ""}
+{"key": "events/root:255585/Name", "hash": "09704f558f62", "vi": "Một Vực Thẳm...", "status": "final", "note": ""}
+{"key": "events/root:255585/Teaser", "hash": "a2f23c207b64", "vi": "Vực thẳm há miệng dưới tàu ngầm, hun hút xuống...", "status": "final", "note": ""}
