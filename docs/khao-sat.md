@@ -82,7 +82,7 @@ Dịch thẳng trường `Teaser`. (`TeaserMax` nằm trong `Failbetter.Core.dll
 - Chữ tĩnh trong prefab: 143 chuỗi, ~344 từ.
 - Chữ viết cứng trong code: game không có hệ thống bản địa hoá. Khoảng 62 chỗ gán chữ trực tiếp,
   cộng chuỗi ghép như `"Hold" + giá trị`, `"Detailed Information"`, các thông báo lỗi.
-- Hướng xử lý: BepInEx 5 + XUnity.AutoTranslator (có dịch theo regex), hoặc plugin Harmony riêng.
+- Plugin Harmony dùng bảng dịch theo đường dẫn đối tượng khi uGUI đo và vẽ chữ. Xem mục 11.
 
 ## 7. Lưu ý khác
 
@@ -92,7 +92,7 @@ Dịch thẳng trường `Teaser`. (`TeaserMax` nằm trong `Failbetter.Core.dll
 ## 8. Chưa kiểm chứng
 
 - `Failbetter.Core.dll` chưa dịch ngược: cách tra `[q:Tên]` theo tên, `TeaserMax`, `FormatStoryletText` mới chỉ suy ra từ chuỗi và tên hàm.
-- BepInEx 5 trên Unity 6000.3.
+- Đã kiểm tra BepInEx 5 trên Unity 6000.3 ở mục 11.
 - ~~Unity có tự lấy font hệ thống khi font thiếu ký tự hay không.~~ Có (xem mục 9).
 
 ## 9. Kết quả thử nghiệm trong game (2026-12-19)
@@ -138,6 +138,22 @@ Cột sĩ quan dự bị còn hiện “Máy Trưởngs”. Khi dịch giao di�
 
 Cả ba lượt đã tải được nhân vật. Ở lượt cuối, trò chơi ghi nhận sự cố sau khi hệ thống nhập liệu
 đã tắt. Dấu vết đầu tiên nằm trong `UIAutomationCore`. Chưa xác định nguyên nhân.
+
+## 11. Kiểm tra plugin BepInEx
+
+Trên bản sao Steam Windows 3.0.0.31, Unity 6000.3.2f1 chạy với `-batchmode -nographics`.
+BepInEx 5.4.23.4 nạp VietHoa 2.0.0 với `resources.assets` nguyên gốc và thư mục addon trống.
+Công cụ thử gọi bộ đọc và các repository của game trên bản sao dữ liệu, trước khi vào màn hình chơi.
+
+| Phần kiểm tra | Kết quả |
+|---|---|
+| Nội dung | 22.684 mục được áp dụng. Đọc lại 14 tệp qua `FileHelper.ReadTextFile`. Các đối tượng thay đổi trong 10 tệp khớp addon cũ, 4 tệp khác giữ nguyên. |
+| Dữ liệu sau khi nạp | Cả 10 repository đọc thành công. Game nhận 6.242 sự kiện tính cả nhánh con và 957 quality. |
+| Giao diện | 200 quy tắc đang dùng. Nhãn lưu game hiện “Đang lưu” khi đo, cùng chiều rộng với chuỗi tiếng Việt nhập trực tiếp. Giá trị dưới `Text.text` vẫn là tiếng Anh. |
+| Phông chữ | Nạp trực tiếp TTF theo đường dẫn thất bại. AssetBundle cung cấp đủ 9 phông có material và texture. Mỗi phông nhận đủ 134 ký tự tiếng Việt qua `HasCharacter`. |
+
+Cần kiểm tra bằng mắt bố cục, dấu chồng và chữ trên bản đồ khi chơi. Còn 451 khoá giao diện
+trong DLL chưa có phạm vi hiển thị xác định ở lần dựng này.
 
 ## Nguồn tham khảo
 

@@ -60,7 +60,7 @@ def index_sources(occurrences: Iterable[Occurrence]) -> dict[str, Source]:
     return result
 
 
-def extract_sources(game: Path) -> Iterable[Occurrence]:
+def extract_sources(game: Path, prefab_paths: dict | None = None) -> Iterable[Occurrence]:
     import dnfile
     import UnityPy
     from UnityPy.helpers.TypeTreeGenerator import TypeTreeGenerator
@@ -76,13 +76,32 @@ def extract_sources(game: Path) -> Iterable[Occurrence]:
     for name in ASSETS:
         env = UnityPy.load(str(assets / name))
         env.typetree_generator = gen
+        names, transforms, parents, labels = {}, {}, {}, {}
         for obj in env.objects:
+            if prefab_paths is not None:
+                if obj.type.name == "GameObject":
+                    names[obj.path_id] = obj.read_typetree()["m_Name"]
+                elif obj.type.name in ("RectTransform", "Transform"):
+                    tree = obj.read_typetree()
+                    owner = tree["m_GameObject"]["m_PathID"]
+                    transforms[obj.path_id] = owner
+                    parents[owner] = tree["m_Father"]["m_PathID"]
             if obj.type.name != "MonoBehaviour":
                 continue
             tree = obj.read_typetree()
             value = tree.get("m_Text") if isinstance(tree, dict) else None
             if isinstance(value, str) and value.strip():
-                yield Occurrence(f"asset/{name}:{obj.path_id}", value)
+                location = f"asset/{name}:{obj.path_id}"
+                if prefab_paths is not None:
+                    labels[location] = (tree["m_GameObject"]["m_PathID"], value)
+                yield Occurrence(location, value)
+        for location, (owner, value) in labels.items():
+            parts = []
+            while owner:
+                parts.append(names[owner])
+                owner = transforms.get(parents[owner])
+            prefab_paths[location] = {"key": "ui/" + unit_hash(value),
+                                      "path": "/".join(reversed(parts)).replace("(Clone)", "")}
     for name in ASSEMBLIES:
         pe = dnfile.dnPE(str(managed / name))
         try:

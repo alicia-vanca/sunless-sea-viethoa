@@ -2,13 +2,22 @@
 
 Dự án Việt hoá *Sunless Sea: Zubmariner* (bản Steam v3.0.0.31, Unity 6000.3.2, Mono).
 
-Bản dịch được phát hành dưới dạng **mod addon** đặt trong thư mục dữ liệu người dùng của game,
-kèm bản vá font hỗ trợ tiếng Việt và phần dịch giao diện. Repo **không** chứa dữ liệu gốc của game
-hay mã dịch ngược: mọi thứ đó được trích ra máy cục bộ bằng các script trong `tools/`.
+## Áp dụng bản Việt hoá
+
+Đóng game, nhấp đúp [CapNhatVietHoa.cmd](CapNhatVietHoa.cmd) ở thư mục dự án, rồi mở game từ Steam
+khi thấy **Đã áp dụng và xác minh**. Chạy lại file này mỗi khi cập nhật bản dịch.
+Máy phát triển cần môi trường Python ở `.venv`, trình biên dịch C# của .NET Framework và BepInEx 5 x64
+đã cài trong thư mục Sunless Sea. Chạy game ít nhất một lần để có dữ liệu gốc.
+
+Một plugin trong `BepInEx/plugins/VietHoa/` xử lý cả nội dung, giao diện và phông chữ.
+Lần chuyển đầu tiên, công cụ đưa addon `zz_VietHoa` ra ngoài thư mục `addon`, khôi phục
+`resources.assets` từ bản gốc đã xác minh và giữ bản cài cũ trong các thư mục `.vi-previous-…`
+ở thư mục game và dữ liệu người dùng. Đường dẫn sao lưu hiện trong kết quả lệnh.
+Để tắt bản dịch, đóng game và chuyển thư mục `VietHoa` ra ngoài `BepInEx/plugins`.
 
 ## Tài liệu
 
-- [Cài phông trên máy mới](#cài-phông-trên-máy-mới)
+- [Cơ chế plugin](#cơ-chế-plugin)
 - [docs/khao-sat.md](docs/khao-sat.md): kết quả khảo sát kỹ thuật (cấu trúc dữ liệu, cơ chế addon, font, rủi ro).
 - [docs/ke-hoach.md](docs/ke-hoach.md): kế hoạch thực hiện theo giai đoạn.
 
@@ -17,7 +26,7 @@ hay mã dịch ngược: mọi thứ đó được trích ra máy cục bộ b�
 | Thư mục | Nội dung |
 |---|---|
 | `docs/` | Khảo sát, kế hoạch, sau này là thuật ngữ và văn phong |
-| `tools/` | Script khảo sát, trích chữ, kiểm tra, đóng gói và cài addon, vá font |
+| `tools/` | Công cụ dịch, kiểm tra, dựng mod và mã C# của plugin |
 | `tests/` | Test pytest của `tools/` (fixture tự viết, không chứa chữ của game) |
 | `glossary/` | Bảng thuật ngữ `thuat-ngu.tsv` |
 | `translations/` | File dịch (nguồn của bản Việt hoá); `translations/vi/` là kho dịch thật, `translations/poc/` xem bên dưới |
@@ -29,10 +38,10 @@ hay mã dịch ngược: mọi thứ đó được trích ra máy cục bộ b�
 |---|---|---|
 | Thư mục game | `D:\Personal\Steam\steamapps\common\SunlessSea` | `SUNLESS_GAME_DIR` |
 | Dữ liệu người dùng | `%USERPROFILE%\AppData\LocalLow\Failbetter Games\Sunless Sea` | `SUNLESS_DATA_DIR` |
-| Thư mục mod | `<dữ liệu người dùng>\addon\zz_VietHoa\` | |
+| Thư mục mod | `<thư mục game>\BepInEx\plugins\VietHoa\` | |
 
-`SUNLESS_DATA_DIR` là nơi `extract`, `check`, `build` đọc JSON gốc và `install` ghi mod.
-`SUNLESS_GAME_DIR` dùng cho khảo sát, vá phông và cài giao diện.
+Dùng dữ liệu của đúng tài khoản Windows chạy game. Plugin đọc JSON từ thư mục dữ liệu của Unity.
+Hai biến môi trường dưới đây dùng cho công cụ Python khi dựng và kiểm tra bản sao thử nghiệm.
 Đổi trong phiên PowerShell hiện tại:
 
 ```powershell
@@ -65,10 +74,10 @@ Chạy game ít nhất một lần để game giải nén JSON ra thư mục d�
 .\.venv\Scripts\python tools\dump_user_strings.py
 ```
 
-## Quy trình dịch và đóng gói
+## Quy trình dịch và dựng mod
 
 Chạy từ thư mục gốc repo, sau khi game đã chạy ít nhất một lần (để có JSON ở `SUNLESS_DATA_DIR`).
-Thứ tự: trích → viết bản dịch → kiểm tra → build → cài (hoặc gỡ).
+Thứ tự thực hiện là trích chữ, dịch, kiểm tra rồi cập nhật mod.
 
 **1. Trích mục dịch** ra `work\units\<tên file>.jsonl`. Mỗi dòng có `key`, `src` (chữ gốc), `hash`, `context`.
 Thư mục `work/` không được commit: chữ gốc chỉ nằm ở máy cục bộ.
@@ -94,46 +103,35 @@ Thoát mã 1 nếu có lỗi (`error`); cảnh báo (`warn`) không chặn.
 .\.venv\Scripts\python tools\check.py --batch translations\vi\ten-batch.jsonl --json
 ```
 
-**4. Build** ra `build\addon\zz_VietHoa\` (không commit). Mặc định chỉ áp mục `reviewed` và `final`;
-`--include-draft` áp cả nháp, chỉ để xem thử. Mục có hash cũ (`STALE`) không bao giờ được áp.
+**4. Cập nhật mod** bằng `CapNhatVietHoa.cmd` hoặc chạy lệnh tương đương sau.
 
 ```powershell
-.\.venv\Scripts\python tools\build.py
+.\.venv\Scripts\python tools\mod.py apply
 ```
 
-**5. Cài hoặc gỡ** mod. Lệnh chỉ ghi/xoá `<dữ liệu người dùng>\addon\zz_VietHoa\` (chép vào thư mục tạm rồi
-đổi chỗ, nên chép hỏng không làm mất bản đang cài); `--build-dir` và `--data-dir` đổi nguồn/đích.
+Dùng `tools\mod.py build` để chỉ dựng vào `build\BepInEx\plugins\VietHoa\`.
+Dùng `tools\mod.py verify` để đối chiếu bản cài với bản dựng và kiểm tra tài nguyên gốc.
+Bản dựng dùng các mục nội dung `reviewed` và `final` còn khớp câu gốc. Các mục thử trong
+`translations/poc/` nằm ngoài kho dịch chính.
 
-```powershell
-.\.venv\Scripts\python tools\install.py install
-```
+## Cơ chế plugin
 
-```powershell
-.\.venv\Scripts\python tools\install.py uninstall
-```
+| Tệp | Vai trò |
+|---|---|
+| `VietHoa.dll` | Plugin BepInEx 5 dùng Harmony để can thiệp khi đọc nội dung và hiển thị chữ. |
+| `content.bin` | Các chuỗi JSON cần thay và vị trí byte UTF-8. Chỉ áp cho đúng đường dẫn và mã SHA-256 của nguồn. |
+| `display.tsv` | Quy tắc giao diện theo đường dẫn đối tượng Unity. Chuỗi DLL chưa xác định vị trí được báo riêng khi dựng. |
+| `fonts.bundle` | Chín đối tượng phông Unity tạo từ [năm mặt chữ Việt](build/fonts), giữ cỡ và liên kết phông. |
+| `VietHoa.json` | Mã băm bốn tệp trên để kiểm tra khi cập nhật. |
 
-`translations/poc/` chứa các mục dịch thử nghiệm dùng một lần (proof-of-concept) để thử trong game;
-`check` và `build` chỉ đọc `translations/vi/`, nên các mục này không đi vào bản build.
+`tools/mod.py` dùng chung quy tắc dịch với bộ dựng addon cũ, gồm xử lý tên quality, token và các
+bản sao nhúng. Plugin thay chuỗi trong kết quả `FileHelper.ReadTextFile` trước khi game đọc JSON.
+Game vẫn nạp addon khác theo thứ tự của nó. Addon thay cùng đối tượng có thể ghi đè bản dịch.
+Nếu dữ liệu gốc đổi, plugin dừng khởi tạo và báo tên tệp trong `BepInEx/LogOutput.log`.
+Kiểm tra phiên bản game rồi dựng lại mod. Công cụ hiện nhắm đến bản Steam Windows 3.0.0.31.
 
-## Cài phông trên máy mới
-
-[Thư mục phông](build/fonts) có sẵn bốn mặt Droid Serif và Trajan Pro Bold đã Việt hoá.
-[Xem mẫu chữ](build/fonts/font-preview.png). Đóng game, dùng Python đã cài các gói ở mục Bắt đầu
-và trỏ `SUNLESS_GAME_DIR` đến bản Steam Windows 3.0.0.31.
-
-```powershell
-.\.venv\Scripts\python tools\patch_fonts.py install
-.\.venv\Scripts\python tools\patch_fonts.py verify
-```
-
-Trình cài lấy năm phông từ Git và ghép vào chín vị trí trong tài nguyên của game.
-Bản sao gốc nằm tại `<thư mục game>\zz_VietHoa.resources.original`.
-Chạy `.\.venv\Scripts\python tools\patch_fonts.py restore` để khôi phục.
-Nếu máy đang dùng plugin giao diện cũ ép phông Windows, cần cập nhật plugin hoặc gỡ bằng
-`.\.venv\Scripts\python tools\ui_install.py uninstall`.
-
-Chỉ cần Việt Font Kit khi chỉnh thiết kế dấu. Cài `requirements-fonts.txt`, chạy
-`tools\patch_fonts.py build --kit D:\Tools\viet-font-kit` rồi dùng `install --from-build` để thử bản tự dựng.
+Các công cụ `build.py`, `install.py`, `ui_install.py` và `patch_fonts.py` còn phục vụ việc đối chiếu
+và chuyển đổi bản cũ. [Xem mẫu phông](build/fonts/font-preview.png).
 
 ## Kiểm thử
 

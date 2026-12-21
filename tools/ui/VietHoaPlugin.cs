@@ -10,10 +10,13 @@ using UnityEngine.UI;
 
 namespace VietHoa
 {
-    [BepInPlugin("vi.sunlesssea.display", "Viet Hoa Sunless Sea", "1.0.0")]
+    [BepInPlugin("vi.sunlesssea.display", "Viet Hoa Sunless Sea", "2.0.0")]
     public sealed class VietHoaPlugin : BaseUnityPlugin
     {
         private static DisplayMap catalog;
+        private static ContentMap content;
+        private static readonly Dictionary<string, Font> faces = new Dictionary<string, Font>();
+        private AssetBundle fonts;
         private static StreamWriter trace;
         private static readonly HashSet<string> seen = new HashSet<string>();
         private static BepInEx.Logging.ManualLogSource log;
@@ -28,6 +31,17 @@ namespace VietHoa
                 var table = Path.Combine(assets, "display.tsv");
                 var rows = File.ReadAllLines(table, new UTF8Encoding(false, true));
                 catalog = new DisplayMap(rows);
+                content = new ContentMap(Path.Combine(assets, "content.bin"));
+                content.VerifySources(Application.persistentDataPath);
+                fonts = AssetBundle.LoadFromFile(Path.Combine(assets, "fonts.bundle"));
+                if (fonts == null) throw new InvalidDataException("Không nạp được fonts.bundle.");
+                foreach (var face in fonts.LoadAllAssets<Font>())
+                {
+                    foreach (char c in "AĐệỠưỳ")
+                        if (!face.HasCharacter(c)) throw new InvalidDataException("Thiếu ký tự ở " + face.name);
+                    faces.Add(face.name, face);
+                }
+                if (faces.Count != 9) throw new InvalidDataException("Cần đủ chín phông.");
                 // Chỉ ghi đường dẫn điều khiển và mã nhận dạng khi kiểm thử cục bộ.
                 if (File.Exists(Path.Combine(assets, "trace.enabled")))
                 {
@@ -35,6 +49,15 @@ namespace VietHoa
                     trace.AutoFlush = true;
                 }
                 patches = new Harmony("vi.sunlesssea.display");
+                var reader = AccessTools.Method("Sunless.Game.Utilities.FileHelper:ReadTextFile",
+                    new [] { typeof(string) });
+                if (reader == null || reader.ReturnType != typeof(string))
+                    throw new MissingMethodException("FileHelper.ReadTextFile");
+                patches.Patch(reader, postfix: new HarmonyMethod(typeof(VietHoaPlugin), "ReadContent"));
+                patches.Patch(AccessTools.DeclaredMethod(typeof(Text), "OnEnable"),
+                    prefix: new HarmonyMethod(typeof(VietHoaPlugin), "ApplyFont"));
+                patches.Patch(AccessTools.PropertySetter(typeof(Text), "font"),
+                    prefix: new HarmonyMethod(typeof(VietHoaPlugin), "SelectFont"));
                 var replace = new HarmonyMethod(typeof(VietHoaPlugin), "ReadForDisplay");
                 foreach (var name in new [] { "OnPopulateMesh", "get_preferredWidth", "get_preferredHeight" })
                 {
@@ -45,15 +68,44 @@ namespace VietHoa
                     patches.Patch(method, transpiler: replace);
                 }
                 foreach (Text item in Resources.FindObjectsOfTypeAll<Text>())
-                    if (item != null && item.isActiveAndEnabled) item.SetAllDirty();
-                log.LogInfo("Da nap " + rows.Length + " quy tac.");
+                {
+                    if (item == null || !item.isActiveAndEnabled) continue;
+                    ApplyFont(item);
+                    item.SetAllDirty();
+                }
+                log.LogInfo("Da nap " + content.Count + " tep noi dung, " + rows.Length + " quy tac UI, "
+                    + faces.Count + " phong.");
             }
             catch (Exception e)
             {
-                if (patches != null) patches.UnpatchSelf();
-                catalog = null;
+                OnDestroy();
                 log.LogError(e);
             }
+        }
+
+        private static void ReadContent(string __0, ref string __result)
+        {
+            try
+            {
+                __result = content.Translate(__0, __result);
+            }
+            catch (Exception e)
+            {
+                log.LogError(e);
+            }
+        }
+
+        private static void SelectFont(ref Font __0)
+        {
+            Font face;
+            if (__0 != null && faces.TryGetValue(__0.name, out face)) __0 = face;
+        }
+
+        private static void ApplyFont(Text __instance)
+        {
+            Font face = __instance.font;
+            SelectFont(ref face);
+            if (face != __instance.font) __instance.font = face;
         }
 
         // Thay đúng phép đọc trên đường vẽ và đo. Không ghi vào m_Text hoặc Text.text.
@@ -116,6 +168,12 @@ namespace VietHoa
         private void OnDestroy()
         {
             if (patches != null) patches.UnpatchSelf();
+            patches = null;
+            catalog = null;
+            content = null;
+            faces.Clear();
+            if (fonts != null) fonts.Unload(false);
+            fonts = null;
             if (trace != null) { trace.Dispose(); trace = null; }
         }
     }

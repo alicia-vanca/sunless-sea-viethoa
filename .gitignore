@@ -4,16 +4,6 @@ venv/
 __pycache__/
 *.pyc
 
-# Giữ các mặt chữ đã Việt hoá và bản xem thử trong Git.
-build/*
-!build/.gitkeep
-!build/fonts/
-build/fonts/*
-!build/fonts/*.ttf
-!build/fonts/*.otf
-!build/fonts/font-preview.png
-!build/fonts/review.html
-
 # Dữ liệu gốc của game và mã dịch ngược: KHÔNG đưa vào repo (bản quyền Failbetter)
 work/
 extracted/
@@ -28,3 +18,6 @@ reports/
 # Font tải về (đưa vào theo giấy phép riêng nếu cần)
 fonts/*.ttf
 fonts/*.otf
+
+# Hiện toàn bộ kết quả build trong Git.
+!build/**

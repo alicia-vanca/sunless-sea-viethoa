@@ -15,13 +15,15 @@ Thứ tự: 01 → 02 → 03; plan 04 chạy song song với 03 sau khi có kế
 
 ## Quyết định kiến trúc
 
-1. **Truyện và dữ liệu:** mod `addon\zz_VietHoa\` chứa **nguyên object** gốc, chỉ thay các trường chữ.
-   Không sửa JSON gốc trong `LocalLow`.
-2. **Tên quality:** dịch kèm bảng ánh xạ Anh → Việt, và viết lại mọi token `[q:…]`/`[qb:…]`
-   trong event xuất ra (cả trường logic lẫn trường chữ). Tên đã dịch phải duy nhất.
-3. **Repo S3:** không dịch `Name` (trừ Tutorials), chỉ dịch `Description`.
-4. **Font:** bổ sung chữ Việt vào từng font gốc bằng Việt Font Kit, sao lưu rồi vá `m_FontData` trong `resources.assets`.
-5. **Chữ giao diện:** BepInEx 5 + XUnity.AutoTranslator với từ điển dịch tay; dự phòng là plugin Harmony riêng.
+Dự án dùng một [plugin BepInEx 5](../README.md#cơ-chế-plugin) cho cả ba phần của bản dịch.
+
+1. **Truyện và dữ liệu** được thay trong bộ nhớ khi game đọc JSON. Plugin kiểm tra mã băm
+   của từng tệp gốc trước khi áp dụng các chuỗi trong `content.bin`.
+2. **Tên quality** đi kèm bảng ánh xạ Anh → Việt. Bộ dựng viết lại token `[q:…]` và `[qb:…]`
+   trong cả trường logic lẫn trường chữ, giữ tên dùng để tra cứu và kiểm tra trùng tên.
+3. **Repo S3** giữ nguyên `Name` làm định danh, trừ Tutorials.
+4. **Phông chữ** được nạp từ `fonts.bundle` rồi gán cho các đối tượng uGUI Text khi kích hoạt hoặc đổi phông.
+5. **Giao diện** dùng Harmony để dịch theo đường dẫn đối tượng lúc đo và vẽ chữ. Giá trị gốc của `Text.text` được giữ nguyên.
 
 ## Giai đoạn 0: thử nghiệm trong game (1–2 ngày)
 
@@ -29,8 +31,8 @@ Thứ tự: 01 → 02 → 03; plan 04 chạy song song với 03 sau khi có kế
 - [ ] Đã kiểm tra tên quality theo Id trong game. Cần quan sát một câu có token `[q:…]` sau khi đổi tên. Lô thử không chứa token này.
 - [x] Đã xem tiêu đề và nội dung tiếng Việt của hai hướng dẫn Nhật ký hành trình và Sĩ quan trên tàu trong game.
 - [x] Chữ tiếng Việt khi **chưa** thay font: Unity có lấy font hệ thống không. (Có; đọc được, nét chữ có dấu hơi khác.)
-- [ ] Kiểm tra trực tiếp trong game các dấu chồng, tiêu đề, nội dung và bản đồ sau khi vá font.
-- [ ] BepInEx 5 chạy được trên Unity 6000.3.
+- [ ] Kiểm tra trực tiếp trong game các dấu chồng, tiêu đề, nội dung và bản đồ khi nạp phông từ AssetBundle.
+- [x] BepInEx 5.4.23.4 nạp được plugin trên Unity 6000.3.2f1. Xem [kiểm tra trong Unity](khao-sat.md#11-kiểm-tra-plugin-bepinex).
 
 ## Giai đoạn 1: công cụ (3–5 ngày)
 
@@ -38,7 +40,7 @@ Thứ tự: 01 → 02 → 03; plan 04 chạy song song với 03 sau khi có kế
 - [x] `build`: file dịch + JSON gốc → `build\addon\zz_VietHoa\…` (nguyên object, thay trường chữ, viết lại token).
 - [x] `check`: `<i>`, token `[q:]`/`[d:]`, `\r\n`, tên quality trùng, kiểm tra định dạng `N|chữ~N|chữ` và bảo toàn định danh nội bộ của repo S3.
 - [ ] `diff`: khi game cập nhật, so hash câu gốc để biết câu nào mới hoặc đã đổi.
-- [x] `install`/`uninstall`: chép và gỡ addon (vá font thuộc plan 04).
+- [x] `tools/mod.py apply` dựng, chuyển từ bản cài cũ và xác minh plugin. Thư mục plugin có thể được di chuyển để tắt mod.
 
 ## Giai đoạn 2: thuật ngữ và văn phong
 
@@ -67,14 +69,14 @@ dịch tay toàn bộ khoảng 230 ngày công (2.000 từ/ngày).
 ## Giai đoạn 5: kiểm thử và phát hành
 
 - [ ] Chơi thử theo từng vùng biển.
-- [ ] Script cài đặt kèm sao lưu và khôi phục.
-- [ ] Quy trình sau mỗi bản cập nhật game: chạy `diff`, dịch phần mới, `build` lại addon, vá lại font.
+- [x] Kiểm tra chuyển bản cài cũ, sao lưu và hoàn tác khi xác minh thất bại.
+- [ ] Sau mỗi bản cập nhật game, đối chiếu dữ liệu và điểm can thiệp, dịch phần mới rồi dựng lại plugin.
 
 ## Rủi ro
 
 | Rủi ro | Hệ quả | Giảm thiểu |
 |---|---|---|
-| Game cập nhật | Font đã vá bị ghi đè; addon che bản sửa lỗi chính thức | Build lại từ JSON gốc mới sau mỗi bản cập nhật |
+| Game cập nhật | Mã băm nguồn hoặc phương thức game thay đổi | Kiểm tra tương thích và dựng lại plugin từ bản mới |
 | Đổi tên quality | Token `[q:]` trong logic không tìm thấy quality | Viết lại token tự động, kiểm tra bằng `check`, thử nghiệm ở giai đoạn 0 |
-| Xung đột với mod khác | Bản dịch đè thay đổi của mod | Ghi rõ trong hướng dẫn cài đặt |
+| Xung đột với mod khác | Addon thay cả đối tượng đã dịch | Thử lại sự kiện và token liên quan khi kết hợp mod |
 | Bản quyền | Phát hành toàn bộ chữ truyện là vùng xám | Phát hành dạng mod, yêu cầu sở hữu game |

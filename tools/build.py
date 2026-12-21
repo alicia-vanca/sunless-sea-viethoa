@@ -172,8 +172,8 @@ def _name_values(node) -> list[str]:
     return found
 
 
-def _emit_file(file_name: str, data: list, applicable: dict[str, str], name_map: dict[str, str]) -> list:
-    """Các object root của `data` đổi sau khi áp `applicable` (khoá → vi) và đổi tên quality; không đụng `data`.
+def _translate_file(file_name: str, data: list, applicable: dict[str, str], name_map: dict[str, str]) -> list:
+    """Bản sao đầy đủ của `data` sau khi áp `applicable` (khoá → vi) và đổi tên quality; không đụng `data`.
 
     Vị trí chuỗi phải lấy trên cả file một lượt (khoá hậu tố `~2` phụ thuộc thứ tự duyệt cả file)
     và lấy ra hết trước khi sửa, để khoá tính theo câu gốc. Viết lại tên quality chạy trên bản sao
@@ -195,7 +195,7 @@ def _emit_file(file_name: str, data: list, applicable: dict[str, str], name_map:
                 raise AssertionError(
                     f"{file_name}: Name (ở một cấp nào đó) của object root thứ {index + 1} bị đổi "
                     "nhưng Name trong file NAME_KEYED là định danh nội bộ của game")
-    return [new for new, _ in changed]
+    return work
 
 
 def _write_addon(out_dir: Path, subfolder: dict[str, str], emitted: dict[str, list]) -> None:
@@ -230,6 +230,17 @@ def build_addon(base: dict[str, list], store: dict[str, Entry], out_dir: Path,
     `ValueError` nếu bản dịch đổi tên `PlayerInit`, dùng tên đó cho persona khác, hoặc khiến hai quality
     khác tên gốc có cùng tên sau build. Các lỗi này đều xảy ra trước khi xoá bản cũ.
     """
+    translated, report = translate_content(base, store, statuses)
+    emitted = {name: [new for new, old in zip(rows, base[name]) if new != old]
+               for name, rows in translated.items()}
+    subfolder = {name: sub for sub, names in CONTENT_FILES.items() for name in names}
+    _write_addon(out_dir, subfolder, emitted)
+    return report
+
+
+def translate_content(base: dict[str, list], store: dict[str, Entry],
+                      statuses: frozenset[str] = BUILD_STATUSES) -> tuple[dict[str, list], BuildReport]:
+    """Áp cùng quy tắc cho plugin và bản addon đối chiếu, giữ nguyên thứ tự dữ liệu gốc."""
     subfolder = {name: sub for sub, names in CONTENT_FILES.items() for name in names}
     unknown = sorted(name for name in base if name not in subfolder)
     if unknown:
@@ -270,10 +281,9 @@ def build_addon(base: dict[str, list], store: dict[str, Entry], out_dir: Path,
         else:
             applicable[key] = entry.vi
 
-    emitted = {name: _emit_file(name, data, applicable, name_map) for name, data in base.items()}
-    _write_addon(out_dir, subfolder, emitted)
-    return BuildReport(
-        emitted={name: len(objects) for name, objects in emitted.items()},
+    translated = {name: _translate_file(name, data, applicable, name_map) for name, data in base.items()}
+    return translated, BuildReport(
+        emitted={name: sum(a != b for a, b in zip(rows, base[name])) for name, rows in translated.items()},
         applied=len(applicable), stale=stale, skipped_status=skipped_status,
         dropped_token=dropped_token, skipped_group=skipped_group, retained_runtime_names=retained_runtime_names)
 
