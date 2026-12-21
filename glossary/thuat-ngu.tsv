@@ -89,7 +89,7 @@ Helmsman	Người Lái Tàu	chuc-danh	Người cầm lái (Blind Helmsman). Ch�
 Admiral	Đô Đốc	chuc-danh	Chức của Bộ Hải Quân; viết hoa khi đi với tên hay danh hiệu. Chỉ áp khi viết hoa là chức danh	approved	
 Governor	Thống Đốc	chuc-danh	Người cai trị một thuộc địa (Port Carnelian). Chỉ áp khi viết hoa là chức danh	approved	
 Mayor	Thị Trưởng	chuc-danh	Người đứng đầu một thị trấn, cảng. Chỉ áp khi viết hoa là chức danh XUNG-HO: Thị Trưởng gọi thuyền trưởng, lịch sự đến mức muốn đuổi khách.	approved	
-Abbess	Mẹ Bề Trên	chuc-danh	Người đứng đầu tu viện nữ ở Abbey Rock. Cách gọi Công giáo quen ở Việt Nam	approved	
+Abbess	Mẹ Bề Trên	chuc-danh	Người đứng đầu tu viện nữ ở Mỏm Đá Tu Viện. Cách gọi Công giáo quen ở Việt Nam	approved	
 Seneschal	Tổng Quản	chuc-danh	Quan coi việc triều đình (Đế Quốc Bàn Tay, Vương quốc Cavia). Chỉ áp khi viết hoa là chức danh	approved	
 Prester	Giáo Vương	nhan-vat	Vua-giáo chủ bất tử cai trị Giáo Quốc ở Lục Địa Cổ (gợi Prester John). "Giáo Vương" đúng nghĩa vua kiêm giáo chủ	approved	
 Presbyter	Trưởng Lão	chuc-danh	Tầng lớp quý tộc bất tử của Giáo Quốc	approved	
@@ -140,7 +140,7 @@ Varchaasi	dân Varchas	phe	Dân Varchas (dạng khác của Varchas)	approved
 Station III	Trạm III	dia-danh	Trạm nghiên cứu số III. Dịch phần chung, giữ số La Mã	approved	
 Codex	Codex	dia-danh	Đảo của những câu trả lời, nơi Kẻ Lưu Vong Câm ở. Tên Latin, giữ. Chỉ áp khi viết hoa là tên đảo	approved	
 Shepherd Isles	Đảo Mục Đồng	dia-danh	Đảo cừu, địa y, đá dựng. Dịch nghĩa ngắn	approved	
-Abbey Rock	Đá Tu Viện	dia-danh	Hòn đá nơi các nữ tu khắc nghiệt ở	approved	
+Abbey Rock	Mỏm Đá Tu Viện	dia-danh	Mỏm đảo nơi có pháo đài kiêm tu viện của Hội Chị Em. Khi chỉ riêng công trình, dùng “tu viện”.	approved	
 Avid Horizon	Chân Trời Khát Khao	dia-danh	Nơi tận cùng phía đông. Dịch nghĩa, giữ không khí	approved	
 Pigmote Isle	Đảo Pigmote	dia-danh	Đảo hai nhà thù nhau (chuột và chuột lang). Dịch phần chung; "Pigmote" đứng riêng giữ nguyên	approved	
 Cumaean Canal	Kênh Cumaean	dia-danh	Kênh nối lên Mặt Đất. Dịch phần chung, giữ tính từ riêng	approved	
@@ -327,9 +327,9 @@ Scholar	Học Giả	nhan-vat	Danh từ gốc của Alarming Scholar. Chỉ áp k
 Alarming Scholar	Học Giả Đáng Ngại	nhan-vat	Học giả có những sở thích đáng ngại. XUNG-HO: Học Giả Đáng Ngại xưng tôi, gọi thuyền trưởng, khi nói về việc nghiên cứu dùng chúng tôi. Không rõ giới tính.	approved	
 Apprentice	Người Học Việc	nhan-vat	Danh từ gốc của Dogged Apprentice. Chỉ áp khi viết hoa là danh hiệu	approved	
 Dogged Apprentice	Người Học Việc Bền Bỉ	nhan-vat	Người học việc lì lợm (DLC Zubmariner) Nhãn 125664 lược chữ Người để vừa khung. XUNG-HO: Người Học Việc Bền Bỉ xưng tôi, gọi thuyền trưởng là thuyền trưởng, lời kể dùng gã	approved	
-Melliferous Sister	Nữ Tu Mật Ngọt	nhan-vat	Nữ tu thu hoạch mật ở Đảo Mèo. Các tập sinh được đưa từ Đá Tu Viện đến Cảng Cavendish. XUNG-HO: xưng tôi hoặc chúng tôi, gọi thuyền trưởng, lời kể dùng cô ta.	approved	
+Melliferous Sister	Nữ Tu Mật Ngọt	nhan-vat	Nữ tu thu hoạch mật ở Đảo Mèo. Các tập sinh được đưa từ Mỏm Đá Tu Viện đến Cảng Cavendish. XUNG-HO: xưng tôi hoặc chúng tôi, gọi thuyền trưởng, lời kể dùng cô ta.	approved	
 Imperious Sister	Người Em Hống Hách	nhan-vat	Em gái của Người Anh Nhạy Cảm. Nhờ thuyền trưởng tìm nỗi ân hận của anh mình ở Aigul. XUNG-HO: xưng tôi, gọi ngài, lời kể dùng bà ta.	approved	
-Scarred Sister	Cô Em Út Mang Sẹo	nhan-vat	Em út trong ba chị em ở Tháp Thợ Săn (109616). Khi tới Đá Tu Viện, cô mới ngỏ ý xin vào tu viện (152492). XUNG-HO: Cô Em Út Mang Sẹo xưng tôi, gọi thuyền trưởng, lời kể dùng cô ta.	approved	
+Scarred Sister	Cô Em Út Mang Sẹo	nhan-vat	Em út trong ba chị em ở Tháp Thợ Săn (109616). Khi tới Mỏm Đá Tu Viện, cô mới ngỏ ý xin vào tu viện (152492). XUNG-HO: Cô Em Út Mang Sẹo xưng tôi, gọi thuyền trưởng, lời kể dùng cô ta.	approved	
 Hairless Adviser	Cố Vấn Không Lông	nhan-vat	Cố vấn người (không lông) giữa loài khỉ ở Đế Quốc Bàn Tay	approved	
 Blind Bruiser	Tay Đấm Mù	nhan-vat	Kẻ đánh thuê mù đòi nợ XUNG-HO: Tay Đấm Mù xưng tôi, gọi thuyền trưởng, lời kể dùng hắn.	approved	
 Smiling Priest	Thầy Tu Tươi Cười	nhan-vat	Thầy tu luôn mỉm cười XUNG-HO: Thầy Tu Tươi Cười xưng tôi khi trò chuyện, xưng ta trong lời giảng, gọi thuyền trưởng, lời kể dùng ông ta.	approved	
@@ -682,7 +682,7 @@ Unflinching Eye	Con Mắt Không Chớp	vat-pham	Tên hình xăm cho thuyền tr
 The Gambit	Nước Thí Quân	vat-pham	Tên hình xăm cho thuyền trưởng.	approved	
 Dauntless Hand	Bàn Tay Quả Cảm	vat-pham	Tên hình xăm cho thuyền trưởng.	approved	
 The Splendour	Ánh Huy Hoàng	vat-pham	Tên hình xăm cho thuyền trưởng.	approved	
-Sisters' Adversary	Kình Địch của các Nữ Tu	nhan-vat	Kẻ đối địch với các nữ tu ở Đá Tu Viện.	approved	
+Sisters' Adversary	Kình Địch của các Nữ Tu	nhan-vat	Kẻ đối địch với các nữ tu ở Mỏm Đá Tu Viện.	approved	
 Heartmetal	Tâm Kim	vat-pham	Kim loại dùng tại Trạm III. Viết thường trong lời kể nếu dùng như chất liệu.	approved	
 Rose Garden	Vườn Hồng	dia-danh		approved	
 Wicket	Cổng Nhỏ	dia-danh		approved	
@@ -1469,7 +1469,7 @@ Temple of Mihir	Đền Mihir	dia-danh		approved
 Fungus-Carter	Người Chở Nấm	nhan-vat		approved	
 Bearded Watchman	Người Gác Râu Rậm	nhan-vat	XUNG-HO: Người Gác Râu Rậm xưng chúng tôi, gọi thuyền trưởng là thuyền trưởng, lời kể dùng ông ta	approved	
 Standing Stones	Những Tảng Đá Đứng	dia-danh		approved	
-Sisterhood	Hội Chị Em	phe	Hội nữ tu ở Đá Tu Viện.	approved	
+Sisterhood	Hội Chị Em	phe	Hội nữ tu ở Mỏm Đá Tu Viện.	approved	
 kefir	kefir	vat-pham		approved	
 Light	Ánh Sáng	nhan-vat	Chỉ dùng khi là tên con quỷ trong chuyện ở Đảo Mục Đồng.	approved	
 Ship of Lights	Tàu Ánh Sáng	khai-niem		approved	
@@ -1477,7 +1477,7 @@ Snivelling Caitiff	Kẻ Khốn Khổ Thút Thít	nhan-vat	XUNG-HO: Kẻ Khốn K
 Visagers	dân Visage	phe		approved	
 Fresh Ears	Đôi Tai Mới	khai-niem	Tên đoạn kể về những người chịu nghe Mục Sư truyền giáo.	approved	
 Muscular Prioress	Bề Trên Vạm Vỡ	nhan-vat	XUNG-HO: Bề Trên Vạm Vỡ xưng tôi, gọi thuyền trưởng, lời kể dùng bà ta	approved	
-laver-bread	rong biển nấu nhuyễn	vat-pham	Món rong biển nấu nhuyễn dùng trong bữa ở Đá Tu Viện.	approved	
+laver-bread	rong biển nấu nhuyễn	vat-pham	Món rong biển nấu nhuyễn dùng trong bữa ở Mỏm Đá Tu Viện.	approved	
 Visager	người Visage	nhan-vat		approved	
 Feast of St Neot	Bữa Tiệc Thánh Neot	khai-niem		approved	
 St Stalactite	Thánh Nhũ Đá	nhan-vat		approved	
