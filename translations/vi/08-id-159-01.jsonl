@@ -40,7 +40,7 @@
 {"key": "events/ChildBranches:134269/Name", "hash": "3f79349b8976", "vi": "Một cuộc trò chuyện giữa lũ chim", "status": "final", "note": ""}
 {"key": "events/ChildBranches:134388/Description", "hash": "d6a684e2d606", "vi": "Bạn thở hổn hển, lần mò qua bóng tối. Những người đốt lò cặm cụi bên dưới, như trong một giấc mơ cũ ngột ngạt. Nhiên Liệu bốc hơi. Thủy thủ cứng đờ như tượng.", "status": "final", "note": ""}
 {"key": "events/ChildBranches:134388/Name", "hash": "a07cff189fd2", "vi": "Cổng Cao", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:159417/Description", "hash": "5dccb6292c16", "vi": "Bạn ngắm súng rồi nổ súng! Con cá sấu lùi lại, máu đen phun thành tia, nhưng trước đó một hàm của nó ngoạm mất một thủy thủ...", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:159417/Description", "hash": "5dccb6292c16", "vi": "Bạn giương súng bắn! Con cá sấu hai đầu phun máu đen thành tia. Trước khi rút lui, một trong hai cái đầu của nó còn kịp ngoạm mất một thủy thủ...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:159417/Name", "hash": "41750d7b47cb", "vi": "Một tiếng thét nghẹn lại!", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:159417/Teaser", "hash": "ba1b2184dd8c", "vi": "Bạn giương súng lên bắn! - ", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:159499/Description", "hash": "871ea6fa1f50", "vi": "Quần áo và đồ đạc chẳng còn gì. Từ lâu, chúng đã bị vét túi; da thịt cũng bị lột sạch. Mỗi bộ xương chỉ còn nụ cười mỉa mai và tấm áo choàng dây leo...", "status": "final", "note": ""}
@@ -115,9 +115,9 @@
 {"key": "events/RareDefaultEvent:180736/Description", "hash": "78a7f6e706e2", "vi": "Đây chẳng phải nơi tốt đẹp để ở... nhưng ít ra nó <i>là</i> một nơi. Frostfound, tòa lâu đài nơi những câu đố đấu tử chiến với câu hỏi. Trong một quãng, bạn đã ở nơi vượt ngoài mọi nơi chốn. Có lẽ bạn đã sống sót.", "status": "final", "note": ""}
 {"key": "events/RareDefaultEvent:180736/Name", "hash": "4894af5ec850", "vi": "An toàn?", "status": "final", "note": ""}
 {"key": "events/RareDefaultEvent:180736/Teaser", "hash": "6b3ce7c5d50a", "vi": "Đây chẳng phải nơi tốt đẹp để ở...", "status": "final", "note": ""}
-{"key": "events/SuccessEvent:159503/Description", "hash": "f32f659fae2c", "vi": "Tiến lên, vào sâu hơn trong sương mù và bùn lầy.", "status": "final", "note": ""}
+{"key": "events/SuccessEvent:159503/Description", "hash": "f32f659fae2c", "vi": "Cuối cùng lũ cá sấu hai đầu cũng rút lui. Không ai bị thương. Lại tiến lên, lội sâu hơn vào bùn lầy và sương mù.", "status": "final", "note": ""}
 {"key": "events/SuccessEvent:159503/Name", "hash": "808cba811202", "vi": "Khói súng và tiếng la hét", "status": "final", "note": ""}
-{"key": "events/SuccessEvent:159503/Teaser", "hash": "7af80601a656", "vi": "Cuối cùng lũ cá sấu rút lui...", "status": "final", "note": ""}
+{"key": "events/SuccessEvent:159503/Teaser", "hash": "7af80601a656", "vi": "Cuối cùng lũ cá sấu hai đầu cũng rút lui...", "status": "final", "note": ""}
 {"key": "events/SuccessEvent:159517/Description", "hash": "4f61169ed4c5", "vi": "Thủy thủ của bạn lội xuống, súng giơ cao trên đầu. Gợn sóng loang ra, giao nhau, trôi tiếp vào bóng tối. Dơi ríu rít giễu cợt khi bạn đi qua. Bạn dò từng bước cẩn thận, ý thức rõ rệt rằng trong hồ có một kẻ đói mồi đang rình.", "status": "final", "note": ""}
 {"key": "events/SuccessEvent:159517/Name", "hash": "f010a5bbaef1", "vi": "Qua được an toàn", "status": "final", "note": ""}
 {"key": "events/SuccessEvent:159517/Teaser", "hash": "211b6ddc5c67", "vi": "Thủy thủ của bạn lội xuống, súng giơ cao trên đầu...", "status": "final", "note": ""}
