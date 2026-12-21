@@ -1,0 +1,13 @@
+{"key": "events/ChildBranches:173885/Description", "hash": "8c3344bef372", "vi": "Gã có thể lên tàu, nhưng Lương Thực đã để dành cho thủy thủ đoàn.", "status": "final", "note": ""}
+{"key": "events/ChildBranches:173885/Name", "hash": "9a14ea60e913", "vi": "Đưa gã về Cổng Hồng thôi, thế là đủ", "status": "final", "note": ""}
+{"key": "events/ChildBranches:180264/Description", "hash": "823abee9eb0c", "vi": "Rõ ràng gã đang kiệt sức vì đói. Bạn có thể dành cho gã chút thức ăn.", "status": "final", "note": ""}
+{"key": "events/ChildBranches:180264/Name", "hash": "bda2554824f3", "vi": "Đưa gã về Cổng Hồng, còn lo cả bữa ăn", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:224448/Description", "hash": "eb63c13d6918", "vi": "Người Học Việc Bền Bỉ vịn tường đứng dậy. \"Tôi hiểu rồi. Có lẽ tôi đã mong quá nhiều, [q:Danh Xưng]. Chỉ cần được ra khỏi đây thôi là tôi đã biết ơn lắm rồi. Thuyền trưởng có thể thu xếp giúp tôi việc này không?\" gã hỏi, khẽ đá vào chiếc rương. Chiếc rương lại rung lên. Gã cười gượng. \"Tôi bảo đảm hắn sẽ không thể thoát ra đâu.\"", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:224448/Name", "hash": "833742123361", "vi": "Mừng Được Trở Về Nhà", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:224448/Teaser", "hash": "9f6927bd3995", "vi": "Người Học Việc Bền Bỉ vịn tường, gượng đứng dậy...", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:234711/Description", "hash": "5e4630614fc5", "vi": "Người Học Việc Bền Bỉ nhảy bổ lên định ôm bạn, nhưng ngã quỵ xuống bến. Sau khi dìu gã đến giường nằm, bạn kiểm tra - rồi kiểm tra lại - xem thủy thủ đoàn đã cất kỹ chiếc rương đang rung lên của gã chưa.", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:234711/Name", "hash": "4679354f67cf", "vi": "\"Cảm ơn, cảm ơn!\"", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:234711/Teaser", "hash": "29bff0541946", "vi": "Người Học Việc Bền Bỉ nhảy bổ tới ôm bạn, nhưng ngã quỵ xuống bến...", "status": "final", "note": ""}
+{"key": "events/root:224447/Description", "hash": "7a9ff6fc6c2e", "vi": "\"Ơn trời!\" Người Học Việc Bền Bỉ thở hổn hển. \"Tôi chẳng biết mình mắc kẹt ở đây bao lâu rồi... Từ khi hết tiền đến nay đã mấy ngày, có khi mấy tuần. Tôi phải về Cổng Hồng, dưới biển.\" Chiếc rương dưới người gã rung lên. \"Làm ơn, giúp tôi. Có gì đó cho tôi ăn không...?\"", "status": "final", "note": ""}
+{"key": "events/root:224447/Name", "hash": "153266df3766", "vi": "Mắc Kẹt trong Đế chế của những Bàn tay", "status": "final", "note": ""}
+{"key": "events/root:224447/Teaser", "hash": "3410ce8f8467", "vi": "\"Ơn trời! - ", "status": "final", "note": ""}
