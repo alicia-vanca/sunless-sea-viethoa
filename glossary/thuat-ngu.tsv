@@ -336,7 +336,7 @@ Smiling Priest	Thầy Tu Tươi Cười	nhan-vat	Thầy tu luôn mỉm cười X
 Wandering Parson	Mục Sư Lang Thang	nhan-vat	Mục sư đi khắp nơi Riêng nhãn 127206 dùng Mục Sư Rong Ruổi. Trong lời kể giữ Mục Sư Lang Thang. XUNG-HO: Mục Sư Lang Thang tự xưng tôi, gọi thuyền trưởng là thuyền trưởng, kể: ông ta.	approved	
 Last Constable	Cảnh Binh Cuối Cùng	nhan-vat	Viên cảnh binh cuối cùng còn lại. "Cảnh binh" hợp thời đại Trong bốn tên truy tìm theo địa điểm 124616–124619, rút thành Cảnh Binh Cuối. XUNG-HO: Cảnh Binh Cuối Cùng tự xưng tôi, gọi thuyền trưởng là thuyền trưởng, kể: cô ta	approved	
 Cheery Man	Gã Vui Tính	nhan-vat	Ông trùm có thế lực ở London, ngồi bên lò sưởi, què một chân ("his Cheeriness" → "ngài Vui Tính" giọng mỉa); có tin đồn chết rồi lại mời thuyền trưởng. "Gã" theo thái độ truyện XUNG-HO: Gã Vui Tính tự xưng tôi, gọi thuyền trưởng là thuyền trưởng, kể: gã. XUNG-HO: người của Gã Vui Tính xưng tôi, gọi thuyền trưởng là thuyền trưởng, kể: hắn.	approved	
-Dapper Chap	Chàng Bảnh Bao	nhan-vat	Một người tình có thể có của thuyền trưởng	approved	
+Dapper Chap	Chàng Bảnh Bao	nhan-vat	Một người tình có thể có của thuyền trưởng XUNG-HO: Chàng Bảnh Bao xưng tôi, gọi thuyền trưởng là người yêu dấu trong thư từ biệt.	approved	
 Likely Lass	Cô Nàng Sáng Giá	nhan-vat	Một người tình có thể có của thuyền trưởng	approved	
 Almost Dead Man	Người Gần Chết	nhan-vat	Ông già khò khè sắp chết (DLC Zubmariner)	approved	
 Gallivant	Lãng Tử	nhan-vat	Danh từ gốc của Gnomic Gallivant. Chỉ áp khi viết hoa là danh hiệu	approved	
@@ -1893,3 +1893,12 @@ Eternal Flame	Ngọn Lửa Vĩnh Hằng	vat-pham	Ngọn lửa trong Đền Mihir
 City of Broken Mirrors	Thành Gương Vỡ	dia-danh	Biệt danh của Varchas khi tất cả gương đã vỡ.	approved	
 sturricles	sturricles	sinh-vat	Tên loài sinh vật hư cấu trên nóc ống khói. Giữ cách viết gốc.	approved	
 Free Evening	Buổi Tối Rảnh	chi-so	Trạng thái cho phép về thăm con ở Nhà Trọ.	approved	
+House of the Question	Nhà Câu Hỏi	dia-danh	Nơi hỏi chuyện các môn đồ và hóa giải lời nguyền của các thần biển, ở tây bắc Whither.	approved	
+Storm's Attention	Bão Để Mắt	co-che	Trạng thái 109552 trong nhóm Các Vị Thần Biển, tương ứng Muối Để Mắt.	approved	
+Stone's Attention	Đá Để Mắt	co-che	Trạng thái 109509 trong nhóm Các Vị Thần Biển, tương ứng Muối Để Mắt.	approved	
+preceptress	nữ giáo trưởng	chuc-danh	Người phụ trách nghi lễ của Đá tại Nhà Câu Hỏi. Cách gọi theo chức vụ, dùng chữ thường trong lời kể.	approved	
+Storm's Curse	Lời Nguyền Bão	co-che	Tên trạng thái 109715. Trong văn kể dùng lời nguyền của Bão.	approved	
+Stone's Curse	Lời Nguyền Đá	co-che	Tên trạng thái 109826. Trong văn kể dùng lời nguyền của Đá.	approved	
+Salt's Curse	Lời Nguyền Muối	co-che	Tên trạng thái 109512. Trong văn kể dùng lời nguyền của Muối.	approved	
+Grave Courier	Sứ Giả Trầm Mặc	nhan-vat	Người phụ nữ mang thư báo tin về gia đình thuyền trưởng. Tên gợi vẻ nghiêm trang và tin dữ.	approved	
+Foreign Office	Bộ Ngoại Giao	phe	Cơ quan của Nữ Hoàng, theo cách gọi đã có tại 180510.	approved	
