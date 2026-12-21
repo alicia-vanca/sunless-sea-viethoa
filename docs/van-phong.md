@@ -197,6 +197,9 @@ Không đạt điều kiện nào → giữ nguyên. Từ ghép bịa nghĩa m�
   giữa tên trông như lỗi gõ. Ví dụ hư từ: "Ân Huệ Miễn Cưỡng của Quan Cảng".
   Danh từ chung là một phần của tên thì viết hoa ("Đảo Mèo"); đứng một mình làm danh từ thường thì viết thường
   ("hòn đảo"). Gạch nối tiếng Anh bỏ ở bản dịch nghĩa ("Thi Sĩ Hải Tặc"), giữ trong tên giữ nguyên.
+- **Tên đế chế của loài khỉ Pentecost** viết hoa đầu cụm và đầu phần định danh, kể cả trên bản đồ và giao diện.
+  Dùng **Đế chế của những Bàn tay**, **Đế chế của những Linh hồn** và **Đế chế thứ hai của những Bàn tay**.
+  Tên gọi tắt là **Đế chế** hoặc **Bàn tay**. Danh xưng **Hãn Quốc** giữ nguyên.
 - **Sở hữu cách trong tên** "X's Y": Y dịch trước, X sau, **không thêm "của"**.
   X là tên người → giữ X ("Morley's Landing" → "Bến Morley"); X là danh từ thường → dịch cả
   ("Widow's Lantern" → "Đèn Quả Phụ"). Tên được glossary giữ nguyên thì giữ **cả cụm**, kể cả `'s`;

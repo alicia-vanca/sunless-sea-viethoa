@@ -191,53 +191,53 @@
 {"key": "qualities/root:114125/Name", "hash": "afaad05b7e11", "vi": "Bá Quyền: Vô Chính Phủ", "status": "final", "note": ""}
 {"key": "qualities/root:114126/Description", "hash": "f6440bd37a9f", "vi": "Thế lực Hãn Quốc ngày một lớn.", "status": "final", "note": ""}
 {"key": "qualities/root:114126/Name", "hash": "eb988e6ffd31", "vi": "Bá Quyền: Hãn Quốc", "status": "final", "note": ""}
-{"key": "qualities/root:114663/Description", "hash": "0661e305e32c", "vi": "Bạn đã tìm được một cuộc phiêu lưu ở Đế Quốc Bàn Tay", "status": "final", "note": ""}
-{"key": "qualities/root:114663/Name", "hash": "85cf983bf80e", "vi": "Đế Quốc Bàn Tay: Trò Khỉ", "status": "final", "note": "CHOI-CHU: Trò Khỉ vừa chỉ trò quậy phá vừa chỉ chuyện của loài khỉ."}
-{"key": "qualities/root:114664/Description", "hash": "851ebbf0d77d", "vi": "Trái tim tàn nhẫn của Đế Quốc Bàn Tay thất thường", "status": "final", "note": ""}
-{"key": "qualities/root:114664/Name", "hash": "cc98b0ad1c76", "vi": "Đế Quốc Bàn Tay: Đã Thám Hiểm Đảo Đế Vương", "status": "final", "note": ""}
-{"key": "qualities/root:114665/Description", "hash": "058fd88ebf18", "vi": "Nơi duy nhất có người định cư trên đất Đế Quốc Bàn Tay", "status": "final", "note": ""}
-{"key": "qualities/root:114665/Name", "hash": "f4bee089f8b8", "vi": "Đế Quốc Bàn Tay: Thám Hiểm Đảo Hearthsake", "status": "final", "note": ""}
-{"key": "qualities/root:114666/Name", "hash": "6b4dae5b9613", "vi": "Đế Quốc Bàn Tay: Thám Hiểm Eo Đất Tro", "status": "final", "note": ""}
-{"key": "qualities/root:114667/Description", "hash": "0e41ce8026c5", "vi": "Hòn đảo thiêng nhất Đế Quốc Bàn Tay, nếu giống khỉ cũng biết tôn kính đến thế.", "status": "final", "note": ""}
-{"key": "qualities/root:114667/Name", "hash": "78ca4efe0b53", "vi": "Đế Quốc Bàn Tay: Đã Thám Hiểm Đảo Đầu Nguồn", "status": "final", "note": ""}
+{"key": "qualities/root:114663/Description", "hash": "0661e305e32c", "vi": "Bạn đã tìm được một cuộc phiêu lưu ở Đế chế của những Bàn tay", "status": "final", "note": ""}
+{"key": "qualities/root:114663/Name", "hash": "85cf983bf80e", "vi": "Đế chế của những Bàn tay: Trò Khỉ", "status": "final", "note": "CHOI-CHU: Trò Khỉ vừa chỉ trò quậy phá vừa chỉ chuyện của loài khỉ."}
+{"key": "qualities/root:114664/Description", "hash": "851ebbf0d77d", "vi": "Đế chế của những Bàn tay vốn thất thường. Đây là trái tim tàn nhẫn của nó.", "status": "final", "note": ""}
+{"key": "qualities/root:114664/Name", "hash": "cc98b0ad1c76", "vi": "Đế chế của những Bàn tay: Đã Thám Hiểm Đảo Đế Vương", "status": "final", "note": ""}
+{"key": "qualities/root:114665/Description", "hash": "058fd88ebf18", "vi": "Nơi duy nhất có người định cư trên đất Đế chế của những Bàn tay", "status": "final", "note": ""}
+{"key": "qualities/root:114665/Name", "hash": "f4bee089f8b8", "vi": "Đế chế của những Bàn tay: Thám Hiểm Đảo Hearthsake", "status": "final", "note": ""}
+{"key": "qualities/root:114666/Name", "hash": "6b4dae5b9613", "vi": "Đế chế của những Bàn tay: Thám Hiểm Eo Đất Tro", "status": "final", "note": ""}
+{"key": "qualities/root:114667/Description", "hash": "0e41ce8026c5", "vi": "Hòn đảo thiêng nhất Đế chế của những Bàn tay, nếu giống khỉ cũng biết tôn kính đến thế.", "status": "final", "note": ""}
+{"key": "qualities/root:114667/Name", "hash": "78ca4efe0b53", "vi": "Đế chế của những Bàn tay: Đã Thám Hiểm Đảo Đầu Nguồn", "status": "final", "note": ""}
 {"key": "qualities/root:114681/Name", "hash": "754be4bc2627", "vi": "Duyệt Nội Dung ĐẠT", "status": "final", "note": ""}
 {"key": "qualities/root:114682/Name", "hash": "982355aada84", "vi": "Duyệt Cơ Chế ĐẠT", "status": "final", "note": ""}
 {"key": "qualities/root:114683/Name", "hash": "24d690fa82ca", "vi": "Xin Duyệt Cơ Chế", "status": "final", "note": ""}
 {"key": "qualities/root:114684/Name", "hash": "9e884944c9cf", "vi": "Xin Duyệt Nội Dung SS", "status": "final", "note": ""}
-{"key": "qualities/root:114686/Description", "hash": "9410cdc2fc53", "vi": "Bạn đã đem blemmigan đến Đế Quốc Bàn Tay. ", "status": "final", "note": ""}
-{"key": "qualities/root:114686/Name", "hash": "e1575042c664", "vi": "Gieo Giống: Đế Quốc Bàn Tay", "status": "final", "note": ""}
+{"key": "qualities/root:114686/Description", "hash": "9410cdc2fc53", "vi": "Bạn đã đem blemmigan đến Đế chế của những Bàn tay. ", "status": "final", "note": ""}
+{"key": "qualities/root:114686/Name", "hash": "e1575042c664", "vi": "Gieo Giống: Đế chế của những Bàn tay", "status": "final", "note": ""}
 {"key": "qualities/root:114689/Description", "hash": "b4009ac3322e", "vi": "Bạn có gián điệp ở Cảng Carnelian.", "status": "final", "note": ""}
 {"key": "qualities/root:114689/Name", "hash": "d63c7a8a2b27", "vi": "Mạng Lưới Cảng Carnelian", "status": "final", "note": ""}
 {"key": "qualities/root:114690/Description", "hash": "ef44ba929e47", "vi": "Mạng lưới cần đến bạn.", "status": "final", "note": ""}
 {"key": "qualities/root:114690/Name", "hash": "3f39ebec07aa", "vi": "Mạng Lưới: Cơ Hội - Cảng Carnelian", "status": "final", "note": ""}
-{"key": "qualities/root:114691/Description", "hash": "07ce3e4e54b4", "vi": "Linh hồn bạn trú ngụ ở Đế Quốc Bàn Tay", "status": "final", "note": ""}
-{"key": "qualities/root:114691/Name", "hash": "3b5930fa3c6c", "vi": "Đế Quốc Bàn Tay: Rút Hồn Trái Phép", "status": "final", "note": ""}
-{"key": "qualities/root:114768/Description", "hash": "f8ad4044affd", "vi": "Đế Quốc Linh Hồn cần chúng để nâng những thần dân chưa được ban phước lên bậc cao hơn.", "status": "final", "note": ""}
-{"key": "qualities/root:114768/Name", "hash": "0d5056a3534e", "vi": "Đế Quốc Bàn Tay: Zeppelin - Linh Hồn", "status": "final", "note": ""}
-{"key": "qualities/root:114769/Description", "hash": "d1bf43cf25ef", "vi": "Đế Quốc Bàn Tay sẽ cần thứ này để tới đích.", "status": "final", "note": ""}
-{"key": "qualities/root:114769/Name", "hash": "3e561bf71597", "vi": "Đế Quốc Bàn Tay: Nhiên Liệu Zeppelin", "status": "final", "note": ""}
-{"key": "qualities/root:114770/Description", "hash": "ca9361bd84fe", "vi": "Đế Quốc Bàn Tay sẽ cần hết số lương thực này ở nơi họ sắp đến.", "status": "final", "note": ""}
-{"key": "qualities/root:114770/Name", "hash": "d129bc396838", "vi": "Đế Quốc Bàn Tay: Zeppelin - Lương Thực", "status": "final", "note": ""}
+{"key": "qualities/root:114691/Description", "hash": "07ce3e4e54b4", "vi": "Linh hồn bạn trú ngụ ở Đế chế của những Bàn tay", "status": "final", "note": ""}
+{"key": "qualities/root:114691/Name", "hash": "3b5930fa3c6c", "vi": "Đế chế của những Bàn tay: Rút Hồn Trái Phép", "status": "final", "note": ""}
+{"key": "qualities/root:114768/Description", "hash": "f8ad4044affd", "vi": "Đế chế của những Linh hồn cần chúng để nâng những thần dân chưa được ban phước lên bậc cao hơn.", "status": "final", "note": ""}
+{"key": "qualities/root:114768/Name", "hash": "0d5056a3534e", "vi": "Đế chế của những Bàn tay: Zeppelin - Linh Hồn", "status": "final", "note": ""}
+{"key": "qualities/root:114769/Description", "hash": "d1bf43cf25ef", "vi": "Đế chế của những Bàn tay sẽ cần thứ này để tới đích.", "status": "final", "note": ""}
+{"key": "qualities/root:114769/Name", "hash": "3e561bf71597", "vi": "Đế chế của những Bàn tay: Nhiên Liệu Zeppelin", "status": "final", "note": ""}
+{"key": "qualities/root:114770/Description", "hash": "ca9361bd84fe", "vi": "Đế chế của những Bàn tay sẽ cần hết số lương thực này ở nơi họ sắp đến.", "status": "final", "note": ""}
+{"key": "qualities/root:114770/Name", "hash": "d129bc396838", "vi": "Đế chế của những Bàn tay: Zeppelin - Lương Thực", "status": "final", "note": ""}
 {"key": "qualities/root:114888/Description", "hash": "de625d88bfd1", "vi": "Tầng bạn đang đứng trong Hầm Mộ.", "status": "final", "note": ""}
-{"key": "qualities/root:114888/Name", "hash": "82ff0363b20f", "vi": "Đế Quốc Bàn Tay: Thám Hiểm Hầm Mộ Hoàng Đế Đầu Tiên", "status": "final", "note": ""}
+{"key": "qualities/root:114888/Name", "hash": "82ff0363b20f", "vi": "Đế chế của những Bàn tay: Thám Hiểm Hầm Mộ Hoàng Đế Đầu Tiên", "status": "final", "note": ""}
 {"key": "qualities/root:114889/Description", "hash": "b25c856a415e", "vi": "Dù Nữ Phiêu Lưu Duyên Dáng đang tìm gì, thứ ấy hẳn đáng giá cả gia tài. Nếu góp sức, bạn sẽ có phần.", "status": "final", "note": ""}
-{"key": "qualities/root:114889/Name", "hash": "804310cb849f", "vi": "Đế Quốc Bàn Tay: Khảo Cổ Duyên Dáng", "status": "final", "note": ""}
-{"key": "qualities/root:114890/Description", "hash": "56139688a276", "vi": "Đế Quốc Bàn Tay giao cho bạn thu xếp việc chở khí hyđrô từ Cộng Hòa Sắt về.", "status": "final", "note": ""}
-{"key": "qualities/root:114890/Name", "hash": "2e59f159be47", "vi": "Đế Quốc Bàn Tay: Thương Ước Địa Ngục", "status": "final", "note": ""}
+{"key": "qualities/root:114889/Name", "hash": "804310cb849f", "vi": "Đế chế của những Bàn tay: Khảo Cổ Duyên Dáng", "status": "final", "note": ""}
+{"key": "qualities/root:114890/Description", "hash": "56139688a276", "vi": "Đế chế của những Bàn tay giao cho bạn thu xếp việc chở khí hyđrô từ Cộng Hòa Sắt về.", "status": "final", "note": ""}
+{"key": "qualities/root:114890/Name", "hash": "2e59f159be47", "vi": "Đế chế của những Bàn tay: Thương Ước Địa Ngục", "status": "final", "note": ""}
 {"key": "qualities/root:114891/Description", "hash": "4412b2d80c8f", "vi": "Địa vị hiện thời của bạn trong triều đình loài khỉ.", "status": "final", "note": ""}
-{"key": "qualities/root:114891/Name", "hash": "1e2d0fb92fe0", "vi": "Đế Quốc Bàn Tay: Bậc ở Wildweald", "status": "final", "note": ""}
+{"key": "qualities/root:114891/Name", "hash": "1e2d0fb92fe0", "vi": "Đế chế của những Bàn tay: Bậc ở Wildweald", "status": "final", "note": ""}
 {"key": "qualities/root:114904/Description", "hash": "76a64d106531", "vi": "Trẻ con cũng giải được. Sớm muộn gì...", "status": "final", "note": ""}
-{"key": "qualities/root:114904/Name", "hash": "d93f57199a33", "vi": "Đế Quốc Bàn Tay: Số Nước Tháp Hà Nội Còn Lại", "status": "final", "note": ""}
-{"key": "qualities/root:114977/Name", "hash": "a69455353101", "vi": "Đế Quốc Bàn Tay: Thung Lũng Báu X", "status": "final", "note": ""}
-{"key": "qualities/root:114978/Name", "hash": "963f73daee5c", "vi": "Đế Quốc Bàn Tay: Thung Lũng Báu Y", "status": "final", "note": ""}
+{"key": "qualities/root:114904/Name", "hash": "d93f57199a33", "vi": "Đế chế của những Bàn tay: Số Nước Tháp Hà Nội Còn Lại", "status": "final", "note": ""}
+{"key": "qualities/root:114977/Name", "hash": "a69455353101", "vi": "Đế chế của những Bàn tay: Thung Lũng Báu X", "status": "final", "note": ""}
+{"key": "qualities/root:114978/Name", "hash": "963f73daee5c", "vi": "Đế chế của những Bàn tay: Thung Lũng Báu Y", "status": "final", "note": ""}
 {"key": "qualities/root:115022/Description", "hash": "1f5126908c67", "vi": "Chẳng dễ gì mà được ban.", "status": "final", "note": ""}
-{"key": "qualities/root:115022/LevelDescriptionText", "hash": "cf8025f40728", "vi": "2|Vé lên chiếc Zeppelin của Đế Quốc Bàn Tay. Mong là đáng giá.~1|Hoàng Đế Khỉ ra giá cao đấy, nhưng nếu bạn muốn cuỗm báu vật của ngài...", "status": "final", "note": ""}
-{"key": "qualities/root:115022/Name", "hash": "c2af04ce419d", "vi": "Đế Quốc Bàn Tay: Ân Huệ Hoàng Đế Khỉ", "status": "final", "note": ""}
+{"key": "qualities/root:115022/LevelDescriptionText", "hash": "cf8025f40728", "vi": "2|Vé lên chiếc Zeppelin do Đế chế của những Bàn tay đóng. Mong là đáng giá.~1|Hoàng Đế Khỉ ra giá cao đấy, nhưng nếu bạn muốn cuỗm báu vật của ngài...", "status": "final", "note": ""}
+{"key": "qualities/root:115022/Name", "hash": "c2af04ce419d", "vi": "Đế chế của những Bàn tay: Ân Huệ Hoàng Đế Khỉ", "status": "final", "note": ""}
 {"key": "qualities/root:115026/Description", "hash": "138ef11bba0d", "vi": "Thì đấy. Bạn lại thấy cái tên ấy hay.", "status": "final", "note": ""}
 {"key": "qualities/root:115026/LevelDescriptionText", "hash": "c3328591932b", "vi": "1|Khỉ Bay~2|Cái Tên Kia", "status": "final", "note": ""}
-{"key": "qualities/root:115026/Name", "hash": "d70ad1f0477d", "vi": "Đế Quốc Bàn Tay: Tên Zeppelin Bị Bác", "status": "final", "note": ""}
+{"key": "qualities/root:115026/Name", "hash": "d70ad1f0477d", "vi": "Đế chế của những Bàn tay: Tên Zeppelin Bị Bác", "status": "final", "note": ""}
 {"key": "qualities/root:115439/Description", "hash": "f47de3359b1b", "vi": "Chuyện này. Chưa từng. Xảy ra.", "status": "final", "note": ""}
-{"key": "qualities/root:115439/Name", "hash": "48e06c495e08", "vi": "Đế Quốc Bàn Tay: Tìm Lại Phẩm Giá", "status": "final", "note": ""}
+{"key": "qualities/root:115439/Name", "hash": "48e06c495e08", "vi": "Đế chế của những Bàn tay: Tìm Lại Phẩm Giá", "status": "final", "note": ""}
 {"key": "qualities/root:115505/Description", "hash": "72ea0b7ea4f4", "vi": "Bạn đã gieo blemmigan trên đảo Visage. Nơi ấy khó lòng mà lạ lùng hơn được nữa.", "status": "final", "note": ""}
 {"key": "qualities/root:115505/Name", "hash": "b0728a0ea1cf", "vi": "Gieo Giống: Visage", "status": "final", "note": ""}
 {"key": "qualities/root:115582/Description", "hash": "41287cab9bf0", "vi": "Bạn đã gieo blemmigan ở Lối Adam.", "status": "final", "note": ""}

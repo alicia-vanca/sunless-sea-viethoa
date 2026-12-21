@@ -266,10 +266,10 @@
 {"key": "events/DefaultEvent:131568/Name", "hash": "1a3ee55794ea", "vi": "Đi thôi!", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:131645/Description", "hash": "dcec0dd51ac3", "vi": "[CHANGE_TERRAIN],EmpireofHands/airbase_half,EmpireofHands/airbase_empty", "status": "final", "note": "GIU-NGUYEN"}
 {"key": "events/DefaultEvent:131645/Name", "hash": "3bc15c8aae3e", "vi": "-", "status": "final", "note": "GIU-NGUYEN"}
-{"key": "events/DefaultEvent:131645/Teaser", "hash": "dcec0dd51ac3", "vi": "Đế Quốc Bàn Tay - dọn trống sân bay đang xây dở.", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:131645/Teaser", "hash": "dcec0dd51ac3", "vi": "Đế chế của những Bàn tay - dọn trống sân bay đang xây dở.", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:131788/Description", "hash": "8ea7f3f4aad9", "vi": "[CHANGE_TERRAIN],EmpireofHands/airbase_half,EmpireofHands/airbase_burnt", "status": "final", "note": "GIU-NGUYEN"}
 {"key": "events/DefaultEvent:131788/Name", "hash": "5939270df6aa", "vi": "Chúc mừng!", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:131788/Teaser", "hash": "8ea7f3f4aad9", "vi": "Đế Quốc Bàn Tay - đốt sân bay đang xây dở.", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:131788/Teaser", "hash": "8ea7f3f4aad9", "vi": "Đế chế của những Bàn tay - đốt sân bay đang xây dở.", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:141879/Description", "hash": "c40401b4cabb", "vi": "Đáng lẽ câu này sẽ cho bạn phông nền Godfall. Thực ra thì không, chẳng nên thế!", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:141879/Name", "hash": "03bfe42191b6", "vi": "Bạn thắng rồi!", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:141879/Teaser", "hash": "a5a8a6cbc064", "vi": "Đáng lẽ câu này sẽ cho bạn phông nền Godfall...", "status": "final", "note": ""}
@@ -499,7 +499,7 @@
 {"key": "events/root:189573/Description", "hash": "6ef7ab201e61", "vi": "Cánh Cổng không mở như những cánh cổng khác - chẳng có gì lay chuyển - nhưng mặt cổng bừng sáng như lớp da của một vì sao. Ánh sáng ấy giống vầng chói dữ dội phun ra từ những vết nứt của Cỗ Máy Bình Minh. Thương Gia và cỗ máy của ông ta sáng như thủy tinh - xương cốt bên trong rực lên - đẹp đến nỗi thủy thủ phải kêu lên rồi quỳ sụp.", "status": "final", "note": ""}
 {"key": "events/root:189573/Name", "hash": "7e8795e80932", "vi": "Hành trình của Thương Gia", "status": "final", "note": ""}
 {"key": "events/root:189573/Teaser", "hash": "e760154c4df2", "vi": "Cổng mở khác thường - không gì lay động - mặt cổng rực như da sao...", "status": "final", "note": ""}
-{"key": "events/root:189575/Description", "hash": "d966deef1ab4", "vi": "Máu khỉ bị phản bội và tiếng tru bất lực của Hoàng Đế ban phước cho chuyến hải trình của bạn. Đế Quốc Bàn Tay sẽ ra sao, giờ bạn đã đánh cắp giấc mơ của họ? Chuyện đó chẳng liên quan đến bạn, cũng chẳng phải vấn đề của bạn.", "status": "final", "note": ""}
+{"key": "events/root:189575/Description", "hash": "d966deef1ab4", "vi": "Máu khỉ bị phản bội và tiếng tru bất lực của Hoàng Đế ban phước cho chuyến hải trình của bạn. Đế chế của những Bàn tay sẽ ra sao, giờ bạn đã đánh cắp giấc mơ của họ? Chuyện đó chẳng liên quan đến bạn, cũng chẳng phải vấn đề của bạn.", "status": "final", "note": ""}
 {"key": "events/root:189575/Name", "hash": "7e8c47114ef6", "vi": "Cướp chiếc Zeppelin", "status": "final", "note": ""}
 {"key": "events/root:189575/Teaser", "hash": "8b8d8c19233c", "vi": "Máu khỉ bị phản bội và tiếng tru Hoàng Đế ban phước cho tàu...", "status": "final", "note": ""}
 {"key": "events/root:208237/Description", "hash": "eb6dbbab1c63", "vi": "Cách nhanh hơn nhiều để điều khiển hòn đảo. Chỉ dành cho người giữ Chìa Khóa Giấc Mơ!", "status": "final", "note": ""}

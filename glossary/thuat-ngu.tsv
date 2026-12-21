@@ -90,10 +90,10 @@ Admiral	Đô Đốc	chuc-danh	Chức của Bộ Hải Quân; viết hoa khi đi 
 Governor	Thống Đốc	chuc-danh	Người cai trị một thuộc địa (Port Carnelian). Chỉ áp khi viết hoa là chức danh	approved	
 Mayor	Thị Trưởng	chuc-danh	Người đứng đầu một thị trấn, cảng. Chỉ áp khi viết hoa là chức danh XUNG-HO: Thị Trưởng gọi thuyền trưởng, lịch sự đến mức muốn đuổi khách.	approved	
 Abbess	Mẹ Bề Trên	chuc-danh	Người đứng đầu tu viện nữ ở Mỏm Đá Tu Viện. Cách gọi Công giáo quen ở Việt Nam	approved	
-Seneschal	Tổng Quản	chuc-danh	Quan coi việc triều đình (Đế Quốc Bàn Tay, Vương quốc Cavia). Chỉ áp khi viết hoa là chức danh	approved	
+Seneschal	Tổng Quản	chuc-danh	Quan coi việc triều đình (Đế chế của những Bàn tay, Vương quốc Cavia). Chỉ áp khi viết hoa là chức danh	approved
 Prester	Giáo Vương	nhan-vat	Vua-giáo chủ bất tử cai trị Giáo Quốc ở Lục Địa Cổ (gợi Prester John). "Giáo Vương" đúng nghĩa vua kiêm giáo chủ	approved	
 Presbyter	Trưởng Lão	chuc-danh	Tầng lớp quý tộc bất tử của Giáo Quốc	approved	
-Emperor	Hoàng Đế	chuc-danh	Hoàng đế (thường của Hãn Quốc hoặc Đế Quốc Bàn Tay, tùy ngữ cảnh). Chỉ áp khi viết hoa là chức danh	approved	
+Emperor	Hoàng Đế	chuc-danh	Hoàng đế (thường của Hãn Quốc hoặc Đế chế của những Bàn tay, tùy ngữ cảnh). Chỉ áp khi viết hoa là chức danh	approved
 First Emperor	Hoàng Đế Đầu Tiên	nhan-vat	Vị hoàng đế khai quốc được nhắc trong truyền thuyết	approved	
 Empress	Nữ Hoàng	nhan-vat	Nữ hoàng nước Anh trị vì London Sa Ngã (bà đã đổi thành phố lấy mạng chồng). Viết hoa khi chỉ bà	approved	
 Khan	Khả Hãn	chuc-danh	Người cai trị Hãn Quốc. Khớp với Hãn Quốc và các địa danh Khan's ...	approved	
@@ -115,7 +115,7 @@ Chelonate	Chelonate	phe	Đảo-quốc trên lưng một con rùa khổng lồ, d
 Gaider's Mourn	Gaider's Mourn	dia-danh	Cảng hải tặc trong Rừng Cướp Biển. Nghĩa mờ, giữ cả cụm kể cả 's (4.3)	approved	
 Crying Heights	Đồi Than Khóc	dia-danh	Vùng cao có tiếng kêu hoang dại. Dịch nghĩa ngắn	approved	
 Grand Geode	Hốc Tinh Thể Lớn	dia-danh	Khối tinh hốc khổng lồ vọng tiếng hát. Dịch nghĩa (geode = hốc tinh thể)	approved	
-Empire of Hands	Đế Quốc Bàn Tay	phe	Đế quốc loài khỉ (khỉ Pentecost) trên đảo. Dịch nghĩa; "Hands" đứng riêng → "Bàn Tay", "Hands-On" chơi chữ với Tay	approved	
+Empire of Hands	Đế chế của những Bàn tay	phe	Đế chế của loài khỉ Pentecost. Gọi tắt “the Empire” là “Đế chế”, “Hands” là “Bàn tay”. Giữ chữ “tay” khi dịch lối chơi chữ “Hands-On”.	approved
 Featherhaven	Cảng Lông Vũ	dia-danh	Nơi hôi mùi máu và phân dơi. Từ ghép có nghĩa rõ, dịch ngắn	approved	
 Irem	Irem	dia-danh	Thành phố huyền thoại không ai nói thật về nó. Tên cổ, giữ nguyên; tính từ Iremi → "Irem"	approved	
 Iremi	Irem	dia-danh	Tính từ/dân của Irem (dạng khác của Irem): "Iremi craft" → "đồ thủ công Irem"	approved	
@@ -164,7 +164,7 @@ Corridors of Frostfound	Hành Lang Frostfound	dia-danh	Lối băng sâu trong Fr
 Wisp-Ways	Lối Ma Trơi	dia-danh	Lối nước có đèn ma (wisp = ma trơi), nguồn Quả An Ủi	approved	
 Shattered Citadel	Thành Trì Đổ Nát	dia-danh	Pháo đài vỡ (area)	approved	
 Vienna	Vienna	dia-danh	Thành phố thật trên Mặt Đất. Giữ nguyên như London	approved	
-Zeppelin	Zeppelin	vat-pham	Khinh khí cầu Đế Quốc Bàn Tay đóng (cả area). Tên riêng quen, giữ; câu có thể thêm "khí cầu". Chỉ áp khi chỉ chiếc khí cầu/area ấy	approved	
+Zeppelin	Zeppelin	vat-pham	Khinh khí cầu Đế chế của những Bàn tay đóng (cả area). Tên riêng quen, giữ; câu có thể thêm "khí cầu". Chỉ áp khi chỉ chiếc khí cầu/area ấy	approved
 Knot	Knot	dia-danh	Area dưới nước ở vùng Zubmariner đòi quà bằng thịt. Giữ như các thành dưới nước khác. Chỉ áp khi viết hoa là tên nơi; "knot" thường (nút dây, hải lý) dịch tự nhiên	approved	
 Gant Pole	Gant Pole	dia-danh	Nơi quái vật sắp chết bơi về. "Gant" là từ bịa (cũng là tên một sắc màu), giữ cả cụm	approved	
 Gant Pole: The Fading Haruspex	Gant Pole: Thầy Bói Phai Mờ	nhan-vat	Hai quality trùng tên gốc này phải cùng một bản Việt (AMBIGUOUS_QUALITY_NAME); không dài hơn gốc	approved	
@@ -229,7 +229,7 @@ Nooker	dân Nook	phe	Dân Nook	approved
 Nookfolk	dân Nook	phe	Dạng khác của Nooker, cùng bản Việt	approved	
 Trespasser	Kẻ Xâm Nhập	phe	Cách dân thành dưới nước gọi người từ trên tàu xuống (cả thuyền trưởng). Chỉ áp khi viết hoa là danh xưng	approved	
 Taamas	Taamas	khai-niem	Tiếng Varchas gọi người lạ/ngoại bang, kể cả thuyền trưởng. Từ ngoại lai, giữ	approved	
-Pentecost	Pentecost	phe	Tên loài khỉ của Đế Quốc Bàn Tay ("Pentecost apes" → "khỉ Pentecost"; gọi tắt Penties). Giữ	approved	
+Pentecost	Pentecost	phe	Loài khỉ sống ở Đế chế của những Bàn tay (“Pentecost apes” → “khỉ Pentecost”, gọi tắt Penties). Giữ tên gốc.	approved
 Taimen	Taimen	phe	Một thị tộc quý tộc (Taimen Clan → Thị Tộc Taimen). Tên riêng, giữ	approved	
 Cavy	Chuột Lang	sinh-vat	Loài chuột lang có vương quốc trên Đảo Pigmote, đối thủ của loài chuột	approved	
 Cavies	Chuột Lang	sinh-vat	Số nhiều bất quy tắc (-ies) của Cavy, cùng bản Việt	approved	
@@ -279,10 +279,10 @@ Adventuress	Nữ Phiêu Lưu	nhan-vat	Gọi tắt của Delightful Adventuress (
 Delightful Adventuress	Nữ Phiêu Lưu Duyên Dáng	nhan-vat	Sĩ quan nữ phiêu lưu, lắm mưu. Danh hiệu mô tả: danh từ trước, viết hoa từng âm tiết (4.1 bước 3) XUNG-HO: Nữ Phiêu Lưu xưng tôi, gọi Kapitano đầy thân tình ngay cả lúc đe dọa. Khi thân mật còn gọi thuyền trưởng là cưng. Lời kể dùng cô ta.	approved	
 Presbyterate Adventuress	Nữ Phiêu Lưu Giáo Quốc	nhan-vat	Nữ phiêu lưu người Giáo Quốc XUNG-HO: Nữ Phiêu Lưu Giáo Quốc xưng tôi, gọi thuyền trưởng, lời kể dùng cô ta.	approved	
 Cladery Heir	Người Thừa Kế Cladery	nhan-vat	Sĩ quan thuộc dòng họ Cladery, mê mổ xẻ. Cladery là tên họ, giữ XUNG-HO: Người Thừa Kế Cladery xưng tôi, gọi thuyền trưởng, lời kể dùng cô ta.	approved	
-Pirate-Poet	Thi Sĩ Hải Tặc	nhan-vat	Sĩ quan thi sĩ kiêm hải tặc (quality "The Pirate-Poet", bỏ "The"). Theo ví dụ van-phong 4.1 bước 3	approved	
+Pirate-Poet	Thi Sĩ Hải Tặc	nhan-vat	Sĩ quan thi sĩ kiêm hải tặc (quality "The Pirate-Poet", bỏ "The"). Theo ví dụ van-phong 4.1 bước 3. XUNG-HO: Thi Sĩ Hải Tặc xưng tôi, gọi thuyền trưởng, lời kể dùng cô ta.	approved
 Snow Child	Đứa Trẻ Tuyết	nhan-vat	Đứa trẻ bằng tuyết do Ngài Bao Tải tạo ra (quality "The Snow Child", bỏ "The") XUNG-HO: Đứa Trẻ Tuyết xưng em, gọi thuyền trưởng, lời kể dùng nó.	approved	
 Sacks and Snow: The Snow Child's Name	Bao Tải và Tuyết: Tên Đứa Trẻ Tuyết	nhan-vat	Quality dùng làm token hiển thị tên do người chơi đặt cho Đứa Trẻ Tuyết; giữ dấu hai chấm, không dài hơn gốc	approved	
-Monkey Foundling	Con Nuôi Bầy Khỉ	nhan-vat	Cô bé bị bỏ rơi được loài khỉ nuôi lớn (Đế Quốc Bàn Tay). Dịch theo nghĩa, ngắn XUNG-HO: Con Nuôi Bầy Khỉ xưng em, gọi thuyền trưởng, lời kể dùng cô bé.	approved	
+Monkey Foundling	Con Nuôi Bầy Khỉ	nhan-vat	Cô bé bị bỏ rơi được loài khỉ nuôi lớn (Đế chế của những Bàn tay). Dịch theo nghĩa, ngắn XUNG-HO: Con Nuôi Bầy Khỉ xưng em, gọi thuyền trưởng, lời kể dùng cô bé.	approved
 Haunted Doctor	Bác Sĩ Bị Ám	nhan-vat	Sĩ quan bác sĩ bị hồn ma đeo bám. Ví dụ van-phong 4.1; "Bị" viết hoa trong tên (4.3) XUNG-HO: Bác Sĩ Bị Ám xưng tôi, gọi thuyền trưởng, lời kể dùng ông ta.	approved	
 Determined Doctor	Bác Sĩ Quả Quyết	nhan-vat	Một bác sĩ có thể nhận làm sĩ quan XUNG-HO: Bác Sĩ Quả Quyết xưng tôi, gọi thuyền trưởng, lời kể dùng ông ta.	approved	
 Sigil-Ridden Navigator	Hoa Tiêu Nhiễm Ấn Chú	nhan-vat	Hoa tiêu bị các ấn chú bám như bệnh (gọi tắt "the Navigator"). "Nhiễm" giữ nghĩa "-ridden" XUNG-HO: Hoa Tiêu Nhiễm Ấn Chú xưng tôi, gọi thuyền trưởng, lời kể dùng anh ta.	approved	
@@ -310,7 +310,7 @@ Visionary	Người Mơ Mộng	nhan-vat	Danh từ gốc của Sprightly Visionary
 Sprightly Visionary	Người Mơ Mộng Hoạt Bát	nhan-vat	Sĩ quan đầy ý tưởng lớn (DLC Zubmariner) Trong lời kể gọi ông ta. Người Mơ Mộng Hoạt Bát là một ông lão.	approved	
 Philanthropist	Nhà Từ Thiện	nhan-vat	Danh từ gốc của Fierce Philanthropist. Chỉ áp khi viết hoa là danh hiệu	approved	
 Fierce Philanthropist	Nhà Từ Thiện Dữ Dằn	nhan-vat	Bà chủ việc làm ăn mờ ám nhưng có lời, đang tìm chồng là Lytton XUNG-HO: Nhà Từ Thiện Dữ Dằn tự xưng tôi, gọi thuyền trưởng là thuyền trưởng, kể: bà ta	approved	
-Exquisite Seneschal	Tổng Quản Thanh Lịch	nhan-vat	Quan tổng quản khỉ của Đế Quốc Bàn Tay	approved	
+Exquisite Seneschal	Tổng Quản Thanh Lịch	nhan-vat	Quan tổng quản khỉ ở Đế chế của những Bàn tay.	approved
 Tobacconist	Chủ Tiệm Thuốc Lá	nhan-vat	Danh từ gốc của Crotchety Tobacconist. Không dùng "hiệu thuốc" (nghĩa nhà thuốc). Chỉ áp khi viết hoa là danh hiệu	approved	
 Crotchety Tobacconist	Chủ Tiệm Thuốc Lá Cau Có	nhan-vat	Chủ tiệm thuốc lá khó tính (DLC Zubmariner); vừa 24 ký tự	approved	
 Investigator	Thám Tử	nhan-vat	Danh từ gốc của Impolite Investigator. Chỉ áp khi viết hoa là danh hiệu	approved	
@@ -321,7 +321,7 @@ Merciless Modiste	Thợ May Tàn Nhẫn	nhan-vat	Sĩ quan thợ may thời trang
 Acolyte	Môn Đồ	nhan-vat	Danh từ gốc của Austere Acolyte; trung tính giới. Chỉ áp khi viết hoa là danh hiệu	approved	
 Austere Acolyte	Môn Đồ Khắc Khổ	nhan-vat	Nữ môn đồ khéo tay mổ xẻ XUNG-HO: Môn Đồ Khắc Khổ tự xưng tôi, gọi thuyền trưởng, kể: bà ta	approved	
 Diplomat	Nhà Ngoại Giao	nhan-vat	Danh từ gốc của các danh hiệu "... Diplomat". Chỉ áp khi viết hoa là danh hiệu	approved	
-Hands-On Diplomat	Nhà Ngoại Giao Xắn Tay	nhan-vat	Nhà ngoại giao nữ thực tế của Đế Quốc Bàn Tay. "Xắn tay" giữ nghĩa hands-on và chữ "Tay" của Bàn Tay. Xưng tôi, gọi thuyền trưởng, lời kể dùng bà ta.	approved	
+Hands-On Diplomat	Nhà Ngoại Giao Xắn Tay	nhan-vat	Nhà ngoại giao nữ thực tế ở Đế chế của những Bàn tay. “Xắn tay” giữ nghĩa hands-on và gợi lại tên “Bàn tay”. Xưng tôi, gọi thuyền trưởng, lời kể dùng bà ta.	approved
 Voracious Diplomat	Nhà Ngoại Giao Phàm Ăn	nhan-vat	Nhà ngoại giao tham ăn XUNG-HO: Nhà Ngoại Giao Phàm Ăn tự xưng tôi, gọi thuyền trưởng là thuyền trưởng, kể: Nhà Ngoại Giao	approved	
 Scholar	Học Giả	nhan-vat	Danh từ gốc của Alarming Scholar. Chỉ áp khi viết hoa là danh hiệu	approved	
 Alarming Scholar	Học Giả Đáng Ngại	nhan-vat	Học giả có những sở thích đáng ngại. XUNG-HO: Học Giả Đáng Ngại xưng tôi, gọi thuyền trưởng, khi nói về việc nghiên cứu dùng chúng tôi. Không rõ giới tính.	approved	
@@ -330,7 +330,7 @@ Dogged Apprentice	Người Học Việc Bền Bỉ	nhan-vat	Người học việ
 Melliferous Sister	Nữ Tu Mật Ngọt	nhan-vat	Nữ tu thu hoạch mật ở Đảo Mèo. Các tập sinh được đưa từ Mỏm Đá Tu Viện đến Cảng Cavendish. XUNG-HO: xưng tôi hoặc chúng tôi, gọi thuyền trưởng, lời kể dùng cô ta.	approved	
 Imperious Sister	Người Em Hống Hách	nhan-vat	Em gái của Người Anh Nhạy Cảm. Nhờ thuyền trưởng tìm nỗi ân hận của anh mình ở Aigul. XUNG-HO: xưng tôi, gọi ngài, lời kể dùng bà ta.	approved	
 Scarred Sister	Cô Em Út Mang Sẹo	nhan-vat	Em út trong ba chị em ở Tháp Thợ Săn (109616). Khi tới Mỏm Đá Tu Viện, cô mới ngỏ ý xin vào tu viện (152492). XUNG-HO: Cô Em Út Mang Sẹo xưng tôi, gọi thuyền trưởng, lời kể dùng cô ta.	approved	
-Hairless Adviser	Cố Vấn Không Lông	nhan-vat	Cố vấn người (không lông) giữa loài khỉ ở Đế Quốc Bàn Tay	approved	
+Hairless Adviser	Cố Vấn Không Lông	nhan-vat	Cố vấn người (không lông) giữa loài khỉ ở Đế chế của những Bàn tay	approved
 Blind Bruiser	Tay Đấm Mù	nhan-vat	Kẻ đánh thuê mù đòi nợ XUNG-HO: Tay Đấm Mù xưng tôi, gọi thuyền trưởng, lời kể dùng hắn.	approved	
 Smiling Priest	Thầy Tu Tươi Cười	nhan-vat	Thầy tu luôn mỉm cười XUNG-HO: Thầy Tu Tươi Cười xưng tôi khi trò chuyện, xưng ta trong lời giảng, gọi thuyền trưởng, lời kể dùng ông ta.	approved	
 Wandering Parson	Mục Sư Lang Thang	nhan-vat	Mục sư đi khắp nơi Riêng nhãn 127206 dùng Mục Sư Rong Ruổi. Trong lời kể giữ Mục Sư Lang Thang. XUNG-HO: Mục Sư Lang Thang tự xưng tôi, gọi thuyền trưởng là thuyền trưởng, kể: ông ta.	approved	
@@ -440,7 +440,7 @@ Judgements' Egg	Trứng Phán Quan	vat-pham	Quả trứng của các Phán Quan	
 Rubbery Lumps	Cục Cao Su	vat-pham	Món ăn/hàng của Người Cao Su	approved	
 Long-Box	Rương Dài	vat-pham	Rương dài (Soothe & Cooper Long-Box) giữ thứ quý giữa các đời thuyền trưởng	approved	
 Long-Boxes	Rương Dài	vat-pham	Số nhiều bất quy tắc (-es) của Long-Box, cùng bản Việt	approved	
-Empire	Đế Quốc	phe	Viết hoa "the Empire": thường là Đế Quốc Bàn Tay, có khi là đế quốc của Nữ Hoàng; đọc ngữ cảnh. Chỉ áp khi viết hoa; "empire" chung chung dịch "đế quốc" viết thường	approved	
+Empire	Đế chế	phe	Dùng “Đế chế” khi gọi tắt Đế chế của những Bàn tay. Với đế quốc của Nữ Hoàng, giữ “Đế Quốc”. Danh từ chung viết thường theo ngữ cảnh.	approved
 Caminus Yards	Xưởng Tàu Caminus	dia-danh	Xưởng tàu (cửa hàng mua tàu). Dịch phần chung, giữ tên Tên thiết bị quá dài dùng Xưởng Caminus ở 107146, 112705 và 115840 để giữ tên mẫu, tiếng rủa bị che và loại khí cụ trong giới hạn tên.	approved	
 prow light	đèn mũi tàu	vat-pham	Đèn ở mũi tàu. Cũng dùng cho prow-lamp khi nhắc đến công dụng chiếu sáng.	approved	
 log book	sổ hải trình	giao-dien	Sổ hiển thị nhật trình ngay dưới biểu tượng ngọn đèn. Phân biệt với mục tiêu trong Nhật ký hành trình.	approved	
@@ -789,7 +789,7 @@ A Dream of Red	Giấc Mơ Đỏ	vat-pham		approved
 Crimson Book	Sách Đỏ Thẫm	vat-pham		approved	
 Manual of Miracles	Cẩm Nang Phép Lạ	vat-pham		approved	
 Diplomatic Agent	Đặc Vụ Ngoại Giao	nhan-vat	Người của Nhà Ngoại Giao, dùng để củng cố mạng lưới gián điệp.	approved	
-Monkey Emperor	Hoàng Đế Khỉ	nhan-vat	Hoàng đế của Đế Quốc Bàn Tay. XUNG-HO: Hoàng Đế Khỉ xưng ta, gọi thuyền trưởng là ngươi.	approved	
+Monkey Emperor	Hoàng Đế Khỉ	nhan-vat	Hoàng đế trị vì Đế chế của những Bàn tay. XUNG-HO: Hoàng Đế Khỉ xưng ta, gọi thuyền trưởng là ngươi.	approved
 Cannibal Pirates	Hải Tặc Ăn Thịt Người	phe		approved	
 Sticks of Dynamite	Thỏi Đinamít	vat-pham		approved	
 Hesperidean Apple	Táo Hesperides	vat-pham		approved	
@@ -872,9 +872,9 @@ Hearthsake Island	Đảo Hearthsake	dia-danh		approved
 Ash Isthmus	Eo Đất Tro	dia-danh		approved	
 Fountainhead Island	Đảo Đầu Nguồn	dia-danh		approved	
 Spirifage	Rút Hồn	khai-niem		approved	
-Empire of Souls	Đế Quốc Linh Hồn	dia-danh		approved	
+Empire of Souls	Đế chế của những Linh hồn	dia-danh	Tên gọi song song với Đế chế của những Bàn tay.	approved
 Vault of the First Emperor	Hầm Mộ Hoàng Đế Đầu Tiên	dia-danh		approved	
-Vault	Hầm Mộ	dia-danh	Tên gọi tắt hầm mộ ở Đế Quốc Bàn Tay.	approved	
+Vault	Hầm Mộ	dia-danh	Tên gọi tắt hầm mộ ở Đế chế của những Bàn tay.	approved
 Wildweald	Wildweald	dia-danh		approved	
 Towers of Hanoi	Tháp Hà Nội	khai-niem		approved	
 Treasure Valley	Thung Lũng Báu	dia-danh		approved	
@@ -934,7 +934,7 @@ bubble-mouths	những kẻ miệng sủi bọt	khai-niem	Cách dân Nook gọi n
 Cumaean Locks	Âu Tàu Cumaean	dia-danh		approved	
 Truth-Hunting Chelonate	Thợ Săn Chân Lý Chelonate	nhan-vat	Nữ thợ săn ở Scrimshander.	approved	
 Monastic Drownie	Tu Sĩ Người Đuối	nhan-vat		approved	
-August Travel-Writer	Nhà Văn Du Ký Đáng Kính	nhan-vat		approved	
+August Travel-Writer	Nhà Văn Du Ký Đáng Kính	nhan-vat	XUNG-HO: Nhà Văn Du Ký Đáng Kính xưng tôi, gọi thuyền trưởng, lời kể dùng ông ta.	approved
 Agreement	Giao Ước	khai-niem	Chỉ giao ước trong câu chuyện ở Scrimshander.	approved	
 Scholar of Lost Causes	Học Giả Mộng Bất Thành	nhan-vat		approved	
 Conflagranti	Conflagranti	sinh-vat		approved	
@@ -946,7 +946,7 @@ Rite of Feasting	Lễ Yến Tiệc	khai-niem		approved
 Rite of Solace	Lễ An Ủi	khai-niem		approved	
 Her Ladyship	Quý Bà	nhan-vat	Danh xưng của Quý Bà Áo Đen.	approved	
 Lost Pilgrim	Khách Hành Hương Lạc Lối	nhan-vat	Riêng nhãn 128505 dùng Khách Lạc Lối. Thông báo ghi đủ danh hiệu.	approved	
-Unsettled Salvager	Nữ Thợ Trục Vớt Bất An	nhan-vat		approved	
+Unsettled Salvager	Nữ Thợ Trục Vớt Bất An	nhan-vat	XUNG-HO: Nữ Thợ Trục Vớt Bất An xưng tôi, gọi theo Danh Xưng, lời kể dùng cô ta.	approved
 Royal Bethlehem	Khách Sạn Bethlehem Hoàng Gia	dia-danh	Nơi chăm nom Nữ Thợ Trục Vớt Bất An.	approved	
 Severe Chemist	Nhà Hóa Học Nghiêm Nghị	nhan-vat	XUNG-HO: Nhà Hóa Học Nghiêm Nghị tự xưng tôi, gọi thuyền trưởng là thuyền trưởng, kể: ông ta	approved	
 Chelonate Chronologist	Nhà Biên Niên Sử Chelonate	nhan-vat	XUNG-HO: Nhà Biên Niên Sử Chelonate xưng tôi, gọi thuyền trưởng, kể: ông ta	approved	
@@ -1156,7 +1156,7 @@ Ghost of the Ash Isthmus	Bóng Ma Eo Đất Tro	nhan-vat		approved
 Great Exodus	Cuộc Đại Di Cư	khai-niem	Cuộc rời đi theo lời hứa của Hoàng Đế.	approved	
 Lost Treasure Hunter	Người Săn Kho Báu Lạc Đường	nhan-vat	XUNG-HO: Người Săn Kho Báu xưng tôi, gọi thuyền trưởng.	approved	
 Silent Gallery	Hành Lang Tĩnh Lặng	dia-danh		approved	
-Chandler of Souls	Lái Buôn Linh Hồn	nhan-vat	Chức vụ buôn bán linh hồn trong Đế Quốc Bàn Tay.	approved	
+Chandler of Souls	Lái Buôn Linh Hồn	nhan-vat	Chức vụ buôn bán linh hồn trong Đế chế của những Bàn tay.	approved
 Flea-Ridden Mayor	Thị Trưởng Đầy Bọ Chét	nhan-vat	XUNG-HO: Thị Trưởng Đầy Bọ Chét nói cụt từng nhịp, lược đại từ.	approved	
 Hall of Histories	Đại Sảnh Sử Biên	dia-danh		approved	
 Mosaic Floor	Nền Gạch Khảm	dia-danh		approved	
@@ -1165,14 +1165,14 @@ Trial of the Mind	Thử Thách Trí Tuệ	co-che		approved
 Icterine Age	Thời Vàng Hoàng Yến	khai-niem	Gợi ô vàng trong câu đố ở Hầm Mộ.	approved	
 Cerulean Age	Thời Thiên Thanh	khai-niem	Gợi ô xanh lam.	approved	
 Amaranth Age	Thời Đỏ Dền	khai-niem	Gợi ô đỏ.	approved	
-Empire Eternal	Đế Quốc Vĩnh Hằng	khai-niem		approved	
+Empire Eternal	Đế chế vĩnh hằng	khai-niem		approved
 A Test of Understanding	Thử Thách Thấu Hiểu	co-che		approved	
 Legacy of the First Emperor	Di Sản của Hoàng Đế Đầu Tiên	khai-niem	Bảo vật trong Hầm Mộ.	approved	
 Imperial Alchemist	Nhà Giả Kim Hoàng Gia	nhan-vat		approved	
 lacre	lacre	vat-pham	Tên chất có ở Cõi Ngầm, giữ nguyên.	approved	
 Imperial Cartographer	Nhà Vẽ Bản Đồ Hoàng Gia	nhan-vat		approved	
 Alterations	Biến Đổi	khai-niem	Những lần biển Unterzee thay đổi địa hình.	approved	
-Soaring Glory	Vinh Quang Tung Cánh	vat-pham	Tên chiếc Zeppelin của Đế Quốc Bàn Tay.	approved	
+Soaring Glory	Vinh Quang Tung Cánh	vat-pham	Tên chiếc Zeppelin do Đế chế của những Bàn tay đóng.	approved
 Hearthsake Village	Làng Hearthsake	dia-danh		approved	
 Her Enduring Majesty	Nữ Hoàng Trường Tồn	nhan-vat	Tôn hiệu dành cho Nữ Hoàng.	approved	
 the Mandrake	quán Mạn Đà La	dia-danh	Tên gọi tắt của quán Mạn Đà La Hát.	approved	
@@ -1187,18 +1187,18 @@ Monkey Baronet	Tòng Nam Tước Khỉ	nhan-vat		approved
 Uttermost Edge	Rìa Tận Cùng	dia-danh		approved	
 Cantigaster	Cantigaster	sinh-vat	Sinh vật có nọc độc.	approved	
 Mr. Wines	Ngài Rượu Vang	nhan-vat	Một trong các Chủ Nhân Chợ.	approved	
-Second Great Empire	Đại Đế Quốc Thứ Hai	phe		approved	
+Second Great Empire	Đại đế chế thứ hai	phe		approved
 The Pentecost Ascendant	Pentecost Vươn Cao	vat-pham	Tên được đề nghị cho chiếc Zeppelin.	approved	
-Second Empire	Đế Quốc Thứ Hai	phe		approved	
+Second Empire	Đế chế thứ hai	phe		approved
 The Pax Imperialis	Pax Imperialis	vat-pham	Tên đề nghị bằng tiếng Latinh cho chiếc Zeppelin.	approved	
 The Endless Reach	Tầm Với Vô Biên	vat-pham	Tên được đề nghị cho chiếc Zeppelin.	approved	
 The Second Lineage	Dòng Dõi Thứ Hai	vat-pham	Tên được đề nghị cho chiếc Zeppelin.	approved	
-Standard Naval Regulations	Điều Lệ Hải Quân	vat-pham	Văn bản trích ở lệnh cấm vận Đế Quốc Bàn Tay.	approved	
+Standard Naval Regulations	Điều Lệ Hải Quân	vat-pham	Văn bản trích ở lệnh cấm vận Đế chế của những Bàn tay.	approved
 February	February	nhan-vat	Tên riêng của một phụ nữ, giữ nguyên.	approved	
 mandarin	quan khỉ	chuc-danh	Chức danh quan lại trong triều khỉ.	approved	
 Violant Ink	Mực violant	vat-pham	Mực màu violant, giữ violant theo thuật ngữ màu.	approved	
 Cinders	Than Hồng	vat-pham	Tên hàng hóa riêng, dịch theo ngữ cảnh là Than Hồng.	approved	
-Second Empire of Hands	Đế Quốc Bàn Tay Thứ Hai	dia-danh	Tên đế quốc hư cấu, giữ quan hệ với Empire of Hands.	approved	
+Second Empire of Hands	Đế chế thứ hai của những Bàn tay	dia-danh	Đế chế mới mà loài khỉ Pentecost muốn gây dựng. Tên gọi tắt là “Đế chế thứ hai”.	approved
 fluke-rock	đá Fluke	khai-niem	Đá cấu tạo nên thực thể Fluke ở Aigul.	approved	
 Tomb Colonist	dân Thuộc Địa Mộ	phe	Biến thể không gạch của Tomb-Colonist. Khi đếm dùng một người dân Thuộc Địa Mộ.	approved	
 Sensitive Brother	Người Anh Nhạy Cảm	nhan-vat	Người anh có nỗi ân hận mà thuyền trưởng tìm dưới Aigul, liên quan 125704.	approved	
@@ -1214,7 +1214,7 @@ Granite Corridor	Hành Lang Đá Hoa Cương	dia-danh	Hành lang nơi tìm gián
 Rubbery Companion	người bạn Cao Su	nhan-vat	Nhân vật trong Văn Chương Lãng Mạn thuộc giống Người Cao Su.	approved	
 Smokehouse	Nhà Khói	dia-danh	Nơi người gan và phổi sắc tìm thú tiêu khiển.	approved	
 Dauntless Palate	Khẩu Vị Gan Dạ	dia-danh	Câu lạc bộ thử độc tại Anthe.	approved	
-Travertine Vault	Hầm Vòm Đá Vôi	dia-danh	Hầm vòm bằng đá vôi nơi Người Đất Sét ngồi chờ kết tinh. Khác Hầm Mộ ở Đế Quốc Bàn Tay.	approved	
+Travertine Vault	Hầm Vòm Đá Vôi	dia-danh	Hầm vòm bằng đá vôi nơi Người Đất Sét ngồi chờ kết tinh. Khác Hầm Mộ ở Đế chế của những Bàn tay.	approved
 Cave-Pool	Hồ Trong Hang	dia-danh	Hồ nước trong hang nơi Người Đuối sống ở Anthe.	approved	
 Navigation Bat	Dơi Dẫn Đường	giao-dien	Dơi giúp dò đường trước khi lặn. Hệ thống máy dò âm thay thế nó dưới nước.	approved	
 Midnight Whale	Cá Voi Nửa Đêm	sinh-vat	Cá voi ở tầng sâu, có tiếng hát lúc hấp hối.	approved	
@@ -1360,7 +1360,7 @@ Desert of Eyes	Sa Mạc Mắt	dia-danh	Sa mạc đầu tiên trong kế hoạch 
 Listening Desert	Sa Mạc Lắng Nghe	dia-danh	Sa mạc thứ hai, nơi phải dùng tiếng thét.	approved	
 Desert of Delights	Sa Mạc Hoan Lạc	dia-danh	Sa mạc cuối cùng, cát mê hoặc lữ khách.	approved	
 Chamber of Sevens	Sảnh Bộ Bảy	dia-danh	Tên khác của Sảnh Bộ Bảy, cùng địa điểm ở Scrimshander.	approved	
-Judas Captain	Thuyền Trưởng Judas	nhan-vat	Danh xưng gợi sự phản bội trong đoạn kết của Đế Quốc Bàn Tay.	approved	
+Judas Captain	Thuyền Trưởng Judas	nhan-vat	Danh xưng gợi sự phản bội trong đoạn kết ở Đế chế của những Bàn tay.	approved
 exile's roses	hoa hồng lưu đày	sinh-vat	Hoa hồng lai với giống hoa ở Địa Ngục, dùng nuôi ong ở Đảo Mèo.	approved	
 frost-moth	bướm sương giá	sinh-vat	Bướm có cánh băng, chui khỏi băng quấn của người chết.	approved	
 Skin-Check	Kiểm Tra Da	co-che	Cuộc kiểm tra da để được nhập cư tại Venderbight.	approved	
@@ -1586,7 +1586,7 @@ Sinning Jenny	Jenny Tội Lỗi	nhan-vat	Tên người trong khúc hát uống r
 Heartsease Tonic	Thuốc Bổ Tâm An	vat-pham	Thuốc của Soothe & Cooper, được kể như thuốc bổ chứa nỗi buồn.	approved	
 Usual Customers	Khách Hàng Thường Lệ	nhan-vat	Nhóm khách quen của người thợ rèn, chưa lộ danh tính.	approved	
 glim	glim	vat-pham	Chất phát sáng dùng cho phao hoa tiêu và đèn glim.	approved	
-Blumenbach Quarantine	Lệnh Cách Ly Blumenbach	khai-niem	Lệnh cách ly phong tỏa Đế Quốc Bàn Tay.	approved	
+Blumenbach Quarantine	Lệnh Cách Ly Blumenbach	khai-niem	Lệnh cách ly phong tỏa Đế chế của những Bàn tay.	approved
 Shell Beach	Bãi Vỏ Sò	dia-danh	Bãi xác ven Cảng Stanton.	approved	
 Calculating Mayor	Thị Trưởng Tính Toán	nhan-vat	Thị trưởng có bốn linh hồn, luôn kiếm cơ hội làm ăn.	approved	
 Esteemed Mayor	Thị Trưởng Đáng Kính	nhan-vat	Dạng năm linh hồn đã vào được Triều Đình Wildweald. XUNG-HO: Thị Trưởng Đáng Kính xưng ta, gọi người chơi là con người thân yêu nhất của ta, lời kể dùng ông ta.	approved	
@@ -1800,7 +1800,7 @@ Unexpurgated Gazette	Công Báo Không Kiểm Duyệt	vat-pham	Tên báo dùng c
 Magazine Formerly Known as the London Magazine	Tạp Chí Trước Kia Mang Tên Tạp Chí London	vat-pham	Tên dài cố ý của tạp chí trong mục điểm báo.	approved	
 Spiteful Trumpeter	Tay Kèn Cay Độc	vat-pham	Tên một tờ báo trong mục tin sáng ở Nhà Trọ.	approved	
 Mrs Plenty's Provisioners	Hiệu Tiếp Tế Bà Sung Túc	dia-danh	Tên gọi ngắn hiệu tiếp tế của Bà Sung Túc.	approved	
-Comprehensive Port Report	Báo Cáo Cảng Tường Tận	vat-pham	Tên rút gọn của vật phẩm 114668 về Đế Quốc Bàn Tay.	approved	
+Comprehensive Port Report	Báo Cáo Cảng Tường Tận	vat-pham	Tên rút gọn của vật phẩm 114668 về Đế chế của những Bàn tay.	approved
 Whispering Trophy-Cabinet	Tủ Chiến Tích Thì Thầm	vat-pham	Biến thể của Whispering Trophy-Case, vật phẩm 117229.	approved	
 Crimson Beast of Winter	Mãnh Thú Đỏ Thẫm của Mùa Đông	nhan-vat	Biệt danh mùa đông của Ngài Bao Tải, theo tên trong mô tả đã duyệt.	approved	
 Mr Wines	Ngài Rượu Vang	nhan-vat	Cách viết không có dấu chấm của Mr. Wines.	approved	
@@ -1854,3 +1854,24 @@ Murgatroyd's Inestimable Frontier Supplies	Lương Thực Biên Thùy Vô Giá M
 Prim Lady	Quý Bà Chỉnh Tề	nhan-vat	Người tù ngồi thẳng lưng trong ngục Dahut. XUNG-HO: xưng tôi, gọi thuyền trưởng, lời kể dùng bà.	approved	
 Primly Dressed Lady	Quý Bà Chỉnh Tề	nhan-vat	Cùng người tù ở Dahut được gọi là Prim Lady.	approved	
 Nomen	Nomen	phe	Dân tộc được nhắc đến trong chuyện nặn hình người bằng tuyết ở Chân Trời Khát Khao. Dùng người Nomen trong lời kể.	approved	
+Clay Woman	Người Đất Sét	phe	Dùng cùng tên với Clay Man. Khi cần phân biệt, dùng từ xưng gọi phù hợp.	approved
+Unfinished Woman	Người Chưa Hoàn Thiện	phe	Cùng tên với Unfinished Man. Trong lời thủy thủ, phân biệt bằng gã và ả.	approved
+freedom-price	tiền chuộc tự do	khai-niem	Khoản Thi Sĩ Hải Tặc trả để được thả, bằng tiền thưởng truy nã.	approved
+BAPTISM OF GLASS	THÁNH TẨY TRONG THỦY TINH	khai-niem	Tên khác của bài thơ BAPTISM IN GLASS.	approved
+REFORGED	RÈN LẠI	khai-niem	Bài thơ của Thi Sĩ Hải Tặc kêu gọi phá tan xiềng xích.	approved
+Seven Who Fell	Bảy Kẻ Đã Ngã	phe	Bảy người trong cuộc nổi dậy trước ở Nidah.	approved
+Seven Who Follow	Bảy Kẻ Sẽ Theo Sau	phe	Những người nối bước Bảy Kẻ Đã Ngã trong lời tiên tri.	approved
+Xibalba	Xibalba	dia-danh	Nơi Thầy Bói Phai Mờ nhắc tới khi nói về các vị vua của mình.	approved
+Apprenticeship	Học Nghề Bói Ruột	co-che	Tên rút gọn của tiến trình học bói ruột ở Gant Pole. Dùng nghĩa thường ở nơi khác.	approved
+His Amused Lordship	Lãnh Chúa Vui Vẻ	nhan-vat	Vị khách của Thống Đốc trong buổi diễn ở Carnelian.	approved
+Catspaw	Vuốt Mèo	vat-pham	Một quân Vuốt trên bàn cờ của Nguyên Lý.	approved
+Skinspaw	Vuốt Da	vat-pham	Một quân Vuốt trên bàn cờ của Nguyên Lý.	approved
+heart-shelled silver	Bạc Bọc Tim	vat-pham	Vật dùng làm quân Rễ trong Tàn Cuộc Nguyên Lý. Viết thường khi tả chất liệu.	approved
+Great Chain of Being	Sợi Xích Vĩ Đại của Cõi Hữu Sinh	khai-niem	Trật tự giữa các loài mà tạo vật đổi hình biết cách phá vỡ.	approved
+Flute Street	Phố Sáo	dia-danh	Con phố được nhắc đến trong câu chuyện của Kẻ Sống Sót Xà Cừ.	approved
+bubble-mouth	kẻ miệng sủi bọt	khai-niem	Cách dân Nook gọi một người từ trên mặt nước xuống.	approved
+Fungal Jungle	Rừng Nấm	dia-danh	Khu rừng phía bên kia Cảng Carnelian. Viết thường khi tả rừng nấm nói chung.	approved
+Avenue of Lament	Đại Lộ Than Khóc	dia-danh	Con đường dẫn tới Học Viện Tử Vong ở Nidah.	approved
+Arbour	Arbour	dia-danh	Nơi xuất phát của đạo quân mắt thủy tinh.	approved
+the Hill	Đồi	dia-danh	Cách gọi tắt trong lời Tay Đấm Mù ở London.	approved
+the Wastes	Hoang Địa	dia-danh	Cách gọi tắt trong lời Tay Đấm Mù ở London.	approved
