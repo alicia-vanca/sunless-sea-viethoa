@@ -222,9 +222,9 @@
 {"key": "events/root:141241/Description", "hash": "b6196708d459", "vi": "Một trụ đá liền khối đứng nghiêng.", "status": "final", "note": ""}
 {"key": "events/root:141241/Name", "hash": "3753c74a8b05", "vi": "Một thứ Ấn Ngữ", "status": "final", "note": ""}
 {"key": "events/root:141241/Teaser", "hash": "cfe6fb449159", "vi": "Một trụ đá liền khối đứng nghiêng...", "status": "final", "note": ""}
-{"key": "events/root:141247/Description", "hash": "177d0d03e085", "vi": "\"[q:Danh Xưng]! Tôi thạo nghề đi biển lắm! Thuyền trưởng chịu nhận, tôi xin theo ngay! Thuyền trưởng nhận tôi chứ? Tôi đói. Tôi sẽ làm lụng hết sức.\" Trông gã có vẻ được việc đấy, chỉ tội ăn mặc hơi rách rưới, mặt mày hơi ủ dột.", "status": "final", "note": "XUNG-HO: Gã Rách Rưới xưng tôi, gọi thuyền trưởng, lời kể dùng gã."}
+{"key": "events/root:141247/Description", "hash": "177d0d03e085", "vi": "\"Thưa [q:Danh Xưng]! Tôi đi biển thạo lắm! Nếu thuyền trưởng chịu nhận tôi, tôi xin theo ngay! Cho tôi theo nhé? Tôi đói lắm rồi. Tôi sẽ làm việc cật lực.\" Trông gã cũng có vẻ được việc, chỉ tội quần áo hơi rách rưới, mặt mày ủ dột.", "status": "final", "note": "XUNG-HO: Gã Rách Rưới xưng tôi, gọi thuyền trưởng, lời kể dùng gã."}
 {"key": "events/root:141247/Name", "hash": "a75084cf64ee", "vi": "Gã Rách Rưới", "status": "final", "note": ""}
-{"key": "events/root:141247/Teaser", "hash": "c134b52554bd", "vi": "\"[q:Danh Xưng]! - ", "status": "final", "note": ""}
+{"key": "events/root:141247/Teaser", "hash": "c134b52554bd", "vi": "\"Thưa [q:Danh Xưng]! - ", "status": "final", "note": ""}
 {"key": "events/root:141250/Description", "hash": "83a2e8e7a848", "vi": "Một nơi cao. Biển như phiến ngọc bích xanh thẫm màu đêm, mặt ngọc lăn tăn gợn sóng. Trên đầu là vòm Cõi Ngầm, nhũ đá trĩu xuống, lấm tấm những vì sao giả. Hãy phóng mắt nhìn khắp mặt nước. Bạn đang nghĩ gì?", "status": "final", "note": ""}
 {"key": "events/root:141250/Name", "hash": "29a5a22e28b8", "vi": "Từ trên cao nhìn xuống", "status": "final", "note": ""}
 {"key": "events/root:141250/Teaser", "hash": "fdc4479a59d2", "vi": "Một nơi cao...", "status": "final", "note": ""}
