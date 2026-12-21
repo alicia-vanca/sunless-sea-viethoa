@@ -745,6 +745,28 @@ def test_runtime_quality_name_is_retained_in_payload_and_references(tmp_path, qi
     assert (base, store) == original
 
 
+@pytest.mark.parametrize(("qid", "source"), [
+    (102968, "Forward"),
+    (102966, "Deck"),
+    (102964, "Bridge"),
+    (102967, "Auxiliary"),
+    (102904, "Engines"),
+    (102965, "Aft"),
+])
+def test_ship_equipment_slot_name_is_retained_for_prefab_lookup(tmp_path, qid, source):
+    base = {"qualities.json": [{"Id": qid, "Name": source, "Description": "Text"}]}
+    key = f"qualities/root:{qid}/Name"
+    store = store_of(base, {key: "Tên hiển thị",
+                            f"qualities/root:{qid}/Description": "Mô tả"})
+
+    report = build_addon(base, store, tmp_path)
+
+    assert report.retained_runtime_names == [key]
+    quality = read(tmp_path, "entities/qualities.json")[0]
+    assert quality["Name"] == source
+    assert quality["Description"] == "Mô tả"
+
+
 def test_runtime_name_collision_checks_effective_names(tmp_path):
     from check import check_all
 

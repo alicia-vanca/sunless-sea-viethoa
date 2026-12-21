@@ -7,7 +7,7 @@
 {"key": "events/ChildBranches:139464/Description", "hash": "a750e3825688", "vi": "Một Nữ Tu Mật Ngọt lướt vào phòng, thì thầm đôi lời vào tai Zaira.", "status": "final", "note": ""}
 {"key": "events/ChildBranches:139464/Name", "hash": "747f672aadea", "vi": "Lời đã hứa", "status": "final", "note": ""}
 {"key": "events/ChildBranches:139580/Description", "hash": "8f905458c673", "vi": "Rốt cuộc đây là những mảnh gì vậy?", "status": "final", "note": ""}
-{"key": "events/ChildBranches:139580/Name", "hash": "6ac9a85b958b", "vi": "Hỏi Căn Phòng Này Dùng Làm Gì", "status": "final", "note": ""}
+{"key": "events/ChildBranches:139580/Name", "hash": "6ac9a85b958b", "vi": "Hỏi căn phòng này dùng làm gì", "status": "final", "note": ""}
 {"key": "events/ChildBranches:139581/Description", "hash": "69a283c816a1", "vi": "Dù gì, trông chúng cũng cổ lắm rồi.", "status": "final", "note": ""}
 {"key": "events/ChildBranches:139581/Name", "hash": "aba8a4548ad8", "vi": "Đọc Cuộn Giấy Một Cách Vụng Về", "status": "final", "note": ""}
 {"key": "events/ChildBranches:139582/Description", "hash": "806a74e4337e", "vi": "Chẳng giống Ếch lắm, nhưng ai quan tâm?", "status": "final", "note": ""}
@@ -49,7 +49,7 @@
 {"key": "events/ChildBranches:139742/Description", "hash": "7bd50e2fbd4e", "vi": "Bạn đã đem cho Vua một câu chuyện làm lễ vật. Đổi lại, có thể xin một món quà. Không ai đoán được mình sẽ nhận thứ gì...", "status": "final", "note": ""}
 {"key": "events/ChildBranches:139742/Name", "hash": "fc384d9295cf", "vi": "Xin Vua Ban Ân Huệ", "status": "final", "note": ""}
 {"key": "events/ChildBranches:139743/Description", "hash": "6249b35c54e0", "vi": "Bạn đã xong việc ở đây.", "status": "final", "note": ""}
-{"key": "events/ChildBranches:139743/Name", "hash": "7e3520a97331", "vi": "Rời Đi", "status": "final", "note": ""}
+{"key": "events/ChildBranches:139743/Name", "hash": "7e3520a97331", "vi": "Rời đi", "status": "final", "note": ""}
 {"key": "events/ChildBranches:139752/Description", "hash": "61710e46c387", "vi": "Cá Sấu đi vòng quanh thi thể dâng lễ trên cáng, theo chiều kim đồng hồ. Gã chỉ những vết thương cho Vua Đáy Biển. Sao gã lại ở đây?", "status": "final", "note": ""}
 {"key": "events/ChildBranches:139752/Name", "hash": "313d3349a127", "vi": "Quan Sát Người Visage", "status": "final", "note": ""}
 {"key": "events/ChildBranches:139879/Description", "hash": "e93ff6469201", "vi": "Thật buồn khi thấy nó đau đớn.", "status": "final", "note": ""}

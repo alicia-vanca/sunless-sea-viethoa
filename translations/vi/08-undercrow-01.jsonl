@@ -142,7 +142,7 @@
 {"key": "events/DefaultEvent:245108/Name", "hash": "63a4014dc163", "vi": "'Gửi Batuk, người luôn độ lượng'", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:245108/Teaser", "hash": "95d3c3a49eee", "vi": "Một nhát dao lỡ tay xé toạc con dấu...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:245110/Description", "hash": "8edc737b1dd1", "vi": "Con dấu rõ ràng đã bị phá, nhưng có lẽ nội dung sẽ khiến người nhận xao nhãng. Bức thư chân thành, nồng nàn, phơi bày. Khó biết trong đó điều gì là hành động cuồng nhiệt giữa trận chiến, điều gì là nét hoa mỹ tưởng tượng.\r\n\r\nLá thư không chỉ nói về dục vọng. Nó nhớ lại những lần Rosina chăm sóc sau một 'Tai Nạn', và cảm giác xương cốt rỗng không sau mỗi lần chia lìa. Nó kết thúc bằng một câu đùa mà người đọc chắc sẽ hiểu. Bạn thì không.", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:245110/Name", "hash": "73413896585d", "vi": " 'Rosina thân yêu nhất, Lorenzo gửi lời' ", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:245110/Name", "hash": "73413896585d", "vi": "'Rosina thân yêu nhất, Lorenzo gửi lời'", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:245110/Teaser", "hash": "ebf6ed95d64c", "vi": "Con dấu đã bị phá, nhưng nội dung có thể khiến người nhận xao nhãng...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:245112/Description", "hash": "50bab88a357c", "vi": "Xong rồi, biến mất rồi.", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:245112/Name", "hash": "64a0fd75c6e9", "vi": "Đưa xuống vực sâu", "status": "final", "note": ""}
@@ -206,7 +206,7 @@
 {"key": "events/SuccessEvent:245109/Name", "hash": "566f44aa8e0b", "vi": "'Gửi Batuk, Người Luôn Độ Lượng'", "status": "final", "note": ""}
 {"key": "events/SuccessEvent:245109/Teaser", "hash": "5a87dfd8fa8b", "vi": "Bằng bàn tay cẩn thận, bạn mở phong bì mà không để lại dấu vết...", "status": "final", "note": ""}
 {"key": "events/SuccessEvent:245111/Description", "hash": "62e10191eb72", "vi": "Bức thư chân thành, nồng nàn, phơi bày. Khó biết trong đó điều gì là hành động cuồng nhiệt giữa trận chiến, điều gì là nét hoa mỹ tưởng tượng.\r\n\r\nLá thư không chỉ nói về dục vọng. Nó nhớ lại những lần Rosina chăm sóc sau một 'Tai Nạn', và cảm giác xương cốt rỗng không sau mỗi lần chia lìa. Nó kết thúc bằng một câu đùa mà người đọc chắc sẽ hiểu. Bạn thì không.", "status": "final", "note": ""}
-{"key": "events/SuccessEvent:245111/Name", "hash": "73413896585d", "vi": " 'Rosina thân yêu nhất, Lorenzo gửi lời' ", "status": "final", "note": ""}
+{"key": "events/SuccessEvent:245111/Name", "hash": "73413896585d", "vi": "'Rosina thân yêu nhất, Lorenzo gửi lời'", "status": "final", "note": ""}
 {"key": "events/SuccessEvent:245111/Teaser", "hash": "00f98f5599c4", "vi": "Bức thư chân thành, nồng nàn, phơi bày...", "status": "final", "note": ""}
 {"key": "events/SuccessEvent:245114/Description", "hash": "bc4717e948e0", "vi": "Theo lời bạn kể, Tín Đồ Khoan Dung đòi một cái giá máu vô lý mới chịu nhận lời xin lỗi của ông già. Dù vậy, bạn vẫn sẵn lòng trả thay ông ta.\r\n\r\nNgười Gần Chết nhăn nhó trước cái giá, không có cách nào đền đáp lòng hào phóng tưởng tượng của bạn. Chỉ khi Aurelian Vô Song đứng ra trả lại tiền cho bạn và trấn an ông ta, tiếng xin lỗi khò khè mới ngừng.", "status": "final", "note": ""}
 {"key": "events/SuccessEvent:245114/Name", "hash": "199fc60aad8f", "vi": "Một hình phạt chuộc tội có lý", "status": "final", "note": ""}
