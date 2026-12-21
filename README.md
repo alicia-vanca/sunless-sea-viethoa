@@ -8,6 +8,7 @@ hay mã dịch ngược: mọi thứ đó được trích ra máy cục bộ b�
 
 ## Tài liệu
 
+- [Cài phông trên máy mới](#cài-phông-trên-máy-mới)
 - [docs/khao-sat.md](docs/khao-sat.md): kết quả khảo sát kỹ thuật (cấu trúc dữ liệu, cơ chế addon, font, rủi ro).
 - [docs/ke-hoach.md](docs/ke-hoach.md): kế hoạch thực hiện theo giai đoạn.
 
@@ -20,7 +21,7 @@ hay mã dịch ngược: mọi thứ đó được trích ra máy cục bộ b�
 | `tests/` | Test pytest của `tools/` (fixture tự viết, không chứa chữ của game) |
 | `glossary/` | Bảng thuật ngữ `thuat-ngu.tsv` |
 | `translations/` | File dịch (nguồn của bản Việt hoá); `translations/vi/` là kho dịch thật, `translations/poc/` xem bên dưới |
-| `build/` | Kết quả build: addon và font đã vá (không commit) |
+| `build/` | Phông đã Việt hoá trong Git và kết quả build cục bộ |
 
 ## Đường dẫn liên quan
 
@@ -31,7 +32,7 @@ hay mã dịch ngược: mọi thứ đó được trích ra máy cục bộ b�
 | Thư mục mod | `<dữ liệu người dùng>\addon\zz_VietHoa\` | |
 
 `SUNLESS_DATA_DIR` là nơi `extract`, `check`, `build` đọc JSON gốc và `install` ghi mod.
-`SUNLESS_GAME_DIR` chỉ dùng cho các script khảo sát font/giao diện (`survey_*`, `dump_user_strings`).
+`SUNLESS_GAME_DIR` dùng cho khảo sát, vá phông và cài giao diện.
 Đổi trong phiên PowerShell hiện tại:
 
 ```powershell
@@ -113,6 +114,26 @@ Thoát mã 1 nếu có lỗi (`error`); cảnh báo (`warn`) không chặn.
 
 `translations/poc/` chứa các mục dịch thử nghiệm dùng một lần (proof-of-concept) để thử trong game;
 `check` và `build` chỉ đọc `translations/vi/`, nên các mục này không đi vào bản build.
+
+## Cài phông trên máy mới
+
+[Thư mục phông](build/fonts) có sẵn bốn mặt Droid Serif và Trajan Pro Bold đã Việt hoá.
+[Xem mẫu chữ](build/fonts/font-preview.png). Đóng game, dùng Python đã cài các gói ở mục Bắt đầu
+và trỏ `SUNLESS_GAME_DIR` đến bản Steam Windows 3.0.0.31.
+
+```powershell
+.\.venv\Scripts\python tools\patch_fonts.py install
+.\.venv\Scripts\python tools\patch_fonts.py verify
+```
+
+Trình cài lấy năm phông từ Git và ghép vào chín vị trí trong tài nguyên của game.
+Bản sao gốc nằm tại `<thư mục game>\zz_VietHoa.resources.original`.
+Chạy `.\.venv\Scripts\python tools\patch_fonts.py restore` để khôi phục.
+Nếu máy đang dùng plugin giao diện cũ ép phông Windows, cần cập nhật plugin hoặc gỡ bằng
+`.\.venv\Scripts\python tools\ui_install.py uninstall`.
+
+Chỉ cần Việt Font Kit khi chỉnh thiết kế dấu. Cài `requirements-fonts.txt`, chạy
+`tools\patch_fonts.py build --kit D:\Tools\viet-font-kit` rồi dùng `install --from-build` để thử bản tự dựng.
 
 ## Kiểm thử
 

@@ -4,9 +4,15 @@ venv/
 __pycache__/
 *.pyc
 
-# Kết quả build (addon, font đã vá) – sinh lại bằng tools
+# Giữ các mặt chữ đã Việt hoá và bản xem thử trong Git.
 build/*
 !build/.gitkeep
+!build/fonts/
+build/fonts/*
+!build/fonts/*.ttf
+!build/fonts/*.otf
+!build/fonts/font-preview.png
+!build/fonts/review.html
 
 # Dữ liệu gốc của game và mã dịch ngược: KHÔNG đưa vào repo (bản quyền Failbetter)
 work/

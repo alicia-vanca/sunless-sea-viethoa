@@ -1,0 +1,8 @@
+-r requirements.txt
+skia-pathops
+shapely
+numpy
+scipy
+scikit-image
+matplotlib
+freetype-py

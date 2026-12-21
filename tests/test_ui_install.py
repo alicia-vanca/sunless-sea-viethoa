@@ -134,3 +134,20 @@ def test_failed_upgrade_restores_old_payload(prepared, monkeypatch):
         ui.install(game, package)
     assert failed
     assert {p.relative_to(game): p.read_bytes() for p in game.rglob("*") if p.is_file()} == before
+
+
+def test_reject_external_fonts_but_upgrade_existing_install(prepared):
+    game, package = prepared
+    ui.install(game, package)
+    font = ui.PLUGIN + "Text-Regular.ttf"
+    legacy = game / font
+    legacy.write_bytes(b"old font")
+    state = game / ui.STATE
+    data = json.loads(state.read_text(encoding="utf-8"))
+    data["files"][font] = ui.digest(legacy)
+    state.write_text(json.dumps(data), encoding="utf-8")
+    ui.install(game, package)
+    assert not legacy.exists()
+    (package / font).write_bytes(b"unwanted")
+    with pytest.raises(ValueError):
+        ui.seal(package)

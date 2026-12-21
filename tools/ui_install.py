@@ -70,9 +70,16 @@ def validate(files):
     return files
 
 
+def check_new_package(files):
+    # Vẫn đọc hồ sơ cũ để gỡ phông thay thế khi nâng cấp.
+    if any(rel.endswith(".ttf") for rel in files):
+        raise ValueError("Gói giao diện phải dùng phông gốc nhúng trong trò chơi.")
+
+
 def seal(package):
     files = {p.relative_to(package).as_posix(): digest(safe_path(package, p.relative_to(package).as_posix()))
              for p in sorted(package.rglob("*")) if p.is_file() and p != package / STATE}
+    check_new_package(files)
     safe_path(package, STATE).write_text(
         json.dumps({"format": 1, "files": validate(files)}, indent=2, sort_keys=True) + "\n", encoding="utf-8")
     return files
@@ -127,6 +134,7 @@ def change(game, package=None):
         if game.is_relative_to(package) or package.is_relative_to(game):
             raise ValueError("Không đặt gói cài trong thư mục trò chơi.")
         fresh = checked(package)
+        check_new_package(fresh)
         if not old:
             for folder in ("BepInEx/core", "BepInEx/plugins", "BepInEx/patchers"):
                 if any(p.is_file() for p in (game / folder).rglob("*.dll")):

@@ -1,7 +1,6 @@
 using System;
 using System.IO;
 using System.Collections.Generic;
-using System.Reflection;
 using System.Reflection.Emit;
 using System.Text;
 using BepInEx;
@@ -15,8 +14,6 @@ namespace VietHoa
     public sealed class VietHoaPlugin : BaseUnityPlugin
     {
         private static DisplayMap catalog;
-        private static readonly Dictionary<string, Font> faces = new Dictionary<string, Font>();
-        private static string assets;
         private static StreamWriter trace;
         private static readonly HashSet<string> seen = new HashSet<string>();
         private static BepInEx.Logging.ManualLogSource log;
@@ -25,28 +22,12 @@ namespace VietHoa
         private void Awake()
         {
             log = Logger;
-            assets = Path.GetDirectoryName(Info.Location);
+            var assets = Path.GetDirectoryName(Info.Location);
             try
             {
                 var table = Path.Combine(assets, "display.tsv");
                 var rows = File.ReadAllLines(table, new UTF8Encoding(false, true));
                 catalog = new DisplayMap(rows);
-                try
-                {
-                    LoadFont("DroidSerif_native", "Text-Regular.ttf");
-                    LoadFont("DroidSerif-Bold", "Text-Bold.ttf");
-                    LoadFont("DroidSerif-Italic", "Text-Italic.ttf");
-                    LoadFont("DroidSerif-BoldItalic", "Text-BoldItalic.ttf");
-                    LoadFont("TrajanPro_native", "Title-Regular.ttf");
-                    LoadFont("TrajanPro-Bold", "Title-Bold.ttf");
-                }
-                catch (Exception ex)
-                {
-                    // Có thể dùng lớp dịch với bộ chữ gốc nếu không nạp được cả họ phông.
-                    foreach (var font in faces.Values) Destroy(font);
-                    faces.Clear();
-                    log.LogWarning("Dung phong cua tro choi. " + ex.Message);
-                }
                 // Chỉ ghi đường dẫn điều khiển và mã nhận dạng khi kiểm thử cục bộ.
                 if (File.Exists(Path.Combine(assets, "trace.enabled")))
                 {
@@ -63,11 +44,9 @@ namespace VietHoa
                     if (method == null) throw new MissingMethodException(name);
                     patches.Patch(method, transpiler: replace);
                 }
-                patches.Patch(AccessTools.DeclaredMethod(typeof(Text), "OnEnable"),
-                    postfix: new HarmonyMethod(typeof(VietHoaPlugin), "SetFace"));
                 foreach (Text item in Resources.FindObjectsOfTypeAll<Text>())
-                    if (item != null && item.isActiveAndEnabled) { SetFace(item); item.SetAllDirty(); }
-                log.LogInfo("Da nap " + rows.Length + " quy tac va " + faces.Count + " phong.");
+                    if (item != null && item.isActiveAndEnabled) item.SetAllDirty();
+                log.LogInfo("Da nap " + rows.Length + " quy tac.");
             }
             catch (Exception e)
             {
@@ -75,74 +54,6 @@ namespace VietHoa
                 catalog = null;
                 log.LogError(e);
             }
-        }
-
-        private static void LoadFont(string name, string file)
-        {
-            string path = Path.Combine(assets, file);
-            const string probe = "AĐệỠưỳ";
-            Font face = null;
-            string failure = null;
-            try
-            {
-                if (!File.Exists(path)) throw new FileNotFoundException(file);
-                face = new Font(path.Replace('\\', '/'));
-                if (face.dynamic) face.RequestCharactersInTexture(probe, 18, FontStyle.Normal);
-                foreach (char letter in probe)
-                    if (!face.HasCharacter(letter))
-                        throw new InvalidDataException("thieu U+" + ((int)letter).ToString("X4"));
-            }
-            catch (Exception ex)
-            {
-                failure = ex.Message;
-                if (face != null) Destroy(face);
-                face = CreateDynamicFace(file, probe);
-                if (face == null) throw new InvalidDataException(file + " khong co du dau tieng Viet: " + failure);
-                log.LogWarning("Dung font Windows cho " + file + ": " + failure);
-            }
-            face.name = "VietHoa-" + file;
-            face.hideFlags = HideFlags.HideAndDontSave;
-            faces.Add(name, face);
-        }
-
-        private static Font CreateDynamicFace(string file, string probe)
-        {
-            string[][] choices;
-            if (file.IndexOf("BoldItalic", StringComparison.OrdinalIgnoreCase) >= 0)
-                choices = new [] { new [] { "Cambria Bold Italic", "Times New Roman Bold Italic", "Arial Bold Italic" } };
-            else if (file.IndexOf("Bold", StringComparison.OrdinalIgnoreCase) >= 0)
-                choices = new [] { new [] { "Cambria Bold", "Times New Roman Bold", "Arial Bold" } };
-            else if (file.IndexOf("Italic", StringComparison.OrdinalIgnoreCase) >= 0)
-                choices = new [] { new [] { "Cambria Italic", "Times New Roman Italic", "Arial Italic" } };
-            else
-                choices = new [] { new [] { "Cambria", "Times New Roman", "Arial" } };
-            foreach (string[] names in choices)
-            {
-                Font face = null;
-                try
-                {
-                    face = Font.CreateDynamicFontFromOSFont(names, 18);
-                    if (face == null) continue;
-                    face.RequestCharactersInTexture(probe, 18, FontStyle.Normal);
-                    foreach (char letter in probe)
-                        if (!face.HasCharacter(letter)) throw new InvalidDataException("thieu ky tu");
-                    return face;
-                }
-                catch
-                {
-                    if (face != null) Destroy(face);
-                }
-            }
-            return null;
-        }
-
-        private static void SetFace(Text __instance)
-        {
-            if (__instance == null || __instance.font == null) return;
-            var name = __instance.font.name;
-            if (name.StartsWith("TrajanPro-Bold_", StringComparison.Ordinal)) name = "TrajanPro-Bold";
-            Font face;
-            if (faces.TryGetValue(name, out face) && face != null) __instance.font = face;
         }
 
         // Thay đúng phép đọc trên đường vẽ và đo. Không ghi vào m_Text hoặc Text.text.

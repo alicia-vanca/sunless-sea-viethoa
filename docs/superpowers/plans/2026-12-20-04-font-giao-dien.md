@@ -16,8 +16,8 @@ Thực hiện song song với [Plan 03](2026-12-19-03-dich-noi-dung.md) theo [qu
 
 ## 3. Phông chữ
 
-- Thử Noto Serif cho thân bài và một họ chữ hoa nhỏ có đủ dấu cho tiêu đề, bản đồ. Kiểm toàn bộ chữ Việt hoa và thường, các ký hiệu đặc thù và các kiểu nghiêng, đậm. So độ rộng, đường cơ sở và cỡ chữ thật trong game.
-- Ưu tiên nạp phông lúc hiển thị nếu giữ được các kiểu chữ. Nếu phải thay dữ liệu phông trong tài nguyên, sao lưu bản gốc, kiểm mã băm và thử khôi phục trước khi dùng.
+- Dùng Việt Font Kit để bổ sung chữ Việt vào Droid Serif cho thân bài và Trajan Pro Bold cho tiêu đề, bản đồ. Kiểm toàn bộ chữ Việt hoa và thường, các ký hiệu đặc thù và các kiểu nghiêng, đậm. So độ rộng, đường cơ sở và cỡ chữ thật trong game.
+- Giữ phông gốc trên từng thành phần giao diện. Sao lưu tài nguyên, kiểm mã băm và thử khôi phục trước khi vá dữ liệu phông nhúng.
 
 ## 4. Cài đặt và nghiệm thu
 

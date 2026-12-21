@@ -20,7 +20,7 @@ Thứ tự: 01 → 02 → 03; plan 04 chạy song song với 03 sau khi có kế
 2. **Tên quality:** dịch kèm bảng ánh xạ Anh → Việt, và viết lại mọi token `[q:…]`/`[qb:…]`
    trong event xuất ra (cả trường logic lẫn trường chữ). Tên đã dịch phải duy nhất.
 3. **Repo S3:** không dịch `Name` (trừ Tutorials), chỉ dịch `Description`.
-4. **Font:** vá `m_FontData` trong `resources.assets` (sao lưu trước); phương án dự phòng là thay font qua plugin.
+4. **Font:** bổ sung chữ Việt vào từng font gốc bằng Việt Font Kit, sao lưu rồi vá `m_FontData` trong `resources.assets`.
 5. **Chữ giao diện:** BepInEx 5 + XUnity.AutoTranslator với từ điển dịch tay; dự phòng là plugin Harmony riêng.
 
 ## Giai đoạn 0: thử nghiệm trong game (1–2 ngày)
@@ -29,7 +29,7 @@ Thứ tự: 01 → 02 → 03; plan 04 chạy song song với 03 sau khi có kế
 - [ ] Đã kiểm tra tên quality theo Id trong game. Cần quan sát một câu có token `[q:…]` sau khi đổi tên. Lô thử không chứa token này.
 - [x] Đã xem tiêu đề và nội dung tiếng Việt của hai hướng dẫn Nhật ký hành trình và Sĩ quan trên tàu trong game.
 - [x] Chữ tiếng Việt khi **chưa** thay font: Unity có lấy font hệ thống không. (Có; đọc được, nét chữ có dấu hơi khác.)
-- [ ] Thay font Droid Serif bằng Noto Serif trong `resources.assets`: game chạy, hiển thị đủ dấu.
+- [ ] Kiểm tra trực tiếp trong game các dấu chồng, tiêu đề, nội dung và bản đồ sau khi vá font.
 - [ ] BepInEx 5 chạy được trên Unity 6000.3.
 
 ## Giai đoạn 1: công cụ (3–5 ngày)
@@ -60,7 +60,7 @@ dịch tay toàn bộ khoảng 230 ngày công (2.000 từ/ngày).
 
 ## Giai đoạn 4: font và giao diện
 
-- [ ] Chọn font: Noto Serif thay Droid Serif; tìm font chữ hoa kiểu La Mã có tiếng Việt thay Trajan Pro.
+- [x] Bổ sung chữ Việt vào bốn mặt Droid Serif và Trajan Pro Bold gốc. Kiểm tra đủ 134 chữ Việt trong cả chín đối tượng font.
 - [ ] Dịch 143 chuỗi prefab và chữ viết cứng trong code.
 - [ ] Kiểm tra tràn chữ (tiếng Việt dài hơn tiếng Anh khoảng 20–30%).
 

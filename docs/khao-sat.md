@@ -75,7 +75,7 @@ Dịch thẳng trường `Teaser`. (`TeaserMax` nằm trong `Failbetter.Core.dll
 - Font gắn sẵn trong prefab ở `resources.assets`:
   - Droid Serif (thường, đậm, nghiêng, đậm nghiêng): ~207 glyph, **thiếu 58/77** ký tự tiếng Việt thử nghiệm.
   - Trajan Pro (5 biến thể: native, small, large, MapSmall, MapLarge): 416 glyph, **thiếu 54/77**.
-- Hướng xử lý: thay `m_FontData` bằng font có tiếng Việt (ví dụ Noto Serif thay Droid Serif), vá lại sau mỗi bản cập nhật game.
+- Bản vá dùng Việt Font Kit bổ sung chữ vào bốn mặt Droid Serif và một mặt Trajan Pro Bold. Cả năm mục Trajan Pro dùng cùng dữ liệu gốc. Chỉ cập nhật `m_FontData` của chín đối tượng, giữ thông số từng cỡ chữ và phông liên kết.
 
 ## 6. Chữ giao diện
 
