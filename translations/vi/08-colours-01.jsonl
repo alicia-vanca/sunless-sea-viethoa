@@ -1,0 +1,8 @@
+{"key": "events/ChildBranches:147133/Description", "hash": "c6aca6371f3c", "vi": "Đây là lựa chọn duy nhất, và bạn sẽ được hoàn tiền.", "status": "final", "note": ""}
+{"key": "events/ChildBranches:147133/Name", "hash": "8ed610739587", "vi": "Giao lại chiếc hộp", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:181729/Description", "hash": "66c7e19b954b", "vi": "\"Lỗi kiểu này có lúc vẫn lọt qua mà. Giờ sửa xong hết rồi. Đây, bù thêm chút ít. Xin lỗi đã làm phiền.\"", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:181729/Name", "hash": "c950ca40139e", "vi": "\"Cảm ơn ngài!\"", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:181729/Teaser", "hash": "ce514d7bd615", "vi": "\"Lỗi kiểu này có lúc vẫn lọt qua mà...", "status": "final", "note": ""}
+{"key": "events/root:181728/Description", "hash": "011f90df4340", "vi": "\"Xin lỗi, có vấn đề rồi,\" một con hổ nói với bạn. \"Chiếc hộp đựng Rắn Mộng Rất Giận Dữ ấy xuất hiện là do lỗi trò chơi. Cứ để nó ở đây thì hỏng cả một tuyến truyện mất.\"", "status": "final", "note": ""}
+{"key": "events/root:181728/Name", "hash": "9c323a910ba4", "vi": "Mộng Thấy Hổ", "status": "final", "note": ""}
+{"key": "events/root:181728/Teaser", "hash": "c3b304fb9784", "vi": "\"Xin lỗi, có vấn đề rồi,\" một con hổ nói với bạn...", "status": "final", "note": ""}
