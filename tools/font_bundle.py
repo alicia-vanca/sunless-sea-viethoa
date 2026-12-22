@@ -10,7 +10,7 @@ from UnityPy.files.ObjectReader import ObjectReader
 from UnityPy.helpers.Tpk import get_typetree_node
 from UnityPy.helpers.TypeTreeNode import TypeTreeNode
 
-from patch_fonts import BACKUP, RESOURCE, STOCK, face_name, verify_face
+from patch_fonts import BACKUP, RESOURCE, STOCK, face_name, runtime_face, set_font_ascent, verify_face
 
 FONTS = Path(__file__).resolve().parents[1] / "build/fonts"
 
@@ -35,9 +35,11 @@ def build_bundle(game):
         raw = bytes(tree["m_FontData"])
         if raw not in faces:
             face = (FONTS / face_name(raw)).read_bytes()
+            face, ascent = runtime_face(face)
             verify_face(raw, face)
-            faces[raw] = face
-        tree["m_FontData"] = faces[raw]
+            faces[raw] = face, ascent
+        tree["m_FontData"], ascent = faces[raw]
+        set_font_ascent(tree, ascent)
         obj.save_typetree(tree)
         fonts[tree["m_Name"]] = obj.path_id
         keep[obj.path_id] = obj

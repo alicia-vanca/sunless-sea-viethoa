@@ -32,6 +32,26 @@ def face_name(data):
     return font["name"].getDebugName(6) + (".otf" if "CFF " in font else ".ttf")
 
 
+def runtime_face(data):
+    """Đồng bộ giới hạn phía trên với nét dấu xếp tầng của Droid Serif."""
+    with TTFont(io.BytesIO(data), recalcTimestamp=False) as font:
+        if not font["name"].getDebugName(6).startswith("DroidSerif"):
+            return data, None
+        head, hhea, os2 = font["head"], font["hhea"], font["OS/2"]
+        ascent = max(head.yMax, hhea.ascent, os2.sTypoAscender, os2.usWinAscent)
+        hhea.ascent = os2.sTypoAscender = os2.usWinAscent = ascent
+        out = io.BytesIO()
+        font.save(out)
+        return out.getvalue(), ascent / head.unitsPerEm
+
+
+def set_font_ascent(tree, ascent):
+    if ascent is not None:
+        scaled = ascent * tree["m_FontSize"]
+        tree["m_LineSpacing"] += scaled - tree["m_Ascent"]
+        tree["m_Ascent"] = scaled
+
+
 def build(original, kit=None, work=WORK):
     if digest(original) != STOCK:
         raise ValueError("Sai bản resources.assets gốc.")
@@ -50,13 +70,15 @@ def build(original, kit=None, work=WORK):
         if raw not in faces:
             name = face_name(raw)
             if kit is None:
-                faces[raw] = (OUTPUT.parent / name).read_bytes()
+                face = (OUTPUT.parent / name).read_bytes()
             else:
                 src = work / "src" / name
                 src.parent.mkdir(parents=True, exist_ok=True)
                 src.write_bytes(raw)
-                faces[raw] = build_face(src, tools, work / "faces" / src.stem).read_bytes()
-        tree["m_FontData"] = faces[raw]
+                face = build_face(src, tools, work / "faces" / src.stem).read_bytes()
+            faces[raw] = runtime_face(face)
+        tree["m_FontData"], ascent = faces[raw]
+        set_font_ascent(tree, ascent)
         obj.save_typetree(tree)
     return env.file.save()
 
@@ -97,6 +119,13 @@ def verify(original, patched):
             continue
         a, b = obj.read_typetree(), other.read_typetree()
         src, dst = bytes(a.pop("m_FontData")), bytes(b.pop("m_FontData"))
+        if face_name(dst).startswith("DroidSerif"):
+            with TTFont(io.BytesIO(dst)) as font:
+                ascent = font["hhea"].ascent
+                if not (ascent == font["OS/2"].sTypoAscender == font["OS/2"].usWinAscent
+                        and ascent >= font["head"].yMax):
+                    raise ValueError(f"Giới hạn trên của phông {key} cắt dấu.")
+                set_font_ascent(a, ascent / font["head"].unitsPerEm)
         if a != b or (src in faces and faces[src] != dst):
             raise ValueError(f"Phông {key} sai thuộc tính hoặc không đồng nhất.")
         if src not in faces:
