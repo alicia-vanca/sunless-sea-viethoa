@@ -116,6 +116,16 @@ Số mục và từ dưới đây tính lũy kế từ sau G2. Cột câu trùng
 - Bản lưu có 26.922 khóa và 484.310 từ nguồn. Không có lỗi kỹ thuật, mục lỗi thời hay câu mồi quá dài. Đã đọc thêm 126 lượt cảnh báo thuật ngữ trên 89 trường có nội dung hoặc cách đối chiếu mới.
 - Đối chiếu bốn nhánh ngọn lửa trong đèn tàu và tiếng kêu của thủy thủ với tên lửa Thánh Brendan. Sửa lời kể về nhà thờ Low Barnet, bệnh cháy hồn, mẩu tin của Vị Khách Đeo Kính và những mảnh xương được trưng bày. Giữ chi tiết đánh vào đầu Nhà Sư trong câu mồi ngắn. Đã sửa 11 trường trong 5 lô và kiểm lại từng lô.
 
+### Mốc 180 và bản cài bàn giao
+
+Đã chốt đủ 180 lô trên nhánh kế hoạch. Cả 27.785 mục trong kho đều ở trạng thái `final`, không còn đề xuất thuật ngữ chờ duyệt. Kết quả kiểm tra toàn kho ở mốc 180 không có lỗi kỹ thuật, mục lỗi thời hay câu mồi quá dài. Lượt biên tập cuối chưa khép lại. Đã có nhận xét về 26 nhóm câu trùng và 95 trong 186 trường cần đối chiếu thuật ngữ ở mốc này. Các đề xuất chưa duyệt được giữ ngoài bản cài.
+
+Bản bàn giao dùng nội dung đến `776c93f` và giữ nguyên plugin, phông chữ cùng bảng giao diện đã cài. Công cụ áp dụng 27.775 mục và giữ 10 tên gốc để trò chơi tra cứu, gồm các mã 432, 102025, 102029, 102904, 102964–102968 và 111067. Không bỏ mục nào vì trạng thái, nhóm tên, mã băm cũ hoặc token. Dựng lại riêng tệp nội dung cho kết quả trùng từng byte với bản cài Steam. Mã SHA-256 của `content.bin` là `0e30bb402729bb974c9ff31b0ad4c4e76dd78182bfb3c7e56bbc55df21c2a046`.
+
+Đã kiểm sáu trường trong gói cho Dơi Biển, hai nhánh lời người cha và Gã Rách Rưới. Lời người cha giữ nhịp đứt quãng, chỉ đổi “Phải biết” thành “Muốn biết”. Mã băm của 16 tệp trong thư mục lưu không đổi sau khi cài.
+
+Bản thử giao diện mở rộng của Plan 04 đã phân loại 2.325 vị trí trong mã. Phiên thử bằng hồ sơ riêng ghi nhận 0 phương thức được vá nên chưa đưa phần này vào gói. Một số nhãn và thông báo vẫn có thể hiện tiếng Anh. Chưa chạy lại các cảnh trong game với bản nội dung cuối.
+
 ## Kiểm tra trong game
 
 Ở bản thử đến lô 12, đã đối chiếu 1.734 mục đã duyệt với bản cài và mở bản lưu ở Tháp Thợ Săn. Ở độ phân giải 1920 × 1080, sáu chức vụ, tiêu đề nhóm trong nhật ký, mô tả Hoài Bão và Dặn Dò Thuyền Trưởng đều hiện đủ dấu, không tràn khung. Một số nhãn cố định như tên thẻ vẫn còn tiếng Anh. Bốn tệp lưu và thiết lập giữ nguyên mã băm sau lần thử này.
