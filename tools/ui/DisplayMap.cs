@@ -17,6 +17,12 @@ namespace VietHoa
         private readonly Dictionary<string, List<Pattern>> patterns =
             new Dictionary<string, List<Pattern>>(StringComparer.Ordinal);
 
+        internal readonly Dictionary<string, Dictionary<string, string>> Literals =
+            new Dictionary<string, Dictionary<string, string>>(StringComparer.Ordinal);
+        private static readonly Regex MethodScope = new Regex(
+            @"\A@il/(?:Sunless\.Game|Failbetter\.Core|Assembly-CSharp)/06(?!000000)[A-F0-9]{6}\z",
+            RegexOptions.CultureInvariant);
+
         private sealed class Pattern
         {
             public readonly Regex Expression;
@@ -71,6 +77,17 @@ namespace VietHoa
                 if (!fields.SequenceEqual(Fields(target)) || fields.Distinct().Count() != fields.Length
                     || String.IsNullOrWhiteSpace(Marker.Replace(source, "")))
                     throw new InvalidDataException("Tham số động không hợp lệ.");
+                // Không cho tên đối tượng trong cảnh trùng với địa chỉ phương thức.
+                if (path.StartsWith("@il/", StringComparison.Ordinal))
+                {
+                    if (!MethodScope.IsMatch(path) || fields.Length != 0)
+                        throw new InvalidDataException("Phạm vi phương thức không hợp lệ.");
+                    Dictionary<string, string> literals;
+                    if (!Literals.TryGetValue(path, out literals))
+                        Literals.Add(path, literals = new Dictionary<string, string>(StringComparer.Ordinal));
+                    literals.Add(source, target);
+                    continue;
+                }
                 if (fields.Length == 0)
                 {
                     Dictionary<string, string> translations;
@@ -93,20 +110,6 @@ namespace VietHoa
             Dictionary<string, string> translations;
             exact.TryGetValue(value, out translations);
             if (translations == null && patterns.Count == 0) return value;
-            string global;
-            if (translations != null && translations.TryGetValue("@global", out global)) return global;
-            List<Pattern> globalRules;
-            if (patterns.TryGetValue("@global", out globalRules))
-            {
-                foreach (var rule in globalRules)
-                {
-                    Match match;
-                    try { match = rule.Expression.Match(value); }
-                    catch (RegexMatchTimeoutException) { return value; }
-                    if (match.Success)
-                        return Marker.Replace(rule.Target, m => match.Groups[m.Groups[1].Value].Value);
-                }
-            }
             string scope = path.Replace("(Clone)", "");
             for (int start = 0; start >= 0; )
             {
@@ -117,8 +120,7 @@ namespace VietHoa
                 if (next < 0) break;
                 start = next + 1;
             }
-            if (patterns.Count == 0) return value;
-            for (int start = 0; start >= 0; )
+            for (int start = 0; patterns.Count > 0 && start >= 0; )
             {
                 List<Pattern> rules;
                 if (patterns.TryGetValue(scope.Substring(start), out rules))
@@ -135,6 +137,20 @@ namespace VietHoa
                 int next = scope.IndexOf('/', start);
                 if (next < 0) break;
                 start = next + 1;
+            }
+            string global;
+            if (translations != null && translations.TryGetValue("@global", out global)) return global;
+            List<Pattern> globalRules;
+            if (patterns.TryGetValue("@global", out globalRules))
+            {
+                foreach (var rule in globalRules)
+                {
+                    Match match;
+                    try { match = rule.Expression.Match(value); }
+                    catch (RegexMatchTimeoutException) { return value; }
+                    if (match.Success)
+                        return Marker.Replace(rule.Target, m => match.Groups[m.Groups[1].Value].Value);
+                }
             }
             return value;
         }

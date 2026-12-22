@@ -229,3 +229,40 @@ def test_cli_requires_baseline_before_writing(tmp_path, monkeypatch, command):
         ui_catalog.main()
     assert not out.exists()
     assert not (tmp_path / "sources.jsonl").exists()
+
+def test_method_literal_is_bound_to_approved_location_and_not_a_global_fragment():
+    e = example("You take <b>", "Bạn nhận <b>", note="UI-PART")
+    loc = "dll/Sunless.Game.dll:12"
+    sources = index_sources([Occurrence(loc, "You take <b>")])
+    site = {"location": loc, "key": e.key, "mode": "literal", "methods": "06000121,06000132"}
+    rows = ui_catalog.compile_dll_catalog(sources, {e.key: e}, [site])
+    assert rows == [("@il/Sunless.Game/06000121", "You take <b>", e.vi),
+                    ("@il/Sunless.Game/06000132", "You take <b>", e.vi)]
+
+
+def test_display_alias_does_not_patch_lookup_and_technical_rows_are_not_emitted():
+    e = example("Open map", "Mở hải đồ")
+    loc = "dll/Sunless.Game.dll:1"
+    loc2 = "dll/Failbetter.Core.dll:4"
+    sources = index_sources([Occurrence(loc, "Open map"), Occurrence(loc2, "Open map")])
+    sites = [{"location": loc, "key": e.key, "mode": "render", "methods": ""},
+             {"location": loc2, "key": e.key, "mode": "internal", "methods": ""}]
+    assert ui_catalog.compile_dll_catalog(sources, {e.key:e}, sites) == [("@global", "Open map", e.vi)]
+
+
+@pytest.mark.parametrize("mutation", ["key", "location", "methods", "status", "extra", "absent", "empty"])
+def test_dll_manifest_rejects_stale_or_incomplete_scope(mutation):
+    e = example("Gain {0}", "Nhận {0}")
+    loc = "dll/Sunless.Game.dll:17"
+    src = index_sources([Occurrence(loc, "Gain {0}")])
+    site = {"location": loc, "key": e.key, "mode": "literal", "methods": "06000121"}
+    rows = [site]
+    if mutation == "key": site["key"] = example().key
+    if mutation == "location": site["location"] = "dll/Other.dll:17"
+    if mutation == "methods": site["methods"] = "06000000"
+    if mutation == "status": e.status = "draft"
+    if mutation == "extra": rows.append(site)
+    if mutation == "absent": rows.clear()
+    if mutation == "empty": site["methods"] = ""
+    with pytest.raises(ValueError):
+        ui_catalog.compile_dll_catalog(src, {e.key:e}, rows)

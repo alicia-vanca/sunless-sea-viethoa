@@ -93,3 +93,20 @@ def test_exact_before_pattern_and_no_recursive_changes(display):
 ])
 def test_bad_catalog_cannot_be_enabled(display, rows):
     display(rows, "P", "A", fail=True)
+
+def test_method_scope_cannot_be_addressed_as_a_scene_object(display):
+    literal = encoded("@il/Sunless.Game/06000121", "Your ", "Chỉ số ")
+    assert display([literal], "Box/@il/Sunless.Game/06000121", "Your ") == "Your "
+    assert display([literal], "Box/Amount", "Your ") == "Your "
+
+
+def test_explicit_method_scope_must_have_a_valid_metadata_token(display):
+    for scope in ("@il/Sunless.Game/06000000", "@il/Other/06000121", "@il/Sunless.Game/09000121"):
+        display([encoded(scope, "A", "B")], "P", "A", fail=True)
+
+
+def test_specific_control_wins_over_shared_label_and_editable_names_stay_opaque(display):
+    rows = [encoded("@global", "Map", "Hải đồ"), encoded("Settings/Key", "Map", "Mở hải đồ")]
+    assert display(rows, "Menu/Settings/Key", "Map") == "Mở hải đồ"
+    assert display(rows, "Other/Label", "Map") == "Hải đồ"
+    assert display(rows, "Other/Label", "Map", True) == "Map"

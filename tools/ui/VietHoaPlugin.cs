@@ -49,6 +49,7 @@ namespace VietHoa
                     trace.AutoFlush = true;
                 }
                 patches = new Harmony("vi.sunlesssea.display");
+                DisplayInstructions.Install(patches, catalog);
                 var reader = AccessTools.Method("Sunless.Game.Utilities.FileHelper:ReadTextFile",
                     new [] { typeof(string) });
                 if (reader == null || reader.ReturnType != typeof(string))
@@ -168,6 +169,7 @@ namespace VietHoa
         private void OnDestroy()
         {
             if (patches != null) patches.UnpatchSelf();
+            DisplayInstructions.Clear();
             patches = null;
             catalog = null;
             content = null;

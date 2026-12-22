@@ -45,9 +45,12 @@ def build_display(game, out):
     sources = ui_catalog.index_sources(ui_catalog.extract_sources(game, paths))
     store = load_store(ROOT / "translations/ui")
     ui_catalog.verify_baseline(ui_catalog.BASELINE, sources, store)
-    rows, skipped = ui_catalog.compile_scoped_catalog(sources, store, paths, allow_unscoped=True)
+    ui_catalog.compile_catalog(sources, store)
+    rows, _ = ui_catalog.compile_scoped_catalog(sources, store, paths, allow_unscoped=True)
+    dynamic = ui_catalog.compile_dll_catalog(sources, store, ui_catalog.read_dll_sites())
+    rows.extend(dynamic)
     ui_catalog.write_scoped_catalog(out, rows)
-    print(f"Giao diện: {len(rows)} quy tắc, còn {len(skipped)} khoá DLL chưa có phạm vi.")
+    print(f"Giao diện: {len(rows)} quy tắc, trong đó {len(dynamic)} quy tắc cho chữ tạo từ mã.")
 
 
 def hashes(folder):

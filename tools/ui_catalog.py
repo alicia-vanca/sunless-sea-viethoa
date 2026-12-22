@@ -1,6 +1,7 @@
 """Trích chữ giao diện từ bản game cục bộ và biên dịch bảng hiển thị đã duyệt."""
 import argparse
 import base64
+import csv
 from collections import Counter, defaultdict, deque
 from dataclasses import asdict, dataclass, field
 import json
@@ -15,6 +16,7 @@ from units import unit_hash
 
 ROOT = Path(__file__).resolve().parents[1]
 BASELINE = ROOT / "translations/metadata/ui-baseline-30031.json"
+DLL_SITES = ROOT / "translations/metadata/ui-dll-30031.tsv"
 ASSETS = ("resources.assets", "level0", "level1", "level2", "level3")
 ASSEMBLIES = ("Sunless.Game.dll", "Failbetter.Core.dll", "Assembly-CSharp.dll")
 TAG_NAMES = "b|i|s|u|color|size|material|quad|strong|em|underline|br|a|div|p|h1|font|script|span|img|ul|li"
@@ -273,6 +275,112 @@ def compile_scoped_catalog(sources: dict[str, Source], store: dict[str, Entry],
     if missing and not allow_unscoped:
         raise ValueError(f"{len(missing)} khóa DLL chưa có phạm vi runtime, bắt đầu ở {missing[0]}")
     return rows, missing
+
+
+def read_dll_sites(path: Path = DLL_SITES) -> list[dict]:
+    with path.open(encoding="utf-8-sig", newline="") as stream:
+        reader = csv.DictReader(stream, delimiter="\t")
+        if reader.fieldnames != ["location", "key", "mode", "methods", "ghi_chu"]:
+            raise ValueError(f"Sai cột bảng vị trí DLL: {path}")
+        return list(reader)
+
+
+def _composed_message(location: str, sources: dict[str, Source], store: dict[str, Entry],
+                      by_location: dict[str, str]) -> tuple[str, str] | None:
+    """Ba cách ghép đã xác nhận trên bản Steam 3.0.0.31. Phần biến luôn được giữ nguyên."""
+    def pair(index):
+        key = by_location[f"dll/Sunless.Game.dll:{index}"]
+        return sources[key].src, store[key].vi
+
+    if not location.startswith("dll/Sunless.Game.dll:"):
+        raise ValueError(f"Không có mẫu ghép cho {location}")
+    number = int(location.rsplit(":", 1)[1])
+    if number == 1446:
+        start, _ = pair(123)
+        end, vi = pair(1446)
+        return start + "«s0»" + end, "«s0»" + vi
+    if number == 1469:
+        start, lead = pair(1469)
+        end, tail = pair(1470)
+        return start + "«s0»" + end, lead + "«s0»" + tail
+    if number == 1470:
+        return None  # Đã dùng chung với 1469.
+    if number in range(1379, 1400, 2):
+        src, vi = pair(number)
+        return "<b>" + src + "«s0»</b>", "<b>" + vi + "«s0»</b>"
+    raise ValueError(f"Không có mẫu ghép cho {location}")
+
+
+def compile_dll_catalog(sources: dict[str, Source], store: dict[str, Entry],
+                        sites: Iterable[dict]) -> list[tuple[str, str, str]]:
+    """Ràng buộc câu dịch với đúng vị trí đã duyệt ở bản 3.0.0.31."""
+    expected = {loc: key for key, unit in sources.items() for loc in unit.locations
+                if loc.startswith("dll/")}
+    seen, rows, applied, joins = set(), {}, set(), set()
+    for site in sites:
+        loc, key = site["location"], site["key"]
+        if loc in seen or expected.get(loc) != key:
+            raise ValueError(f"Vị trí DLL trùng hoặc lệch mốc: {loc} {key}")
+        seen.add(loc)
+        mode, methods = site["mode"], site["methods"]
+        library = loc[4:].split(":")[0]
+        if library not in ASSEMBLIES or mode not in {"literal", "render", "keep", "internal", "composed"}:
+            raise ValueError(f"Phạm vi DLL không hợp lệ tại {loc}")
+        if mode != "literal" and methods:
+            raise ValueError(f"Thừa phương thức tại {loc}")
+        if mode in {"internal", "keep"}:
+            continue
+        entry = store.get(key)
+        unit = sources[key]
+        if (not entry or entry.key != key or entry.hash != unit_hash(unit.src)
+                or entry.status not in {"reviewed", "final"} or "TERM?" in entry.note
+                or not entry.vi.strip() or entry.vi == unit.src
+                or unicodedata.normalize("NFC", entry.vi) != entry.vi):
+            raise ValueError(f"Bản dịch DLL chưa hợp lệ tại {loc} {key}")
+        part = "UI-PART" in entry.note.split("; ")
+        target = _translate_tokens(unit.src, entry.vi, key, allow_partial=part)
+        if mode == "composed":
+            joins.add(loc)
+            applied.add(key)
+            if not part:
+                rows["@global", unit.src] = target
+            continue
+        if mode == "render":
+            if part:
+                raise ValueError(f"Mảnh ghép cần nơi dùng cụ thể: {loc}")
+            if re.search(r"\{\d+", unit.src):
+                raise ValueError(f"Câu định dạng phải dịch trước khi chèn tham số: {loc}")
+            scopes = ["@global"]
+        else:
+            tokens = methods.split(",")
+            if len(set(tokens)) != len(tokens) or any(
+                    not re.fullmatch(r"06[0-9A-F]{6}", token) or token == "06000000"
+                    for token in tokens):
+                raise ValueError(f"Mã phương thức DLL không hợp lệ tại {loc}")
+            scopes = [f"@il/{library[:-4]}/{token}" for token in tokens]
+        for scope in scopes:
+            rows[scope, unit.src] = target
+        applied.add(key)
+    missing = expected.keys() - seen
+    if missing:
+        raise ValueError(f"Chưa phân loại vị trí DLL: {min(missing)}")
+    embedded = {f"dll/Sunless.Game.dll:{i}" for i in (1469, 1470)}
+    if joins & embedded and not embedded <= joins:
+        raise ValueError("Thiếu một vế thông báo dữ liệu tích hợp.")
+    for location in sorted(joins):
+        try:
+            message = _composed_message(location, sources, store, expected)
+        except KeyError as exc:
+            raise ValueError(f"Thiếu mảnh ghép tại {location}") from exc
+        if message is not None:
+            src, vi = message
+            rows["@global", src] = vi
+    for key, entry in store.items():
+        unit = sources[key]
+        if (entry.vi != unit.src and key not in applied
+                and all(loc.startswith("dll/") for loc in unit.locations)):
+            raise ValueError(f"Bản dịch DLL thiếu nơi sử dụng: {key}")
+    return [(scope, src, vi) for (scope, src), vi in sorted(rows.items())]
 
 
 def write_scoped_catalog(path: Path, rows: Iterable[tuple[str, str, str]]) -> None:
