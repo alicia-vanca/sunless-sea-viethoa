@@ -1,0 +1,233 @@
+scope	en	vi	ghi_chu
+@name	Hull	Thân Tàu	Giữ tên gốc trong dữ liệu để game tra cứu. Đổi khi ghép câu hiển thị.
+@name	Terror	Kinh Hãi	Giữ tên gốc trong dữ liệu để game tra cứu. Đổi khi ghép câu hiển thị.
+@name	Luck	Vận May	Giữ tên gốc trong dữ liệu để game tra cứu. Đổi khi ghép câu hiển thị.
+@name	Almost Safe	Gần Như An Toàn	Giữ tên gốc trong dữ liệu để game tra cứu. Đổi khi ghép câu hiển thị.
+@name	Forward	Mũi Tàu	Giữ tên gốc trong dữ liệu để game tra cứu. Đổi khi ghép câu hiển thị.
+@name	Deck	Boong Tàu	Giữ tên gốc trong dữ liệu để game tra cứu. Đổi khi ghép câu hiển thị.
+@name	Bridge	Đài Chỉ Huy	Giữ tên gốc trong dữ liệu để game tra cứu. Đổi khi ghép câu hiển thị.
+@name	Auxiliary	Phụ Trợ	Giữ tên gốc trong dữ liệu để game tra cứu. Đổi khi ghép câu hiển thị.
+@name	Engines	Động Cơ	Giữ tên gốc trong dữ liệu để game tra cứu. Đổi khi ghép câu hiển thị.
+@name	Aft	Đuôi Tàu	Giữ tên gốc trong dữ liệu để game tra cứu. Đổi khi ghép câu hiển thị.
+SlotName	Forward	Mũi Tàu	Tên ô ở bảng chỉ số vũ khí.
+SlotName	Deck	Boong Tàu	Tên ô ở bảng chỉ số vũ khí.
+SlotName	Aft	Đuôi Tàu	Tên ô ở bảng chỉ số vũ khí.
+KeybindingOptionPanel/Name	Forward	Tiến	Tên phím ở bảng gán phím, đi cặp với Lùi.
+@il/Sunless.Game/06000315	Hold	Khoang	Tab Địa Chí chỉ rộng 92 điểm, bản đầy đủ bị cắt chữ.
+@place	Adam's Way	Lối Adam	Glossary.
+@place	Darkgryphon Straits	Eo Biển Darkgryphon	
+@place	Gardiner's Rock	Đá Gardiner	
+@place	Point Livingston	Mũi Livingston	
+@place	Puckeridge's Lookout	Đài Canh Puckeridge	
+@place	Johannesson Town	Thị Trấn Johannesson	
+@place	Odinson Straits	Eo Biển Odinson	
+@place	Censor's Arch	Vòm Kẻ Kiểm Duyệt	
+@place	Andergard Harbour	Cảng Andergard	
+@place	Pale Wastes	Hoang Địa Trắng	Glossary.
+@place	Port Carnelian	Cảng Carnelian	Glossary.
+@place	Dybala Town	Thị Trấn Dybala	
+@place	Rolias Bluff	Vách Rolias	
+@place	Librarian's Grotto	Hang Thủ Thư	
+@place	Rainer's Vortex	Xoáy Nước Rainer	
+@place	Velten's Vortex	Xoáy Nước Velten	
+@place	The Chelonate	Chelonate	Glossary.
+@place	Pourzia's Reef	Rạn Pourzia	
+@place	Tusler's Channel	Luồng Tusler	
+@place	The Gant Pole	Gant Pole	Glossary.
+@place	Bournvadus Pillar	Trụ Bournvadus	
+@place	Massey's Shaft	Trụ Massey	Glossary.
+@place	Eeken Rock	Đá Eeken	
+@place	Patrick's Lot	Đất Patrick	
+@place	Crying Heights	Đồi Than Khóc	Glossary.
+@place	Becker Bight	Vịnh Becker	
+@place	Andromeda's Rocks	Bãi Đá Andromeda	
+@place	Rubenach Grotto	Hang Rubenach	
+@place	Port Addey	Cảng Addey	
+@place	Bubel's Thicket	Bụi Rậm Bubel	
+@place	Giannotti Harbour	Cảng Giannotti	
+@place	Albertine Gates	Cổng Albertine	Glossary.
+@place	Hekaterine's Arch	Vòm Hekaterine	
+@place	The Cumaean Canal	Kênh Cumaean	Glossary.
+@place	Grand Geode	Hốc Tinh Thể Lớn	Glossary.
+@place	The Dawn Machine	Cỗ Máy Bình Minh	Glossary.
+@place	Zelo's Town	Thị Trấn Zelo	
+@place	Runeshmi Port	Cảng Runeshmi	
+@place	Corkery Bay	Vịnh Corkery	
+@place	The Barnsmore Gap	Hẻm Barnsmore	
+@place	Castle Clare	Lâu Đài Clare	
+@place	Hodgerton's Bluff	Vách Hodgerton	
+@place	Demeaux Island	Đảo Demeaux	Glossary.
+@place	Bonny Reefs	Rạn Bonny	
+@place	Iron & Misery Co. Funging Station	Trạm Hái Nấm Công Ty Sắt và Khổ Đau	
+@place	Moody's Light	Hải Đăng Moody	
+@place	Purewal Point	Mũi Purewal	
+@place	The Phosgene Bleaks	Bãi Hoang Phosgene	Glossary.
+@place	Empire of Hands	Đế chế của những Bàn tay	Glossary.
+@place	Port Stanton	Cảng Stanton	Glossary.
+@place	Ash Isthmus	Eo Đất Tro	Glossary.
+@place	Torry Point	Mũi Torry	
+@place	O'Keefe's Drift	Dòng Trôi O'Keefe	
+@place	Sycamore Arch	Vòm Sung Dâu	
+@place	Stoddard's Haven	Bến Stoddard	
+@place	Achlys Abyss	Vực Achlys	
+@place	Dathooley's Rage	Thịnh Nộ Dathooley	
+@place	Saviour's Rocks	Rạn Cứu Thế	Glossary.
+@place	The Arntzen Deep	Vực Sâu Arntzen	
+@place	Wreck of the Nocturne	Xác Tàu Nocturne	Glossary.
+@place	The Nativity	Nativity	Glossary.
+@place	The Iron Republic	Cộng Hòa Sắt	Glossary.
+@place	The Mercurius Deep	Vực Sâu Mercurius	
+@place	Cugel's Bluff	Vách Cugel	
+@place	Adam's Doom	Tận Số Adam	
+@place	Van Horn Harbour	Cảng Van Horn	
+@place	The Uttershroom	Uttershroom	Glossary.
+@place	Wreck of the Mikko	Xác Tàu Mikko	
+@place	Duggan's Maw	Hàm Duggan	
+@place	Mount Palmerston	Núi Palmerston	Glossary.
+@place	Port Palmerston	Cảng Palmerston	
+@place	Ambrose Point	Mũi Ambrose	
+@place	Carlisle's Haven	Bến Carlisle	
+@place	Ruegsegger Straits	Eo Biển Ruegsegger	
+@place	Nablus Reef	Rạn Nablus	
+@place	Weaver's Rift	Khe Thợ Dệt	
+@place	Port Cecil	Cảng Cecil	Glossary.
+@place	Dow's Ait	Cồn Dow	
+@place	Aphotic Quills	Gai Vô Quang	
+@place	Bidmead Reefs	Rạn Bidmead	
+@place	Brock's Reef	Rạn Brock	
+@place	Scott's Reef	Rạn Scott	
+@place	Wreck of the Emperor Wolfgang	Xác Tàu Emperor Wolfgang	
+@place	Chatranic Lobe	Thùy Chatranic	
+@place	Regal Complexus	Đám Rối Vương Giả	
+@place	Errant's Gyrus	Hồi Não Kẻ Lang Thang	Glossary.
+@place	Noctic Lobe	Thùy Noctic	
+@place	Fathomking's Hold	Thành Vua Đáy Biển	Glossary.
+@place	Lorkins Port	Cảng Lorkins	Glossary.
+@place	Luckwright's Reef	Rạn Luckwright	
+@place	Elifaus Rift	Khe Elifaus	
+@place	Geryk's Scalpel	Dao Mổ Geryk	
+@place	The Finknottle Vortex	Xoáy Nước Finknottle	
+@place	Skylar's End	Mạt Lộ Skylar	
+@place	McMaster's Haven	Bến McMaster	
+@place	Leopard	Báo Hoa Mai	Glossary.
+@place	Iron Quarter	Khu Phố Sắt	
+@place	House of Ancestors	Nhà Tổ Tiên	
+@place	Ogedei's Bridge	Cầu Ogedei	
+@place	Tortoise	Rùa	
+@place	Abora Gate	Cổng Abora	
+@place	Khan's Gate	Cổng Khả Hãn	
+@place	Copper Quarter	Khu Phố Đồng	Glossary.
+@place	Wolf	Sói	
+@place	Eagle	Đại Bàng	
+@place	Nephrite Quarter	Khu Ngọc Bích	Glossary.
+@place	Khan's Shadow	Bóng Khả Hãn	Glossary.
+@place	Khan's Heart	Trái Tim Khả Hãn	Glossary.
+@place	Khan's Glory	Vinh Quang Khả Hãn	Glossary.
+@place	Porcelain Quarter	Khu Phố Sứ	
+@place	Wanderer's Haven	Bến Lữ Khách	
+@place	Lipiäinen Point	Mũi Lipiäinen	
+@place	Tiggelaar Bay	Vịnh Tiggelaar	
+@place	The Mangrove College	Học Viện Rừng Đước	Glossary.
+@place	Autumn Islands	Quần Đảo Mùa Thu	
+@place	Swallowing Isles	Quần Đảo Nuốt Chửng	Glossary.
+@place	Melting Isles	Quần Đảo Tan Chảy	Glossary.
+@place	Sea of Lilies	Biển Hoa Huệ	Glossary.
+@place	Nuppmiddt Harbour	Cảng Nuppmiddt	
+@place	Peterson's Rift	Khe Peterson	
+@place	Kingeater's Castle	Lâu Đài Kẻ Ăn Vua	Glossary.
+@place	Sea of Statues	Biển Tượng	Glossary.
+@place	Ptacek's Fury	Cuồng Nộ Ptacek	
+@place	Vinno's Rift	Khe Vinno	
+@place	Banning Bluff	Vách Banning	
+@place	Tides of Appetite	Triều Thèm Khát	
+@place	The Antonine Abyss	Vực Antonine	
+@place	Obey	Tuân Phục	
+@place	Endure	Cam Chịu	
+@place	Forlorn	Cô Quạnh	
+@place	Commingle	Hòa Lẫn	
+@place	Flitterstone Isle	Đảo Flitterstone	
+@place	Thornwell Croft	Trại Thornwell	
+@place	Westergren's Fire	Lửa Westergren	
+@place	Depot (A)	Kho (A)	
+@place	The Sisterhood	Hội Chị Em	Glossary.
+@place	Station III	Trạm III	Glossary.
+@place	Abbey Rock	Mỏm Đá Tu Viện	Glossary.
+@place	Shepherd Isles	Đảo Mục Đồng	Glossary.
+@place	Bugsby's Marshes	Đầm Lầy Bugsby	
+@place	Fallen London	London Sa Ngã	Glossary.
+@place	Wolfstack Docks	Bến Wolfstack	Glossary.
+@place	Dept. of Menace Eradication	Cục Diệt Trừ Hiểm Họa	
+@place	Murray Straits	Eo Biển Murray	
+@place	Mutton Island	Đảo Thịt Cừu	Glossary.
+@place	Quaker's Haven	Bến Quaker	Glossary.
+@place	Badstevener's Abyss	Vực Badstevener	
+@place	Hunter's Keep	Tháp Thợ Săn	Glossary.
+@place	Prickfinger Wastes	Bãi Hoang Châm Tay	Glossary.
+@place	Rowena's Rocks	Bãi Đá Rowena	
+@place	The Echo Bazaar	Chợ Tiếng Vọng	Glossary.
+@place	Port Erdonmez	Cảng Erdonmez	
+@place	Jack - a - Dandy Stack	Trụ Đá Jack-a-Dandy	
+@place	Isle of Cats	Đảo Mèo	Glossary.
+@place	Reef of Roses	Rạn Hoa Hồng	
+@place	Flourishing - of - Years	Tuế Nguyệt Đơm Hoa	
+@place	Kapalka Cove	Vụng Kapalka	
+@place	Port Cavendish	Cảng Cavendish	Glossary.
+@place	Peter's Rocks	Bãi Đá Peter	
+@place	The Aferox Channel	Luồng Aferox	
+@place	Rosegate	Cổng Hồng	Glossary.
+@place	The Salt Lions	Sư Tử Muối	Glossary.
+@place	Zeel Port	Cảng Zeel	
+@place	Wilbert's Abyss	Vực Wilbert	
+@place	The Undercrow	Undercrow	Glossary.
+@place	The Ragged Crow	Quạ Xơ Xác	Glossary.
+@place	Elifaus Abyss	Vực Elifaus	
+@place	Chong Yi Rift	Khe Chong Yi	
+@place	Cob's Way Bay	Vịnh Lối Cob	
+@place	Nathan's Bluff	Vách Nathan	
+@place	Lesley's Harbour	Cảng Lesley	
+@place	The Azaquoric Abyss	Vực Azaquoric	
+@place	Ewan's Way	Lối Ewan	
+@place	Hideaway	Chốn Ẩn Náu	Glossary.
+@place	Labyrinth of Eels	Mê Cung Lươn	
+@place	The Dubois Maelstrom	Đại Xoáy Dubois	
+@place	Pigmote Isle	Đảo Pigmote	Glossary.
+@place	Lick-a-Monkey Crag	Vách Liếm Khỉ	
+@place	Crabcake	Bánh Cua	
+@place	Saints-Haven	Bến Các Thánh	
+@place	Davies Bay	Vịnh Davies	
+@place	Carissa's Point	Mũi Carissa	
+@place	Horneman's Stag	Hươu Horneman	
+@place	Pickett's Bluff	Vách Pickett	
+@place	Cant's Abyss	Vực Cant	
+@place	Harper's Ferry	Bến Phà Harper	
+@place	The Avid Horizon	Chân Trời Khát Khao	Glossary.
+@place	The Chapel of Lights	Nhà Nguyện Ánh Sáng	Glossary.
+@place	The Kisigar Vortex	Xoáy Nước Kisigar	
+ContextButton/ButtonContent/Text	DOCK «s0»	CẬP CẢNG «s0»	Mã ghép nhãn với phím tắt trên nút ngữ cảnh.
+ContextButton/ButtonContent/Text	LAUNCH «s0»	RỜI CẢNG «s0»	Mã ghép nhãn với phím tắt trên nút ngữ cảnh.
+ContextButton/ButtonContent/Text	BATTLE «s0»	GIAO CHIẾN «s0»	Mã ghép nhãn với phím tắt trên nút ngữ cảnh.
+ContextButton/ButtonContent/Text	ALL CLEAR «s0»	AN TOÀN «s0»	Mã ghép nhãn với phím tắt trên nút ngữ cảnh.
+PrintedText	DECK	BOONG TÀU	Nhãn in liền trong ảnh thân tàu, bản vá vẽ lại.
+PrintedText	AUXILIARY	PHỤ TRỢ	Nhãn in liền trong ảnh thân tàu, bản vá vẽ lại.
+PrintedText	AFT	ĐUÔI TÀU	Nhãn in liền trong ảnh thân tàu, bản vá vẽ lại.
+PrintedText	FORWARD	MŨI TÀU	Nhãn in liền trong ảnh thân tàu, bản vá vẽ lại.
+PrintedText	BRIDGE	ĐÀI CHỈ HUY	Nhãn in liền trong ảnh thân tàu, bản vá vẽ lại.
+PrintedText	ENGINES	ĐỘNG CƠ	Nhãn in liền trong ảnh thân tàu, bản vá vẽ lại.
+PrintedText	legacy_header_joy	KẾT CỤC HOAN HỈ	Tiêu đề in trong ảnh, trang kết thúc thắng lợi.
+PrintedText	legacy_header_memoriam	TƯỞNG NIỆM	Tiêu đề in trong ảnh, trang thuyền trưởng qua đời.
+PrintedText	legacy_header_redemption	GIẤY CHUỘC DI SẢN	Tiêu đề in trong ảnh, trang chọn di sản.
+@il/Sunless.Game/060002F1	Hull: 	Thân: 	Chữ dưới đồng hồ tốc độ, rút gọn cho vừa ô.
+PrintedText	splash-quote-1	“Biển cả chưa từng là bạn của con người.	Chữ in trong ảnh mở đầu.
+PrintedText	splash-quote-2	Cùng lắm, biển chỉ đồng lõa với lòng người chẳng lúc nào yên.”	Chữ in trong ảnh mở đầu.
+PrintedText	splash-advice-1	Hãy khám phá. Hãy dám liều.	Chữ in trong ảnh mở đầu.
+PrintedText	splash-advice-2	Thuyền trưởng đầu tiên của bạn rồi hẳn sẽ bỏ mạng.	Chữ in trong ảnh mở đầu.
+PrintedText	splash-advice-3	Những thuyền trưởng sau có thể sẽ thành công.	Chữ in trong ảnh mở đầu.
+QualityUnlock/ContentTable/Title	A Ironclad Will	Di Chúc Sắt Đá	Tên di sản ở trang kết thúc. Khớp tên thuộc tính trong kho.
+QualityUnlock/ContentTable/Title	A Scion	Hậu Duệ	Tên di sản ở trang kết thúc. Khớp tên thuộc tính trong kho.
+QualityUnlock/ContentTable/Title	Horizon Codex	Cổ Thư Chân Trời	Tên di sản ở trang kết thúc. Khớp tên thuộc tính trong kho.
+QualityUnlock/ContentTable/Title	Boke of Sharps	Sách Nghề Đoạt Mạng	Tên di sản ở trang kết thúc. Khớp tên thuộc tính trong kho.
+QualityUnlock/ContentTable/Title	A Travelling Light	Ánh Sáng Lữ Hành	Tên di sản ở trang kết thúc. Khớp tên thuộc tính trong kho.
+QualityUnlock/ContentTable/Title	A Dream of Red	Giấc Mơ Đỏ	Tên di sản ở trang kết thúc. Khớp tên thuộc tính trong kho.
+QualityUnlock/ContentTable/Title	Manual of Miracles	Cẩm Nang Phép Lạ	Tên di sản ở trang kết thúc. Khớp tên thuộc tính trong kho.
+QualityUnlock/ContentTable/Title	An Adumbration of Her Heart	Phác Họa Trái Tim Nàng	Tên di sản ở trang kết thúc. Khớp tên thuộc tính trong kho.
+@il/Sunless.Game/06000A65	{0:MMMM} {1}{2}, {0:yyyy}	{1} tháng {0:%M}, {0:yyyy}	Ngày trong sổ hải trình và trang kết thúc.

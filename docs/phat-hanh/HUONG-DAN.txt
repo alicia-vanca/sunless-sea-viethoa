@@ -1,0 +1,37 @@
+SUNLESS SEA: ZUBMARINER - BẢN VIỆT HOÁ
+Dành cho bản Steam trên Windows, phiên bản 3.0.0.31
+
+CÀI ĐẶT
+1. Mở game một lần rồi thoát, để game tạo dữ liệu gốc.
+2. Mở thư mục game: trong Steam, bấm chuột phải vào Sunless Sea,
+   chọn Manage > Browse local files.
+3. Nếu thư mục game chưa có BepInEx\core, tải BepInEx 5.4.23.4 (win x64) tại
+   https://github.com/BepInEx/BepInEx/releases/tag/v5.4.23.4
+   rồi giải nén thẳng vào thư mục game, cạnh tệp "Sunless Sea.exe".
+4. Chép thư mục BepInEx trong gói này vào thư mục game, chọn gộp thư mục.
+   Xong, phải có tệp BepInEx\plugins\VietHoa\VietHoa.dll.
+5. Mở game từ Steam như thường.
+
+GỠ BẢN VIỆT HOÁ
+Đóng game rồi xoá thư mục BepInEx\plugins\VietHoa. Game trở lại tiếng Anh.
+Muốn gỡ luôn BepInEx thì xoá thêm winhttp.dll, doorstop_config.ini,
+.doorstop_version và thư mục BepInEx. Các mod khác trong BepInEx cũng mất theo.
+
+BẢN LƯU
+Bản Việt hoá không sửa tệp lưu, không sửa tệp gốc của game.
+Bật hay tắt lúc nào cũng được, hành trình đang dở vẫn chơi tiếp.
+
+NẾU GAME VẪN HIỆN TIẾNG ANH
+- Kiểm tra lại đường dẫn ở bước 4.
+- Mở BepInEx\LogOutput.log và tìm dòng có chữ "VietHoa". Khi game lên phiên bản
+  mới, dữ liệu gốc đổi, bản Việt hoá sẽ tự ngừng và ghi tên tệp bị đổi ở đó.
+- Trên Steam Deck hoặc Linux (Proton), đặt Launch Options là
+  WINEDLLOVERRIDES="winhttp=n,b" %command%
+  Cách này chưa được thử.
+
+MOD KHÁC
+Dùng chung được với các mod BepInEx khác. Mod nội dung nào thay cùng một đoạn
+truyện thì đoạn ấy hiện theo mod đó.
+
+Sunless Sea thuộc về Failbetter Games. Đây là mod phi thương mại của người
+hâm mộ, cần có bản game hợp lệ. Xem GIAY-PHEP.txt về các thành phần kèm theo.

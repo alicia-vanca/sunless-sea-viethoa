@@ -30,7 +30,7 @@
 {"key": "events/ChildBranches:187015/Name", "hash": "810714c28e10", "vi": "Kể một lời nói dối tử tế về phản ứng của Quý Bà Bốc Cháy", "status": "final", "note": ""}
 {"key": "events/ChildBranches:187016/Description", "hash": "3eec6383bbc4", "vi": "\"Bà ấy nói gì?\" Sự háo hức không hợp với một xác chết phình to. Kể nhanh đi.", "status": "final", "note": ""}
 {"key": "events/ChildBranches:187016/Name", "hash": "b17789234595", "vi": "Kể lại phản ứng của Rosina cho Người Gần Chết", "status": "final", "note": ""}
-{"key": "events/ChildBranches:187017/Description", "hash": "ac902ef7433e", "vi": "Người Gần Chết nóng lòng nghe phản ứng của Rosina. Nên nói thế nào đây?", "status": "final", "note": ""}
+{"key": "events/ChildBranches:187017/Description", "hash": "ac902ef7433e", "vi": "Người Gần Chết nóng lòng nghe phản ứng của Rosina. Biết lựa lời báo tin ấy thế nào đây?", "status": "final", "note": ""}
 {"key": "events/ChildBranches:187017/Name", "hash": "a17c1a0abb5d", "vi": "Kể ông ta nghe chuyện Quý Bà Bốc Cháy suýt bốc cháy", "status": "final", "note": ""}
 {"key": "events/ChildBranches:187018/Description", "hash": "dec27864892b", "vi": "Bạn đã hủy lá thư. Để đề phòng.", "status": "final", "note": ""}
 {"key": "events/ChildBranches:187018/Name", "hash": "8114744465b8", "vi": "Nói dối về phản ứng của Tín Đồ Khoan Dung", "status": "final", "note": ""}
@@ -120,7 +120,7 @@
 {"key": "events/DefaultEvent:245004/Description", "hash": "ae4b4511eeab", "vi": "Người Gần Chết há hốc mồm. Ông ta bắt bạn kể lại cuộc trao đổi, dò từng chỗ giả dối hay thiếu chân thành. Rồi ông ta khó nhọc lắc đầu, thở ra một hơi dài mênh mông. Trong thoáng chốc, ông ta trông như một thiên thần mũm mĩm, phúc hậu.", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:245004/Name", "hash": "4da84fe5b264", "vi": "\"Thế thôi à? Được tha thứ ư?\"", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:245004/Teaser", "hash": "4b66d34d5fc0", "vi": "Người Gần Chết há hốc mồm...", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:245005/Description", "hash": "955d40be861f", "vi": "Bạn thêu dệt câu chuyện tình lãng mạn hay nhất, nhưng đâu đó giữa cảnh bà ấy ngất ngây và chiếc mề đay làm từ tóc của bà ấy, đôi mắt Người Gần Chết nheo lại đầy nghi ngờ.\r\n\r\n\"Không sao,\" ông ta nói dối, \"Tình yêu của tôi vẫn còn, dù bà ấy có biết hay không. Dù sao thì cũng không cần bạn giúp nữa.\"", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:245005/Description", "hash": "955d40be861f", "vi": "Bạn thêu dệt câu chuyện tình lãng mạn hay nhất, nhưng đâu đó giữa cảnh bà ấy ngất ngây và chiếc mề đay bịa đặt đựng tóc bà ấy, đôi mắt Người Gần Chết nheo lại đầy nghi ngờ.\r\n\r\n\"Không sao,\" ông ta nói dối, \"Tình yêu của tôi vẫn còn, dù bà ấy có biết hay không. Dù sao thì cũng không cần thuyền trưởng giúp nữa.\"", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:245005/Name", "hash": "0fd5afed9655", "vi": "Một lời nói dối quá đà", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:245005/Teaser", "hash": "d5e92406b307", "vi": "Bạn kể chuyện tình, khiến Người Gần Chết nheo mắt nghi ngờ...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:245006/Description", "hash": "1702dc8050c8", "vi": "Tiếng khò khè biến thành tiếng cười. Ngay cả Aurelian cũng mỉm cười theo. Trong thoáng chốc, hang ẩm ướt ấm áp như nhà.", "status": "final", "note": ""}
@@ -195,7 +195,7 @@
 {"key": "events/DefaultEvent:260478/Teaser", "hash": "51038e5662f6", "vi": "Ông ta cười, rồi khò khè, ho; Ngài Chúa cựa quậy sau xương sườn...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:283581/Description", "hash": "6bc5eb67a4e1", "vi": "Một hệ ròng rọc xiêu vẹo giúp Aurelian Vô Song tiếp lửa phía trên. Khói nấm ngai ngái có tính bảo quản, nhưng phủ mọi thứ bằng lớp bụi xám mịn. Trong khi đó, ngọn lửa đánh lạc hướng lũ bướm hung hãn hơn và cảnh báo tàu bè tít trên cao. Mọi chuyện đều ổn, hoặc ổn được đến đâu thì ổn.", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:283581/Name", "hash": "5d44f6efcfb1", "vi": "Khảo sát kỹ lưỡng bướm đêm và lửa", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:283581/Teaser", "hash": "766613c33a65", "vi": "Hệ ròng rọc xiêu vẹo giúp Aurelian Vô Song tiếp lửa trên cao...", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:283581/Teaser", "hash": "766613c33a65", "vi": "Một hệ ròng rọc xiêu vẹo giúp Aurelian Vô Song tiếp lửa phía trên...", "status": "final", "note": ""}
 {"key": "events/RareDefaultEvent:246757/Description", "hash": "856c4a48d552", "vi": "Bạn vừa đi đến cao trào của một câu chuyện hay thì luồng gió bất chợt làm ánh lửa chập chờn. Cả hai núp đi khi Ngài Chúa, Lorenzo, đáp xuống chiếc bàn đá cũ của mình.\r\n\r\nRâu lông vũ quệt vào mặt bạn. Aurelian Vô Song háo hức nghiên cứu những hoa văn mới nhất trên đôi cánh có vảy của nó. Khi con bướm bay đi, Aurelian tự hào đưa bạn một chiếc vảy nó đã thay: rộng bằng chiếc đĩa; nhợt nhạt như tranh vẽ mặt trăng.", "status": "final", "note": ""}
 {"key": "events/RareDefaultEvent:246757/Name", "hash": "c48ebd99599c", "vi": "Lorenzo ghé thăm!", "status": "final", "note": ""}
 {"key": "events/RareDefaultEvent:246757/Teaser", "hash": "c74c99d5d8fa", "vi": "Gió làm ánh lửa chập chờn khi bạn vừa tới cao trào câu chuyện...", "status": "final", "note": ""}
@@ -218,17 +218,17 @@
 {"key": "events/SuccessEvent:245125/Name", "hash": "526fbe770575", "vi": "\"Sau cùng.\"", "status": "final", "note": ""}
 {"key": "events/SuccessEvent:245125/Teaser", "hash": "d3be9d68b2ad", "vi": "Quá trình diễn ra nhẹ nhàng, nhưng không phải không kinh hoàng...", "status": "final", "note": ""}
 {"key": "events/SuccessEvent:245126/Description", "hash": "a3a872a30453", "vi": "Giọng Người Gần Chết chỉ còn hơi thở. Bạn của ông ta cúi xuống nghe. \"Tôi đã tìm ra những con đường những kẻ khác đi theo. Chúng ta định lấy lại thứ Nidah đã cướp, rồi chia cho tất cả, nhưng - \" Một cơn ho quặn quật nuốt lời ông. Khi cơn ho lắng xuống, ông nói tiếp \" - thay vào đó, Núi tặng tôi một món quà riêng. Con sẽ không ghim nó vào một trong những tủ trưng bày của mình chứ?\" Aurelian khó lòng nén tiếng cười ẩm ướt. \"Dĩ nhiên là không, thưa ngài. Không bảng ghim cánh nào chứa nổi thầy đâu.\"", "status": "final", "note": ""}
-{"key": "events/SuccessEvent:245126/Name", "hash": "ba913f633fdf", "vi": "Lời Thú Tội Trên Giường Chết", "status": "final", "note": ""}
+{"key": "events/SuccessEvent:245126/Name", "hash": "ba913f633fdf", "vi": "Lời thú tội trên giường chết", "status": "final", "note": ""}
 {"key": "events/SuccessEvent:245126/Teaser", "hash": "f735954d0429", "vi": "Giọng Người Gần Chết chỉ còn hơi thở...", "status": "final", "note": ""}
 {"key": "events/SuccessEvent:246506/Description", "hash": "975656f4d680", "vi": "Cốt lõi của một lời nói dối hay là sự giản dị. Bạn bảo Người Gần Chết rằng bạn của ông ta nhận thư trong im lặng trang nghiêm và rơi một giọt lệ. Trí tưởng tượng của ông ta tự lấp đầy phần còn lại.", "status": "final", "note": ""}
 {"key": "events/SuccessEvent:246506/Name", "hash": "291535fa65ea", "vi": "Lời từ biệt giản dị, không tô vẽ", "status": "final", "note": ""}
 {"key": "events/SuccessEvent:246506/Teaser", "hash": "387209ad24b6", "vi": "Cốt lõi của một lời nói dối hay là sự giản dị...", "status": "final", "note": ""}
-{"key": "events/SuccessEvent:246759/Description", "hash": "dec20418a0a9", "vi": "Có thể đốt nó làm Nhiên Liệu, ăn để có thứ lót dạ khó chịu, thậm chí hút nó nếu muốn ngửi như một lò chưng cất đang cháy.", "status": "final", "note": ""}
+{"key": "events/SuccessEvent:246759/Description", "hash": "dec20418a0a9", "vi": "Có thể đốt nó làm Nhiên Liệu, ăn để có thứ lót dạ khó chịu, thậm chí hút nó nếu bạn muốn bốc mùi như một lò chưng cất đang cháy.", "status": "final", "note": ""}
 {"key": "events/SuccessEvent:246759/Name", "hash": "ed4ca8f9f05a", "vi": "Một loại nấm đa dụng", "status": "final", "note": ""}
 {"key": "events/SuccessEvent:246759/Teaser", "hash": "1c3df0aaadae", "vi": "Đốt làm Nhiên Liệu, ăn tạm, hoặc hút nó như lò chưng cất cháy...", "status": "final", "note": ""}
 {"key": "events/root:244573/Description", "hash": "3708c505690f", "vi": "Một hang sâu, sáng trưng, đặc quánh khói nấm và bướm đêm hang động. Tít trên cao, lửa hải đăng cháy rừng rực. Mùi của nó lạ thay lại phảng phất dược tính. Nó làm đầu óc bạn mụ mị, bỏng rát phổi. Sâu hơn trong màn sương, văng vẳng tiếng thở nhọc nhằn.", "status": "final", "note": ""}
 {"key": "events/root:244573/Name", "hash": "cc044dba31c5", "vi": "Undercrow", "status": "final", "note": ""}
-{"key": "events/root:244573/Teaser", "hash": "0abe5161e8f1", "vi": "Một hang sâu sáng trưng, đặc khói nấm và bướm đêm hang động...", "status": "final", "note": ""}
+{"key": "events/root:244573/Teaser", "hash": "0abe5161e8f1", "vi": "Một hang sâu, sáng trưng, đặc quánh khói nấm và bướm đêm hang động...", "status": "final", "note": ""}
 {"key": "events/root:245099/Description", "hash": "44ac71d858e7", "vi": "Có người giao bạn một lá thư cực kỳ riêng tư. Liệu người đó có sáng suốt không?", "status": "final", "note": ""}
 {"key": "events/root:245099/Name", "hash": "b0a8532b7432", "vi": "Đưa một lá thư", "status": "final", "note": ""}
 {"key": "events/root:245099/Teaser", "hash": "745dda86a733", "vi": "Có người giao bạn một lá thư cực kỳ riêng tư...", "status": "final", "note": ""}

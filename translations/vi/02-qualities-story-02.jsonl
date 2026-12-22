@@ -21,7 +21,7 @@
 {"key": "qualities/root:126706/Name", "hash": "38a96a5586c6", "vi": "Điều Tra Nook: Máy Khoan Độc Địa", "status": "final", "note": ""}
 {"key": "qualities/root:126707/ChangeDescriptionText", "hash": "1c4a48fd18ff", "vi": "5|Cái xác sẽ về tay ai?~1|Đi Tháp Thợ Săn.~10|Đi Trạm III.~30|Đi Nuncio cùng Bưu Tá Người Đuối.~15|Bạn đã chứng kiến lịch sử.~35|Đã hẹn ngày phát lại.", "status": "final", "note": ""}
 {"key": "qualities/root:126707/Description", "hash": "7c1d57903a8b", "vi": "Hiếm khi có thứ gì gớm ghiếc đến thế dạt vào bờ.", "status": "final", "note": ""}
-{"key": "qualities/root:126707/LevelDescriptionText", "hash": "739ebb3f27fb", "vi": "1|Đi Tháp Thợ Săn~5|Cái xác sẽ về tay ai?~10|Đi Trạm III cùng Sinh Viên Viện Đại Học Hay Lo~30|Đi Nuncio cùng Bưu Tá Người Đuối~15|Bạn đã chứng kiến Sinh Viên Viện Đại Học Hay Lo trải lại chuyện xưa qua mũi kim.~35|Bạn để Người Đuối làm tròn giao ước với đám Lorn-Fluke.", "status": "final", "note": ""}
+{"key": "qualities/root:126707/LevelDescriptionText", "hash": "739ebb3f27fb", "vi": "1|Đi Tháp Thợ Săn~5|Cái xác sẽ về tay ai?~10|Đi Trạm III cùng Sinh Viên Đại Học Hay Lo~30|Đi Nuncio cùng Bưu Tá Người Đuối~15|Bạn đã chứng kiến Sinh Viên Đại Học Hay Lo trải lại chuyện xưa qua mũi kim.~35|Bạn để Người Đuối làm tròn giao ước với đám Lorn-Fluke.", "status": "final", "note": ""}
 {"key": "qualities/root:126707/Name", "hash": "f1adc8cdb690", "vi": "Số Phận Những Mũi Kim", "status": "final", "note": ""}
 {"key": "qualities/root:126758/ChangeDescriptionText", "hash": "e25dd64ae045", "vi": "1|Thầy Bói lại mờ đi một chút.~99|Thầy Bói không còn nữa.~90|Thầy Bói đã lên tàu bạn~95|Thầy Bói đã về nhà~3|Thầy Bói sắp đến hồi tận số.~4|Thầy Bói sắp trút hơi thở cuối cùng.", "status": "final", "note": ""}
 {"key": "qualities/root:126758/Description", "hash": "7705e8d9926e", "vi": "Giờ tận số của bà ta mỗi lúc một gần.", "status": "final", "note": ""}
@@ -128,9 +128,9 @@
 {"key": "qualities/root:127296/Name", "hash": "8f30d26498b4", "vi": "Xác Tàu Đắm", "status": "final", "note": ""}
 {"key": "qualities/root:127297/ChangeDescriptionText", "hash": "fdca70c79255", "vi": "1|Bạn đang vớt đồ từ xác tàu.~0|Trục vớt xong!", "status": "final", "note": ""}
 {"key": "qualities/root:127297/Name", "hash": "0e853c1cc7bc", "vi": "Trục Vớt Xác Tàu", "status": "final", "note": ""}
-{"key": "qualities/root:127414/ChangeDescriptionText", "hash": "232b18f8b5bb", "vi": "10|Nhà Từ Thiện Dữ Dằn sẽ giúp bạn cải tạo tàu thành tàu ngầm tại xưởng bí mật của bà ta.~20|Lấy bản vẽ máy zò âm ở Trạm III hoặc Bóng Khả Hãn.~30|Mang bản vẽ máy zò âm về xưởng bí mật ở Cảng Carnelian.~0|Đã cải tạo tàu thành tàu ngầm!", "status": "final", "note": "CHOI-CHU: giữ chữ z trong máy zò âm."}
+{"key": "qualities/root:127414/ChangeDescriptionText", "hash": "232b18f8b5bb", "vi": "10|Nhà Từ Thiện Dữ Dằn sẽ giúp bạn cải hoán tàu thành tàu ngầm tại xưởng bí mật của bà ta.~20|Lấy bản vẽ máy zò âm ở Trạm III hoặc Bóng Khả Hãn.~30|Mang bản vẽ máy zò âm về xưởng bí mật ở Cảng Carnelian.~0|Đã cải hoán tàu thành tàu ngầm!", "status": "final", "note": "CHOI-CHU: giữ chữ z trong máy zò âm."}
 {"key": "qualities/root:127414/Description", "hash": "c4ea87f956b7", "vi": "Biển sâu chẳng giấu nổi bạn những bí mật của nó.", "status": "final", "note": ""}
-{"key": "qualities/root:127414/LevelDescriptionText", "hash": "5a42baf62550", "vi": "10|Nhà Từ Thiện Dữ Dằn sẽ giúp bạn cải tạo tàu thành tàu ngầm tại xưởng bí mật của bà ta~20|Lấy bản vẽ máy zò âm ở Trạm III hoặc Bóng Khả Hãn~30|Mang bản vẽ máy zò âm về xưởng bí mật ở Cảng Carnelian", "status": "final", "note": "CHOI-CHU: giữ chữ z trong máy zò âm."}
+{"key": "qualities/root:127414/LevelDescriptionText", "hash": "5a42baf62550", "vi": "10|Nhà Từ Thiện Dữ Dằn sẽ giúp bạn cải hoán tàu thành tàu ngầm tại xưởng bí mật của bà ta~20|Lấy bản vẽ máy zò âm ở Trạm III hoặc Bóng Khả Hãn~30|Mang bản vẽ máy zò âm về xưởng bí mật ở Cảng Carnelian", "status": "final", "note": "CHOI-CHU: giữ chữ z trong máy zò âm."}
 {"key": "qualities/root:127414/Name", "hash": "12cd26245ac5", "vi": "Sắm Tàu Ngầm", "status": "final", "note": ""}
 {"key": "qualities/root:127496/Description", "hash": "5d9dc286fde4", "vi": "Nâng mục này lên 100 tại xưởng bí mật ở Cảng Carnelian để biến tàu của bạn thành tàu ngầm.", "status": "final", "note": ""}
 {"key": "qualities/root:127496/LevelDescriptionText", "hash": "8b17eb870783", "vi": "1| Bạn có thể đổi Zhuyện Biển, Ngà U Minh, Cổ Vật Kỳ Dị hoặc Hàm Ý Phi Thường để tăng mục này.", "status": "final", "note": "CHOI-CHU: giữ chữ z trong Zhuyện Biển."}
@@ -211,8 +211,8 @@
 {"key": "qualities/root:127728/Name", "hash": "f3cfae63443f", "vi": "Có Thứ Bạn Sợ Hơn Cả Cái Chết", "status": "final", "note": ""}
 {"key": "qualities/root:128163/Description", "hash": "0f940462698e", "vi": "Bạn đã thả Blemmigan vào Undercrow.", "status": "final", "note": ""}
 {"key": "qualities/root:128163/Name", "hash": "a20336afb2a6", "vi": "Gieo Giống: Undercrow", "status": "final", "note": ""}
-{"key": "qualities/root:128200/ChangeDescriptionText", "hash": "6b9e9685841b", "vi": "1|Các thuyền trưởng đời sau của bạn có thể cải tạo tàu thành tàu ngầm mà chẳng tốn đồng nào.", "status": "final", "note": ""}
-{"key": "qualities/root:128200/Description", "hash": "ceb9ac204ce2", "vi": "Muốn cải tạo tàu thành tàu ngầm, hãy ghé xưởng chế tác lam ngọc cũ ở Cảng Carnelian.", "status": "final", "note": ""}
+{"key": "qualities/root:128200/ChangeDescriptionText", "hash": "6b9e9685841b", "vi": "1|Các thuyền trưởng đời sau của bạn có thể cải hoán tàu thành tàu ngầm mà chẳng tốn đồng nào.", "status": "final", "note": ""}
+{"key": "qualities/root:128200/Description", "hash": "ceb9ac204ce2", "vi": "Muốn cải hoán tàu thành tàu ngầm, hãy ghé xưởng chế tác lam ngọc cũ ở Cảng Carnelian.", "status": "final", "note": ""}
 {"key": "qualities/root:128200/Name", "hash": "8cf5ff6aea74", "vi": "Bí Mật Tàu Ngầm", "status": "final", "note": "CHOI-CHU: hai chữ z đầu từ trong tên gốc không giữ được khi dùng Tàu Ngầm."}
 {"key": "qualities/root:128213/Description", "hash": "7a6584b07409", "vi": "Người Thừa Kế Cladery đã chữa trị cho ai chưa?", "status": "final", "note": ""}
 {"key": "qualities/root:128213/Name", "hash": "73f2d23a10b1", "vi": "Cladery Chữa Trị: Cảng Carnelian", "status": "final", "note": ""}

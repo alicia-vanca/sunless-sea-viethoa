@@ -4,5 +4,5 @@
 {"key": "events/DefaultEvent:181729/Name", "hash": "c950ca40139e", "vi": "\"Cảm ơn ngài!\"", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:181729/Teaser", "hash": "ce514d7bd615", "vi": "\"Lỗi kiểu này có lúc vẫn lọt qua mà...", "status": "final", "note": ""}
 {"key": "events/root:181728/Description", "hash": "011f90df4340", "vi": "\"Xin lỗi, có vấn đề rồi,\" một con hổ nói với bạn. \"Chiếc hộp đựng Rắn Mộng Rất Giận Dữ ấy xuất hiện là do lỗi trò chơi. Cứ để nó ở đây thì hỏng cả một tuyến truyện mất.\"", "status": "final", "note": ""}
-{"key": "events/root:181728/Name", "hash": "9c323a910ba4", "vi": "Mộng Thấy Hổ", "status": "final", "note": ""}
+{"key": "events/root:181728/Name", "hash": "9c323a910ba4", "vi": "Mộng thấy hổ", "status": "final", "note": ""}
 {"key": "events/root:181728/Teaser", "hash": "c3b304fb9784", "vi": "\"Xin lỗi, có vấn đề rồi,\" một con hổ nói với bạn...", "status": "final", "note": ""}

@@ -162,7 +162,7 @@
 {"key": "events/DefaultEvent:149348/Teaser", "hash": "65a3bc880176", "vi": "Phía tây là bờ biển quê nhà...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:149349/Description", "hash": "59f0d911fcf3", "vi": "Bạn đã tìm được nguồn cảm hứng, và còn hơn thế nữa. Giá các bạn cũ được thấy bạn đứng bên tay lái con tàu! ..nghề này kiếm khá hơn nghề cầm bút, mà đấy mới là cái lợi nhỏ nhất.", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:149349/Name", "hash": "dc9f120ca708", "vi": "Chân trời mới", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:149349/Teaser", "hash": "6226109ef04b", "vi": "Bạn đã tìm thấy cảm hứng, và còn hơn thế...", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:149349/Teaser", "hash": "6226109ef04b", "vi": "Bạn đã tìm được nguồn cảm hứng, và còn hơn thế nữa...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:149350/Description", "hash": "6e8687cd5874", "vi": "Hồi trong quân ngũ, bạn phải hầu những kẻ giàu quá chẳng cần ra trận, ngu quá chẳng biết để cho bạn yên. Ngoài này, chỉ mình bạn cầm quân. Con tàu là đế quốc của riêng bạn. Chưa bao giờ bạn thấy mình mạnh đến thế.", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:149350/Name", "hash": "1e6ee9ae208f", "vi": "Những chiến công mới", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:149350/Teaser", "hash": "4c266daf3425", "vi": "Hồi còn đi lính, bạn phải hầu những kẻ giàu quá chẳng cần ra trận...", "status": "final", "note": ""}
@@ -213,7 +213,7 @@
 {"key": "events/SuccessEvent:146908/Description", "hash": "43f892b49029", "vi": "Tất cả quây quần bên miệng vực sâu, lần mò từng nốt những bài mới được ưa chuộng ở Sảnh Gỗ Gụ. Một bong bóng nhỏ đựng ánh sáng vui tươi của London, ngay giữa nanh vuốt đêm đen. Bạn bắt gặp ánh mắt người đầu bếp, cười toe.", "status": "final", "note": ""}
 {"key": "events/SuccessEvent:146908/Name", "hash": "65559ae2f825", "vi": "Tiếng nhạc rộn ràng", "status": "final", "note": ""}
 {"key": "events/SuccessEvent:146908/Teaser", "hash": "4b0ebb636216", "vi": "Quây quần bên miệng vực sâu, cả bọn lần mò chơi nhạc Sảnh Gỗ Gụ...", "status": "final", "note": ""}
-{"key": "events/SuccessEvent:149106/Description", "hash": "3d6a0ba80131", "vi": "Bạn cùng tay thủy thủ đuổi riết cho đến khi gã phải đứng lại, thở hồng hộc... Chợt mắt anh ta sáng lên. \"Tôi nhớ ra rồi! Quen cái ngữ này từ hồi ở Cộng Hòa Sắt! Gã nợ tôi một Bí Mật, cứ trốn biệt chẳng chịu trả.\" Bị dồn vào chân tường, Gã Rách Rưới đành trả món nợ ấy. Tay thủy thủ hớn hở kể lại Bí Mật cho bạn nghe.", "status": "final", "note": ""}
+{"key": "events/SuccessEvent:149106/Description", "hash": "3d6a0ba80131", "vi": "Bạn cùng tay thủy thủ đuổi riết cho đến khi gã phải đứng lại, thở hồng hộc... Chợt mắt anh ta sáng lên. \"Tôi nhớ ra rồi! Quen cái ngữ này từ hồi ở Cộng Hòa Sắt! Gã nợ tôi một bí mật, cứ trốn biệt chẳng chịu trả.\" Bị dồn vào chân tường, Gã Rách Rưới đành trả món nợ ấy. Tay thủy thủ hớn hở kể lại bí mật cho bạn nghe.", "status": "final", "note": ""}
 {"key": "events/SuccessEvent:149106/Name", "hash": "eb1ede416553", "vi": "Món hời bất ngờ", "status": "final", "note": ""}
 {"key": "events/SuccessEvent:149106/Teaser", "hash": "28af6349a678", "vi": "Bạn cùng tay thủy thủ đuổi riết cho đến khi gã phải đứng lại...", "status": "final", "note": ""}
 {"key": "events/SuccessEvent:151640/Description", "hash": "f2fb9165fd7f", "vi": "Bạn trở về tàu với quả mật, cá chép chạng vạng và những thùng nước vừa múc đầy. Hôm nay quả là một ngày tốt lành.", "status": "final", "note": ""}

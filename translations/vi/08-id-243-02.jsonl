@@ -33,7 +33,7 @@
 {"key": "events/ChildBranches:186099/Description", "hash": "ee5d3ae8b296", "vi": "Xương còn nguyên vẹn, lại có giá trị.", "status": "final", "note": ""}
 {"key": "events/ChildBranches:186099/Name", "hash": "6f8212181532", "vi": "Lấy Ngà U Minh", "status": "final", "note": ""}
 {"key": "events/ChildBranches:186100/Description", "hash": "7a2f833fc6ce", "vi": "Mài dao xẻ thịt.", "status": "final", "note": ""}
-{"key": "events/ChildBranches:186100/Name", "hash": "6e624aec54d1", "vi": "Lấy thịt làm Lương Thực", "status": "final", "note": ""}
+{"key": "events/ChildBranches:186100/Name", "hash": "6e624aec54d1", "vi": "Lấy thịt làm lương thực", "status": "final", "note": ""}
 {"key": "events/ChildBranches:186101/Description", "hash": "d61473772676", "vi": "Con cua này vừa giống vừa khác đồng loại.", "status": "final", "note": ""}
 {"key": "events/ChildBranches:186101/Name", "hash": "8e6046ed6a12", "vi": "Khám xét xác cua", "status": "final", "note": ""}
 {"key": "events/ChildBranches:186102/Description", "hash": "4f8ef225b8b5", "vi": "Có thể nó sẽ hữu dụng. Nhưng phải cẩn thận.", "status": "final", "note": ""}
@@ -174,7 +174,7 @@
 {"key": "events/SuccessEvent:243596/Teaser", "hash": "036f13449479", "vi": "Tàu ngầm mất hàng xuống biển. Thủy thủ đoàn đã biến mất...", "status": "final", "note": ""}
 {"key": "events/SuccessEvent:243598/Description", "hash": "1bd17ec909d7", "vi": "Bạn bơi dọc mặt boong giờ đã gần như dựng đứng. Gỗ phồng rộp, cháy sém. Các khoang dưới boong còn dấu tích một cuộc tàn sát. Vết ố đã cũ phủ kín vách. Hẳn máu đã khô từ trước khi tàu chìm.\r\n\r\nMột Người Đuối mắt trắng dã đợi bên trong. Thịt rữa dính trên môi. Thấy bạn tới gần, bà ta nhổ ra một mẩu thịt của đồng đội. \"Không nhịn được. Ăn xong rồi.\" Giọng bà ta ngân nga qua làn nước. \"Còn lại là của ngài.\" Bà ta lao vút - nhanh như cá tuế - qua ô cửa tròn, bỏ lại của cải trên tàu cho toán trục vớt của bạn.", "status": "final", "note": ""}
 {"key": "events/SuccessEvent:243598/Name", "hash": "712203af8163", "vi": "Bạn mặc bộ đồ lặn...", "status": "final", "note": ""}
-{"key": "events/SuccessEvent:243598/Teaser", "hash": "5921454d3372", "vi": "Bạn bơi dọc boong tàu dựng đứng...", "status": "final", "note": ""}
+{"key": "events/SuccessEvent:243598/Teaser", "hash": "5921454d3372", "vi": "Bạn bơi dọc mặt boong giờ đã gần như dựng đứng...", "status": "final", "note": ""}
 {"key": "events/SuccessEvent:243600/Description", "hash": "283488b5f95d", "vi": "Xác tàu vỡ gần dàn pháo chính. Những cánh cửa kiên cố đã ngăn nước tràn vào một nửa con tàu, nhưng thủy thủ đoàn mắc kẹt bên trong, chẳng còn hy vọng thoát thân. Họ chọn cái chết trước khi kịp chết đói. Thi thể nằm rải rác khắp các sàn tàu xanh biếc.\r\n\r\nBác sĩ quỳ bên một thi thể. Làn da mỏng nhuốm màu xanh đen sẫm - sắc peligin của biển zâu thẳm. Cái xác trương phềnh - đường chỉ trên bộ đồng phục trắng viền vàng căng sắp đứt. \"Ngộ độc trân châu,\" bác sĩ kết luận. \"Có vẻ là tự đầu độc.\" Ông cạy miệng cái xác ra. Miệng nó nhét đầy Ngọc Trai Chết Đuối.", "status": "final", "note": "CHOI-CHU: Đổi sâu thẳm thành zâu thẳm theo lối nói của dân đi biển."}
 {"key": "events/SuccessEvent:243600/Name", "hash": "3953439c6eca", "vi": "Toán thủy thủ đổ bộ của bạn mặc đồ lặn...", "status": "final", "note": ""}
 {"key": "events/SuccessEvent:243600/Teaser", "hash": "c7f5ee08ed00", "vi": "Xác tàu vỡ gần dàn pháo chính...", "status": "final", "note": ""}

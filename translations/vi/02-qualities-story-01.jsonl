@@ -89,7 +89,7 @@
 {"key": "qualities/root:110546/Name", "hash": "0aa3f3f8a675", "vi": "Hiểm Họa: Vết Thương", "status": "final", "note": ""}
 {"key": "qualities/root:110558/Description", "hash": "430ca5374bcc", "vi": "Chơi Sunless Sea để nhận một Mèo Con Parabola.", "status": "final", "note": ""}
 {"key": "qualities/root:110558/Name", "hash": "981c2a994c2a", "vi": "Sunless Sea: Ăn Tối với Mèo Con", "status": "final", "note": ""}
-{"key": "qualities/root:110582/Description", "hash": "84bf3bbf2d17", "vi": "Bạn đã gieo blemmigan ở Nuncio.", "status": "final", "note": ""}
+{"key": "qualities/root:110582/Description", "hash": "84bf3bbf2d17", "vi": "Bạn đã gieo Blemmigan ở Nuncio.", "status": "final", "note": ""}
 {"key": "qualities/root:110582/Name", "hash": "5feef7a8d446", "vi": "Gieo Giống: Nuncio", "status": "final", "note": ""}
 {"key": "qualities/root:110628/Description", "hash": "d2001b3c2d7f", "vi": "Bạn đang điều tra về loài Kẻ Tắt Nến.", "status": "final", "note": ""}
 {"key": "qualities/root:110628/LevelDescriptionText", "hash": "fc4ac544842b", "vi": "100|Ông ta có việc muốn cậy bạn~200|Ông ta muốn bạn bắt một Kẻ Tắt Nến ở Cảng Carnelian~300|Bạn đã bắt được Kẻ Tắt Nến ở Cảng Carnelian và phải đem nó về cho Tay Môi Giới tại Lối Adam~400|Ông ta còn một việc nữa muốn cậy bạn~500|Bạn phải hộ tống một Nhà Ngoại Giao Xắn Tay đến sứ quán Giáo Quốc ở London~1000|Bạn đã làm đúng lời Tay Môi Giới căn dặn~2000|Bạn đã phản bội Tay Môi Giới và báo động cho người ông ta nhắm đến", "status": "final", "note": ""}
@@ -111,22 +111,22 @@
 {"key": "qualities/root:111532/Description", "hash": "06334678ecfe", "vi": "\"...dân Thuộc Địa Mộ không hẳn là chết. Nhiều người đến hồi kết ở Đại Dưỡng Đường, héo mòn dần thành những thứ ghê rợn chẳng còn tri giác. (Điều này người ta không công bố.) Một số ít kết thúc bằng cuộc Thoát Kén: hóa thành một thứ mong manh có cánh và có tri thức, một hồi kết trong mê ly, trong niềm vui sướng được trở thành một thứ gần như quả trứng. Người ta coi đó là một tội lỗi lớn lao, ghê tởm và đầy quyến rũ...\"", "status": "final", "note": ""}
 {"key": "qualities/root:111532/LevelDescriptionText", "hash": "aa5b37ad5081", "vi": "1|Bạn đã chứng kiến Người Quản Thủ Thoát Kén", "status": "final", "note": ""}
 {"key": "qualities/root:111532/Name", "hash": "bc9a5560d31b", "vi": "Tận Mắt: Người Quản Thủ Tàn", "status": "final", "note": ""}
-{"key": "qualities/root:111569/Description", "hash": "bd9445f49ae4", "vi": "Bạn đã có nhã ý chở blemmigan tới chừng ấy hòn đảo.", "status": "final", "note": ""}
+{"key": "qualities/root:111569/Description", "hash": "bd9445f49ae4", "vi": "Bạn đã có nhã ý chở Blemmigan tới chừng ấy hòn đảo.", "status": "final", "note": ""}
 {"key": "qualities/root:111569/Name", "hash": "3c74c3ca3989", "vi": "Gieo Giống: Blemmigan Xa Xứ", "status": "final", "note": ""}
-{"key": "qualities/root:111592/Description", "hash": "bea085ad2f2a", "vi": "Bạn đã gieo blemmigan trên đảo Nhà Nguyện. Hẳn chúng chẳng thích nơi ấy cho lắm.", "status": "final", "note": ""}
+{"key": "qualities/root:111592/Description", "hash": "bea085ad2f2a", "vi": "Bạn đã gieo Blemmigan trên đảo Nhà Nguyện. Hẳn chúng chẳng thích nơi ấy cho lắm.", "status": "final", "note": ""}
 {"key": "qualities/root:111592/Name", "hash": "3e6aa3a2e6e9", "vi": "Gieo Giống: Nhà Nguyện Ánh Sáng", "status": "final", "note": ""}
-{"key": "qualities/root:111593/Description", "hash": "39c50b052173", "vi": "Bạn đã gieo blemmigan ở Polythreme. Ai biết rồi sẽ đâm chồi nảy lộc ra thứ gì?", "status": "final", "note": ""}
+{"key": "qualities/root:111593/Description", "hash": "39c50b052173", "vi": "Bạn đã gieo Blemmigan ở Polythreme. Ai biết rồi sẽ đâm chồi nảy lộc ra thứ gì?", "status": "final", "note": ""}
 {"key": "qualities/root:111593/Name", "hash": "535aeb3ebc2c", "vi": "Gieo Giống: Polythreme", "status": "final", "note": ""}
-{"key": "qualities/root:111594/Description", "hash": "01847e674ed2", "vi": "Bạn đã gieo blemmigan ở Gaider's Mourn. Biết đâu chúng sẽ tìm ra chỗ bám rễ.", "status": "final", "note": ""}
+{"key": "qualities/root:111594/Description", "hash": "01847e674ed2", "vi": "Bạn đã gieo Blemmigan ở Gaider's Mourn. Biết đâu chúng sẽ tìm ra chỗ bám rễ.", "status": "final", "note": ""}
 {"key": "qualities/root:111594/Name", "hash": "f0862698ddf3", "vi": "Gieo Giống: Gaider's Mourn", "status": "final", "note": ""}
-{"key": "qualities/root:111595/Description", "hash": "209300866093", "vi": "Bạn đã gieo blemmigan ở Tháp Thợ Săn.", "status": "final", "note": ""}
+{"key": "qualities/root:111595/Description", "hash": "209300866093", "vi": "Bạn đã gieo Blemmigan ở Tháp Thợ Săn.", "status": "final", "note": ""}
 {"key": "qualities/root:111595/Name", "hash": "4214c8c6db77", "vi": "Gieo Giống: Tháp Thợ Săn", "status": "final", "note": ""}
-{"key": "qualities/root:111596/Description", "hash": "1cb6624055b1", "vi": "Bạn đã gieo blemmigan ở Đảo Mục Đồng. Chẳng ai tin đâu.", "status": "final", "note": ""}
+{"key": "qualities/root:111596/Description", "hash": "1cb6624055b1", "vi": "Bạn đã gieo Blemmigan ở Đảo Mục Đồng. Chẳng ai tin đâu.", "status": "final", "note": ""}
 {"key": "qualities/root:111596/Name", "hash": "e0644f675ec4", "vi": "Gieo Giống: Đảo Mục Đồng", "status": "final", "note": ""}
-{"key": "qualities/root:111597/Description", "hash": "cbfa30a73190", "vi": "Bạn đã gieo blemmigan trên Mỏm Đá Tu Viện. Nếu các nữ tu không ưng, hẳn họ sẽ có cách.", "status": "final", "note": ""}
+{"key": "qualities/root:111597/Description", "hash": "cbfa30a73190", "vi": "Bạn đã gieo Blemmigan trên Mỏm Đá Tu Viện. Nếu các nữ tu không ưng, hẳn họ sẽ có cách.", "status": "final", "note": ""}
 {"key": "qualities/root:111597/Name", "hash": "54f402c41172", "vi": "Gieo Giống: Mỏm Đá Tu Viện", "status": "final", "note": ""}
 {"key": "qualities/root:111598/Name", "hash": "ac3bc7c3ae24", "vi": "Gieo Giống: Bến Quaker", "status": "final", "note": ""}
-{"key": "qualities/root:111599/Description", "hash": "c26c60c47c96", "vi": "Bạn đã gieo blemmigan ở Godfall. Hẳn chúng sẽ kiếm được chất bổ trong những hành lang Thành Trì Đổ Nát.", "status": "final", "note": ""}
+{"key": "qualities/root:111599/Description", "hash": "c26c60c47c96", "vi": "Bạn đã gieo Blemmigan ở Godfall. Hẳn chúng sẽ kiếm được chất bổ trong những hành lang Thành Trì Đổ Nát.", "status": "final", "note": ""}
 {"key": "qualities/root:111599/Name", "hash": "f2a34f463385", "vi": "Gieo Giống: Godfall", "status": "final", "note": ""}
 {"key": "qualities/root:111600/Description", "hash": "f53c42585559", "vi": "Bạn đã gieo blemmigan ở Đảo Pigmote... có lẽ vừa thêm một số hạng thứ ba vào một phương trình vốn đã khó giữ thăng bằng.", "status": "final", "note": ""}
 {"key": "qualities/root:111600/Name", "hash": "e7f88233c350", "vi": "Gieo Giống: Đảo Pigmote", "status": "final", "note": ""}
@@ -204,7 +204,7 @@
 {"key": "qualities/root:114682/Name", "hash": "982355aada84", "vi": "Duyệt Cơ Chế ĐẠT", "status": "final", "note": ""}
 {"key": "qualities/root:114683/Name", "hash": "24d690fa82ca", "vi": "Xin Duyệt Cơ Chế", "status": "final", "note": ""}
 {"key": "qualities/root:114684/Name", "hash": "9e884944c9cf", "vi": "Xin Duyệt Nội Dung SS", "status": "final", "note": ""}
-{"key": "qualities/root:114686/Description", "hash": "9410cdc2fc53", "vi": "Bạn đã đem blemmigan đến Đế chế của những Bàn tay. ", "status": "final", "note": ""}
+{"key": "qualities/root:114686/Description", "hash": "9410cdc2fc53", "vi": "Bạn đã đem Blemmigan đến Đế chế của những Bàn tay. ", "status": "final", "note": ""}
 {"key": "qualities/root:114686/Name", "hash": "e1575042c664", "vi": "Gieo Giống: Đế chế của những Bàn tay", "status": "final", "note": ""}
 {"key": "qualities/root:114689/Description", "hash": "b4009ac3322e", "vi": "Bạn có gián điệp ở Cảng Carnelian.", "status": "final", "note": ""}
 {"key": "qualities/root:114689/Name", "hash": "d63c7a8a2b27", "vi": "Mạng Lưới Cảng Carnelian", "status": "final", "note": ""}
@@ -238,25 +238,25 @@
 {"key": "qualities/root:115026/Name", "hash": "d70ad1f0477d", "vi": "Đế chế của những Bàn tay: Tên Zeppelin Bị Bác", "status": "final", "note": ""}
 {"key": "qualities/root:115439/Description", "hash": "f47de3359b1b", "vi": "Chuyện này. Chưa từng. Xảy ra.", "status": "final", "note": ""}
 {"key": "qualities/root:115439/Name", "hash": "48e06c495e08", "vi": "Đế chế của những Bàn tay: Tìm Lại Phẩm Giá", "status": "final", "note": ""}
-{"key": "qualities/root:115505/Description", "hash": "72ea0b7ea4f4", "vi": "Bạn đã gieo blemmigan trên đảo Visage. Nơi ấy khó lòng mà lạ lùng hơn được nữa.", "status": "final", "note": ""}
+{"key": "qualities/root:115505/Description", "hash": "72ea0b7ea4f4", "vi": "Bạn đã gieo Blemmigan trên đảo Visage. Nơi ấy khó lòng mà lạ lùng hơn được nữa.", "status": "final", "note": ""}
 {"key": "qualities/root:115505/Name", "hash": "b0728a0ea1cf", "vi": "Gieo Giống: Visage", "status": "final", "note": ""}
-{"key": "qualities/root:115582/Description", "hash": "41287cab9bf0", "vi": "Bạn đã gieo blemmigan ở Lối Adam.", "status": "final", "note": ""}
+{"key": "qualities/root:115582/Description", "hash": "41287cab9bf0", "vi": "Bạn đã gieo Blemmigan ở Lối Adam.", "status": "final", "note": ""}
 {"key": "qualities/root:115582/Name", "hash": "149c9936d16d", "vi": "Gieo Giống: Lối Adam", "status": "final", "note": ""}
-{"key": "qualities/root:115583/Description", "hash": "8870e830d0f3", "vi": "Bạn đã gieo blemmigan ở Irem. Hay có lẽ, rồi bạn sẽ gieo.", "status": "final", "note": ""}
+{"key": "qualities/root:115583/Description", "hash": "8870e830d0f3", "vi": "Bạn đã gieo Blemmigan ở Irem. Hay có lẽ, rồi bạn sẽ gieo.", "status": "final", "note": ""}
 {"key": "qualities/root:115583/Name", "hash": "42eed7709407", "vi": "Gieo Giống: Irem", "status": "final", "note": ""}
-{"key": "qualities/root:115584/Description", "hash": "731012fa3973", "vi": "Bạn đã gieo blemmigan trên Đảo Demeaux.", "status": "final", "note": ""}
+{"key": "qualities/root:115584/Description", "hash": "731012fa3973", "vi": "Bạn đã gieo Blemmigan trên Đảo Demeaux.", "status": "final", "note": ""}
 {"key": "qualities/root:115584/Name", "hash": "b2a7845a2d24", "vi": "Gieo Giống: Đảo Demeaux", "status": "final", "note": ""}
-{"key": "qualities/root:115585/Description", "hash": "80a3b66a4507", "vi": "Bạn đã gieo blemmigan ở Bóng Khả Hãn.", "status": "final", "note": ""}
+{"key": "qualities/root:115585/Description", "hash": "80a3b66a4507", "vi": "Bạn đã gieo Blemmigan ở Bóng Khả Hãn.", "status": "final", "note": ""}
 {"key": "qualities/root:115585/Name", "hash": "bb3526c65b3e", "vi": "Gieo Giống: Bóng Khả Hãn", "status": "final", "note": ""}
-{"key": "qualities/root:115586/Description", "hash": "4fb1502d413b", "vi": "Bạn đã gieo blemmigan ở Trái Tim Khả Hãn.", "status": "final", "note": ""}
+{"key": "qualities/root:115586/Description", "hash": "4fb1502d413b", "vi": "Bạn đã gieo Blemmigan ở Trái Tim Khả Hãn.", "status": "final", "note": ""}
 {"key": "qualities/root:115586/Name", "hash": "8e0c82174945", "vi": "Gieo Giống: Tim Khả Hãn", "status": "final", "note": ""}
-{"key": "qualities/root:115587/Description", "hash": "7d7157369356", "vi": "Bạn đã gieo blemmigan ở Cảng Carnelian.", "status": "final", "note": ""}
+{"key": "qualities/root:115587/Description", "hash": "7d7157369356", "vi": "Bạn đã gieo Blemmigan ở Cảng Carnelian.", "status": "final", "note": ""}
 {"key": "qualities/root:115587/Name", "hash": "c87ff0e745c9", "vi": "Gieo Giống: Cảng Carnelian", "status": "final", "note": ""}
-{"key": "qualities/root:115588/Description", "hash": "7f43795bb906", "vi": "Bạn đã gieo blemmigan ở Chelonate.", "status": "final", "note": ""}
+{"key": "qualities/root:115588/Description", "hash": "7f43795bb906", "vi": "Bạn đã gieo Blemmigan ở Chelonate.", "status": "final", "note": ""}
 {"key": "qualities/root:115588/Name", "hash": "45e8dd98b081", "vi": "Gieo Giống: Chelonate", "status": "final", "note": ""}
-{"key": "qualities/root:115589/Description", "hash": "6443e1b05230", "vi": "Xem chừng Thành Vua Đáy Biển chào đón blemmigan.", "status": "final", "note": ""}
+{"key": "qualities/root:115589/Description", "hash": "6443e1b05230", "vi": "Xem chừng Thành Vua Đáy Biển chào đón Blemmigan.", "status": "final", "note": ""}
 {"key": "qualities/root:115589/Name", "hash": "959ef1287e0d", "vi": "Gieo Giống: Thành Vua Đáy Biển", "status": "final", "note": ""}
-{"key": "qualities/root:115600/Description", "hash": "093bf64edeba", "vi": "Bạn đã thả blemmigan xuống Aestival. Kể cũng tiếc.", "status": "final", "note": ""}
+{"key": "qualities/root:115600/Description", "hash": "093bf64edeba", "vi": "Bạn đã thả Blemmigan xuống Aestival. Kể cũng tiếc.", "status": "final", "note": ""}
 {"key": "qualities/root:115600/Name", "hash": "522ce75d04f5", "vi": "Gieo Giống: Aestival", "status": "final", "note": ""}
 {"key": "qualities/root:115747/Description", "hash": "bd82e5a18306", "vi": "Bạn đang dần hiểu chuyện ở Nuncio.", "status": "final", "note": ""}
 {"key": "qualities/root:115747/LevelDescriptionText", "hash": "8dfc55c11713", "vi": "3|Đã hỏi chuyện các phu trạm~4|Người đốt thư~5|Người thám hiểm những tầng hầm sâu~7|Khách đến Đá Tâm Điểm~1|Biết chuyện đồ trôi dạt và đồ vứt xuống biển~2|Đã quen với Sức Hút~6|Đã quen với những Lá Thư Bốc Cháy~10|Đã làm hòa với Bưu Vụ~9|Cay cú vì bưu điện bất tài~8|Hiểu công việc nhà bưu điện", "status": "final", "note": ""}
@@ -290,7 +290,7 @@
 {"key": "qualities/root:116006/ChangeDescriptionText", "hash": "fb2544184c1f", "vi": "2|Biển Unterzee đã cướp đi vị thuyền trưởng thứ hai.~3|Biển Unterzee chẳng dung tha ai, và cũng chẳng tha vị thuyền trưởng thứ ba của bạn.~4|Đến nay đã có bốn thuyền trưởng chẳng bao giờ trở về London nữa.~77|Để mất một thuyền trưởng, người ta có thể cho là rủi ro. Để mất bảy mươi bảy thì xem ra có phần tắc trách.~100|Thật đấy à?~5|Vị thuyền trưởng thứ năm đã hiến thân cho sự nghiệp thám hiểm.~7|Con số ấy là bảy.~8|Vị thuyền trưởng thứ tám đã về nơi mọi thuyền trưởng rốt cuộc đều phải về.~9|Thêm một người ra đi, vị thuyền trưởng thứ chín. Xin hãy cúi đầu, nhưng chỉ một lát thôi.~10|Mười thuyền trưởng mất mạng mà biển vẫn đói.~50|Bạn dùng hao thuyền trưởng quá. Chẳng sao, lúc nào cũng còn người.~51|Thuyền trưởng thì nhiều, thì giờ thì ít.~52|Dưới vực sâu, tiền nhân của bạn đông như kiến.~42|Lại mất một thuyền trưởng! Đừng hoảng.~43|Bạn còn định đem bao nhiêu thuyền trưởng nữa cho biển ăn?~44|Biển vừa lấy thêm một thuyền trưởng. Có lẽ cũng đáng đời.~12|Tròn một tá thuyền trưởng của bạn đã bị phó mặc cho ánh sáng, thời gian và hy vọng.~13|Mười ba xui xẻo. Mà mười hai người trước cũng chẳng may mắn gì cho cam.~15|Mười lăm thuyền trưởng đã ra đi.~16|Mười sáu thuyền trưởng đã ra đi.~17|Vị thuyền trưởng thứ mười bảy đã xuống vực thẳm, phải, xuống vực thẳm.~14|Một tá thuyền trưởng, tính theo lối thủy thủ, đã mất mạng ngoài khơi.~25|Ngươi há có thể dùng lưỡi câu mà kéo Leviathan lên ư? Hay thử lấy vị thuyền trưởng thứ hai mươi lăm làm mồi? Xem chừng cũng không được.~69|Có người đầu óc đen tối quá.~53|Thêm một thuyền trưởng gục ngã.~18|Đã đến vị thuyền trưởng thứ mười tám, mà biển vẫn đợi bạn mang quà đến.~19|Mười chín thuyền trưởng, ba mươi tám hốc mắt trong bóng tối kia.~20|Đến nay là hai mươi thuyền trưởng. Có lẽ họ đang quây quần bên bàn tiệc trong lâu đài Vua Đáy Biển, chúc rượu nhau và kể chuyện tiếu lâm. Có lẽ xương họ đang đen dần dưới đáy biển.~21|Hai mươi mốt thuyền trưởng. Rồi ai trong chúng ta cũng đến nước này.~22|Hai mươi hai thuyền trưởng. Nỗi sợ chết khiến lòng tôi rối bời. Có lẽ bạn cũng thế.~23|Thánh Vịnh 23: dẫu bước qua thung lũng bóng tử thần, ngươi cũng chẳng sợ điều dữ. Thuyền trưởng của bạn thì chẳng may mắn đến vậy.~24|Hai tá thuyền trưởng đã ra đi! Xin ngợi khen lòng tận tụy của bạn.~26|Lại mất một thuyền trưởng.~70|_Lại_ một thuyền trưởng gục ngã.~78|Vậy mà họ vẫn cứ đến.~11|Mười một thuyền trưởng. Cho tròn một tá nhé?~6|Sáu thuyền trưởng đã hy sinh cả tính mạng.~1|Thuyền trưởng đầu tiên của bạn đã chết. ĐỪNG LO. Chuyện vẫn thường xảy ra. Hãy mạnh dạn thám hiểm cùng thuyền trưởng kế tiếp.", "status": "final", "note": "CHOI-CHU: Bậc 14 giữ cách đếm một tá riêng của nhà biển, bậc 22 chuyển lời kinh Latinh sang tiếng Việt."}
 {"key": "qualities/root:116006/Description", "hash": "ddc24b0c47aa", "vi": "Đã có thuyền trưởng bỏ mạng. Chuyện vẫn thường xảy ra. Sẽ có người khác thách thức biển Unterzee.", "status": "final", "note": ""}
 {"key": "qualities/root:116006/Name", "hash": "2802d6bf897d", "vi": "Thuyền Trưởng Tử Nạn", "status": "final", "note": ""}
-{"key": "qualities/root:116008/Description", "hash": "df4cff0f002f", "vi": "Bạn đã gieo blemmigan trên một Tàu Hải Đăng.", "status": "final", "note": ""}
+{"key": "qualities/root:116008/Description", "hash": "df4cff0f002f", "vi": "Bạn đã gieo Blemmigan trên một Tàu Hải Đăng.", "status": "final", "note": ""}
 {"key": "qualities/root:116008/Name", "hash": "5c4f370d543e", "vi": "Gieo Giống: Tàu Hải Đăng", "status": "final", "note": ""}
 {"key": "qualities/root:116009/Description", "hash": "069560472c0e", "vi": "Chẳng thứ gì bén rễ nổi ở đây.", "status": "final", "note": ""}
 {"key": "qualities/root:116009/Name", "hash": "6058f2be8e20", "vi": "Gieo Giống: Trừ Lâu Đài Kẻ Ăn Vua", "status": "final", "note": ""}
@@ -300,15 +300,15 @@
 {"key": "qualities/root:116070/Name", "hash": "5e2b129878a1", "vi": "Ân Huệ: Hội Đồng Lịch", "status": "final", "note": ""}
 {"key": "qualities/root:116075/Description", "hash": "34afc101bf31", "vi": "Đừng mở ra.", "status": "final", "note": ""}
 {"key": "qualities/root:116075/Name", "hash": "7955047ac324", "vi": "Sunless Sea: Rương Dài Soothe & Cooper", "status": "final", "note": ""}
-{"key": "qualities/root:116101/Description", "hash": "7fa943f36530", "vi": "Bạn đã gieo blemmigan trên Đảo Mèo. Gặp lũ ong, chúng sẽ phản ứng ra sao?", "status": "final", "note": ""}
+{"key": "qualities/root:116101/Description", "hash": "7fa943f36530", "vi": "Bạn đã gieo Blemmigan trên Đảo Mèo. Gặp lũ ong, chúng sẽ phản ứng ra sao?", "status": "final", "note": ""}
 {"key": "qualities/root:116101/Name", "hash": "72708ea7cf38", "vi": "Gieo Giống: Đảo Mèo", "status": "final", "note": ""}
-{"key": "qualities/root:116102/Description", "hash": "ce991d036520", "vi": "Bạn đã gieo blemmigan ở Rạn Cứu Thế. Kẽ tối nào chưa bị mạng nhện bít kín, chúng sẽ lấp đầy.", "status": "final", "note": ""}
+{"key": "qualities/root:116102/Description", "hash": "ce991d036520", "vi": "Bạn đã gieo Blemmigan ở Rạn Cứu Thế. Kẽ tối nào chưa bị mạng nhện bít kín, chúng sẽ lấp đầy.", "status": "final", "note": ""}
 {"key": "qualities/root:116102/Name", "hash": "6c86695b646e", "vi": "Gieo Giống: Rạn Cứu Thế", "status": "final", "note": ""}
-{"key": "qualities/root:116106/Description", "hash": "f3ab33a4815d", "vi": "Con blemmigan đã lẻn qua cánh cổng ba lần khóa.", "status": "final", "note": ""}
+{"key": "qualities/root:116106/Description", "hash": "f3ab33a4815d", "vi": "Con Blemmigan đã lẻn qua cánh cổng ba lần khóa.", "status": "final", "note": ""}
 {"key": "qualities/root:116106/Name", "hash": "d572a0ac8fde", "vi": "Gieo Giống: TRẠM III", "status": "final", "note": ""}
 {"key": "qualities/root:116129/Description", "hash": "7b961242c3e4", "vi": "Hãy ghi nhớ ngày này.", "status": "final", "note": ""}
 {"key": "qualities/root:116129/Name", "hash": "a0dcc44f8a84", "vi": "Vương Quốc: Lập Quốc", "status": "final", "note": ""}
-{"key": "qualities/root:116135/Description", "hash": "040a3ec703a3", "vi": "Biết đâu con blemmigan của bạn đang dạo bước trong ánh sáng của Mihir.", "status": "final", "note": ""}
+{"key": "qualities/root:116135/Description", "hash": "040a3ec703a3", "vi": "Biết đâu con Blemmigan của bạn đang dạo bước trong ánh sáng của Mihir.", "status": "final", "note": ""}
 {"key": "qualities/root:116135/Name", "hash": "110f4cf08744", "vi": "Gieo Giống: Varchas", "status": "final", "note": ""}
 {"key": "qualities/root:116749/Description", "hash": "da3c84dd6ea9", "vi": "Bạn từng nói chuyện với Đề Đốc ở Hốc Tinh Thể Lớn. Nhưng ký ức có phần mờ nhạt.", "status": "final", "note": ""}
 {"key": "qualities/root:116749/Name", "hash": "4dea34c432ba", "vi": "Hồi Ký: Cơn Say Nắng", "status": "final", "note": "CHOI-CHU: Say nắng gợi cả cơn choáng lẫn sức mê hoặc của mặt trời."}
@@ -407,7 +407,7 @@
 {"key": "qualities/root:125707/Name", "hash": "5308cdaddfb7", "vi": "Aigul: Kim Fortas", "status": "final", "note": ""}
 {"key": "qualities/root:125708/Description", "hash": "b8ab344af590", "vi": "Trong lúc thám hiểm Aigul, Thuyền Phó mọc Kim Fortas. Nhưng mọc bao nhiêu chiếc?", "status": "final", "note": ""}
 {"key": "qualities/root:125708/Name", "hash": "d9659fbc8bf0", "vi": "Aigul: Thuyền Phó Nhạy Cảm", "status": "final", "note": ""}
-{"key": "qualities/root:126005/Description", "hash": "393a0c9c82d2", "vi": "Bạn đã gieo blemmigan ở Cổng Hồng. Mong chúng chẳng ngại khói.", "status": "final", "note": ""}
+{"key": "qualities/root:126005/Description", "hash": "393a0c9c82d2", "vi": "Bạn đã gieo Blemmigan ở Cổng Hồng. Mong chúng chẳng ngại khói.", "status": "final", "note": ""}
 {"key": "qualities/root:126005/Name", "hash": "478f0a495b2a", "vi": "Gieo Giống: Cổng Hồng", "status": "final", "note": ""}
 {"key": "qualities/root:126173/ChangeDescriptionText", "hash": "e3ce7ed3d3a2", "vi": "40|Bạn đã cứu được bảng điều khiển trung tâm của Arik.~50|Bạn đã lo liệu để có người chăm nom Chốn Ẩn Náu chu đáo cho Arik.~20|Bạn đã giúp Arik chạy một máy phát điện xoay chiều.~10|Bạn đã giúp Người Mơ Mộng Hoạt Bát lắp một máy phát điện xoay chiều.", "status": "final", "note": ""}
 {"key": "qualities/root:126173/Description", "hash": "5d9894febb3c", "vi": "Ông ta nuôi một niềm hy vọng lớn lao và đáng sợ.", "status": "final", "note": ""}
@@ -435,7 +435,7 @@
 {"key": "qualities/root:126406/Name", "hash": "dfa6cfaef2df", "vi": "Dahut: Mê Đắm", "status": "final", "note": ""}
 {"key": "qualities/root:126407/Description", "hash": "72e77cba7b05", "vi": "Bạn đã ở trên những cánh đồng Dahut bao lâu rồi?", "status": "final", "note": ""}
 {"key": "qualities/root:126407/Name", "hash": "e17447158f50", "vi": "Dahut: Thời Gian Lưu Lại", "status": "final", "note": ""}
-{"key": "qualities/root:126408/Description", "hash": "07031a2e96d6", "vi": "Bạn đã gieo blemmigan ở Dahut.", "status": "final", "note": ""}
+{"key": "qualities/root:126408/Description", "hash": "07031a2e96d6", "vi": "Bạn đã gieo Blemmigan ở Dahut.", "status": "final", "note": ""}
 {"key": "qualities/root:126408/Name", "hash": "32c913162c69", "vi": "Gieo Giống: Dahut", "status": "final", "note": ""}
 {"key": "qualities/root:126435/Description", "hash": "a0d695d935c8", "vi": "Bệnh cháy hồn đã đẩy Rosina đến gần cái chết chừng nào?", "status": "final", "note": ""}
 {"key": "qualities/root:126435/LevelDescriptionText", "hash": "b9d1548fc324", "vi": "0|Thập tử nhất sinh~3|Nóng lên rất nhanh~6|Đang lên cơn sốt~9|Hơi nóng~10|Gần ổn định~17|Sắp bình phục~11|Có dấu hiệu thuyên giảm~14|Sắp hạ hết sốt", "status": "final", "note": ""}
@@ -453,7 +453,7 @@
 {"key": "qualities/root:126606/Name", "hash": "48628129b79c", "vi": "Chốn Ẩn Náu: Dè Chừng", "status": "final", "note": ""}
 {"key": "qualities/root:126608/Name", "hash": "49a33a5a9460", "vi": "Xin Duyệt Thiết Kế SS", "status": "final", "note": ""}
 {"key": "qualities/root:126609/Name", "hash": "fddddb3387af", "vi": "Duyệt Thiết Kế SS ĐẠT", "status": "final", "note": ""}
-{"key": "qualities/root:126627/Description", "hash": "fb79edcb5861", "vi": "Giữa đám người chết, con blemmigan sẽ sống khỏe.", "status": "final", "note": ""}
+{"key": "qualities/root:126627/Description", "hash": "fb79edcb5861", "vi": "Giữa đám người chết, con Blemmigan sẽ sống khỏe.", "status": "final", "note": ""}
 {"key": "qualities/root:126627/Name", "hash": "cddf86cbdaa8", "vi": "Gieo Giống: Gant Pole", "status": "final", "note": ""}
 {"key": "qualities/root:126629/Description", "hash": "a8f1ca9b15d2", "vi": "Bạn được nhờ tìm một người đang bị giam ở Dahut.", "status": "final", "note": ""}
 {"key": "qualities/root:126629/LevelDescriptionText", "hash": "94f04d32e886", "vi": "1|Được nhờ tìm và giải thoát một tù nhân ở Dahut~10|Đã giải thoát một tù nhân ở Dahut~20|Đã đưa một tù nhân của Dahut tới Cổng Hồng~30|Đã về báo với Nhà Soạn Nhạc ở Wrack rằng tù nhân ở Dahut đã được tự do~2|Bắt đầu hỏi thăm về một tù nhân ở Dahut~15|Đã đưa một nữ tù từ Dahut đến Wrack thăm bạn của cô ta~3|Đã thấy một tù nhân trong Hầm Mộ", "status": "final", "note": ""}

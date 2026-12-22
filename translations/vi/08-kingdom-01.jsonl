@@ -3,7 +3,7 @@
 {"key": "events/ChildBranches:148738/Description", "hash": "a6f9abc02a0e", "vi": "Gạch, thùng gỗ, kính, sách, đàn dương cầm, khăn phủ ghế, trà. Toàn là những thứ làm nên văn minh. [Bạn phải nâng chỉ số Cơ Nghiệp lên 100 trước khi tuyên bố thành lập quốc gia.]", "status": "final", "note": ""}
 {"key": "events/ChildBranches:148738/Name", "hash": "eda5bc3bf60b", "vi": "Phát triển Cơ Nghiệp", "status": "final", "note": ""}
 {"key": "events/ChildBranches:148739/Description", "hash": "33eeba4133fb", "vi": "Ngỏ ý mời năm thủy thủ ở lại trên bờ. [Bạn phải nâng Dân Số lên 77 trước khi tuyên bố thành lập quốc gia.]", "status": "final", "note": ""}
-{"key": "events/ChildBranches:148739/Name", "hash": "8fbccd68808c", "vi": "Tăng Dân Số", "status": "final", "note": ""}
+{"key": "events/ChildBranches:148739/Name", "hash": "8fbccd68808c", "vi": "Tăng dân số", "status": "final", "note": ""}
 {"key": "events/ChildBranches:149226/Description", "hash": "9c4e79382264", "vi": "Bạn sẽ cần người cai quản khi vắng mặt. Giờ đã trả xong mối thù, ông ta chứng tỏ mình thông minh, có sức hút và đáng tin.", "status": "final", "note": ""}
 {"key": "events/ChildBranches:149226/Name", "hash": "d13cb0ae4780", "vi": "Bổ nhiệm Phó Vương - Ảo Thuật Gia Mãn Nguyện", "status": "final", "note": ""}
 {"key": "events/ChildBranches:149227/Description", "hash": "246d0bf18adc", "vi": "Bạn sẽ cần người cai quản khi vắng mặt. Giờ bệnh đã khỏi, có lẽ bà ta sẽ cai quản giỏi đến đáng ngại.", "status": "final", "note": ""}
@@ -26,7 +26,7 @@
 {"key": "events/ChildBranches:150022/Name", "hash": "96204f2954ac", "vi": "Sửa tàu", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:183591/Description", "hash": "76184f0a1b77", "vi": "Thủy thủ của bạn hăm hở cuốc bộ khắp nơi, tìm chỗ cho riêng mình. \"Quả rụng ngay khỏi cành, thuyền trưởng ạ!\" một người phấn khởi nói. \"Thế rồi bọn tôi sẽ thành gì nhỉ, Nghị viện của ngài à? Lúc nào tôi cũng nghĩ mình hợp làm nghị sĩ.\"\r\n\r\n\"Nhưng mình sẽ gọi hòn đảo này là gì?\" một người hỏi.", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:183591/Name", "hash": "25251a001d51", "vi": "Một kiểu thiên đường", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:183591/Teaser", "hash": "ccbb229e2343", "vi": "Thủy thủ của bạn hăm hở tìm chỗ cho riêng mình...", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:183591/Teaser", "hash": "ccbb229e2343", "vi": "Thủy thủ của bạn hăm hở cuốc bộ khắp nơi, tìm chỗ cho riêng mình...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:184276/Description", "hash": "3b6e6cdda815", "vi": "Ngày qua ngày, tường thành cao thêm, vườn tược tươm tất hơn, mũ nón càng sang trọng. Chắc thủy thủ vẫn sẽ khạc nhổ ngoài phố, nhưng chẳng bao lâu nữa, biết đâu bạn sẽ <i>có</i> cả một con phố để họ khạc nhổ.", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:184276/Name", "hash": "4c407ee20ff1", "vi": "Cơ Nghiệp lớn mạnh!", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:184276/Teaser", "hash": "70ac5d4d72ad", "vi": "Tường thành cao thêm, vườn tược tươm tất, mũ nón càng sang...", "status": "final", "note": ""}
@@ -35,7 +35,7 @@
 {"key": "events/DefaultEvent:184277/Teaser", "hash": "aec405ac87ce", "vi": "Biết đâu một ngày họ muốn về nhà; cũng có khi đây sẽ là nhà...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:185098/Description", "hash": "f0ab07901d97", "vi": "\"Tôi chưa từng nghĩ có ngày mình sẽ nghỉ hưu ở một nơi thế này. Nhưng nơi đây thật dễ mến, phải không? Cảm ơn thuyền trưởng đã tin tưởng tôi. Tôi sẽ không phụ lòng tin ấy.\"", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:185098/Name", "hash": "50aa065e8cb9", "vi": "\"Thật vinh dự!\"", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:185098/Teaser", "hash": "a63d5a602fcf", "vi": "\"Chưa từng nghĩ mình sẽ nghỉ hưu ở đây...", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:185098/Teaser", "hash": "a63d5a602fcf", "vi": "\"Tôi chưa từng nghĩ có ngày mình sẽ nghỉ hưu ở một nơi thế này...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:185099/Description", "hash": "ba0df012158c", "vi": "\"Thuyền trưởng đã chọn đúng người. Từ nay, tôi sẽ lo liệu mọi việc ở đây cho ra trò. Và... cảm ơn.\"", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:185099/Name", "hash": "7f1b75511364", "vi": "\"Tuyệt vời.\"", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:185099/Teaser", "hash": "0128dc0b3ced", "vi": "\"Thuyền trưởng đã chọn đúng người...", "status": "final", "note": ""}
@@ -59,7 +59,7 @@
 {"key": "events/DefaultEvent:186377/Teaser", "hash": "deaa4724533d", "vi": "Thủy thủ đoàn nằm ườn, phơi mình...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:186378/Description", "hash": "e5d4b4f46233", "vi": "Mảnh đất này thuộc về bạn; con tàu này cũng vậy.", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:186378/Name", "hash": "6312be435709", "vi": "Kết quả thỏa đáng", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:186378/Teaser", "hash": "f513431158ad", "vi": "Mảnh đất này thuộc về bạn; con tàu cũng vậy...", "status": "final", "note": ""}
-{"key": "events/root:183590/Description", "hash": "3706c071e0dc", "vi": "Biết đâu một ngày, vương quốc sẽ là của bạn. [Nâng cấp thuộc địa thành vương quốc sẽ kết thúc trò chơi và đem chiến thắng cho bạn.]", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:186378/Teaser", "hash": "f513431158ad", "vi": "Mảnh đất này thuộc về bạn; con tàu này cũng vậy...", "status": "final", "note": ""}
+{"key": "events/root:183590/Description", "hash": "3706c071e0dc", "vi": "Biết đâu một ngày, vương quốc sẽ là của bạn. [Nâng cấp thuộc địa thành vương quốc sẽ kết thúc hành trình và đem chiến thắng cho bạn.]", "status": "final", "note": ""}
 {"key": "events/root:183590/Name", "hash": "35764aa681f3", "vi": "Thuộc địa của bạn", "status": "final", "note": ""}
 {"key": "events/root:183590/Teaser", "hash": "cb1070ca5d90", "vi": "Một ngày nào đó, biết đâu, vương quốc của bạn...", "status": "final", "note": ""}

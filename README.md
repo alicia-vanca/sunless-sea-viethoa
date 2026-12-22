@@ -114,6 +114,13 @@ Dùng `tools\mod.py verify` để đối chiếu bản cài với bản dựng v
 Bản dựng dùng các mục nội dung `reviewed` và `final` còn khớp câu gốc. Các mục thử trong
 `translations/poc/` nằm ngoài kho dịch chính.
 
+**5. Đóng gói phát hành** sau khi kiểm tra đạt. Lệnh sau tạo `dist\SunlessSea-VietHoa-1.0.zip`, kèm hướng dẫn
+và giấy phép trong [docs/phat-hanh](docs/phat-hanh). Thư mục `dist/` không được commit.
+
+```powershell
+.\.venv\Scripts\python tools\release.py 1.0
+```
+
 ## Cơ chế plugin
 
 | Tệp | Vai trò |

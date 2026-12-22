@@ -26,7 +26,7 @@
 {"key": "events/ChildBranches:132098/Name", "hash": "bfc48eab43c7", "vi": "Vào bóng tối", "status": "final", "note": ""}
 {"key": "events/ChildBranches:146769/Description", "hash": "a041d81f3d51", "vi": "Có lẽ bạn còn đủ tiền dành dụm để gây dựng lại từ đầu. Có lẽ bạn chưa muốn bỏ cuộc. Mượn một tàu hơi nước cổ, thử tìm đường tới London.", "status": "final", "note": ""}
 {"key": "events/ChildBranches:146769/Name", "hash": "2e02623966f9", "vi": "Tiếp tục", "status": "final", "note": ""}
-{"key": "events/ChildBranches:146770/Description", "hash": "54a7657ed480", "vi": "Con Kênh trồi lên Mặt Đất. Có lẽ bạn sẽ chết ở đó. Dù sao, bạn cũng tránh được nỗi nhục. [Việc này sẽ kết thúc trò chơi của bạn.]", "status": "final", "note": ""}
+{"key": "events/ChildBranches:146770/Description", "hash": "54a7657ed480", "vi": "Con Kênh trồi lên Mặt Đất. Có lẽ bạn sẽ chết ở đó. Dù sao, bạn cũng tránh được nỗi nhục. [Việc này sẽ kết thúc hành trình của bạn.]", "status": "final", "note": ""}
 {"key": "events/ChildBranches:146770/Name", "hash": "6b6032c43f08", "vi": "Biến mất", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:148987/Description", "hash": "10f64db250fc", "vi": "Sức hút của Con Mắt như nam châm, như trọng lực, không sao cưỡng lại. Bạn chìm vào cơn mơ màng, háo hức. Được biết đến! Được biết đến! Nhưng tỉnh giấc cứu bạn, lúc này -", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:148987/Name", "hash": "fc3253c5ae66", "vi": "Khó lòng rời đi", "status": "final", "note": ""}
@@ -91,7 +91,7 @@
 {"key": "events/root:147411/Name", "hash": "68846dd75313", "vi": "Ác Mộng tái diễn: Bị dõi theo", "status": "final", "note": ""}
 {"key": "events/root:147411/Teaser", "hash": "0f05b81c2de9", "vi": "Biển sáng trắng như sữa: những vì sao giả đen sì trên nền hắc ín...", "status": "final", "note": ""}
 {"key": "events/root:152176/Description", "hash": "2e3aac46531e", "vi": "Cơn mê sảng vì ánh mặt trời ngày càng mạnh trong bạn. Giấc mơ này cứ trở lại, hết lần này đến lần khác. Một luồng sáng lớn, một kết thúc, một kiểu viên mãn. Bạn khao khát điều gì?", "status": "final", "note": ""}
-{"key": "events/root:152176/Name", "hash": "b809058cea87", "vi": "Cơn Sốt Ánh Mặt Trời", "status": "final", "note": ""}
+{"key": "events/root:152176/Name", "hash": "b809058cea87", "vi": "Cơn sốt ánh mặt trời", "status": "final", "note": ""}
 {"key": "events/root:152176/Teaser", "hash": "976806b2f4e7", "vi": "Cơn mê sảng vì ánh mặt trời ngày càng mạnh...", "status": "final", "note": ""}
 {"key": "events/root:154994/Description", "hash": "358f1d279140", "vi": "Tiếng kèn ai oán, tiếng xe ngựa sơn trắng lạch cạch! Hãn Quốc xem bạn là kẻ không được chào đón. Áo Trắng Viền Vàng đang kéo đến tìm bạn!", "status": "final", "note": ""}
 {"key": "events/root:154994/Name", "hash": "e51b776d72d0", "vi": "Áo Trắng Viền Vàng", "status": "final", "note": ""}
@@ -110,4 +110,4 @@
 {"key": "events/root:155245/Teaser", "hash": "f903911d3d29", "vi": "Gánh nặng vừa trút khỏi vai...", "status": "final", "note": ""}
 {"key": "events/root:181235/Description", "hash": "8d4e6ee6eef8", "vi": "Bạn chật vật lắm mới về đến nơi an toàn. Tàu mất rồi. Thủy thủ đoàn mất tích hoặc bỏ đi. Các sĩ quan vẫn trung thành, nhưng chỉ vừa đủ.", "status": "final", "note": ""}
 {"key": "events/root:181235/Name", "hash": "fa276b6ffac2", "vi": "Thoát hiểm trong gang tấc", "status": "final", "note": ""}
-{"key": "events/root:181235/Teaser", "hash": "dd3249a99199", "vi": "Bạn chỉ vừa trở về an toàn...", "status": "final", "note": ""}
+{"key": "events/root:181235/Teaser", "hash": "dd3249a99199", "vi": "Bạn chật vật lắm mới về đến nơi an toàn...", "status": "final", "note": ""}

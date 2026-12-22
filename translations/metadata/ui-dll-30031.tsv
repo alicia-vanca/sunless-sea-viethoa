@@ -411,10 +411,10 @@ dll/Failbetter.Core.dll:287	ui/cbf0133c0191	internal		Mảnh chẩn đoán khi t
 dll/Failbetter.Core.dll:288	ui/2b12183c6962	internal		Lỗi quy tắc khi tăng mối quan hệ mà không chỉ định đối tượng liên quan.
 dll/Failbetter.Core.dll:289	ui/7b8a76aa71b0	internal		Lỗi quy tắc khi đặt chính xác mức khác không cho thuộc tính quan hệ.
 dll/Failbetter.Core.dll:290	ui/a77e5d2d111b	internal		Lỗi quy tắc cấm dùng cấp số theo tháp cho thuộc tính quan hệ.
-dll/Failbetter.Core.dll:291	ui/63653f63cb76	literal	060006F3	Mảnh mở thông báo yêu cầu mức chỉ số tối đa; tiếp theo là mức và tên chỉ số.
-dll/Failbetter.Core.dll:292	ui/212336f0e6e8	literal	060006F3	Mảnh nối, cho biết mức chỉ số hiện tại trong thông báo yêu cầu.
+dll/Failbetter.Core.dll:291	ui/63653f63cb76	internal		Thông báo yêu cầu chỉ số trong hàm generic không có nơi gọi ở bản 3.0.0.31.
+dll/Failbetter.Core.dll:292	ui/212336f0e6e8	internal		Thông báo yêu cầu chỉ số trong hàm generic không có nơi gọi ở bản 3.0.0.31.
 dll/Failbetter.Core.dll:293	ui/2d14ab97cc3d	keep		GIU-NGUYEN; Dấu ngăn cách các điều kiện chỉ số trong danh sách kết quả; giữ nguyên dấu câu.
-dll/Failbetter.Core.dll:294	ui/d1bd2e04314f	literal	060006F3	Mảnh mở thông báo yêu cầu mức chỉ số tối thiểu; tiếp theo là mức và tên chỉ số.
+dll/Failbetter.Core.dll:294	ui/d1bd2e04314f	internal		Thông báo yêu cầu chỉ số trong hàm generic không có nơi gọi ở bản 3.0.0.31.
 dll/Failbetter.Core.dll:295	ui/8274975d9eb7	internal		Mã tài khoản thanh toán của dịch vụ trực tuyến; chỉ dùng để định tuyến giao dịch.
 dll/Failbetter.Core.dll:296	ui/eeedeaeb2fcd	literal	06000744	Chú giải thử thách giải thích quan hệ giữa mức chỉ số và cơ hội thành công.
 dll/Failbetter.Core.dll:297	ui/1e21e6d0ffa5	keep		Ký hiệu mức trợ giúp chưa xác định; chỉ là dấu hiển thị.
@@ -638,7 +638,7 @@ dll/Sunless.Game.dll:186	ui/e7064f0b80f6	keep		Dấu đóng ngoặc dùng ở nh
 dll/Sunless.Game.dll:187	ui/87880dc6f1aa	literal	06000158	Tiêu đề phần thông tin mở rộng của bảng tàu.
 dll/Sunless.Game.dll:188	ui/83c4af8d2f3a	literal	0600015A	Nhãn nút mở phần thông tin chi tiết của tàu.
 dll/Sunless.Game.dll:189	ui/b0993993dd87	literal	0600015B	Nhãn nút đóng phần thông tin chi tiết của tàu.
-dll/Sunless.Game.dll:190	ui/dc04075740af	literal	0600015C,0600030A,060003BE	Tên chỉ số thân tàu trong bảng thông tin và các ô hiển thị liên quan.
+dll/Sunless.Game.dll:190	ui/dc04075740af	literal	0600015C	Tên chỉ số thân tàu trong bảng thông tin tàu. Hai nơi còn lại tìm đối tượng theo tên này.
 dll/Sunless.Game.dll:191	ui/eca043d0a448	literal	0600015C	Tên thông số sức chứa hàng trong bảng thông tin tàu.
 dll/Sunless.Game.dll:192	ui/69c0b81540bd	literal	0600015C	Tên thông số trọng lượng trong bảng thông tin tàu.
 dll/Sunless.Game.dll:193	ui/30c8a8a1856e	literal	0600015C	Tên thông số chỗ ngủ trong bảng thông tin tàu.
@@ -731,8 +731,8 @@ dll/Sunless.Game.dll:279	ui/d99fb52c5245	literal	060001B1	Tiêu đề và phần
 dll/Sunless.Game.dll:280	ui/ace84fc92bed	literal	060001B6	Tiêu đề xác nhận rời màn đang chơi được tạo trong method này.
 dll/Sunless.Game.dll:281	ui/ac99b4cb8b29	literal	060001B6,060001C7	Câu hỏi xác nhận dùng ở hai luồng thoát; scope hai method tạo hộp thoại.
 dll/Sunless.Game.dll:282	ui/bed66b2a5dc7	internal		Tên cảnh được so sánh hoặc nạp khi trở về màn hình đầu; chỉ là định danh nội bộ.
-dll/Sunless.Game.dll:283	ui/2d1045bf0637	literal	060001B8	Tiêu đề và câu hỏi xác nhận bắt đầu ván mới được truyền vào hộp thoại.
-dll/Sunless.Game.dll:284	ui/410bf23a3f08	literal	060001B8	Tiêu đề và câu hỏi xác nhận bắt đầu ván mới được truyền vào hộp thoại.
+dll/Sunless.Game.dll:283	ui/2d1045bf0637	literal	060001B8	Tiêu đề và câu hỏi xác nhận bắt đầu hành trình mới được truyền vào hộp thoại.
+dll/Sunless.Game.dll:284	ui/410bf23a3f08	literal	060001B8	Tiêu đề và câu hỏi xác nhận bắt đầu hành trình mới được truyền vào hộp thoại.
 dll/Sunless.Game.dll:285	ui/e0a372431167	render		Tiêu đề hộp nhập còn được đối chiếu để bật placeholder đặc biệt; giữ giá trị logic, dịch Text lúc vẽ.
 dll/Sunless.Game.dll:286	ui/ebc5aec0d8bb	literal	060001BD	Mô tả và nhãn nút kích hoạt được truyền trực tiếp khi dựng hộp nhập mã.
 dll/Sunless.Game.dll:287	ui/92ef08325a48	literal	060001BD	Mô tả và nhãn nút kích hoạt được truyền trực tiếp khi dựng hộp nhập mã.
@@ -747,7 +747,7 @@ dll/Sunless.Game.dll:295	ui/c2ea057595ff	literal	060001C7	Tiêu đề xác nhậ
 dll/Sunless.Game.dll:296	ui/c496b98c9afe	internal		Tên nút trong sơ đồ giao diện chính; chỉ dùng để tìm đối tượng.
 dll/Sunless.Game.dll:297	ui/e76d3df59b0e	internal		Tên vùng danh sách dữ liệu lưu cùng các nút chính và xóa; dùng tìm thành phần giao diện.
 dll/Sunless.Game.dll:298	ui/3d77282a22e1	internal		Tên vùng danh sách dữ liệu lưu cùng các nút chính và xóa; dùng tìm thành phần giao diện.
-dll/Sunless.Game.dll:299	ui/61ed0c084d72	internal		Tên phần tử một ô trong danh sách ván đã lưu; không phải nhãn hiển thị.
+dll/Sunless.Game.dll:299	ui/61ed0c084d72	internal		Tên phần tử một ô trong danh sách bản lưu; không phải nhãn hiển thị.
 dll/Sunless.Game.dll:300	ui/71971941d929	internal		Đường dẫn mẫu bảng tùy chọn tài khoản; chỉ dùng nạp bố cục.
 dll/Sunless.Game.dll:301	ui/84c29015de33	internal		Tên ô chữ tài khoản ở các biểu mẫu; giá trị hiển thị được điền từ hồ sơ hoặc dữ liệu nhập.
 dll/Sunless.Game.dll:302	ui/ff53551c7efd	literal	060001DE	Nhãn trạng thái tài khoản được đặt trực tiếp lên Text trong constructor.
@@ -828,7 +828,7 @@ dll/Sunless.Game.dll:377	ui/18f6812f9420	internal		Tên nút, viền và mũi t�
 dll/Sunless.Game.dll:378	ui/ca6bcd4b6f3f	internal		Tên nút, viền và mũi tên trong bảng cũ dùng để tìm đối tượng con; không phải chữ hiển thị.
 dll/Sunless.Game.dll:379	ui/55cfd14c41e5	internal		Tên nút, viền và mũi tên trong bảng cũ dùng để tìm đối tượng con; không phải chữ hiển thị.
 dll/Sunless.Game.dll:380	ui/c5d27b07ce65	internal		Tên nút, viền và mũi tên trong bảng cũ dùng để tìm đối tượng con; không phải chữ hiển thị.
-dll/Sunless.Game.dll:381	ui/ad87109bfff0	literal	0600021E	Nhãn trạng thái ô lựa chọn không có nội dung.
+dll/Sunless.Game.dll:381	ui/ad87109bfff0	internal		Tên tệp ảnh cho ô trống, dùng nạp biểu tượng.
 dll/Sunless.Game.dll:382	ui/612b7c172ee0	internal		Đường dẫn tài nguyên các trang thành tựu và truyện trong sổ; chỉ dùng nạp mẫu giao diện.
 dll/Sunless.Game.dll:383	ui/fb64202b49f9	internal		Đường dẫn tài nguyên các trang thành tựu và truyện trong sổ; chỉ dùng nạp mẫu giao diện.
 dll/Sunless.Game.dll:384	ui/50e19fda0d5b	internal		Đường dẫn tài nguyên các trang thành tựu và truyện trong sổ; chỉ dùng nạp mẫu giao diện.
@@ -838,7 +838,7 @@ dll/Sunless.Game.dll:387	ui/b444d0b7b546	internal		Đường dẫn mẫu truyệ
 dll/Sunless.Game.dll:388	ui/5e4ee0638154	internal		Đường dẫn mẫu truyện, mục và biểu tượng phẩm chất; tên kỹ thuật để nạp bố cục, không hiện ra màn hình.
 dll/Sunless.Game.dll:389	ui/41262eb9b555	internal		Đường dẫn mẫu truyện, mục và biểu tượng phẩm chất; tên kỹ thuật để nạp bố cục, không hiện ra màn hình.
 dll/Sunless.Game.dll:390	ui/f7b18127a7ea	render		Assay ở đây là thao tác xem chi tiết vật phẩm.
-dll/Sunless.Game.dll:391	ui/1d4d43cc6f3a	literal	06000285	Nhãn thao tác dùng vật phẩm và nút thao tác nhanh trên giao diện.
+dll/Sunless.Game.dll:391	ui/1d4d43cc6f3a	render		Tên phím ở bảng gán phím và nhãn thao tác. Mã dùng chuỗi gốc để tra phím.
 dll/Sunless.Game.dll:392	ui/504c2eebb17a	literal	06000234	Mảnh ghép đứng trước số ô vũ khí trong chú giải trang bị.
 dll/Sunless.Game.dll:393	ui/39cbe2099dcc	internal		Đường dẫn mẫu truyện, mục và biểu tượng phẩm chất; tên kỹ thuật để nạp bố cục, không hiện ra màn hình.
 dll/Sunless.Game.dll:394	ui/607f10264c98	literal	0600023C,06000247,06000248,06000251	Thông báo ghi vào nhật ký khi cố đổi trang bị lúc chưa cập cảng.
@@ -981,7 +981,7 @@ dll/Sunless.Game.dll:530	ui/c4b733e24d55	internal		Tên các trang, vùng nhìn,
 dll/Sunless.Game.dll:531	ui/0e141105cc27	internal		Tên các trang, vùng nhìn, nút vứt hàng, Tiếng Vọng và tay nắm kéo trong sổ; chỉ dùng tìm thành phần.
 dll/Sunless.Game.dll:532	ui/617725f18c67	internal		Tên các trang, vùng nhìn, nút vứt hàng, Tiếng Vọng và tay nắm kéo trong sổ; chỉ dùng tìm thành phần.
 dll/Sunless.Game.dll:533	ui/86b4ba2ff945	literal	06000315	Nhãn tab truyện được truyền vào AddTab trong constructor Địa Chí.
-dll/Sunless.Game.dll:534	ui/3bd32832287a	literal	06000315,0600032D,0600032E	Nhãn tab Địa Chí và tiền tố dòng khoang hàng; dòng sau ghép số lượng rồi đặt lên Text. Bỏ constructor tra cứu prefab.
+dll/Sunless.Game.dll:534	ui/3bd32832287a	literal	06000315,0600032E	Nhãn tab Địa Chí và tiền tố dòng khoang hàng. Hộp vứt hàng tìm đối tượng theo tên này.
 dll/Sunless.Game.dll:535	ui/8a79da01ad3b	literal	06000315	Nhãn tab sĩ quan được truyền vào AddTab trong constructor Địa Chí.
 dll/Sunless.Game.dll:536	ui/ac06f6562031	literal	06000315	Nhãn tab cửa hàng được truyền vào AddTab trong constructor Địa Chí.
 dll/Sunless.Game.dll:537	ui/3c297faa7d6a	literal	06000315	Nhãn tab xưởng tàu được truyền vào AddTab trong constructor Địa Chí.
@@ -996,7 +996,7 @@ dll/Sunless.Game.dll:545	ui/ad23019e7897	literal	0600032B	Mô tả tiền tệ �
 dll/Sunless.Game.dll:546	ui/4f9be057f0ea	internal		Tên child của vùng nội dung trong hộp bỏ hàng; dùng khi lấy component của hai khung.
 dll/Sunless.Game.dll:547	ui/488638572053	internal		Tên vùng chứa hàng hóa trong prefab hộp bỏ hàng; đây là khóa FindDescendant.
 dll/Sunless.Game.dll:548	ui/28ed3a797da3	keep		Dấu mở ngoặc xuất hiện trong chú giải phím bỏ hàng, thông báo chỉ số, sức chứa và tên thương nhân; giữ nguyên ký hiệu.
-dll/Sunless.Game.dll:549	ui/9604a134561d	literal	0600032D,06000342,06000343	Đồng bộ với thao tác xếp lô 10.
+dll/Sunless.Game.dll:549	ui/9604a134561d	render		Tên phím ở bảng gán phím. Mã dùng chuỗi gốc để tra phím.
 dll/Sunless.Game.dll:550	ui/3fe9dddf02e9	literal	0600032D	Mảnh chú giải có khoảng trắng đầu, nối tên lệnh với gợi ý thao tác theo lô mười.
 dll/Sunless.Game.dll:551	ui/bcb406284529	internal		Đường dẫn mẫu cửa sổ vứt hàng; chỉ dùng nạp bố cục.
 dll/Sunless.Game.dll:552	ui/92af73bb0579	internal		Đường dẫn mẫu thẻ trong sổ; chỉ dùng nạp bố cục.

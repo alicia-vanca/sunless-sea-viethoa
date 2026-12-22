@@ -7,7 +7,7 @@
 {"key": "events/ChildBranches:124098/Description", "hash": "f74aac4440e7", "vi": "Polythreme có tin gì?", "status": "final", "note": ""}
 {"key": "events/ChildBranches:124098/Name", "hash": "303a1dbc9dcc", "vi": "Thu thập tin tình báo", "status": "final", "note": ""}
 {"key": "events/ChildBranches:124099/Description", "hash": "abf3d7fda481", "vi": "Uống thứ bia than khóc trong những chiếc cốc sụt sùi. Nếu bạn thích thú vui kiểu ấy. [Giảm Kinh Hãi ở Polythreme khá tốn kém.]", "status": "final", "note": ""}
-{"key": "events/ChildBranches:124099/Name", "hash": "9a1cdbe24802", "vi": "Lên Bờ Nghỉ Ngơi!", "status": "final", "note": ""}
+{"key": "events/ChildBranches:124099/Name", "hash": "9a1cdbe24802", "vi": "Lên bờ nghỉ ngơi!", "status": "final", "note": ""}
 {"key": "events/ChildBranches:130493/Description", "hash": "62493d7aba0e", "vi": "Đầu mối của bạn đợi ở quán Con Mắt Huýt Sáo: một đống xa tanh cáu bẩn có đeo mặt nạ. Trong quán tối mờ, nhưng số găng tay trên người nó xem chừng nhiều hơn lẽ thường.", "status": "final", "note": ""}
 {"key": "events/ChildBranches:130493/Name", "hash": "f0114dc7468f", "vi": "Một quần thể làm đầu mối", "status": "final", "note": ""}
 {"key": "events/ChildBranches:131049/Description", "hash": "10c1367bea25", "vi": "Một ngôi đền lớn đã bị thương. Nó sẽ hấp hối hàng năm trời. Nó rên rỉ, run rẩy, còn Người Đất Sét thì lánh xa vì vừa sợ vừa kính. Nhưng bạn lại gặp một người trong số họ ở gian phòng tan hoang nơi từng đặt bàn thờ...", "status": "final", "note": ""}
@@ -175,7 +175,7 @@
 {"key": "events/DefaultEvent:182215/Teaser", "hash": "a961415a38a2", "vi": "Thế lực ở Lâu Đài Kẻ Ăn Vua chứng giám - bạn lập ước với Ấn Chú...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:182524/Description", "hash": "7b764e74d42e", "vi": "Đặt nhan đề ấy cho một bản báo cáo chính thức thì chẳng hợp lắm, nhỉ? Thử tìm câu nào khách quan hơn đôi chút xem.", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:182524/Name", "hash": "221231733dfe", "vi": "\"Mọi thứ đều khủng khiếp.\"", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:182524/Teaser", "hash": "df031a3e05e4", "vi": "Nhan đề ấy chẳng hợp với một bản báo cáo chính thức, nhỉ?", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:182524/Teaser", "hash": "df031a3e05e4", "vi": "Đặt nhan đề ấy cho một bản báo cáo chính thức thì chẳng hợp lắm, nhỉ?", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:187659/Description", "hash": "67f8eaca5083", "vi": "Tên Bốc Cháy được thêu bằng lửa ngang trời đen kịt. Kẻ Lưu Vong quỳ sụp xuống. Đám thủy thủ lập tức quỳ theo. Tên bạn bỏng rẫy, bật ra khỏi cổ họng. Những vết sẹo ấy sẽ theo bạn mãi mãi.", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:187659/Name", "hash": "51def848866b", "vi": "Bảy chữ cái", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:187659/Teaser", "hash": "0cddd8ee89b1", "vi": "Tên Bốc Cháy được thêu bằng lửa ngang trời đen kịt...", "status": "final", "note": ""}

@@ -47,8 +47,14 @@ def build_display(game, out):
     ui_catalog.verify_baseline(ui_catalog.BASELINE, sources, store)
     ui_catalog.compile_catalog(sources, store)
     rows, _ = ui_catalog.compile_scoped_catalog(sources, store, paths, allow_unscoped=True)
-    dynamic = ui_catalog.compile_dll_catalog(sources, store, ui_catalog.read_dll_sites())
+    sites = ui_catalog.read_dll_sites()
+    ui_catalog.verify_patch_targets(game, sites, sources)
+    dynamic = ui_catalog.compile_dll_catalog(sources, store, sites)
     rows.extend(dynamic)
+    # Bảng tên hiển thị đè đúng phạm vi đã nêu, ví dụ nhãn tab cần bản ngắn.
+    table = {(scope, src): vi for scope, src, vi in rows}
+    table.update(ui_catalog.read_shown_names())
+    rows = [(scope, src, vi) for (scope, src), vi in table.items()]
     ui_catalog.write_scoped_catalog(out, rows)
     print(f"Giao diện: {len(rows)} quy tắc, trong đó {len(dynamic)} quy tắc cho chữ tạo từ mã.")
 

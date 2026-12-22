@@ -201,7 +201,7 @@
 {"key": "events/DefaultEvent:144823/Teaser", "hash": "d27f03eff8bd", "vi": "\"Hãy ghé một cảng, chúng tôi sẽ cần Báo Cáo Cảng...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:144834/Name", "hash": "068c22e66ec2", "vi": "Đã nộp báo cáo!", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:144835/Name", "hash": "0b6c4206eec6", "vi": "Đã nộp!", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:145171/Description", "hash": "0d3bfb61ac47", "vi": "Ông ta soi tấm hải đồ thật kỹ qua kính lúp. (Bạn để ý thấy ông ta không tháo cặp kính đen.) \"Đủ chuẩn,\" ông ta nhận xét. \"Áp dụng lệ phí như thường.\"", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:145171/Description", "hash": "0d3bfb61ac47", "vi": "Ông ta soi tấm hải đồ thật kỹ qua kính lúp. (Bạn để ý thấy ông ta không tháo cặp kính đen.) \"Đủ chuẩn,\" ông ta nhận xét. \"Thù lao vẫn như thường lệ.\"", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:145171/Name", "hash": "f1406c5de205", "vi": "Một cuộc giám định cẩn thận", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:145171/Teaser", "hash": "5b9f731641d5", "vi": "Ông ta soi tấm hải đồ thật kỹ qua kính lúp...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:149327/Description", "hash": "2d6b3d2a1f17", "vi": "\"Tôi chỉ hiểu được phân nửa những thứ này là cùng. Nhưng thú vị đấy: thú vị thật. Nếu Địa Ngục cứ chia rẽ, tất cả chúng ta đều có lợi, mà chút lợi nhỏ nào cũng đáng kể. Hẳn thuyền trưởng đã liều lắm mới mang được thứ này về. Hãy để chúng tôi tỏ lòng cảm kích.\"", "status": "final", "note": ""}
@@ -401,4 +401,4 @@
 {"key": "events/root:173031/Teaser", "hash": "ab60ec985aa8", "vi": "Mừng thuyền trưởng trở lại...", "status": "final", "note": ""}
 {"key": "events/root:260635/Description", "hash": "e9a6cf3faa0a", "vi": "Nhà Ngoại Giao được nêu tên như một ứng viên có thể thay Bourdain.", "status": "final", "note": ""}
 {"key": "events/root:260635/Name", "hash": "bcbe85c43440", "vi": "Hoài Bão: Nhà Ngoại Giao Phàm Ăn?", "status": "final", "note": ""}
-{"key": "events/root:260635/Teaser", "hash": "1324869444ff", "vi": "Họ được nêu tên là ứng viên tiềm năng thay thế Bourdain...", "status": "final", "note": ""}
+{"key": "events/root:260635/Teaser", "hash": "1324869444ff", "vi": "Nhà Ngoại Giao được nêu tên như một ứng viên có thể thay Bourdain...", "status": "final", "note": ""}

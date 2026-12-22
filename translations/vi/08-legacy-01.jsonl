@@ -17,40 +17,40 @@
 {"key": "events/ChildBranches:147412/Description", "hash": "e49e4eee8506", "vi": "Mê Cung không bán các mẫu vật trưng bày. Nhưng có thể mua chuộc vài người trông coi.", "status": "final", "note": ""}
 {"key": "events/ChildBranches:147412/Name", "hash": "6f6b3584e61a", "vi": "Mua một Mẫu Vật Sống từ Mê Cung", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:143356/Description", "hash": "8228b3e6aaeb", "vi": "\"Không, [q:Danh Xưng], ở Mê Cung này chúng tôi không dùng cách gọi của thủy thủ. Ngoài biển, [q:Danh Xưng], người ta có thể gọi là 'H____t của Neptune', nhưng ở đây, chúng tôi giữ ý tứ. Tiền công đây, [q:Danh Xưng]. Nếu tìm được con khác, cứ quay lại.\"", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:143356/Name", "hash": "066252bc71e7", "vi": "Phần Thưởng cho Lễ Độ", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:143356/Name", "hash": "066252bc71e7", "vi": "Phần thưởng cho lễ độ", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:143356/Teaser", "hash": "50efcc413b38", "vi": "\"Không, [q:Danh Xưng], ở Mê Cung chẳng dùng cách gọi của thủy thủ...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:143395/Description", "hash": "1fcd109462d0", "vi": "\"NGÀY ĐẦU NĂM, 189- : Trợ tá người quản kho, đã thành niên, ký tên gia nhập theo lời giới thiệu của người giám hộ hợp pháp. Đối xử bình đẳng.\" [Bạn có một Hậu Duệ. Khi bạn qua đời, thế hệ kế tiếp có thể tiếp nối ngọn đuốc. Trong lúc ấy, con vẫn sống ở nhà... có lẽ vậy.]", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:143395/Name", "hash": "d5ecb5230488", "vi": "Mọi Việc Đều Ổn... Tạm Thời", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:143395/Name", "hash": "d5ecb5230488", "vi": "Mọi việc đều ổn... Tạm thời", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:143395/Teaser", "hash": "3cafdf8e6470", "vi": "\"NGÀY ĐẦU NĂM, 189- : Trợ tá người quản kho đủ tuổi...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:143396/Description", "hash": "2e41056bb85d", "vi": "Con bạn chăm chú nghe từng lời; ngoan ngoãn gật đầu; rồi bỏ trốn trong đêm và đăng ký theo một chiến thuyền phun lửa của Cộng Hòa Sắt vừa ghé qua. Bạn sẽ chẳng bao giờ gặp lại con. Nhưng biết đâu sau khi bạn mất, con vẫn sẽ nhớ đến bạn...", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:143396/Name", "hash": "e117b7985c79", "vi": "Dư Vị của Muối", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:143396/Name", "hash": "e117b7985c79", "vi": "Dư vị của Muối", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:143396/Teaser", "hash": "c0bbae4814f3", "vi": "Con bạn gật đầu, rồi bỏ trốn lên tàu Cộng Hòa Sắt...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:168135/Description", "hash": "74c33a26b55b", "vi": "Bộ Thuần Phong Mỹ Tục, cơ quan canh chừng những điều huyền bí, đã mặc sức kiểm duyệt cuốn sách. Dẫu vậy, vài mảnh tri thức băng giá vẫn còn sót lại.... nỗi kinh hoàng nơi Hoang Vực giữa các vì sao. Nền chính trị phi nhân tính của trời cao. Những đòi hỏi bất di bất dịch của Trình Tự và Sợi Xích. Giờ đây, bạn đã biết đôi điều về những quy luật vô hình nâng đỡ thế giới này.", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:168135/Teaser", "hash": "8a8c2e37f1a4", "vi": "Bộ Thuần Phong Mỹ Tục đã kiểm duyệt cuốn sách...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:169761/Description", "hash": "b254f01339ec", "vi": "Những mảnh còn sót lại nói về Hoang Vực giữa các vì sao. Nền chính trị phi nhân tính của trời cao. Những 'Phán Quan' bạn từng đọc đến - đó chính là những gì chúng ta gọi là các vì sao. Họ sắp đặt Vũ Trụ theo Trình Tự của mình. Họ bảo đảm sự tỉnh táo, tính nhất quán và sự hữu tử bằng Sợi Xích Vĩ Đại của Cõi Hữu Sinh. Còn ở dưới này, trong đêm dưới lòng đất - đây là tự do, điên loạn, kinh hoàng, lạc thú...", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:169761/Teaser", "hash": "78e0af3bcfba", "vi": "Những mảnh còn lại nói về Hoang Vực giữa các vì sao...", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:169761/Teaser", "hash": "78e0af3bcfba", "vi": "Những mảnh còn sót lại nói về Hoang Vực giữa các vì sao...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:169763/Description", "hash": "43d9e91d7f48", "vi": "Nước đi; hệ quả; hiểm nguy; di vật. Chết trên Unterzee chẳng dễ dàng, nhưng giờ bạn đã biết về cái chết nhiều hơn cả mong đợi.", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:169763/Teaser", "hash": "3f329ebcb85d", "vi": "Nước đi; hệ quả; hiểm nguy; di vật...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:169764/Description", "hash": "2a9ea3cbb58b", "vi": "Ừm. Phải. Ái. Ừm. Trời ạ. Chà, hắn đáng đời. Lạy Chúa. Lạy Chúa. Hừm. Thật sao? <i>Chà</i>.", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:169764/Teaser", "hash": "8494085c4a1b", "vi": "Ừm...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:182158/Description", "hash": "7ae0411b1fba", "vi": "\"Chúng tôi cần một thứ như vậy cho các bể ở tầng hai. Chúng tôi sẽ làm một tấm biển nhỏ ghi tên ngài.\"", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:182158/Name", "hash": "0d102a9857f1", "vi": "\"Rất vừa ý.\"", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:182158/Teaser", "hash": "8334d4896647", "vi": "\"Tầng hai cần một thứ như vậy cho các bể nuôi...", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:182158/Teaser", "hash": "8334d4896647", "vi": "\"Chúng tôi cần một thứ như vậy cho các bể ở tầng hai...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:182159/Description", "hash": "b61dec2dd144", "vi": "\"Nếu có ai hỏi, cứ bảo nó chết vì ăn phải một con sâu phạm pháp.\"", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:182159/Name", "hash": "1d0c11e9fd91", "vi": "\"Mau lên!\"", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:182159/Teaser", "hash": "facc9c289fcd", "vi": "\"Nếu có ai hỏi, cứ bảo nó chết vì ăn phải sâu phạm pháp...", "status": "final", "note": ""}
 {"key": "events/SuccessEvent:174454/Description", "hash": "c69d3f7abe0f", "vi": "Bạn tô vẽ nỗi kinh hoàng của những con sóng đói khát bằng sắc máu. Cuối cùng, lòng nhiệt thành của con bạn cũng nguội bớt. Ít nhất lúc này, con sẽ tránh xa biển... Bạn thấy nhẹ lòng.", "status": "final", "note": ""}
-{"key": "events/SuccessEvent:174454/Name", "hash": "69a5fc46154d", "vi": "Sự Chấp Thuận Bất Đắc Dĩ", "status": "final", "note": ""}
-{"key": "events/SuccessEvent:174454/Teaser", "hash": "5af075ba4b1d", "vi": "Bạn vẽ nỗi kinh hoàng của sóng đói bằng sắc máu...", "status": "final", "note": ""}
+{"key": "events/SuccessEvent:174454/Name", "hash": "69a5fc46154d", "vi": "Sự chấp thuận bất đắc dĩ", "status": "final", "note": ""}
+{"key": "events/SuccessEvent:174454/Teaser", "hash": "5af075ba4b1d", "vi": "Bạn tô vẽ nỗi kinh hoàng của những con sóng đói khát bằng sắc máu...", "status": "final", "note": ""}
 {"key": "events/root:143355/Description", "hash": "8b0be315a6ca", "vi": "...đang mở cửa dưới sự bảo trợ của HỘI ĐỘNG VẬT HỌC LONDON cho KHÁCH THAM QUAN THẬN TRỌNG, vì MỤC ĐÍCH GIÁO DỤC. Tại đây, quý khách có thể thấy LŨ KHỈ QUỶ của MANDELAY XA XÔI. THỨ TRONG GƯƠNG. LŨ CON CỦA CANTIGASTER. CON RẮN HANG ĐỘNG KHỔNG LỒ. KẺ CƯ NGỤ TRONG BẦY SÓI. QUỶ QUÁI LAI. LƯU Ý: BAN QUẢN LÝ KHUYẾN CÁO quý khách thu xếp ra về TỪ SỚM, TRƯỚC GIỜ ĐÓNG CỬA.", "status": "final", "note": ""}
 {"key": "events/root:143355/Name", "hash": "42cb92a9591e", "vi": "Mê Cung Hổ", "status": "final", "note": ""}
 {"key": "events/root:143355/Teaser", "hash": "6eae3a5b062c", "vi": "...", "status": "final", "note": ""}
 {"key": "events/root:143394/Description", "hash": "477e34c0a73d", "vi": "Con bạn muốn gia nhập thủy thủ đoàn một con tàu. Sớm vậy sao? Thời gian trôi mau - mau nhất là trên Unterzee. Bạn đã lênh đênh ngoài biển bao năm rồi? Đừng hỏi. Ngoài kia trong bóng tối, thời gian lặng lẽ giở trò.", "status": "final", "note": ""}
-{"key": "events/root:143394/Name", "hash": "b4573f5f3fe6", "vi": "\"Tôi muốn ra khơi.\"", "status": "final", "note": ""}
+{"key": "events/root:143394/Name", "hash": "b4573f5f3fe6", "vi": "\"Con muốn ra khơi.\"", "status": "final", "note": ""}
 {"key": "events/root:143394/Teaser", "hash": "6658ee9904dc", "vi": "Con bạn muốn gia nhập thủy thủ đoàn...", "status": "final", "note": ""}
 {"key": "events/root:168134/Description", "hash": "a3ae94c43f6d", "vi": "Cuốn sách đến với bạn trong đêm; bằng cách nào thì mãi chẳng ai rõ. Nó đã bị kiểm duyệt không thương tiếc, nhưng vài chi tiết vẫn còn sót lại...", "status": "final", "note": ""}
 {"key": "events/root:168134/Name", "hash": "7a894fa73655", "vi": "Cổ Thư Chân Trời", "status": "final", "note": ""}
-{"key": "events/root:168134/Teaser", "hash": "a91a050acf0b", "vi": "Nó đến với bạn trong đêm; bằng cách nào thì chẳng ai rõ...", "status": "final", "note": ""}
+{"key": "events/root:168134/Teaser", "hash": "a91a050acf0b", "vi": "Cuốn sách đến với bạn trong đêm; bằng cách nào thì mãi chẳng ai rõ...", "status": "final", "note": ""}
 {"key": "events/root:169762/Description", "hash": "760e7a4c9933", "vi": "Một thuyền trưởng đời trước từng có cuốn sách kinh khủng này. Ở đâu ư, bạn sẽ chẳng bao giờ biết. Như vậy tốt hơn.", "status": "final", "note": ""}
 {"key": "events/root:169762/Name", "hash": "8f8c3416e171", "vi": "Đọc Sách Nghề Đoạt Mạng", "status": "final", "note": ""}
 {"key": "events/root:169762/Teaser", "hash": "296d48192cbd", "vi": "Một thuyền trưởng đời trước từng có cuốn sách kinh khủng này...", "status": "final", "note": ""}

@@ -25,11 +25,11 @@
 {"key": "events/ChildBranches:139124/Description", "hash": "ab7d0ef0f41d", "vi": "Có lẽ chọn mặt nạ còn tùy nhiều điều ngoài chuyện đẹp xấu.", "status": "final", "note": ""}
 {"key": "events/ChildBranches:139124/Name", "hash": "ac7ef08afe4a", "vi": "Hỏi ý nghĩa của những chiếc mặt nạ", "status": "final", "note": ""}
 {"key": "events/ChildBranches:139125/Description", "hash": "3ecf2fc5c720", "vi": "Trông thật kỳ lạ.", "status": "final", "note": ""}
-{"key": "events/ChildBranches:139125/Name", "hash": "064cf1f723c1", "vi": "Chọn Mặt Nạ Ếch", "status": "final", "note": ""}
+{"key": "events/ChildBranches:139125/Name", "hash": "064cf1f723c1", "vi": "Chọn mặt nạ Ếch", "status": "final", "note": ""}
 {"key": "events/ChildBranches:139126/Description", "hash": "bc94f822bb4a", "vi": "Trông thật háu ăn.", "status": "final", "note": ""}
-{"key": "events/ChildBranches:139126/Name", "hash": "9267de4a4120", "vi": "Chọn Mặt Nạ Châu Chấu", "status": "final", "note": ""}
+{"key": "events/ChildBranches:139126/Name", "hash": "9267de4a4120", "vi": "Chọn mặt nạ Châu Chấu", "status": "final", "note": ""}
 {"key": "events/ChildBranches:139127/Description", "hash": "7fbdb21baee7", "vi": "Trông thật đáng sợ.", "status": "final", "note": ""}
-{"key": "events/ChildBranches:139127/Name", "hash": "f9d17fc7e061", "vi": "Chọn Mặt Nạ Dơi", "status": "final", "note": ""}
+{"key": "events/ChildBranches:139127/Name", "hash": "f9d17fc7e061", "vi": "Chọn mặt nạ Dơi", "status": "final", "note": ""}
 {"key": "events/ChildBranches:139128/Description", "hash": "8c15288d6f07", "vi": "Nhìn quanh thì chẳng thấy dùng được vào việc gì cả.", "status": "final", "note": ""}
 {"key": "events/ChildBranches:139128/Name", "hash": "6ac9a85b958b", "vi": "Hỏi căn phòng này dùng làm gì", "status": "final", "note": ""}
 {"key": "events/ChildBranches:139129/Description", "hash": "958414fa763c", "vi": "Ếch thích hồ nước, phải không?", "status": "final", "note": ""}
@@ -161,7 +161,7 @@
 {"key": "events/DefaultEvent:169394/Teaser", "hash": "94b4c9048cdd", "vi": "Những ký hiệu ấy là những hình vẽ tí hon. Cứ nhìn mãi...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:169395/Description", "hash": "732cffcdfc7e", "vi": "Bạn vừa cất lời, Bướm Đêm Mặt Trăng đã nhìn quanh. Mấy mặt nạ khác cũng nghe thấy rồi. \"Ngươi là giống gì thế, Dơi à?\"\r\n\r\nCó vẻ Châu Chấu chẳng được nói những lời ấy, chẳng được nghĩ những điều ấy. Phận sự của bạn là ham muốn và chiếm lấy. Không được để ý. Không được trầm trồ. Không được vui mừng, thán phục hay khiếp sợ.\r\n\r\nVài giờ sau, bạn trở về bến tàu, quần áo chẳng còn được mấy manh. Mất Mặt Nạ Châu Chấu rồi, mất luôn cả cái sắc óng ánh lạ kỳ mà nó từng phủ lên khắp thế gian. Sắc ấy bạn sẽ còn nhớ mãi.", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:169395/Name", "hash": "ee804a9a9b85", "vi": "Đâu đến lượt ngươi", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:169395/Teaser", "hash": "298545314f0f", "vi": "Bướm Đêm Mặt Trăng nhìn quanh khi bạn nói...", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:169395/Teaser", "hash": "298545314f0f", "vi": "Bạn vừa cất lời, Bướm Đêm Mặt Trăng đã nhìn quanh...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:169400/Description", "hash": "3dbad97c4199", "vi": "Bạn chưa kịp nhặt được bao nhiêu. Bướm Đêm Mặt Trăng quả quyết bạn đang giở trò đúc tiền giả bí hiểm nào đó, hoặc đang dò la bí mật nghề đúc tiền.\r\n\r\nNó đợi bạn đi thám thính. Rồi đợi bạn bị phạt vì đã đi thám thính. Số phận của Dơi là thế.\r\n\r\nTrở về bến tàu, mình đầy sẹo, mặt nạ cũng mất.", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:169400/Name", "hash": "c75428e992f6", "vi": "Việc này hợp với Châu Chấu hơn", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:169400/Teaser", "hash": "1efc334f015d", "vi": "Bạn chưa kịp nhặt được bao nhiêu...", "status": "final", "note": ""}
@@ -180,9 +180,9 @@
 {"key": "events/root:168622/Description", "hash": "ebd008e0a242", "vi": "Cuối cùng đường hầm cũng mở rộng. Bạn cùng những người dự lễ tản ra trong một khoảng trống mênh mông.\r\n\r\nMột giọng nói cất lên trong bóng tối, đọc lời mở lễ: \"Năm mới đã sang, chúng ta tề tựu dưới Mặt Nạ Duy Nhất của Tuế Nguyệt Đơm Hoa. Mặt Người ngước về phía chư thần.\r\n\r\n\"Có mặt nạ của Người che chở, ta được phép bỏ mặt nạ mình. Có kịch bản của Người che chở, ta được phép nói những lời ngoài vai diễn.\"\r\n\r\nĐây đó có tiếng người lần mò tháo dây, gỡ nút. Bỏ mặt nạ ra, bạn thấy ngay cả mặt mình cũng khác.", "status": "final", "note": ""}
 {"key": "events/root:168622/Name", "hash": "04aa34c2db6b", "vi": "Sâu bên trong", "status": "final", "note": ""}
 {"key": "events/root:168622/Teaser", "hash": "f4b48fb484fc", "vi": "Cuối cùng đường hầm cũng mở rộng...", "status": "final", "note": ""}
-{"key": "events/root:168628/Description", "hash": "d4e829486ad8", "vi": "Giờ giãi bày sắp hết. Còn việc gì cần làm thì làm ngay đi.", "status": "final", "note": ""}
+{"key": "events/root:168628/Description", "hash": "d4e829486ad8", "vi": "Giờ giãi bày tâm sự đã sắp tàn. Nếu còn việc gì cần làm, thì bây giờ chính là lúc.", "status": "final", "note": ""}
 {"key": "events/root:168628/Name", "hash": "876ee3a02c83", "vi": "Lễ tàn", "status": "final", "note": ""}
-{"key": "events/root:168628/Teaser", "hash": "badfb20371a2", "vi": "Giờ giãi bày sắp hết...", "status": "final", "note": ""}
+{"key": "events/root:168628/Teaser", "hash": "badfb20371a2", "vi": "Giờ giãi bày tâm sự đã sắp tàn...", "status": "final", "note": ""}
 {"key": "events/root:168633/Description", "hash": "a5656c54d373", "vi": "Mặt nạ đủ hình thù, màu sắc đang chờ sẵn.", "status": "final", "note": ""}
 {"key": "events/root:168633/Name", "hash": "d6584eeb7e99", "vi": "Chọn mặt nạ", "status": "final", "note": ""}
 {"key": "events/root:168633/Teaser", "hash": "339dfb25a063", "vi": "Mặt nạ đủ hình thù, màu sắc đang chờ sẵn...", "status": "final", "note": ""}

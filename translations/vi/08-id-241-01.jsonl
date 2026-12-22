@@ -31,13 +31,13 @@
 {"key": "events/DefaultEvent:241421/Teaser", "hash": "7e79506be5e9", "vi": "Họ chẳng buồn đáp lời...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:241422/Description", "hash": "cd9c468b898d", "vi": "Một khi nến tắt, chẳng còn nhớ nổi đường đi. Bạn loạng choạng trong bóng tối gần như vô tận. Cuối cùng, ánh sáng le lói phía xa, và mùi xác thối trong ngôi nhà mồ hình động mạch chủ của Gant Pole bỗng trở nên dễ chịu.", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:241422/Name", "hash": "db0e98adb6da", "vi": "Lạc lối, lạc lối, lạc đến ba lần.", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:241422/Teaser", "hash": "a30daca6bbba", "vi": "Khi nến tắt, chẳng còn nhớ nổi đường đi...", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:241422/Teaser", "hash": "a30daca6bbba", "vi": "Một khi nến tắt, chẳng còn nhớ nổi đường đi...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:241426/Description", "hash": "5f11fbea4e8a", "vi": "[q:Gant Pole: Lạc trong Bóng Tối]", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:241426/Name", "hash": "40f5a21cc159", "vi": "Đường hầm bất tận", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:241426/Teaser", "hash": "5f11fbea4e8a", "vi": "[q:Gant Pole: Lạc trong Bóng Tối]", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:241429/Description", "hash": "b1606238d177", "vi": "Bạn cởi quần áo, bước xuống hồ cạn. Mặt hồ ánh bạc như thủy ngân, nhưng đó chỉ là trò đánh lừa của bóng tối. Giờ đã ở giữa họ, những Lão Thủy Thủ còn tỉnh táo hơn cũng chịu nhìn nhận sự hiện diện của bạn. Bạn trẻ hơn cả người nhanh nhẹn nhất trong số họ đến vài chục tuổi, nhưng Tiếng Gọi chẳng phân biệt tuổi tác.", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:241429/Name", "hash": "2d3698fa774c", "vi": "Được đón nhận", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:241429/Teaser", "hash": "384208e86834", "vi": "Bạn cởi đồ, bước xuống hồ cạn...", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:241429/Teaser", "hash": "384208e86834", "vi": "Bạn cởi quần áo, bước xuống hồ cạn...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:241430/Description", "hash": "a492eaeba1a5", "vi": "Bạn mò dưới hồ. Vài hòn đá chẳng đáng giá. Mấy mảnh giẻ bỏ đi. À. Vật này dùng được. Một chiếc vỏ sò thấm đẫm sắc gant đến nỗi dưới ánh sáng gần như chẳng thể nhìn thấy.", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:241430/Name", "hash": "f849d266de2d", "vi": "Màu sắc vắng bóng, hình hài hiện ra", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:241430/Teaser", "hash": "6574b4989faa", "vi": "Bạn mò dưới hồ...", "status": "final", "note": ""}
@@ -49,7 +49,7 @@
 {"key": "events/DefaultEvent:241432/Teaser", "hash": "7c022b48e51e", "vi": "Bạn bước về phía mê cung tâm thất, giờ quen thuộc như lòng bàn tay...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:241435/Description", "hash": "b1b251dd4f68", "vi": "Bạn kể những tin mới nhất cho đám thủy thủ còn chịu lắng nghe. Mất một lúc. Hầu hết câu chuyện đều cần dẫn dắt lâu hơn bạn tưởng. \"London ư? London xảy ra chuyện gì?\" một người thì thầm. Sức hút của Gant Pole rất mạnh. Với nhiều người, mọi chuyện bắt đầu trên Mặt Đất, từ lâu trước khi Kênh Cumaean khiến chuyến đi xuống Cõi Ngầm trở nên thuận tiện, hay thậm chí có vẻ khả thi. Vậy mà họ vẫn tìm được đường đến đây. Mọi quái thú già nua trên mọi vùng biển đều biết nơi để chết.", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:241435/Name", "hash": "7dd0c2a4542e", "vi": "Chuyện kể từ trên kia", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:241435/Teaser", "hash": "79c37ece0376", "vi": "Bạn kể tin mới nhất cho những thủy thủ còn chịu lắng nghe...", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:241435/Teaser", "hash": "79c37ece0376", "vi": "Bạn kể những tin mới nhất cho đám thủy thủ còn chịu lắng nghe...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:241436/Description", "hash": "218b2b348ce7", "vi": "Bạn nhắm mắt, chìm sâu hơn vào hồ, để nước tràn qua tai, át hết mọi âm thanh và xao nhãng. Nhịp tim chậm dần. Một đời mỏi mệt kéo sụp mi mắt, rồi chẳng bao lâu, chỉ còn bóng tối với dư vị bạc nơi đầu lưỡi.\r\n\r\nMột lúc sau, bạn tỉnh dậy ở một tâm thất chưa từng được khám phá, cách xa Lão Thủy Thủ. Nhiều giờ sau. Có lẽ là nhiều ngày. Không khí lạnh của Gant Pole khiến da trần bạn gai lên. Đầu ngón tay bỏng rát. Chữ viết tay lấp lánh trong bóng tối, nhưng không phải dòng nào cũng đọc được. Một câu chuyện về Trái Tim bị giật khỏi chủ nhân. Nỗi u sầu vẫy gọi những người đã kể xong chuyện đời mình, rồi đưa họ đến hồi kết.", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:241436/Name", "hash": "2c0b04c006fe", "vi": "Câu chuyện vẫn còn dang dở", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:241436/Teaser", "hash": "c733856983e9", "vi": "Bạn nhắm mắt, chìm vào hồ, để nước tràn qua tai, át mọi âm thanh...", "status": "final", "note": ""}
@@ -64,7 +64,7 @@
 {"key": "events/DefaultEvent:241440/Teaser", "hash": "cd9b783b10b8", "vi": "Cơn đói...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:241441/Description", "hash": "36c4f1023547", "vi": "Lời nhờ vả đầy day dứt của người trẻ nhất trong số Lão Thủy Thủ. \"Trong đầu thằng bé tội nghiệp toàn những chuyện phiêu lưu. Tóc máu còn chưa khô mà nó đã dám đến Gaider's Mourn tìm vận may. Tin cuối cùng tôi nghe được là nó đã bỏ đi, xin làm phụ việc trên tàu của một thuyền trưởng Hãn Quốc nào đó. Nhờ thuyền trưởng xem giúp nó có khỏe không nhé?\"", "status": "final", "note": "XUNG-HO: Lão Thủy Thủ trẻ nhất tự xưng tôi, gọi thuyền trưởng là thuyền trưởng, kể: ông lão"}
 {"key": "events/DefaultEvent:241441/Name", "hash": "7ac8897250d3", "vi": "\"Cháu trai tôi. Thay tôi ghé xem nó ra sao nhé.\"", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:241441/Teaser", "hash": "c0e2a39b4a0d", "vi": "Lời nhờ vả đầy day dứt của Lão Thủy Thủ trẻ nhất...", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:241441/Teaser", "hash": "c0e2a39b4a0d", "vi": "Lời nhờ vả đầy day dứt của người trẻ nhất trong số Lão Thủy Thủ...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:241443/Description", "hash": "1ac4b7079d04", "vi": "Bạn mò dưới hồ. Vài hòn đá chẳng đáng giá. Mấy mảnh giẻ chìm tận đáy. Tay bạn nắm phải một vật sắc nhọn. Thứ này dùng được.", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:241443/Name", "hash": "f849d266de2d", "vi": "Màu sắc vắng bóng, hình hài hiện ra", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:241443/Teaser", "hash": "6574b4989faa", "vi": "Bạn mò dưới hồ...", "status": "final", "note": ""}

@@ -5,6 +5,7 @@ import sys
 import pytest
 
 import ui_catalog
+from common import GAME_DIR
 from store import Entry
 from ui_catalog import (Occurrence, compile_catalog, compile_global_catalog, compile_scoped_catalog,
                         index_sources, write_catalog, write_scoped_catalog)
@@ -266,3 +267,38 @@ def test_dll_manifest_rejects_stale_or_incomplete_scope(mutation):
     if mutation == "empty": site["methods"] = ""
     with pytest.raises(ValueError):
         ui_catalog.compile_dll_catalog(src, {e.key:e}, rows)
+
+
+@pytest.mark.game
+def test_patch_targets_reject_generic_methods():
+    if not (GAME_DIR / "Sunless Sea_Data/Managed/Failbetter.Core.dll").is_file():
+        pytest.skip("cần bản cài trò chơi")
+    ui_catalog.verify_patch_targets(GAME_DIR, ui_catalog.read_dll_sites())
+    # QAssocRequirementExtensions.Test<T> từng làm plugin gỡ toàn bộ bản vá khi khởi động.
+    generic = {"location": "dll/Failbetter.Core.dll:291", "mode": "literal", "methods": "060006F3"}
+    with pytest.raises(ValueError, match="060006F3"):
+        ui_catalog.verify_patch_targets(GAME_DIR, [generic])
+
+
+@pytest.mark.game
+def test_patch_targets_reject_lookup_keys():
+    if not (GAME_DIR / "Sunless Sea_Data/Managed/Sunless.Game.dll").is_file():
+        pytest.skip("cần bản cài trò chơi")
+    # Từng làm game lỗi khi cập cảng: ContextButton tra phím theo tên "Use".
+    for text, methods in (("Use", "06000285"), ("Hull", "0600030A"), ("Hull", "060003BE"),
+                          ("Hold", "0600032D"), ("Stack Item", "06000342"), ("empty", "0600021E")):
+        entry = example(text)
+        site = {"location": "dll/Sunless.Game.dll:1", "key": entry.key, "mode": "literal", "methods": methods}
+        sources = {entry.key: ui_catalog.Source(text)}
+        with pytest.raises(ValueError, match="làm khoá"):
+            ui_catalog.verify_patch_targets(GAME_DIR, [site], sources)
+
+
+def test_shown_names_table_is_valid_and_rejects_duplicates(tmp_path):
+    names = ui_catalog.read_shown_names()
+    assert names["@name", "Hull"] == "Thân Tàu"
+    assert names["@place", "Saviour's Rocks"] == "Rạn Cứu Thế"
+    path = tmp_path / "names.tsv"
+    path.write_text("scope\ten\tvi\tghi_chu\n@name\tA\tB\t\n@name\tA\tC\t\n", encoding="utf-8")
+    with pytest.raises(ValueError, match="trùng"):
+        ui_catalog.read_shown_names(path)

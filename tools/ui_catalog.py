@@ -17,6 +17,10 @@ from units import unit_hash
 ROOT = Path(__file__).resolve().parents[1]
 BASELINE = ROOT / "translations/metadata/ui-baseline-30031.json"
 DLL_SITES = ROOT / "translations/metadata/ui-dll-30031.tsv"
+SHOWN_NAMES = ROOT / "translations/metadata/ui-hien-thi-30031.tsv"
+# Các hàm nhận chuỗi làm khoá: tìm đối tượng, nạp ảnh, tra phím. Không được dịch đối số.
+KEY_CALLS = {"FindDescendant", "FindComponentInDescendant", "Find", "GetIconTexture", "GetTooltipValue",
+             "GetKey", "GetKeyDown", "GetKeyUp", "Load", "CompareTag", "set_tag", "set_name"}
 ASSETS = ("resources.assets", "level0", "level1", "level2", "level3")
 ASSEMBLIES = ("Sunless.Game.dll", "Failbetter.Core.dll", "Assembly-CSharp.dll")
 TAG_NAMES = "b|i|s|u|color|size|material|quad|strong|em|underline|br|a|div|p|h1|font|script|span|img|ul|li"
@@ -283,6 +287,77 @@ def read_dll_sites(path: Path = DLL_SITES) -> list[dict]:
         if reader.fieldnames != ["location", "key", "mode", "methods", "ghi_chu"]:
             raise ValueError(f"Sai cột bảng vị trí DLL: {path}")
         return list(reader)
+
+
+def read_shown_names(path: Path = SHOWN_NAMES) -> dict[tuple[str, str], str]:
+    """Tên đổi lúc hiển thị và nhãn cần bản dịch riêng theo nơi dùng. Đè lên bảng chung."""
+    result = {}
+    with path.open(encoding="utf-8", newline="") as stream:
+        reader = csv.DictReader(stream, delimiter="\t", quoting=csv.QUOTE_NONE)
+        if reader.fieldnames != ["scope", "en", "vi", "ghi_chu"]:
+            raise ValueError(f"Sai cột bảng tên hiển thị: {path}")
+        for row in reader:
+            scope, en, vi = row["scope"], row["en"], row["vi"]
+            if (not scope or not en or not vi or en == vi or (scope, en) in result
+                    or unicodedata.normalize("NFC", vi) != vi):
+                raise ValueError(f"Tên hiển thị trống, trùng hoặc chưa chuẩn hoá: {scope} {en}")
+            result[scope, en] = vi
+    return result
+
+
+def _key_arguments(pe, method) -> Iterable[tuple[str, str]]:
+    """Các hằng chuỗi được nạp ngay trước lời gọi trong KEY_CALLS."""
+    head = pe.get_data(method.Rva, 12)
+    tiny = head[0] & 3 == 2
+    size = head[0] >> 2 if tiny else int.from_bytes(head[4:8], "little")
+    code = pe.get_data(method.Rva + (1 if tiny else 12), size)
+    tables = pe.net.mdtables
+    for match in re.finditer(rb"((?:\x72...\x70)+)[\x28\x6f](...[\x06\x0a\x2b])", code, re.S):
+        token = int.from_bytes(match[2], "little")
+        table, row = token >> 24, token & 0xFFFFFF
+        source = {0x06: tables.MethodDef, 0x0A: tables.MemberRef, 0x2B: tables.MethodSpec}[table]
+        if not source or not 0 < row <= len(source.rows):
+            continue
+        target = source.rows[row - 1]
+        name = str((target.Method.row if table == 0x2B else target).Name)
+        if name in KEY_CALLS:
+            for start in range(0, len(match[1]), 5):
+                offset = int.from_bytes(match[1][start + 1:start + 4], "little")
+                yield name, pe.net.user_strings.get(offset).value
+
+
+def verify_patch_targets(game: Path, sites: Iterable[dict], sources: dict[str, Source] | None = None) -> None:
+    """Chỉ nhận phương thức Harmony vá được, và không dịch chuỗi đang dùng làm khoá trong đó."""
+    import dnfile
+
+    sites = list(sites)
+    texts = defaultdict(set)
+    for site in sites:
+        if sources and site["mode"] == "literal":
+            for token in site["methods"].split(","):
+                texts[site["location"][4:].split(":")[0], int(token[2:], 16)].add(sources[site["key"]].src)
+    wanted = defaultdict(set)
+    for site in sites:
+        if site["mode"] == "literal":
+            library = site["location"][4:].split(":")[0]
+            wanted[library].update(int(token[2:], 16) for token in site["methods"].split(","))
+    for library, rows in wanted.items():
+        pe = dnfile.dnPE(str(game / "Sunless Sea_Data/Managed" / library))
+        try:
+            tables = pe.net.mdtables
+            owners = {m.row_index: i for i, t in enumerate(tables.TypeDef.rows, 1) for m in t.MethodList}
+            generic = {(g.Owner.table.name, g.Owner.row_index)
+                       for g in (tables.GenericParam.rows if tables.GenericParam else ())}
+            for row in sorted(rows):
+                method = tables.MethodDef.rows[row - 1] if row <= len(tables.MethodDef.rows) else None
+                if (method is None or not method.Rva or str(method.Name) == ".cctor"
+                        or ("MethodDef", row) in generic or ("TypeDef", owners.get(row)) in generic):
+                    raise ValueError(f"Không thể vá phương thức {library} 06{row:06X}")
+                for call, text in _key_arguments(pe, method):
+                    if text in texts[library, row]:
+                        raise ValueError(f"{library} 06{row:06X} dùng {text!r} làm khoá cho {call}")
+        finally:
+            pe.close()
 
 
 def _composed_message(location: str, sources: dict[str, Source], store: dict[str, Entry],

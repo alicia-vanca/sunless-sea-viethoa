@@ -145,7 +145,7 @@
 {"key": "events/SuccessEvent:243566/Teaser", "hash": "6fc1421fe45a", "vi": "Phải dùng cả xà beng lẫn cuốc chim mới gỡ được một con ấu trùng...", "status": "final", "note": ""}
 {"key": "events/root:242591/Description", "hash": "457edc6e13f5", "vi": "Đèn tàu ngầm soi những vệt máu sẫm ngoằn ngoèo trong nước. Có gì đó động đậy bên ô cửa mạn. Vài tên hải tặc vẫn sống sót.", "status": "final", "note": ""}
 {"key": "events/root:242591/Name", "hash": "40b3c319f316", "vi": "Bạn đã đánh bại Tàu Lặn Chèo Hải Tặc", "status": "final", "note": ""}
-{"key": "events/root:242591/Teaser", "hash": "7c0a567f3523", "vi": "Đèn tàu ngầm soi những vệt máu sẫm trong nước...", "status": "final", "note": ""}
+{"key": "events/root:242591/Teaser", "hash": "7c0a567f3523", "vi": "Đèn tàu ngầm soi những vệt máu sẫm ngoằn ngoèo trong nước...", "status": "final", "note": ""}
 {"key": "events/root:242593/Description", "hash": "20ed1f4eeaf3", "vi": "Xác nó là một đống thịt lẫn kim loại vặn xoắn. Trên làn da vốn đã loang lổ, vũ khí của bạn còn xé thêm những vết thương há miệng.", "status": "final", "note": ""}
 {"key": "events/root:242593/Name", "hash": "fe8123083ffe", "vi": "Bạn đã đánh bại Kẻ Bị Trói", "status": "final", "note": ""}
 {"key": "events/root:242593/Teaser", "hash": "79501587fb17", "vi": "Xác nó là một đống thịt lẫn kim loại vặn xoắn...", "status": "final", "note": ""}
@@ -160,7 +160,7 @@
 {"key": "events/root:242599/Teaser", "hash": "d994a205d53a", "vi": "Đám chân nhiều đốt co quắp lại, phơi ra cái bụng sặc sỡ...", "status": "final", "note": ""}
 {"key": "events/root:242601/Description", "hash": "750724ed185c", "vi": "Ánh sáng nhợt nhạt rỉ ra từ lớp thịt nát bươm của con Fluke. Những chiếc gai màu hổ phách dần tan thành chất keo. Khi con Dawn Fluke tan biến, ánh sáng lan khắp vùng nước.", "status": "final", "note": ""}
 {"key": "events/root:242601/Name", "hash": "77a4c04a0038", "vi": "Bạn đã đánh bại một con Dawn Fluke", "status": "final", "note": ""}
-{"key": "events/root:242601/Teaser", "hash": "b13ab953e2b1", "vi": "Ánh sáng nhợt nhạt rỉ ra từ phần thịt nát của Fluke...", "status": "final", "note": ""}
+{"key": "events/root:242601/Teaser", "hash": "b13ab953e2b1", "vi": "Ánh sáng nhợt nhạt rỉ ra từ lớp thịt nát bươm của con Fluke...", "status": "final", "note": ""}
 {"key": "events/root:242603/Description", "hash": "112d8ac248ab", "vi": "Gai con quái vật run bắn lên, rồi từ từ quặp vào như những cái chân chổng ngược của con nhện hấp hối. Một tiếng than quái đản nhỏ dần rồi tắt hẳn.", "status": "final", "note": ""}
 {"key": "events/root:242603/Name", "hash": "ddffa7e9dc27", "vi": "Bạn đã đánh bại một con Lornest Fluke", "status": "final", "note": ""}
 {"key": "events/root:242603/Teaser", "hash": "42d76bf37af7", "vi": "Gai con quái vật run bắn lên, rồi từ từ quặp vào như chân nhện...", "status": "final", "note": ""}

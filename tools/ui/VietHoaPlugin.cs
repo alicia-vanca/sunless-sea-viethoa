@@ -49,7 +49,7 @@ namespace VietHoa
                     trace.AutoFlush = true;
                 }
                 patches = new Harmony("vi.sunlesssea.display");
-                DisplayInstructions.Install(patches, catalog);
+                int methods = DisplayInstructions.Install(patches, catalog, text => log.LogWarning(text));
                 var reader = AccessTools.Method("Sunless.Game.Utilities.FileHelper:ReadTextFile",
                     new [] { typeof(string) });
                 if (reader == null || reader.ReturnType != typeof(string))
@@ -59,7 +59,15 @@ namespace VietHoa
                     prefix: new HarmonyMethod(typeof(VietHoaPlugin), "ApplyFont"));
                 patches.Patch(AccessTools.PropertySetter(typeof(Text), "font"),
                     prefix: new HarmonyMethod(typeof(VietHoaPlugin), "SelectFont"));
+                var label = AccessTools.TypeByName("DiscoverableLabel");
+                if (label != null)
+                    patches.Patch(AccessTools.DeclaredMethod(label, "Init"),
+                        postfix: new HarmonyMethod(typeof(VietHoaPlugin), "ApplySeaFont"));
+                PrintedText.Install(patches, faces, text => log.LogWarning(text));
                 var replace = new HarmonyMethod(typeof(VietHoaPlugin), "ReadForDisplay");
+                patches.Patch(AccessTools.DeclaredMethod(typeof(Text), "OnPopulateMesh", new [] { typeof(VertexHelper) }),
+                    prefix: new HarmonyMethod(typeof(VietHoaPlugin), "KeepLastLine"),
+                    postfix: new HarmonyMethod(typeof(VietHoaPlugin), "RestoreOverflow"));
                 foreach (var name in new [] { "OnPopulateMesh", "get_preferredWidth", "get_preferredHeight" })
                 {
                     var method = name == "OnPopulateMesh"
@@ -75,6 +83,7 @@ namespace VietHoa
                     item.SetAllDirty();
                 }
                 log.LogInfo("Da nap " + content.Count + " tep noi dung, " + rows.Length + " quy tac UI, "
+                    + methods + " noi tao chu, "
                     + faces.Count + " phong.");
             }
             catch (Exception e)
@@ -107,6 +116,40 @@ namespace VietHoa
             Font face = __instance.font;
             SelectFont(ref face);
             if (face != __instance.font) __instance.font = face;
+        }
+
+        // Phông mới có dòng cao hơn một chút. Khung thiếu vài điểm ảnh thì Unity bỏ cả dòng cuối.
+        // Cho chữ tràn đúng lần vẽ đó. Ghi vào FontData vì thuộc tính của Text đòi dựng lại khi đang dựng.
+        private static void KeepLastLine(Text __instance, FontData ___m_FontData, out bool __state)
+        {
+            __state = false;
+            var face = __instance.font;
+            if (face == null || face.fontSize <= 0 || __instance.resizeTextForBestFit
+                || ___m_FontData.verticalOverflow != VerticalWrapMode.Truncate) return;
+            float room = __instance.rectTransform.rect.height;
+            float line = (float)face.lineHeight * __instance.fontSize / face.fontSize;
+            if (room < line * 0.75f || __instance.preferredHeight - room > line * 0.5f) return;
+            ___m_FontData.verticalOverflow = VerticalWrapMode.Overflow;
+            __state = true;
+        }
+
+        private static void RestoreOverflow(FontData ___m_FontData, bool __state)
+        {
+            if (__state) ___m_FontData.verticalOverflow = VerticalWrapMode.Truncate;
+        }
+
+        // Nhãn đảo trên biển dùng TextMesh. Đổi phông phải đổi cả vật liệu chứa ảnh chữ.
+        private static void ApplySeaFont(Component __instance)
+        {
+            var text = __instance.GetComponent<TextMesh>();
+            var draw = __instance.GetComponent<MeshRenderer>();
+            Font face;
+            if (text == null || draw == null || text.font == null || !faces.TryGetValue(text.font.name, out face)
+                || text.font == face) return;
+            text.font = face;
+            var color = draw.material.color;
+            draw.material = face.material;
+            draw.material.color = color;
         }
 
         // Thay đúng phép đọc trên đường vẽ và đo. Không ghi vào m_Text hoặc Text.text.
@@ -170,6 +213,7 @@ namespace VietHoa
         {
             if (patches != null) patches.UnpatchSelf();
             DisplayInstructions.Clear();
+            PrintedText.Clear();
             patches = null;
             catalog = null;
             content = null;

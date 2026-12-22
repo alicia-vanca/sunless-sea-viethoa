@@ -219,8 +219,8 @@
 {"key": "qualities/root:114767/Name", "hash": "eb9d1e77a166", "vi": "Thuốc Độc Cực Mạnh", "status": "final", "note": ""}
 {"key": "qualities/root:114905/Description", "hash": "e37c3452d5f6", "vi": "Dụng cụ của các nhà khảo cổ chuộng thực tế.", "status": "final", "note": ""}
 {"key": "qualities/root:114905/Name", "hash": "1af885bfab1f", "vi": "Thỏi Đinamít", "status": "final", "note": ""}
-{"key": "qualities/root:114909/Description", "hash": "7dca710cf658", "vi": "[Cuốn sách này mở mục Dặn Dò Thuyền Trưởng. Bán sách đi, mục ấy sẽ biến mất.]", "status": "final", "note": ""}
-{"key": "qualities/root:114909/Name", "hash": "dc7323f06a57", "vi": "DẶN DÒ THUYỀN TRƯỞNG", "status": "final", "note": ""}
+{"key": "qualities/root:114909/Description", "hash": "7dca710cf658", "vi": "[Cuốn sách này mở mục Cẩm Nang Đi Biển. Bán sách đi, mục ấy sẽ biến mất.]", "status": "final", "note": ""}
+{"key": "qualities/root:114909/Name", "hash": "dc7323f06a57", "vi": "CẨM NANG ĐI BIỂN", "status": "final", "note": ""}
 {"key": "qualities/root:114963/Description", "hash": "8be3c07262d6", "vi": "Lơ lửng trong một mảnh gì sờ như muối biển. Tổng Quản Thanh Lịch ở Đế chế của những Bàn tay quả quyết rồi sẽ có lúc cần.", "status": "final", "note": ""}
 {"key": "qualities/root:114963/Name", "hash": "3c81c95341a7", "vi": "Giọt Mật Đỏ Đông Cứng", "status": "final", "note": ""}
 {"key": "qualities/root:114968/Description", "hash": "545160389619", "vi": "Chẳng đẹp đẽ gì cho cam. Có lẽ bạn sẽ không bày nó trên bệ lò sưởi.", "status": "final", "note": ""}
@@ -236,7 +236,7 @@
 {"key": "qualities/root:114994/Description", "hash": "25d6f2e69ee1", "vi": "Mảnh này được đẽo từ sườn Núi Ánh Sáng, tức vị thần mang tên Đá. Đây là vật thiêng. Hãy đối đãi cho phải phép. [Nếu không coi nó là vật thiêng, bạn vẫn có thể bán nó như một Báu Vật Mê Hồn.]", "status": "final", "note": ""}
 {"key": "qualities/root:114994/Name", "hash": "9152790e32ea", "vi": "Mảnh Núi", "status": "final", "note": ""}
 {"key": "qualities/root:115051/ChangeDescriptionText", "hash": "09a134a5db31", "vi": "1|Thời nay!~2|Thời xưa!", "status": "final", "note": ""}
-{"key": "qualities/root:115051/Description", "hash": "b233add54045", "vi": "Bạn tìm được một món đáng giá! [Mỗi ván sẽ có một lần bạn gặp chuyện vui.]", "status": "final", "note": ""}
+{"key": "qualities/root:115051/Description", "hash": "b233add54045", "vi": "Bạn tìm được một món đáng giá! [Trong mỗi hành trình, sẽ có một lần bạn gặp chuyện vui.]", "status": "final", "note": ""}
 {"key": "qualities/root:115051/LevelDescriptionText", "hash": "0e3ae8c90e5d", "vi": "1|Thời Nay~2|Thời Xưa", "status": "final", "note": ""}
 {"key": "qualities/root:115051/Name", "hash": "f5601987e212", "vi": "Hồi Ký: Vận May Lính Mới", "status": "final", "note": ""}
 {"key": "qualities/root:115315/Description", "hash": "eae691c52fc0", "vi": "Nhặt được trên bãi biển ngổn ngang xác chết ở Đế chế của những Bàn tay.", "status": "final", "note": ""}
@@ -351,7 +351,7 @@
 {"key": "qualities/root:127721/Name", "hash": "776b8dec3b55", "vi": "Báo Cáo Cảng: Undercrow", "status": "final", "note": ""}
 {"key": "qualities/root:127722/Description", "hash": "772123cfbf23", "vi": "Nơi bọn Phá Tàu làm thơ. Nơi người ta biết yêu.", "status": "final", "note": ""}
 {"key": "qualities/root:127722/Name", "hash": "a43096486ead", "vi": "Báo Cáo Cảng: Wrack", "status": "final", "note": ""}
-{"key": "qualities/root:127973/Description", "hash": "dbc786f770da", "vi": "Trên khúc xương này có khắc chuyện con Rùa khổng lồ của Chelonate và cái chết của nó. Câu chuyện trái với chính sử. Cần đem khúc xương đến Scrimshander.", "status": "final", "note": ""}
+{"key": "qualities/root:127973/Description", "hash": "dbc786f770da", "vi": "Trên khúc xương này có khắc chuyện con rùa khổng lồ của Chelonate và cái chết của nó. Câu chuyện trái với chính sử. Cần đem khúc xương đến Scrimshander.", "status": "final", "note": ""}
 {"key": "qualities/root:127973/Name", "hash": "1a29afa21f56", "vi": "Thùng Hàng Lời Đáp", "status": "final", "note": ""}
 {"key": "qualities/root:128354/Description", "hash": "d9ab72d2aa82", "vi": "Một niềm đắc thắng? Một nỗi tiếc nuối? Đằng nào cũng khó phai.", "status": "final", "note": ""}
 {"key": "qualities/root:128354/Name", "hash": "3e6c31c0b649", "vi": "Nook: Ký Ức về Nook", "status": "final", "note": ""}

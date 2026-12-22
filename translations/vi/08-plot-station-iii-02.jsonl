@@ -8,7 +8,7 @@
 {"key": "events/ChildBranches:127794/Name", "hash": "a12f57772956", "vi": "Tự khám xét nơi này", "status": "final", "note": ""}
 {"key": "events/ChildBranches:127795/Description", "hash": "c0eb5b610498", "vi": "Cứ giả vờ nghe tin đồn về nó, nếu không muốn thừa nhận mình đã lục lọi.", "status": "final", "note": ""}
 {"key": "events/ChildBranches:127795/Name", "hash": "5659265f59bb", "vi": "Hỏi anh ta về bộ đồ tâm kim", "status": "final", "note": ""}
-{"key": "events/ChildBranches:127807/Description", "hash": "02469907c08d", "vi": "Biết đâu bạn cũng được lợi.", "status": "final", "note": ""}
+{"key": "events/ChildBranches:127807/Description", "hash": "02469907c08d", "vi": "Biết đâu trong chuyện này cũng có phần cho bạn.", "status": "final", "note": ""}
 {"key": "events/ChildBranches:127807/Name", "hash": "83687bfea6f5", "vi": "Tìm xem bà ta muốn gì", "status": "final", "note": ""}
 {"key": "events/ChildBranches:129368/Description", "hash": "a5c0bb5f65d2", "vi": "Nếu bà ta chịu tháo kính bảo hộ, đôi mắt sẽ nói lên nhiều điều.", "status": "final", "note": ""}
 {"key": "events/ChildBranches:129368/Name", "hash": "90909736aa7d", "vi": "Xem bà ta dạo này ra sao", "status": "final", "note": ""}
@@ -48,7 +48,7 @@
 {"key": "events/ChildBranches:193197/Name", "hash": "876025061b67", "vi": "Giao Lorn-Fluke và xem Sinh Viên Hay Lo làm thí nghiệm", "status": "final", "note": ""}
 {"key": "events/ChildBranches:195837/Description", "hash": "5cfa6ac0f0fc", "vi": "Anh ta phấn khích quá đỗi, muốn có bạn ở bên cho vững dạ - để giữ được vẻ điềm nhiên cần có ở một nhà khoa học.", "status": "final", "note": ""}
 {"key": "events/ChildBranches:195837/Name", "hash": "876025061b67", "vi": "Giao Lorn-Fluke và xem Sinh Viên Hay Lo làm thí nghiệm", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:149034/Description", "hash": "651cc4c5882f", "vi": "Và anh ta đáp lời.", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:149034/Description", "hash": "651cc4c5882f", "vi": "Và anh ta đáp ứng.", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:149034/Name", "hash": "dc5f763320fe", "vi": "Bạn hỏi...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:149034/Teaser", "hash": "90c1a5378bdc", "vi": "Và anh ta đáp ứng...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:149052/Description", "hash": "f26a43dfe5bc", "vi": "Anh ta bảo người nơi đây chỉ lo việc mình. Anh ta nói mình không lên tòa nhà có gác chuông, còn các môn đồ hầu như chẳng bao giờ xuống đây. Nghe như một cuộc sống cô độc. Anh ta khẳng định mình thích thế.\r\n\r\nKhi quay lại với công việc, anh ta để lộ chuỗi mắt xích bằng tâm kim đeo quanh cổ, cùng chiếc mề đay đóng kín treo trên đó.", "status": "final", "note": ""}
@@ -57,9 +57,9 @@
 {"key": "events/DefaultEvent:149053/Description", "hash": "a99266d3c67c", "vi": "\"Bơi,\" anh ta nói. Anh ta nhìn thẳng vào mắt bạn.\r\n\r\nChuyện này phi lý đến mức buồn cười, nhưng anh ta chẳng có vẻ đang đùa. Anh ta nhấc búa lên. Cuộc hỏi chuyện tạm kết thúc.", "status": "final", "note": "XUNG-HO: Thợ Rèn Tâm Kim xưng tôi, gọi thuyền trưởng, kể: anh ta"}
 {"key": "events/DefaultEvent:149053/Name", "hash": "b900056ebaa0", "vi": "Ẩn dụ? Hay sự thật hết sức kỳ lạ?", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:149053/Teaser", "hash": "562065562b88", "vi": "\"Bơi,\" anh ta nói...", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:149054/Description", "hash": "9b07dea69975", "vi": "Có thứ thú vị sau một cánh cửa, nhưng bạn chọn nhầm. Đây là kho vật tư, đầy giẻ đánh bóng và mũi khoan, những hộp đinh đầu vuông.", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:149054/Description", "hash": "9b07dea69975", "vi": "Có lẽ có thứ thú vị sau một cánh cửa nào đó, nhưng bạn chọn nhầm. Đây là kho vật tư, đầy giẻ đánh bóng và mũi khoan, những hộp đinh đầu vuông.", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:149054/Name", "hash": "49bb1448c0df", "vi": "Mũi khoan và xi đánh bóng", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:149054/Teaser", "hash": "f024ae3f598c", "vi": "Có thứ thú vị sau một cánh cửa, nhưng bạn chọn nhầm...", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:149054/Teaser", "hash": "f024ae3f598c", "vi": "Có lẽ có thứ thú vị sau một cánh cửa nào đó, nhưng bạn chọn nhầm...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:149056/Description", "hash": "44e7c9906403", "vi": "\"À, cái đó. Khi làm xong, tôi có thể về nhà, phải không?\" anh ta nói. \"Đi lại giữa chốn đông người mà vẫn đủ an toàn, miễn là tôi có thứ gì đó ngăn nỗi đau khỏi chạm tới.\"\r\n\r\nSau đó, câu chuyện chuyển sang những điều tinh vi của kỹ nghệ. Anh ta phác cho bạn cách làm khớp cổ tay: da sẽ được tẩm dầu rồi phủ một lớp lá tâm kim mỏng.", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:149056/Name", "hash": "e12a1f8dec5c", "vi": "Đường về nhà", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:149056/Teaser", "hash": "aebdb01a10a3", "vi": "\"À, cái đó...", "status": "final", "note": ""}
@@ -129,15 +129,15 @@
 {"key": "events/root:149074/Description", "hash": "1981a4429f07", "vi": "Môn Đồ gửi bạn một tin nhắn, đề nghị giúp đỡ trong một ca khám nghiệm tử thi khó khăn. Tin nhấn mạnh phải im lặng và kín đáo.", "status": "final", "note": ""}
 {"key": "events/root:149074/Name", "hash": "cb8919f3d319", "vi": "Lời triệu tập đến tòa nhà thấp", "status": "final", "note": ""}
 {"key": "events/root:149074/Teaser", "hash": "dda2b5651d84", "vi": "Môn Đồ nhắn bạn, xin giúp một ca khám nghiệm tử thi khó...", "status": "final", "note": ""}
-{"key": "events/root:151667/Description", "hash": "09fd8ea21cf3", "vi": "Bạn lại gặp bà ta.", "status": "final", "note": ""}
+{"key": "events/root:151667/Description", "hash": "09fd8ea21cf3", "vi": "Bạn gặp lại bà ta thêm một lần nữa.", "status": "final", "note": ""}
 {"key": "events/root:151667/Name", "hash": "5d6789bcd432", "vi": "Dã ngoại cùng Môn Đồ", "status": "final", "note": ""}
-{"key": "events/root:151667/Teaser", "hash": "c64347e9f3ef", "vi": "Bạn lại gặp bà ta một lần nữa...", "status": "final", "note": ""}
-{"key": "events/root:151669/Description", "hash": "efce3807a36d", "vi": "Bạn lại gặp Môn Đồ.", "status": "final", "note": ""}
+{"key": "events/root:151667/Teaser", "hash": "c64347e9f3ef", "vi": "Bạn gặp lại bà ta thêm một lần nữa...", "status": "final", "note": ""}
+{"key": "events/root:151669/Description", "hash": "efce3807a36d", "vi": "Bạn gặp lại Môn Đồ thêm một lần nữa.", "status": "final", "note": ""}
 {"key": "events/root:151669/Name", "hash": "b7d5d81bce36", "vi": "Một lần nữa", "status": "final", "note": ""}
-{"key": "events/root:151669/Teaser", "hash": "91f4d1a658ea", "vi": "Bạn lại gặp Môn Đồ...", "status": "final", "note": ""}
+{"key": "events/root:151669/Teaser", "hash": "91f4d1a658ea", "vi": "Bạn gặp lại Môn Đồ thêm một lần nữa...", "status": "final", "note": ""}
 {"key": "events/root:152551/Description", "hash": "649ae0201893", "vi": "Giờ bạn được vào cảng trong, dù rõ ràng sự tiếp đón có điều kiện. Đừng gây rắc rối.", "status": "final", "note": ""}
 {"key": "events/root:152551/Name", "hash": "b34e2a5048cf", "vi": "Bên trong cánh cổng nhỏ", "status": "final", "note": ""}
-{"key": "events/root:152551/Teaser", "hash": "46cf570a2920", "vi": "Cảng trong đã mở, nhưng sự chào đón rõ ràng có điều kiện...", "status": "final", "note": ""}
+{"key": "events/root:152551/Teaser", "hash": "46cf570a2920", "vi": "Giờ bạn được vào cảng trong, dù rõ ràng sự tiếp đón có điều kiện...", "status": "final", "note": ""}
 {"key": "events/root:180165/Description", "hash": "b9e60c017d67", "vi": "\"Tôi không biết ông ta ở đâu!! Chúng ta hỏi đường được không?\"", "status": "final", "note": ""}
 {"key": "events/root:180165/Name", "hash": "3dcb562fa075", "vi": "Gặp Thợ Rèn Tâm Kim", "status": "final", "note": ""}
 {"key": "events/root:180165/Teaser", "hash": "758f5aed207d", "vi": "\"Tôi không biết ông ta ở đâu! - ", "status": "final", "note": ""}

@@ -63,9 +63,9 @@
 {"key": "events/DefaultEvent:145182/Description", "hash": "b1c5b0414f87", "vi": "'...cho đến khi ngọn nến thứ sáu tắt. Tất cả chúng tôi nhìn ngọn lửa đứng lên, như thể đang nhón chân, cao hơn và xanh hơn sau mỗi nhịp tim. Ánh lửa sáng rực hơn trong những khoảnh khắc trước khi lụi tắt, đủ để tôi thấy gương mặt mọi người, hốc hác và trắng bệch như thể chúng tôi đã chết. Rồi ngọn lửa nến vươn mình như một vũ công rồi tắt lịm: bóng tối ập xuống như sóng, tôi nghe lũ con non duỗi mình ra - '", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:145182/Name", "hash": "84d12429d501", "vi": "Một trang nhật ký", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:145182/Teaser", "hash": "af8bb58b0ae3", "vi": "'...", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:145184/Description", "hash": "837a917354ce", "vi": "Một quyển sổ nhỏ dẹt, khâu gáy kỳ lạ và buộc ruy-băng đỏ: nhưng trên bìa ghi NHẬT KÝ CỦA D______. Có phải một thuyền trưởng lạc lối đã mua nó ở những khu chợ xa xôi của Hãn Quốc?", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:145184/Description", "hash": "837a917354ce", "vi": "Một quyển sổ nhỏ dẹt, khâu gáy kỳ lạ và buộc ruy-băng đỏ: nhưng trên bìa ghi NHẬT KÝ TÀU D______. Có phải một thuyền trưởng mất tích đã mua nó ở những khu chợ xa xôi của Hãn Quốc?", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:145184/Name", "hash": "dc3135faeb67", "vi": "Nhật Ký Tàu Chưa Đọc", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:145184/Teaser", "hash": "7b36e752065e", "vi": "Sổ dẹt, khâu gáy, buộc ruy-băng đỏ; bìa ghi NHẬT KÝ CỦA D______...", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:145184/Teaser", "hash": "7b36e752065e", "vi": "Sổ dẹt, khâu gáy, buộc ruy-băng đỏ; bìa ghi NHẬT KÝ TÀU D______...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:145198/Description", "hash": "49c76084fc54", "vi": "Than cốc! Như than đá, nhưng còn hơn thế nữa, theo lời Khoa Giãn Nở Địa Ngục.", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:145198/Name", "hash": "12b4811247a6", "vi": "Thùng Nhiên Liệu", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:145198/Teaser", "hash": "728934f14318", "vi": "Than cốc! - ", "status": "final", "note": ""}
@@ -74,18 +74,18 @@
 {"key": "events/DefaultEvent:145286/Teaser", "hash": "83078e570192", "vi": "Đào ngon quá! - ", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:145287/Description", "hash": "e086d0ebb5d2", "vi": "Những cục trắng như sáp, óng ánh như parafin. \"Phân Địa Ngục,\" thủy thủ trưởng nhận định. \"Không biết chúng làm từ gì, nhưng sẽ cháy lâu và đều. Tốt hơn than cốc nhiều.\"", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:145287/Teaser", "hash": "84686bcd79b7", "vi": "Những cục trắng như sáp, óng ánh như parafin...", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:145288/Description", "hash": "1fa2dd428722", "vi": "Đầu ngón tay và lòng bàn tay đều có hình ngọn lửa đúc nổi. Trên tay khắc dòng chữ: NUNG ĐẾN KHI SÁNG RỰC TRƯỚC KHI DÙNG. Hẳn là đồ chơi của Quỷ. Dụng cụ tra tấn hay món quà tỏ lòng yêu mến?", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:145288/Name", "hash": "4e62e9235233", "vi": "Găng Tay Bằng Đồng Thau", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:145288/Teaser", "hash": "7340f77cae66", "vi": "Hình ngọn lửa đúc nổi trang trí đầu ngón và lòng bàn tay...", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:145288/Description", "hash": "1fa2dd428722", "vi": "Đầu ngón tay và lòng bàn tay đều có hình ngọn lửa đúc nổi. Trên tay khắc dòng chữ: NUNG ĐẾN KHI SÁNG RỰC TRƯỚC KHI DÙNG. Hẳn là đồ chơi của quỷ. Dụng cụ tra tấn hay món quà tỏ lòng yêu mến?", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:145288/Name", "hash": "4e62e9235233", "vi": "Găng tay bằng đồng thau", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:145288/Teaser", "hash": "7340f77cae66", "vi": "Đầu ngón tay và lòng bàn tay đều có hình ngọn lửa đúc nổi...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:145289/Description", "hash": "9c2b27d634b5", "vi": "Dao găm lưỡi hình lá? Hay gương cán dài? Dù là thứ nào, nó cũng chết người và đẹp lạ, viền quanh là dải cầu vồng kết từ những viên kim cương nhọn, mảnh. Bóng bạn thấp thoáng trong đó. Vật hai mặt này hẳn đến từ thành phố muôn mặt, Irem xa xôi...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:145289/Name", "hash": "bd9373c96194", "vi": "Một con dao găm bạc", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:145289/Teaser", "hash": "c3a046a09d0c", "vi": "Dao găm lưỡi hình lá?", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:147912/Description", "hash": "ada089c39736", "vi": "Scintillack lấp lánh ngon mắt, khai thác từ những cụm san hô sâu. Thủy thủ đoàn trầm trồ. Một người vụng về toan cuỗm một viên phát sáng.", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:147912/Name", "hash": "6d4f97cef38c", "vi": "Scintillack!", "status": "final", "note": "GIU-NGUYEN"}
-{"key": "events/DefaultEvent:147912/Teaser", "hash": "5603b444a0e9", "vi": "Scintillack lấp lánh, khai thác từ những cụm san hô sâu...", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:147912/Teaser", "hash": "5603b444a0e9", "vi": "Scintillack lấp lánh ngon mắt, khai thác từ những cụm san hô sâu...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:147925/Description", "hash": "e275dc1fcb62", "vi": "Một khúc xương nhẵn nhụi, thắt ở giữa, phình lên phía trên. Trông còn dang dở, nhưng phủ những đường nét mảnh như chân nhện. Bản đồ? Tấm lưới? Hay chỉ là thứ khiến người ta muốn chạm vào? Sao bạn dám chắc đây là xương người?", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:147925/Name", "hash": "152667dcf722", "vi": "Một vật chỉ vừa thành hình", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:147925/Teaser", "hash": "bb8cc09cf9a4", "vi": "Khúc xương nhẵn nhụi, thắt ở giữa, phình lên phía trên...", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:147925/Teaser", "hash": "bb8cc09cf9a4", "vi": "Một khúc xương nhẵn nhụi, thắt ở giữa, phình lên phía trên...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:148278/Description", "hash": "6d31ba20643a", "vi": "Một chiếc sọ người! Đây đâu phải dạ dày thủy quái. Nó làm gì trong đó vậy? Như hạt giống trong quả bầu à?", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:148278/Name", "hash": "e327b82bc5b5", "vi": "Sạch trơn", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:148278/Teaser", "hash": "3e4c8f901aca", "vi": "Sọ người! - ", "status": "final", "note": ""}
@@ -112,10 +112,10 @@
 {"key": "events/DefaultEvent:148288/Teaser", "hash": "f75f249f3fd5", "vi": "và thế là mất hút...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:148289/Description", "hash": "93afef2da375", "vi": "Nó khá giống ăn cá hồi, nếu con cá ấy vừa cố giết bạn vài giờ trước. Đỡ này, đồ cá hồi giả hiệu.", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:148289/Name", "hash": "e90fa96f9a91", "vi": "Nhạt nhẽo, nhưng no lâu.", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:148289/Teaser", "hash": "78c2582919eb", "vi": "Nó giống ăn cá hồi, nếu con cá ấy vừa toan giết bạn vài giờ trước...", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:148289/Teaser", "hash": "78c2582919eb", "vi": "Nó khá giống ăn cá hồi, nếu con cá ấy vừa cố giết bạn vài giờ trước...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:148310/Description", "hash": "a135b2746720", "vi": "Chiếc lon lớn này từng chứa khá nhiều thịt bò muối. Giờ có thứ gì cuộn mình, rình rập bên trong. Lấy nó ra cẩn thận. Có thể nó sẽ hữu dụng.", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:148310/Name", "hash": "77291bf5288a", "vi": "Trục xuất", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:148310/Teaser", "hash": "334066a390a1", "vi": "Chiếc lon lớn từng chứa nhiều thịt bò muối...", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:148310/Teaser", "hash": "334066a390a1", "vi": "Chiếc lon lớn này từng chứa khá nhiều thịt bò muối...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:152839/Description", "hash": "70390e20b78f", "vi": "Trên nhãn ghi: CẢNH BÁO: MỞ HÒM CÓ THỂ PHÁ HỦY VẬT BÊN TRONG.", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:152839/Name", "hash": "cf72a2c95bf5", "vi": "Một chiếc hòm dài, chắc chắn, khóa kín và niêm phong", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:152839/Teaser", "hash": "f4e85792068f", "vi": "Trên nhãn ghi: CẢNH BÁO: MỞ HÒM CÓ THỂ PHÁ HỦY VẬT BÊN TRONG...", "status": "final", "note": ""}
@@ -144,13 +144,13 @@
 {"key": "events/RareDefaultEvent:147913/Name", "hash": "2573c85433e5", "vi": "Thật ra, đây là một túi đầy sọ.", "status": "final", "note": ""}
 {"key": "events/RareDefaultEvent:147913/Teaser", "hash": "01de067b7452", "vi": "Ai đời lại nhét sọ vào túi chứ?", "status": "final", "note": ""}
 {"key": "events/RareDefaultEvent:147921/Description", "hash": "d494db336d59", "vi": "Một chiếc đồng hồ cát thắt eo trong khung đá xà phòng. Bên trong đầy tinh thể muối trắng xanh. Trên khung có khắc: ĐÃ ĐẾN GIỜ CHƯA? Hẳn là của Whither. Dân xứ ấy quả có thú đặt câu hỏi.", "status": "final", "note": ""}
-{"key": "events/RareDefaultEvent:147921/Name", "hash": "3ac4adb79030", "vi": "Đồng Hồ Cát Muối", "status": "final", "note": ""}
-{"key": "events/RareDefaultEvent:147921/Teaser", "hash": "c76c5fdd9cb4", "vi": "Đồng hồ cát eo thắt trong khung đá xà phòng...", "status": "final", "note": ""}
+{"key": "events/RareDefaultEvent:147921/Name", "hash": "3ac4adb79030", "vi": "Đồng hồ cát muối", "status": "final", "note": ""}
+{"key": "events/RareDefaultEvent:147921/Teaser", "hash": "c76c5fdd9cb4", "vi": "Một chiếc đồng hồ cát thắt eo trong khung đá xà phòng...", "status": "final", "note": ""}
 {"key": "events/RareDefaultEvent:147926/Description", "hash": "031931963ae7", "vi": "Một món đồ sứ trang trí - sư tử mặt chó hay chó mặt sư tử, đang cau mày trầm ngâm trong lớp lụa bọc kỹ. Trắng như kem, phớt xanh táo. Đừng làm rơi.", "status": "final", "note": ""}
 {"key": "events/RareDefaultEvent:147926/Name", "hash": "e563afa0d0d8", "vi": "Một thứ dễ vỡ", "status": "final", "note": ""}
 {"key": "events/RareDefaultEvent:147926/Teaser", "hash": "1f3c1011c564", "vi": "Đồ sứ hình sư tử mặt chó hay chó mặt sư tử, cau mày trong lớp lụa...", "status": "final", "note": ""}
 {"key": "events/RareDefaultEvent:147927/Description", "hash": "7c12a3941ea1", "vi": "Một khuôn mặt vàng cười nhạt. Những tia sáng vươn từ vành, cong như lá cây hoặc xúc tu. Xét sức nặng thì đúng là vàng thật. Một tia lửa nổ lách tách trên bề mặt. \"Đồ của Cỗ Máy Bình Minh,\" thủy thủ trưởng thì thầm; lòng tham trong mắt thủy thủ đoàn chuyển thành dè chừng.", "status": "final", "note": ""}
-{"key": "events/RareDefaultEvent:147927/Name", "hash": "157743c96677", "vi": "Mặt Trời Vàng Nhiều Tia", "status": "final", "note": ""}
+{"key": "events/RareDefaultEvent:147927/Name", "hash": "157743c96677", "vi": "Mặt trời vàng nhiều tia", "status": "final", "note": ""}
 {"key": "events/RareDefaultEvent:147927/Teaser", "hash": "922bf579f68c", "vi": "Một khuôn mặt vàng cười nhạt...", "status": "final", "note": ""}
 {"key": "events/RareDefaultEvent:148280/Description", "hash": "95b5b8eac9df", "vi": "Bạn nạy bật nắp. Một cái đầu quấn băng khẽ cựa rồi quay lại. \"Sớm thế ư?\" Giọng khàn khàn. \"Tôi mệt lắm.\" Một người dân Thuộc Địa Mộ! Khoang Hàng còn chỗ không?", "status": "final", "note": ""}
 {"key": "events/RareDefaultEvent:148280/Name", "hash": "65a8113a5272", "vi": "Một cỗ quan tài - ", "status": "final", "note": ""}

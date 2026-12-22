@@ -24,7 +24,7 @@
 {"key": "events/SuccessEvent:155905/Name", "hash": "ce357122041d", "vi": "Tiến lên!", "status": "final", "note": ""}
 {"key": "events/SuccessEvent:155905/Teaser", "hash": "97ad6f2177f4", "vi": "Bạn đã tìm được lối đi sâu hơn vào Thành Trì...", "status": "final", "note": ""}
 {"key": "events/SuccessEvent:155907/Description", "hash": "4ae54a7da74c", "vi": "Đấy rồi. Dấu chân quen thuộc trên nền bụi.", "status": "final", "note": ""}
-{"key": "events/SuccessEvent:155907/Name", "hash": "a36ced0c8582", "vi": "Tiến Gần Chốn An Toàn", "status": "final", "note": ""}
+{"key": "events/SuccessEvent:155907/Name", "hash": "a36ced0c8582", "vi": "Tiến gần chốn an toàn", "status": "final", "note": ""}
 {"key": "events/SuccessEvent:155907/Teaser", "hash": "22235bdad090", "vi": "Đấy rồi...", "status": "final", "note": ""}
 {"key": "events/root:155227/Description", "hash": "1709a3333b7a", "vi": "Cõi Ngầm tối đen. Thành Trì chìm trong thứ bóng tối chỉ một nơi từng rực sáng mới có. Nó từng lơ lửng trên kia, giữa những vì sao giả, chìm trong ánh sáng xanh biếc suốt... bao lâu rồi? Giờ nó ở đây. Bạn cũng vậy. [Nếu hết nến, những chuyện rất tồi tệ sẽ xảy ra.]", "status": "final", "note": ""}
 {"key": "events/root:155227/Name", "hash": "fe7d20e8cc9d", "vi": "Khám Phá Thành Trì Đổ Nát", "status": "final", "note": ""}

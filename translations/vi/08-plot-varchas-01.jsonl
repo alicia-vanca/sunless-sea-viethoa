@@ -87,7 +87,7 @@
 {"key": "events/DefaultEvent:182373/Teaser", "hash": "1e90637b769e", "vi": "Người Gác nhìn con Blemmigan xoay tít vào bóng tối...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:182380/Description", "hash": "515be96f8e9b", "vi": "Khẽ sột soạt, con Blemmigan lẩn vào những bóng đen quanh Varchas.\r\n\r\nNhững cái bóng cứng đờ. Một tiếng thở dài, như tiếng đống than sắp tàn sụp xuống.", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:182380/Name", "hash": "a153d6fe6d44", "vi": "Vào bóng đêm", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:182380/Teaser", "hash": "eda8995beca2", "vi": "Khẽ sột soạt, con Blemmigan lẩn vào bóng tối quanh Varchas...", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:182380/Teaser", "hash": "eda8995beca2", "vi": "Khẽ sột soạt, con Blemmigan lẩn vào những bóng đen quanh Varchas...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:182381/Description", "hash": "fae0ecfcea36", "vi": "Con Blemmigan xoay tít, khuất vào một chốn lặng lẽ yên thân. Làm như Varchas còn chưa đủ chuyện rắc rối. Mà thôi. Biết đâu cái nọ lại triệt tiêu cái kia.", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:182381/Name", "hash": "347991828bb1", "vi": "Vào bóng tối", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:182381/Teaser", "hash": "6d1ef9a7b5f9", "vi": "Con Blemmigan xoay tít, khuất vào một chốn lặng lẽ yên thân...", "status": "final", "note": ""}

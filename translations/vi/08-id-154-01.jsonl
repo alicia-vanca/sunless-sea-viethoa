@@ -12,14 +12,14 @@
 {"key": "events/ChildBranches:126594/Name", "hash": "e27e992d1ddd", "vi": "Chiêu mộ Sĩ Quan: Kẻ Lưu Vong Carnelian", "status": "final", "note": ""}
 {"key": "events/ChildBranches:126595/Description", "hash": "cde08b03fed6", "vi": "Cuối cầu cảng mục nát, một người phụ nữ ngồi vắt vẻo trên chiếc va-li. Cả cô lẫn chiếc va-li đều sạch sẽ khác thường giữa cảnh vật chung quanh.\r\n\r\n\"Xin chào! Thuyền trưởng định đi đâu? Nghĩ lại thì tôi chẳng bận tâm. Tôi lên tàu cùng được không? Phải, tôi là thợ máy, nhưng đang vội lắm.\" [Con Gái Maybe là một Thợ Máy, giúp tăng Mạng Che, Sắt và Công Suất Máy.]", "status": "final", "note": ""}
 {"key": "events/ChildBranches:126595/Name", "hash": "07bfd9cdd1fc", "vi": "Chiêu mộ Sĩ Quan: Con Gái Maybe", "status": "final", "note": ""}
-{"key": "events/ChildBranches:126601/Description", "hash": "e310b18882c5", "vi": "\"[q:Danh Xưng]! Thuyền trưởng đang tìm pháo thủ à? Tôi đang tìm tàu đây! Thư tiến cử của tôi đây!! Còn thư tiến cử nữa đây!! Bản vẽ đạn pháo huýt sáo của tôi đây!! Đồng nghiệp của tôi đây!! (Ông ấy sẽ ở trên bờ.) Còn tay tôi đây!!! Thuyền trưởng có chịu bắt không?\" [Tay Pháo là một Pháo Thủ giúp tăng đáng kể chỉ số Sắt.]", "status": "final", "note": ""}
+{"key": "events/ChildBranches:126601/Description", "hash": "e310b18882c5", "vi": "\"[q:Danh Xưng]! Thuyền trưởng đang tìm pháo thủ à? Tôi đang tìm tàu đây! Thư tiến cử của tôi đây!! Còn thư tiến cử nữa đây!! Bản vẽ đạn pháo huýt sáo của tôi đây!! Đồng nghiệp của tôi đây!! (Ông ấy sẽ ở trên bờ.) Còn tay tôi đây!!! Thuyền trưởng có chịu bắt không?\" [Tay Pháo là một Pháo Thủ giúp tăng đáng kể Sắt.]", "status": "final", "note": ""}
 {"key": "events/ChildBranches:126601/Name", "hash": "99d5d27f2b77", "vi": "Chiêu mộ Sĩ Quan: Tay Pháo Bất Trị", "status": "final", "note": ""}
 {"key": "events/ChildBranches:126630/Description", "hash": "df90fea371a2", "vi": "\"Tôi... để tôi dẫn đường cho tàu. Tôi biết mọi vùng biển, chúng đã ra sao, rồi sẽ ra sao. Xin đấy. Tôi... chỉ khi làm việc thì cơn đau đầu mới dứt.\" [Hoa Tiêu là một Thuyền Phó, giúp tăng Gương và Mạng Che.]", "status": "final", "note": ""}
 {"key": "events/ChildBranches:126630/Name", "hash": "29862f7e173e", "vi": "Tuyển Sĩ Quan: Hoa Tiêu Nhiễm Ấn Chú.", "status": "final", "note": ""}
 {"key": "events/ChildBranches:131053/Description", "hash": "3b53038f784b", "vi": "Lòng dạ tuyệt vọng nào đưa người này đến xin lên tàu? Ai mà quan tâm? Hăng hái lắm. Bởi thế, tiền công chẳng bao nhiêu. [Chỉ tăng Thủy Thủ Đoàn thêm một người thôi.]", "status": "final", "note": ""}
 {"key": "events/ChildBranches:131053/Name", "hash": "e57e8c2913d8", "vi": "Mời một Thủy Thủ", "status": "final", "note": ""}
 {"key": "events/ChildBranches:131174/Description", "hash": "0297ac0e6770", "vi": "Chiến Hạm Eschatologue đủ bộ phụ kiện.", "status": "final", "note": ""}
-{"key": "events/ChildBranches:131174/Name", "hash": "bdd9923b9a06", "vi": "Trang Bị Cao Cấp Nhất", "status": "final", "note": ""}
+{"key": "events/ChildBranches:131174/Name", "hash": "bdd9923b9a06", "vi": "Trang bị cao cấp nhất", "status": "final", "note": ""}
 {"key": "events/ChildBranches:131519/Description", "hash": "152809386852", "vi": "\"Dùng để viết nhật ký thì hay đấy, nếu thuyền trưởng có chuyện gì muốn thú nhận.\"", "status": "final", "note": ""}
 {"key": "events/ChildBranches:131519/Name", "hash": "023a3fe81be6", "vi": "Mua Lọ Mực Violant", "status": "final", "note": ""}
 {"key": "events/ChildBranches:131520/Description", "hash": "1bb321f0204f", "vi": "\"Tôi để mặt chúng quay vào tường. Biết đâu được, phải không?\"", "status": "final", "note": ""}
@@ -56,7 +56,7 @@
 {"key": "events/DefaultEvent:147270/Teaser", "hash": "8ac7b5407384", "vi": "\"Tôi ở đây rồi...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:147271/Description", "hash": "e82ba6c6da08", "vi": "\"Nếu có ai tìm tôi thì tôi không tiếp khách đâu. Thuyền trưởng chuyển lời giúp tôi được chứ? Đừng để họ làm tôi xao nhãng nhiệm vụ.\" [Bổ nhiệm Sĩ Quan mới bằng cách kéo chân dung cô ta từ thẻ Sĩ Quan vào ô tương ứng ở đầu màn hình. Hãy làm việc này trong cảng. Bổ nhiệm ngoài biển có thể khiến thủy thủ đoàn bất an.]", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:147271/Name", "hash": "389fa6a2c9a3", "vi": "Chào mừng lên tàu!", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:147271/Teaser", "hash": "51648b77f45b", "vi": "\"Ai đến tìm tôi thì, chà, tôi không tiếp khách...", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:147271/Teaser", "hash": "51648b77f45b", "vi": "\"Nếu có ai tìm tôi thì tôi không tiếp khách đâu...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:147280/Description", "hash": "2ff750db82e8", "vi": "\"Ồ, thú vị đấy. Còn cải tiến được! Bao giờ cũng còn chỗ để cải tiến. Khoan, để tôi ghi lại đã. Giấy đâu!!\" [Để bổ nhiệm Sĩ Quan mới, hãy kéo chân dung ông ta từ thẻ Sĩ Quan vào ô tương ứng ở đầu màn hình. Hãy làm khi đang ở cảng. Bổ nhiệm ngoài biển có thể khiến thủy thủ đoàn bất an.]", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:147280/Name", "hash": "1baeb473ed08", "vi": "Chào mừng lên tàu!!", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:147280/Teaser", "hash": "1cc226aaa3f3", "vi": "\"Ồ, thú vị đấy...", "status": "final", "note": ""}
@@ -64,22 +64,22 @@
 {"key": "events/DefaultEvent:147320/Name", "hash": "389fa6a2c9a3", "vi": "Chào mừng lên tàu!", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:147320/Teaser", "hash": "0c6e8ff7dd29", "vi": "\"Cảm ơn...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:154279/Description", "hash": "0395b8450669", "vi": "Người đến rồi đi. Mong người này sống lâu hơn phần đông.", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:154279/Name", "hash": "619640ece68f", "vi": "Gương Mặt Mới", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:154279/Name", "hash": "619640ece68f", "vi": "Gương mặt mới", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:154279/Teaser", "hash": "c3dad3855a97", "vi": "Người đến, kẻ đi...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:154988/Description", "hash": "d446f2889135", "vi": "Lọ được niêm kín. Lớp thủy tinh mát lạnh khi chạm vào. Khi bạn cầm lấy, ánh sáng dịu nhẹ lọt qua kẽ ngón tay. Da bạn ran lên như vừa phơi nắng quá lâu.", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:154988/Name", "hash": "f42936e40f13", "vi": "Ánh Lấp Lánh Dõi Theo", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:154988/Name", "hash": "f42936e40f13", "vi": "Ánh lấp lánh dõi theo", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:154988/Teaser", "hash": "be6e4ecb8b48", "vi": "Chiếc lọ được niêm kín...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:154989/Description", "hash": "5d7be3787ad7", "vi": "Tượng Nhỏ bằng đá hoa cương, nhẵn bóng vì vô số bàn tay chạm vào. Răng nó sắc lẹm.", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:154989/Name", "hash": "974b0e3f5da4", "vi": "Đôi Mắt Chẳng Rơi Lệ", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:154989/Teaser", "hash": "d50166830caa", "vi": "Tượng Nhỏ nhẵn bóng vì vô số bàn tay chạm vào...", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:154989/Name", "hash": "974b0e3f5da4", "vi": "Đôi mắt chẳng rơi lệ", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:154989/Teaser", "hash": "d50166830caa", "vi": "Tượng Nhỏ bằng đá hoa cương, nhẵn bóng vì vô số bàn tay chạm vào...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:154990/Description", "hash": "60ad8f932c99", "vi": "Ông ta gói viên ngọc trong một mảnh giấy mỏng xoắn lại, đặt vào chiếc hộp xanh nhỏ. Từ lớp giấy, nó ngước nhìn bạn như con mắt bị đánh cắp.", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:154990/Name", "hash": "7ca635cdc37e", "vi": "Lạnh Như Đá", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:154990/Name", "hash": "7ca635cdc37e", "vi": "Lạnh như đá", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:154990/Teaser", "hash": "45167808609c", "vi": "Ông ta gói viên ngọc trong giấy mỏng, đặt vào chiếc hộp xanh nhỏ...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:154991/Description", "hash": "fa17b3a92627", "vi": "Một con ác mộng đầy nanh đang ngẩn ngơ nhìn bạn từ làn chất lỏng đục ngầu.", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:154991/Name", "hash": "448d38df4819", "vi": "Chiếc Bình Thủy Tinh Xám Lớn", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:154991/Name", "hash": "448d38df4819", "vi": "Chiếc bình thủy tinh xám lớn", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:154991/Teaser", "hash": "1eb4e7183d81", "vi": "Một con ác mộng đầy nanh ngẩn ngơ nhìn bạn từ làn nước đục...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:154992/Description", "hash": "c9649b9fc9e9", "vi": "Bà chủ tiệm mở cửa sập. Một gã thanh niên tái nhợt, cau có bước lên, vừa chớp mắt vừa vội đeo kính râm. Gã giúp bạn khiêng Rương Dài xuống bến, suốt dọc đường chẳng nói câu nào.", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:154992/Name", "hash": "89ae7b699d98", "vi": "Giao Nhầm Hàng?", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:154992/Name", "hash": "89ae7b699d98", "vi": "Giao nhầm hàng?", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:154992/Teaser", "hash": "8fc6d39af462", "vi": "Bà chủ tiệm mở cửa sập...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:154993/Description", "hash": "2a5c2349198e", "vi": "\"Ồ, không. Không, không. Ở Hãn Quốc này, gương bị người ta ghét bỏ, thuyền trưởng biết đấy. Tôi chỉ có thể nghi thuyền trưởng là gián điệp của đội Áo Trắng Viền Vàng. Dù có chiếc gương ấy, tôi cũng không thể bán; mà ngay cả khi thuyền trưởng không phải gián điệp, tôi cũng chẳng nỡ để sức cám dỗ của nó đọa đày thuyền trưởng. Có lẽ còn thứ khác chăng?\"", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:154993/Name", "hash": "afb86e52a1e1", "vi": "Bà buồn bã lắc đầu.", "status": "final", "note": ""}
@@ -89,11 +89,11 @@
 {"key": "events/DefaultEvent:155000/Teaser", "hash": "b57069a20461", "vi": "Gã giật mình thấy bộ đồ lạ của bạn, nhưng vội nhận lời giúp...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:155001/Description", "hash": "ebf587d05d02", "vi": "Những gã lực lưỡng cầm đèn tràn ra phía sau nhà. Chúng lôi kẻ trèo tường đi. Chủ nhà đang nổi giận, nở nụ cười lạnh lẽo, cảm ơn bạn rồi ném cho bạn một đồng tiền Hãn Quốc.", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:155001/Name", "hash": "5f2285add9c6", "vi": "\"Đây!\"", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:155001/Teaser", "hash": "b5fb79965f2e", "vi": "Những gã lực lưỡng cầm đèn tràn ra sau nhà...", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:155001/Teaser", "hash": "b5fb79965f2e", "vi": "Những gã lực lưỡng cầm đèn tràn ra phía sau nhà...", "status": "final", "note": ""}
 {"key": "events/RareDefaultEvent:155002/Description", "hash": "b590c4b067fa", "vi": "Một chàng trai trẻ đẹp mê hồn! \"Ồ, cảm ơn,\" anh ta nói. Anh ta chăm chú nhìn mặt bạn, rồi lần này nói thêm bằng tiếng Anh: \"Cảm ơn!\" \"Tôi ghé thăm một người bạn, thì cái người bạn khác của cô ấy, à, bạn thân ấy, nói đúng ra là chồng cô ấy, về nhà sớm. Suýt nữa thì tôi bẽ mặt. Ôi, Đại Phong, thuyền trưởng nhận ra mặt tôi rồi, phải không?\" (Bạn đâu có nhận ra.) \"Nghe này, tôi sẽ nói giúp thuyền trưởng với Thị Tộc Báo. Hôm nào ghé cung điện, tôi sẽ thu xếp để Thị Tộc nhớ đến thuyền trưởng. Có điều đừng nhắc tên tôi nhé. Đây, thuyền của tôi đây. Này, Hoa Tiêu! Trả tiền cho người này. Thuyền trưởng là bạn của Báo Hoa Mai.\"", "status": "final", "note": ""}
-{"key": "events/RareDefaultEvent:155002/Name", "hash": "f9a41d0f5109", "vi": "Nụ Cười Loé Sáng", "status": "final", "note": ""}
+{"key": "events/RareDefaultEvent:155002/Name", "hash": "f9a41d0f5109", "vi": "Nụ cười loé sáng", "status": "final", "note": ""}
 {"key": "events/RareDefaultEvent:155002/Teaser", "hash": "97245a229b8c", "vi": "Một chàng trai trẻ đẹp mê hồn! - ", "status": "final", "note": ""}
-{"key": "events/root:154278/Description", "hash": "7007d0907e92", "vi": "Có người muốn lên tàu. [Những lần ghé sau, đôi khi sẽ có Sĩ Quan khác đến xin gia nhập. Nếu có nhiều lựa chọn, mỗi lần ghé bạn chỉ chọn được một người.]", "status": "final", "note": ""}
+{"key": "events/root:154278/Description", "hash": "7007d0907e92", "vi": "Có người muốn lên tàu. [Những lần ghé sau, đôi khi sẽ có sĩ quan khác đến xin gia nhập. Nếu có nhiều lựa chọn, mỗi lần ghé bạn chỉ chọn được một người.]", "status": "final", "note": ""}
 {"key": "events/root:154278/Name", "hash": "ef74221f0d64", "vi": "Tân Binh", "status": "final", "note": ""}
 {"key": "events/root:154278/Teaser", "hash": "dd70bd03071c", "vi": "Có người muốn lên tàu...", "status": "final", "note": ""}
 {"key": "events/root:154478/Name", "hash": "89270bd054bf", "vi": "Trang Bị", "status": "final", "note": ""}

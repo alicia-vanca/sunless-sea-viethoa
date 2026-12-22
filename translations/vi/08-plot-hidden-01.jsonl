@@ -10,13 +10,13 @@
 {"key": "events/ChildBranches:147715/Name", "hash": "8828f2e778b9", "vi": "Tìm cho ra kẻ thù", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:143943/Description", "hash": "40108c0e3f2e", "vi": "Bạn để anh ta giữ vòng muối và mũi tên vẽ bằng phấn. Đêm ấy, khi bạn đứng trên boong trước, một làn gió nhẹ từ Phương Đông, hướng của Muối, khẽ làm rối tóc rồi lướt qua.", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:143943/Name", "hash": "030d32499b06", "vi": "Một làn gió thoảng", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:143943/Teaser", "hash": "1dee46a519db", "vi": "Bạn để anh ta giữ vòng muối và mũi tên vẽ phấn...", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:143943/Teaser", "hash": "1dee46a519db", "vi": "Bạn để anh ta giữ vòng muối và mũi tên vẽ bằng phấn...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:143944/Description", "hash": "404863b1a134", "vi": "Thủy thủ đoàn không phải ai cũng hài lòng. Nhưng phần lớn đều hiểu chuyện.", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:143944/Name", "hash": "28ba892c64d7", "vi": "Gợn sóng bất mãn", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:143944/Teaser", "hash": "36123ff57baf", "vi": "Thủy thủ đoàn không phải ai cũng hài lòng...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:143947/Description", "hash": "42c3fa448f62", "vi": "Bác sĩ báo rằng tất cả đều là người. Có lẽ Kẻ Tắt Nến đã nhảy qua mạn tàu trốn thoát. Trừ phi nó còn nấp đâu đó trên tàu. Trừ phi chính bác sĩ là kẻ... không. Bạn phải tin ai đó chứ. Mà bác sĩ thì bạn đã quá quen.", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:143947/Name", "hash": "7db0c32ee650", "vi": "Không thấy dấu vết", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:143947/Teaser", "hash": "a88d75e0bc16", "vi": "Bác sĩ báo rằng ai cũng là người...", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:143947/Teaser", "hash": "a88d75e0bc16", "vi": "Bác sĩ báo rằng tất cả đều là người...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:143948/Description", "hash": "7da55a4bec33", "vi": "Bạn thử nấu chảy mỡ của loài gần như lưỡng cư màu tím hoa cà để làm nến. Chẳng suôn sẻ. Bác sĩ bôi thuốc mỡ, băng bó cho bạn, miệng tặc lưỡi buồn bã.", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:143948/Name", "hash": "e0c20e109795", "vi": "Tai nạn!", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:143948/Teaser", "hash": "c259df709abd", "vi": "Bạn thử nấu chảy mỡ của loài gần như lưỡng cư màu tím hoa cà...", "status": "final", "note": ""}
@@ -34,7 +34,7 @@
 {"key": "events/SuccessEvent:182604/Teaser", "hash": "447b09e48024", "vi": "Chính người này! - ", "status": "final", "note": ""}
 {"key": "events/root:143942/Description", "hash": "8e5136a42989", "vi": "Đây là thủy thủ từng nài nỉ bạn cho một chỗ trên tàu. Anh ta làm việc khá tốt. Nhưng ở cuối Khoang Hàng, anh ta vẫn chăm chút một bàn thờ nhỏ kính Muối, vị thần vô danh nơi chân trời.", "status": "final", "note": ""}
 {"key": "events/root:143942/Name", "hash": "1c863ccab74f", "vi": "Một thủy thủ lành nghề", "status": "final", "note": ""}
-{"key": "events/root:143942/Teaser", "hash": "31415354639a", "vi": "Đây là thủy thủ từng nài nỉ bạn cho lên tàu...", "status": "final", "note": ""}
+{"key": "events/root:143942/Teaser", "hash": "31415354639a", "vi": "Đây là thủy thủ từng nài nỉ bạn cho một chỗ trên tàu...", "status": "final", "note": ""}
 {"key": "events/root:143946/Description", "hash": "e495a21c04f5", "vi": "\"Thuyền trưởng! Tôi tìm thấy thứ này trôi nổi trong khoang đáy tàu.\" Thủy thủ chìa nó ra, nhăn mặt: một tấm da người đục lỗ chỗ mắt, mũi, miệng...\r\n\r\nBạn nhận ra bộ ria mép còn dính ở môi rách nham nhở: bộ ria của gã thủy thủ rách rưới bạn đã cứu! Hẳn gã là một trong lũ quái vật cướp mặt người ta gọi là Kẻ Tắt Nến. Nhưng giờ Kẻ Tắt Nến đang đeo gương mặt của ai?", "status": "final", "note": ""}
 {"key": "events/root:143946/Name", "hash": "b06b433bfeca", "vi": "Khuôn Mặt Bị Vứt Bỏ", "status": "final", "note": ""}
 {"key": "events/root:143946/Teaser", "hash": "45c4df749476", "vi": "\"Thuyền trưởng! - ", "status": "final", "note": ""}

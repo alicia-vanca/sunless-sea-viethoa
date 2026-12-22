@@ -1,6 +1,7 @@
 """Biên dịch bộ tra chữ không cần chạy trò chơi hoặc nạp thư viện của trò chơi."""
 import base64
 import os
+import re
 from pathlib import Path
 import shutil
 import subprocess
@@ -59,6 +60,12 @@ class Harness {
     return run
 
 
+@pytest.fixture(scope="module")
+def shown_rows():
+    lines = (ROOT / "translations/metadata/ui-hien-thi-30031.tsv").read_text(encoding="utf-8-sig").splitlines()[1:]
+    return [tuple(line.split("\t")[:3]) for line in lines if line]
+
+
 def test_scoped_exact_display_does_not_change_other_names(display):
     rows = [encoded("Menu/Choice", "A", "Đồng ý"), encoded("List/Text", "A", "Ô đầu")]
     assert display(rows, "Canvas/Menu(Clone)/Choice", "A") == "Đồng ý"
@@ -110,3 +117,28 @@ def test_specific_control_wins_over_shared_label_and_editable_names_stay_opaque(
     assert display(rows, "Menu/Settings/Key", "Map") == "Mở hải đồ"
     assert display(rows, "Other/Label", "Map") == "Hải đồ"
     assert display(rows, "Other/Label", "Map", True) == "Map"
+
+
+def test_shown_names_stay_out_of_normal_rendering(display):
+    rows = [encoded("@name", "Hull", "Thân Tàu"), encoded("@place", "Nook", "Hốc")]
+    assert display(rows, "Box/Text", "Hull") == "Hull"
+    assert display(rows, "@place", "Nook") == "Nook"
+    display([encoded("@name", "A «n0»", "B «n0»")], "Box", "A", fail=True)
+
+
+def test_every_label_drawn_over_a_picture_has_a_translation(shown_rows):
+    source = (ROOT / "tools/ui/PrintedText.cs").read_text(encoding="utf-8-sig")
+    keys = set(re.findall(r'(?:Slot|Header|Quote|Advice)\("([^"]+)"', source))
+    rows = {src: vi for scope, src, vi in shown_rows if scope == "PrintedText"}
+    assert len(keys) >= 14
+    assert keys == set(rows)
+    assert all(vi.strip() and vi != src for src, vi in rows.items())
+
+
+@pytest.mark.parametrize("src, expected", [
+    ("DOCK [E]", "CẬP CẢNG [E]"), ("LAUNCH [E]", "RỜI CẢNG [E]"),
+    ("BATTLE [Q]", "GIAO CHIẾN [Q]"), ("ALL CLEAR [Q]", "AN TOÀN [Q]"),
+])
+def test_context_button_keeps_the_players_own_key(display, shown_rows, src, expected):
+    rows = [encoded(*row) for row in shown_rows if row[0].startswith("ContextButton/")]
+    assert display(rows, "ContextButton/ButtonContent/Text", src) == expected

@@ -22,14 +22,43 @@ namespace VietHoa
         private static readonly HashSet<string> PluralCalls = new HashSet<string> {
             "@il/Sunless.Game/06000160", "@il/Sunless.Game/0600033E", "@il/Sunless.Game/06000FCD"
         };
+
+        // Nơi ghép tên quality vào thông báo, chú giải và nhãn.
+        private static readonly string[] NameReaders = {
+            "@il/Failbetter.Core/0600041E", "@il/Failbetter.Core/060005D4", "@il/Failbetter.Core/060005EF",
+            "@il/Failbetter.Core/060005F0", "@il/Failbetter.Core/060005F1", "@il/Failbetter.Core/060005F2",
+            "@il/Failbetter.Core/060005F8", "@il/Failbetter.Core/060005F9", "@il/Failbetter.Core/060005FA",
+            "@il/Failbetter.Core/060006A6", "@il/Failbetter.Core/060006A7", "@il/Sunless.Game/06000133",
+            "@il/Sunless.Game/06000A6B", "@il/Sunless.Game/06000A93", "@il/Sunless.Game/06000A97",
+            "@il/Sunless.Game/06000A99", "@il/Sunless.Game/06000A9B", "@il/Sunless.Game/06000A9D",
+            "@il/Sunless.Game/06000A9E", "@il/Sunless.Game/06000A9F"
+        };
+        // Nhãn trên biển, nhãn hải đồ, lời dơi biển và thông báo khám phá.
+        private static readonly string[] PlaceReaders = {
+            "@il/Sunless.Game/060005DC", "@il/Sunless.Game/060006BF", "@il/Sunless.Game/06000C1B",
+            "@il/Sunless.Game/0600101C"
+        };
+        private static readonly HashSet<string> KeyConsumers = new HashSet<string> {
+            "op_Equality", "op_Inequality", "Equals", "set_name", "set_Label", "FindDescendant",
+            "FindComponentInDescendant"
+        };
         private static DisplayMap active;
 
-        internal static void Install(Harmony patches, DisplayMap map)
+        // Một nơi tạo chữ không vá được chỉ mất bản dịch ở nơi đó. Trả về số nơi đã vá.
+        internal static int Install(Harmony patches, DisplayMap map, Action<string> warn)
         {
-            if (map.Literals.Count == 0) return;
+            if (map.Literals.Count == 0) return 0;
+            active = map;
+            return PatchAll(patches, map.Literals.Keys.Union(PluralCalls), "Translate", warn)
+                + (map.Names.Count == 0 ? 0 : PatchAll(patches, NameReaders, "ShowNames", warn))
+                + (map.Places.Count == 0 ? 0 : PatchAll(patches, PlaceReaders, "ShowPlaces", warn));
+        }
+
+        private static int PatchAll(Harmony patches, IEnumerable<string> scopes, string transpiler, Action<string> warn)
+        {
             var loaded = new Dictionary<string, Module>();
             var targets = new List<MethodBase>();
-            foreach (string scope in map.Literals.Keys.Union(PluralCalls))
+            foreach (string scope in scopes)
             {
                 string[] parts = scope.Split('/');
                 Module module;
@@ -44,15 +73,83 @@ namespace VietHoa
                                                                      CultureInfo.InvariantCulture));
                 if (method == null || method.ContainsGenericParameters || method.IsAbstract ||
                     (method.IsConstructor && method.IsStatic) || method.GetMethodBody() == null)
-                    throw new InvalidDataException("Không xác định được nơi tạo chữ: " + scope);
+                {
+                    warn("Bo qua noi tao chu khong va duoc: " + scope);
+                    continue;
+                }
                 targets.Add(method);
             }
-            active = map;
-            var rewrite = new HarmonyMethod(typeof(DisplayInstructions), "Translate");
-            foreach (var target in targets) patches.Patch(target, transpiler: rewrite);
+            var rewrite = new HarmonyMethod(typeof(DisplayInstructions), transpiler);
+            int done = 0;
+            foreach (var target in targets)
+            {
+                try
+                {
+                    patches.Patch(target, transpiler: rewrite);
+                    ++done;
+                }
+                catch (Exception e)
+                {
+                    warn("Bo qua " + target.DeclaringType.FullName + "." + target.Name + ": " + e);
+                }
+            }
+            return done;
         }
 
         internal static void Clear() { active = null; }
+
+        private static string Name(string value)
+        {
+            string shown;
+            return value != null && active != null && active.Names.TryGetValue(value, out shown) ? shown : value;
+        }
+
+        private static string Place(string value)
+        {
+            string shown;
+            return value != null && active != null && active.Places.TryGetValue(value, out shown) ? shown : value;
+        }
+
+        private static IEnumerable<CodeInstruction> ShowNames(IEnumerable<CodeInstruction> instructions)
+        {
+            return InsertAfter(instructions.ToList(), "Name", ins =>
+            {
+                var call = ins.operand as MethodInfo;
+                return call != null && call.Name == "get_Name" && call.DeclaringType.Name == "EntityWithName";
+            });
+        }
+
+        private static IEnumerable<CodeInstruction> ShowPlaces(IEnumerable<CodeInstruction> instructions)
+        {
+            return InsertAfter(instructions.ToList(), "Place", ins =>
+            {
+                var field = ins.operand as FieldInfo;
+                return ins.opcode == OpCodes.Ldfld && field.Name == "Label" && field.FieldType == typeof(string)
+                    && field.DeclaringType.Name == "TileLabel";
+            });
+        }
+
+        // Bỏ qua giá trị được dùng làm khoá ở ngay lệnh sau hoặc sau một hằng chuỗi.
+        private static IEnumerable<CodeInstruction> InsertAfter(IList<CodeInstruction> code, string method,
+                                                                Func<CodeInstruction, bool> reads)
+        {
+            var show = AccessTools.Method(typeof(DisplayInstructions), method);
+            var result = new List<CodeInstruction>();
+            int count = 0;
+            for (int i = 0; i < code.Count; ++i)
+            {
+                result.Add(code[i]);
+                if (!reads(code[i])) continue;
+                int next = i + 1;
+                while (next < code.Count && code[next].opcode == OpCodes.Ldstr) ++next;
+                var consumer = next < code.Count ? code[next].operand as MethodInfo : null;
+                if (consumer != null && KeyConsumers.Contains(consumer.Name)) continue;
+                result.Add(new CodeInstruction(OpCodes.Call, show));
+                ++count;
+            }
+            if (count == 0) throw new InvalidDataException("Khong thay noi doc ten.");
+            return result;
+        }
 
         private static IEnumerable<CodeInstruction> Translate(IEnumerable<CodeInstruction> instructions,
                                                                MethodBase original)

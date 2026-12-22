@@ -22,7 +22,7 @@
 {"key": "events/ChildBranches:131685/Name", "hash": "394955ee8bb8", "vi": "Lục Lương Thực xem có gì dùng được", "status": "final", "note": ""}
 {"key": "events/ChildBranches:131686/Description", "hash": "5b7ffdfd9cde", "vi": "Bạn chẳng còn lại bao nhiêu, nhưng nếu may mắn, có lẽ sẽ tìm được thứ có thể dùng - ", "status": "final", "note": ""}
 {"key": "events/ChildBranches:131686/Name", "hash": "81767c72f36d", "vi": "Chút Lương Thực cuối cùng", "status": "final", "note": ""}
-{"key": "events/ChildBranches:131687/Description", "hash": "c5a13d1ffea2", "vi": "Bốc thăm chỗ trên xuồng cứu sinh. Phó mặc mình cho lòng thương của sóng. Có một cơ may mong manh tìm được đường về London, không có cả thủy thủ đoàn lẫn con tàu. Có lẽ tốt hơn nếu bạn đừng làm vậy.", "status": "final", "note": ""}
+{"key": "events/ChildBranches:131687/Description", "hash": "c5a13d1ffea2", "vi": "Bốc thăm chỗ trên xuồng cứu sinh. Phó mặc mình cho lòng thương của sóng. Có một cơ may mong manh tìm được đường về London, không có cả thủy thủ đoàn lẫn con tàu. Có lẽ không tìm được đường về lại tốt hơn.", "status": "final", "note": ""}
 {"key": "events/ChildBranches:131687/Name", "hash": "21c76a181c33", "vi": "Bỏ Tàu", "status": "final", "note": ""}
 {"key": "events/ChildBranches:131688/Description", "hash": "6ec165512767", "vi": "Không, họ chẳng mang theo đồ dã ngoại. Đó là việc của bạn, phải không? Chẳng phải bạn là người phụ trách sao? Họ rõ ràng nghĩ thế.", "status": "final", "note": ""}
 {"key": "events/ChildBranches:131688/Name", "hash": "42f04721d963", "vi": "Dã ngoại bên những Tảng Đá", "status": "final", "note": ""}
@@ -38,12 +38,12 @@
 {"key": "events/ChildBranches:143192/Name", "hash": "ef81ce421ef3", "vi": "Dùng ảnh hưởng với Báo Hoa Mai", "status": "final", "note": ""}
 {"key": "events/ChildBranches:146743/Description", "hash": "7c3f1e269722", "vi": "Đá là vị thần nhân từ nhất trong Các Vị Thần Biển, nhưng thế cũng chẳng nói lên nhiều. Ngài có một Vết Thương lớn, từ đó một dòng máu tuôn ra. Hãy tự làm mình bị thương để tưởng nhớ ngài, biết đâu ngài sẽ thương xót.", "status": "final", "note": ""}
 {"key": "events/ChildBranches:146743/Name", "hash": "c6dcfea1126c", "vi": "Hiến tế cho Đá", "status": "final", "note": ""}
-{"key": "events/ChildBranches:146744/Description", "hash": "b4f44dea0e69", "vi": "Bão, vị thần trên trần nhà: giận dữ nhất trong ba vị. Ngài có thể nghiền nát bạn cũng dễ như cứu bạn, nhưng dù sao thì tình cảnh của bạn khó mà tệ hơn.\r\n\r\nNgài sẽ đòi một mạng người. Đến lúc bốc thăm rồi.", "status": "final", "note": ""}
+{"key": "events/ChildBranches:146744/Description", "hash": "b4f44dea0e69", "vi": "Bão, vị thần trên vòm hang: giận dữ nhất trong ba vị. Ngài có thể nghiền nát bạn cũng dễ như cứu bạn, nhưng dù sao thì tình cảnh của bạn khó mà tệ hơn.\r\n\r\nNgài sẽ đòi một mạng người. Đến lúc bốc thăm rồi.", "status": "final", "note": ""}
 {"key": "events/ChildBranches:146744/Name", "hash": "c6acf3ca5ae7", "vi": "Hiến tế cho Bão", "status": "final", "note": ""}
 {"key": "events/ChildBranches:146745/Description", "hash": "1139521aefbf", "vi": "Muối, vị thần của chân trời và những cuộc chia tay. Ai biết ngài sẽ làm gì? Thì thầm một bí mật vào bóng tối, rồi chờ xem.", "status": "final", "note": ""}
 {"key": "events/ChildBranches:146745/Name", "hash": "22297594b0e7", "vi": "Hiến tế cho Muối", "status": "final", "note": ""}
 {"key": "events/ChildBranches:146746/Description", "hash": "0b722a23f087", "vi": "Khả năng thành công cực thấp. Nếu thành công, có khi bạn sẽ hối hận vì thứ nó mang tới. Unterzee chẳng hề nhung nhúc tàu thân thiện.", "status": "final", "note": ""}
-{"key": "events/ChildBranches:146746/Name", "hash": "fa0d56bfb607", "vi": "Bắn Pháo Sáng Cầu Cứu", "status": "final", "note": ""}
+{"key": "events/ChildBranches:146746/Name", "hash": "fa0d56bfb607", "vi": "Bắn pháo sáng cầu cứu", "status": "final", "note": ""}
 {"key": "events/ChildBranches:150869/Description", "hash": "7da106f517b8", "vi": "Mở chiếc hộp. Để ánh sáng tắm bạn. Hơi ấm của nó là giấc ngủ đã chờ đợi từ lâu, không khí trong veo, vòng tay người yêu -", "status": "final", "note": ""}
 {"key": "events/ChildBranches:150869/Name", "hash": "f5dc3921c1c8", "vi": "Những lạc thú của ánh sáng", "status": "final", "note": ""}
 {"key": "events/ChildBranches:150871/Description", "hash": "7da106f517b8", "vi": "Mở chiếc hộp. Để ánh sáng tắm bạn. Hơi ấm của nó là giấc ngủ đã chờ đợi từ lâu, không khí trong veo, vòng tay người yêu -", "status": "final", "note": ""}
@@ -79,9 +79,9 @@
 {"key": "events/DefaultEvent:151451/Teaser", "hash": "edd2f8e569c6", "vi": "Một âm thanh dâng lên từ thủy thủ đoàn: như sóng vỗ xa xăm...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:151452/Description", "hash": "b96877c7070c", "vi": "Có lẽ họ tự hỏi tù nhân đã đi đâu; nhưng chẳng ai làm ầm lên. Bạn lần lượt ném những khúc xương qua lan can đuôi tàu.", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:151452/Teaser", "hash": "06e83ebe6d62", "vi": "Có lẽ họ tự hỏi tù nhân đã đi đâu; nhưng chẳng ai làm ầm lên...", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:155232/Description", "hash": "1a66b7070804", "vi": "Có mùi như giẻ cháy, nhưng đủ cho động cơ chạy thêm một lúc - ", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:155232/Description", "hash": "1a66b7070804", "vi": "Có mùi như giẻ cháy, nhưng cũng đủ cho cỗ máy đỡ đói thêm một lúc - ", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:155232/Name", "hash": "5cb2e6c73608", "vi": "Một kiểu thành công", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:155232/Teaser", "hash": "1a66b7070804", "vi": "Có mùi như giẻ cháy, nhưng đủ cho động cơ chạy thêm một lúc - ", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:155232/Teaser", "hash": "1a66b7070804", "vi": "Có mùi như giẻ cháy, nhưng cũng đủ cho cỗ máy đỡ đói thêm một lúc - ", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:155233/Description", "hash": "b6482d8cd1fc", "vi": "Chỉ còn lúa mạch và giăm bông đóng chai. Chuyện này chẳng tốt đẹp chút nào.", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:155233/Name", "hash": "82d777c7d82f", "vi": "Không gặp may", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:155233/Teaser", "hash": "5645821997a5", "vi": "Chỉ còn lúa mạch và giăm bông đóng chai...", "status": "final", "note": ""}
@@ -114,7 +114,7 @@
 {"key": "events/DefaultEvent:181187/Name", "hash": "5696c1fa2796", "vi": "Một con dơi biển trắng", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:181187/Teaser", "hash": "b7fcfab136c4", "vi": "Nó đáp xuống lan can, nghiêng đầu...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:181190/Description", "hash": "d75adc765db7", "vi": "Pháo sáng bay lên, bay lên, bay lên. Nó nổ tung thành màn mưa đỏ và trắng dịu. Tia lửa rơi xuống, dịu đi, tắt dần rồi biến mất. Biển vỗ vào thân tàu.\r\n\r\n\"Thử lại đi, Wai-en,\" thủy thủ trưởng lẩm bẩm. Bạn chớp mắt nhìn anh ta. Anh ta nhún vai. \"Chỉ là câu người ta từng nói ở Spite thôi.\"", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:181190/Name", "hash": "d03fa7dccc3a", "vi": "Vinh Quang Phai Tàn", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:181190/Name", "hash": "d03fa7dccc3a", "vi": "Vinh quang phai tàn", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:181190/Teaser", "hash": "cc015eec2178", "vi": "Pháo sáng bay lên, bay lên, bay lên...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:187741/Description", "hash": "487033d5735d", "vi": "Ánh sáng làm bạn suy nhược. Những tổn thương khủng khiếp đang nổi lên trên da. Bạn không thể chịu đựng thêm bao lâu nữa. Nhưng ôi, Mặt Trời, Mặt Trời...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:187741/Name", "hash": "3d4bc7a55e05", "vi": "Kết thúc quá sớm", "status": "final", "note": ""}
@@ -125,9 +125,9 @@
 {"key": "events/DefaultEvent:187749/Description", "hash": "024c75eaa022", "vi": "Ánh sáng làm bạn suy nhược. Những tổn thương khủng khiếp đang nổi lên trên da. Bạn không thể chịu đựng thêm bao lâu nữa. Nhưng ôi, Mặt Trời, Mặt Trời... [Bạn đang lâm nguy. Vứt bỏ mọi chiếc hộp khác ngay khi còn có thể.]", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:187749/Name", "hash": "3d4bc7a55e05", "vi": "Kết thúc quá sớm", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:187749/Teaser", "hash": "1c863662656d", "vi": "Ánh sáng làm bạn suy nhược...", "status": "final", "note": ""}
-{"key": "events/RareDefaultEvent:151457/Description", "hash": "24528b95e1fe", "vi": "Tù nhân thề sẽ vâng lời Chúa, Nữ Hoàng, Các Vị Thần Biển và Cỗ Máy Bình Minh - mọi thế lực họ nghĩ ra được. Những ngày sau đó, bạn cẩn thận quan sát họ - nhưng quả thật họ có vẻ thành tâm.", "status": "final", "note": ""}
+{"key": "events/RareDefaultEvent:151457/Description", "hash": "24528b95e1fe", "vi": "Tù nhân viện đến Chúa, Nữ Hoàng, Các Vị Thần Biển và Cỗ Máy Bình Minh mà thề sẽ vâng lời - mọi thế lực họ nghĩ ra được. Những ngày sau đó, bạn cẩn thận quan sát họ - nhưng quả thật họ có vẻ thành tâm.", "status": "final", "note": ""}
 {"key": "events/RareDefaultEvent:151457/Name", "hash": "0959b2bca247", "vi": "Lời thề sắt đá", "status": "final", "note": ""}
-{"key": "events/RareDefaultEvent:151457/Teaser", "hash": "6eafe93352b0", "vi": "Tù nhân thề vâng lời mọi thế lực -...", "status": "final", "note": ""}
+{"key": "events/RareDefaultEvent:151457/Teaser", "hash": "6eafe93352b0", "vi": "Tù nhân viện đến đủ mọi thế lực mà thề sẽ vâng lời...", "status": "final", "note": ""}
 {"key": "events/RareDefaultEvent:175335/Description", "hash": "7046c5d0baf1", "vi": "\"Chúng tôi thấy một Người Đuối, Thuyền trưởng! May mắn đấy! ...à, ở Venderbight người ta bảo thế là may. Người chết có nhiều kiểu, nhỉ? Nhiều kiểu người chết. Chuyến đi thật tuyệt. Giờ chúng ta đi đâu?\"", "status": "final", "note": ""}
 {"key": "events/RareDefaultEvent:175335/Name", "hash": "527d58483a9a", "vi": "Háo hức ríu rít", "status": "final", "note": ""}
 {"key": "events/RareDefaultEvent:175335/Teaser", "hash": "e75c36dd391f", "vi": "\"Chúng tôi thấy một Người Đuối, Thuyền trưởng! - ", "status": "final", "note": ""}
@@ -135,7 +135,7 @@
 {"key": "events/RareDefaultEvent:175352/Name", "hash": "49f91184c5ac", "vi": "Những lời tâm sự khác thường", "status": "final", "note": ""}
 {"key": "events/RareDefaultEvent:175352/Teaser", "hash": "552bf4fd1fb5", "vi": "Những tàn tích của một nền văn minh trước đây nằm dưới Venderbight...", "status": "final", "note": ""}
 {"key": "events/RareDefaultEvent:175353/Description", "hash": "c1b51431c93c", "vi": "\"Anh ta biến mất rồi,\" một người giải thích. \"Họ cho anh ta vào một thứ giống như nồi luyện kim rồi chiết anh ta vào những cái lọ. Giờ họ đang bán anh ta dưới dạng 'bụi ma' ở Khu Ngọc Bích. Tôi không nghĩ họ thật sự tưởng anh ta là ma. Tôi nghĩ họ tưởng anh ta là gián điệp. Người Hãn Quốc chẳng thân thiện lắm, nhỉ? Giờ chúng ta đi đâu?\"", "status": "final", "note": ""}
-{"key": "events/RareDefaultEvent:175353/Name", "hash": "3c2bf3afdcb6", "vi": "Tự Do Kinh Doanh", "status": "final", "note": ""}
+{"key": "events/RareDefaultEvent:175353/Name", "hash": "3c2bf3afdcb6", "vi": "Tự do kinh doanh", "status": "final", "note": ""}
 {"key": "events/RareDefaultEvent:175353/Teaser", "hash": "72c928e00eae", "vi": "\"Anh ta biến mất rồi,\" một người giải thích...", "status": "final", "note": ""}
 {"key": "events/RareDefaultEvent:181189/Description", "hash": "ba84851727fd", "vi": "Bạn thì thầm lời cầu nguyện vào bóng tối. Có thứ gì đó đã nghe thấy: bạn chắc chắn đến rợn người. Có lẽ đây là cách Muối giúp đỡ. Hoặc có lẽ bạn chỉ quá xui xẻo.", "status": "final", "note": ""}
 {"key": "events/RareDefaultEvent:181189/Name", "hash": "444c98c6d5c9", "vi": "Một vị khách", "status": "final", "note": ""}
@@ -155,14 +155,14 @@
 {"key": "events/RareSuccessEvent:151456/Description", "hash": "a5d8608806e7", "vi": "Tù nhân quỵ lụy vì biết ơn. Nếu được phép, họ sẽ hôn tay bạn. Họ nóng lòng trở lại làm việc. Thế rồi ngày hôm sau, họ biến mất cùng một xuồng của tàu và mọi thứ lương thực có thể cuỗm được.", "status": "final", "note": ""}
 {"key": "events/RareSuccessEvent:151456/Name", "hash": "cef279652449", "vi": "Phản bội!", "status": "final", "note": ""}
 {"key": "events/RareSuccessEvent:151456/Teaser", "hash": "6cd6a8e1af3f", "vi": "Tù nhân quỵ lụy vì biết ơn...", "status": "final", "note": ""}
-{"key": "events/SuccessEvent:151455/Description", "hash": "24528b95e1fe", "vi": "Tù nhân thề sẽ vâng lời Chúa, Nữ Hoàng, Các Vị Thần Biển và Cỗ Máy Bình Minh - mọi thế lực họ nghĩ ra được. Những ngày sau đó, bạn cẩn thận quan sát họ - nhưng quả thật họ có vẻ thành tâm.", "status": "final", "note": ""}
+{"key": "events/SuccessEvent:151455/Description", "hash": "24528b95e1fe", "vi": "Tù nhân viện đến Chúa, Nữ Hoàng, Các Vị Thần Biển và Cỗ Máy Bình Minh mà thề sẽ vâng lời - mọi thế lực họ nghĩ ra được. Những ngày sau đó, bạn cẩn thận quan sát họ - nhưng quả thật họ có vẻ thành tâm.", "status": "final", "note": ""}
 {"key": "events/SuccessEvent:151455/Name", "hash": "0959b2bca247", "vi": "Lời thề sắt đá", "status": "final", "note": ""}
-{"key": "events/SuccessEvent:151455/Teaser", "hash": "6eafe93352b0", "vi": "Tù nhân thề vâng lời mọi thế lực -...", "status": "final", "note": ""}
-{"key": "events/SuccessEvent:155234/Description", "hash": "1a66b7070804", "vi": "Có mùi như giẻ cháy, nhưng đủ cho động cơ chạy thêm một lúc - ", "status": "final", "note": ""}
+{"key": "events/SuccessEvent:151455/Teaser", "hash": "6eafe93352b0", "vi": "Tù nhân viện đến đủ mọi thế lực mà thề sẽ vâng lời...", "status": "final", "note": ""}
+{"key": "events/SuccessEvent:155234/Description", "hash": "1a66b7070804", "vi": "Có mùi như giẻ cháy, nhưng cũng đủ cho cỗ máy đỡ đói thêm một lúc - ", "status": "final", "note": ""}
 {"key": "events/SuccessEvent:155234/Name", "hash": "ee33f3746755", "vi": "Có!", "status": "final", "note": ""}
-{"key": "events/SuccessEvent:155234/Teaser", "hash": "1a66b7070804", "vi": "Có mùi như giẻ cháy, nhưng đủ cho động cơ chạy thêm một lúc - ", "status": "final", "note": ""}
+{"key": "events/SuccessEvent:155234/Teaser", "hash": "1a66b7070804", "vi": "Có mùi như giẻ cháy, nhưng cũng đủ cho cỗ máy đỡ đói thêm một lúc - ", "status": "final", "note": ""}
 {"key": "events/SuccessEvent:158974/Description", "hash": "6306d89b0afe", "vi": "Người Đất Sét mạnh như đá. Người Chưa Hoàn Thiện có thể dữ như cừu non hoặc hiền như mèo con. Kẻ này không phải mèo con. Cuối cùng, nó nằm vỡ vụn.", "status": "final", "note": ""}
-{"key": "events/SuccessEvent:158974/Name", "hash": "32f53714a846", "vi": "Một Trận Chiến Man Dại", "status": "final", "note": ""}
+{"key": "events/SuccessEvent:158974/Name", "hash": "32f53714a846", "vi": "Một trận chiến man dại", "status": "final", "note": ""}
 {"key": "events/SuccessEvent:158974/Teaser", "hash": "60e50bff2398", "vi": "Người Đất Sét mạnh như đá...", "status": "final", "note": ""}
 {"key": "events/SuccessEvent:158975/Description", "hash": "9ec0431368b9", "vi": "Người Chưa Hoàn Thiện này đã đọc Paine, Proudhon, Thoreau. Không thể gọi nó là ôn hòa. Thật ra cũng chẳng thể gọi là hợp lý. Nhưng nó chịu lắng nghe: cuối cùng, nó rời đi trên một xuồng cứu sinh.", "status": "final", "note": ""}
 {"key": "events/SuccessEvent:158975/Name", "hash": "b5096b803843", "vi": "Luận bàn", "status": "final", "note": ""}

@@ -1,13 +1,13 @@
 {"key": "ui/019db7160b52", "hash": "019db7160b52", "vi": "Sĩ quan có thể bổ nhiệm", "status": "final", "note": ""}
 {"key": "ui/0bfbcafcfb92", "hash": "0bfbcafcfb92", "vi": "Mọi truyện đều đã cập nhật!", "status": "final", "note": ""}
-{"key": "ui/0f5f4cb2c00f", "hash": "0f5f4cb2c00f", "vi": "<b>Hàng hóa:</b> ", "status": "final", "note": ""}
+{"key": "ui/0f5f4cb2c00f", "hash": "0f5f4cb2c00f", "vi": "<b>Hàng:</b> ", "status": "final", "note": ""}
 {"key": "ui/102da49b7841", "hash": "102da49b7841", "vi": "<b>Tên đăng nhập:</b> ", "status": "final", "note": ""}
 {"key": "ui/14fb7fc31c4a", "hash": "14fb7fc31c4a", "vi": "Đóng Địa Chí", "status": "final", "note": ""}
 {"key": "ui/173f2907262d", "hash": "173f2907262d", "vi": "Tàu chưa đặt tên", "status": "final", "note": ""}
 {"key": "ui/1a137227bae2", "hash": "1a137227bae2", "vi": "Bạn có chắc muốn khôi phục bộ phím điều khiển mặc định?", "status": "final", "note": ""}
 {"key": "ui/2526bcc76847", "hash": "2526bcc76847", "vi": "Hãy trở về màn hình tiêu đề trước khi xác thực.", "status": "final", "note": ""}
 {"key": "ui/2a552b3af021", "hash": "2a552b3af021", "vi": "Cần phiên bản mới nhất", "status": "final", "note": ""}
-{"key": "ui/2d1045bf0637", "hash": "2d1045bf0637", "vi": "Bắt đầu ván mới", "status": "final", "note": ""}
+{"key": "ui/2d1045bf0637", "hash": "2d1045bf0637", "vi": "Bắt đầu hành trình mới", "status": "final", "note": ""}
 {"key": "ui/2dd43ac2ea02", "hash": "2dd43ac2ea02", "vi": "Chơi Fallen London", "status": "final", "note": ""}
 {"key": "ui/2e21c318d46a", "hash": "2e21c318d46a", "vi": "Thoát trò chơi", "status": "final", "note": ""}
 {"key": "ui/3423e0d7d36b", "hash": "3423e0d7d36b", "vi": "Đã khôi phục toàn bộ hướng dẫn", "status": "final", "note": ""}
@@ -17,7 +17,7 @@
 {"key": "ui/386b7b530eb2", "hash": "386b7b530eb2", "vi": "Đặt lại hướng dẫn", "status": "final", "note": ""}
 {"key": "ui/3c297faa7d6a", "hash": "3c297faa7d6a", "vi": "Xưởng Tàu", "status": "final", "note": ""}
 {"key": "ui/410bf23a3f08", "hash": "410bf23a3f08", "vi": "Bạn chắc chứ?", "status": "final", "note": ""}
-{"key": "ui/528fb1c4e5fb", "hash": "528fb1c4e5fb", "vi": "Ván mới", "status": "final", "note": ""}
+{"key": "ui/528fb1c4e5fb", "hash": "528fb1c4e5fb", "vi": "Hành trình mới", "status": "final", "note": ""}
 {"key": "ui/57d7f743bbd1", "hash": "57d7f743bbd1", "vi": "Nhật Ký", "status": "final", "note": ""}
 {"key": "ui/5e4f0720479a", "hash": "5e4f0720479a", "vi": "Gán lại phím", "status": "final", "note": ""}
 {"key": "ui/5f92fd254e87", "hash": "5f92fd254e87", "vi": "ĐÃ CÓ TRUYỆN MỚI!", "status": "final", "note": ""}
@@ -51,7 +51,7 @@
 {"key": "ui/b5191453db0a", "hash": "b5191453db0a", "vi": "Không thể kết nối với máy chủ để tải tin mới nhất.", "status": "final", "note": ""}
 {"key": "ui/b88ba3de7c08", "hash": "b88ba3de7c08", "vi": "Lưu thủ công", "status": "final", "note": ""}
 {"key": "ui/bb08d10b00a6", "hash": "bb08d10b00a6", "vi": "Toàn màn hình", "status": "final", "note": ""}
-{"key": "ui/bfac50d6424b", "hash": "bfac50d6424b", "vi": "Danh đề", "status": "final", "note": ""}
+{"key": "ui/bfac50d6424b", "hash": "bfac50d6424b", "vi": "Ghi công", "status": "final", "note": ""}
 {"key": "ui/c2ea057595ff", "hash": "c2ea057595ff", "vi": "Thoát trò chơi", "status": "final", "note": ""}
 {"key": "ui/c32b422167a7", "hash": "c32b422167a7", "vi": "Sĩ quan đương nhiệm", "status": "final", "note": ""}
 {"key": "ui/c9f2829e382c", "hash": "c9f2829e382c", "vi": "Xác nhận xóa", "status": "final", "note": ""}
@@ -70,7 +70,7 @@
 {"key": "ui/e7c8ce30832a", "hash": "e7c8ce30832a", "vi": "Ghi đè bản lưu", "status": "final", "note": ""}
 {"key": "ui/e9c45563358e", "hash": "e9c45563358e", "vi": "Cảnh báo", "status": "final", "note": ""}
 {"key": "ui/ebc5aec0d8bb", "hash": "ebc5aec0d8bb", "vi": "Hãy dùng mã kích hoạt này, trừ khi bạn có mã khác.", "status": "final", "note": ""}
-{"key": "ui/ec52eb6e54c6", "hash": "ec52eb6e54c6", "vi": "Có, xin mời", "status": "final", "note": ""}
+{"key": "ui/ec52eb6e54c6", "hash": "ec52eb6e54c6", "vi": "Có chứ", "status": "final", "note": ""}
 {"key": "ui/f4f4473df8cb", "hash": "f4f4473df8cb", "vi": "Tắt", "status": "final", "note": ""}
 {"key": "ui/f52e661e5285", "hash": "f52e661e5285", "vi": "Không nhập được dữ liệu. Hãy chơi tiếp từ bản lưu hoặc thử lại sau.", "status": "final", "note": ""}
 {"key": "ui/f7d9787f4f85", "hash": "f7d9787f4f85", "vi": "Hãy chọn một bản lưu để tải", "status": "final", "note": ""}

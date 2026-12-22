@@ -15,7 +15,7 @@
 {"key": "events/ChildBranches:193157/Description", "hash": "ae4e6dca9b76", "vi": "\"Lịch sử là một con ngựa! Ai sẽ thúc nó bằng cựa?\" ông ta hét lên, chẳng nhằm vào ai cụ thể. \"Một giọt máu có thể quý như hồng ngọc!\"", "status": "final", "note": ""}
 {"key": "events/ChildBranches:193157/Name", "hash": "5cb27092589e", "vi": "Đồng ý chở Lãng Tử Châm Ngôn tới Kênh Cumaean hoặc Trạm Hái Nấm của Công Ty Sắt và Khổ Đau - hoặc cả hai!", "status": "final", "note": ""}
 {"key": "events/ChildBranches:193158/Description", "hash": "4be423bfcd32", "vi": "Anh ta không có tiền, nên các thuyền trưởng khác chẳng quan tâm. Nhưng chàng trai trẻ đầy nhiệt huyết ấy hứa rằng chỉ riêng những gì anh ta tìm hiểu được về Lorn-Fluke cũng đủ bõ công rồi.", "status": "final", "note": ""}
-{"key": "events/ChildBranches:193158/Name", "hash": "dd289137f28e", "vi": "Đồng ý chở Sinh Viên Viện Đại Học Hay Lo tới Tháp Thợ Săn", "status": "final", "note": ""}
+{"key": "events/ChildBranches:193158/Name", "hash": "dd289137f28e", "vi": "Đồng ý chở Sinh Viên Đại Học Hay Lo tới Tháp Thợ Săn", "status": "final", "note": ""}
 {"key": "events/ChildBranches:193159/Description", "hash": "03e55fefc7e1", "vi": "Ngày nào cô ta cũng đến Wolfstack trong bộ giẻ rách lấm nước biển, van xin được đi nhờ. Chẳng thuyền trưởng nào chịu nhìn vào mắt cô ta.", "status": "final", "note": ""}
 {"key": "events/ChildBranches:193159/Name", "hash": "67b2a46c111e", "vi": "Đồng ý chở Nữ Thợ Trục Vớt Bất An tới Venderbight", "status": "final", "note": ""}
 {"key": "events/ChildBranches:193210/Description", "hash": "64e8371d71af", "vi": "Dù sao nó cũng được ghi nhãn rồi.", "status": "final", "note": ""}
@@ -88,15 +88,15 @@
 {"key": "events/root:255577/Description", "hash": "8000bf5c7bfa", "vi": "Lãng Tử Châm Ngôn phủi bụi trên bộ com-lê. \"Một nghìn năm đã khép lại. Tôi còn một cuộc hẹn cuối, [q:Danh Xưng], tại Lâu Đài Kẻ Ăn Vua. Thời gian là chiếc lồng, tôi nóng lòng tới đó nhanh hết mức thuyền trưởng cho phép.\"", "status": "final", "note": ""}
 {"key": "events/root:255577/Name", "hash": "1d39ee8716f9", "vi": "Lời Nhờ Vả của Lãng Tử Châm Ngôn", "status": "final", "note": ""}
 {"key": "events/root:255577/Teaser", "hash": "cef9d9262109", "vi": "Lãng Tử Châm Ngôn phủi bụi trên bộ com-lê...", "status": "final", "note": ""}
-{"key": "events/root:255579/Description", "hash": "96f629c6b648", "vi": "Khách sạn dành cho người mất trí, nơi người điên có thể ở thoải mái cho đến khi tỉnh trí trở lại. Ở đây một thời gian dài hẳn sẽ có ích cho Nữ Thợ Trục Vớt Bất An.", "status": "final", "note": ""}
+{"key": "events/root:255579/Description", "hash": "96f629c6b648", "vi": "Khách sạn dành cho người mất trí, nơi người điên có thể ở thoải mái cho đến khi tỉnh trí trở lại, nếu có ngày ấy. Ở đây một thời gian dài hẳn sẽ có ích cho Nữ Thợ Trục Vớt Bất An.", "status": "final", "note": ""}
 {"key": "events/root:255579/Name", "hash": "04344a8ffa76", "vi": "Khách Sạn Bethlehem Hoàng Gia", "status": "final", "note": ""}
 {"key": "events/root:255579/Teaser", "hash": "02bcdff250a3", "vi": "Khách sạn dành cho người mất trí, nơi họ có thể ở đến khi tỉnh trí...", "status": "final", "note": ""}
 {"key": "events/root:255581/Description", "hash": "3f89e58e2cb2", "vi": "Nữ Thợ Trục Vớt Bất An xin một bộ đồ lặn để có thể xuống sâu tìm Quý Bà Áo Đen: một linh hồn được cho là ngự dưới vực sâu thẳm. Bạn có thể cho phép cô ta, cấp bộ đồ lặn và để cô ta lao mình vào vùng tối đen nhất. Hoặc bạn có thể đưa cô ta về London, gửi vào Khách Sạn Bethlehem Hoàng Gia.", "status": "final", "note": ""}
 {"key": "events/root:255581/Name", "hash": "b93aac99603a", "vi": "Cho Phép Lặn", "status": "final", "note": ""}
 {"key": "events/root:255581/Teaser", "hash": "c261645beecb", "vi": "Nữ Thợ Trục Vớt Bất An xin bộ đồ lặn để xuống sâu tìm Quý Bà Áo Đen...", "status": "final", "note": ""}
-{"key": "events/root:255587/Description", "hash": "6779d6de41d6", "vi": "Có người ở bến tàu muốn lên tàu.", "status": "final", "note": ""}
+{"key": "events/root:255587/Description", "hash": "6779d6de41d6", "vi": "Ở bến có người muốn lên tàu của bạn.", "status": "final", "note": ""}
 {"key": "events/root:255587/Name", "hash": "b0c1724ba1c8", "vi": "Một Hành Khách", "status": "final", "note": ""}
-{"key": "events/root:255587/Teaser", "hash": "413701d20794", "vi": "Có người ở bến tàu muốn lên tàu...", "status": "final", "note": ""}
+{"key": "events/root:255587/Teaser", "hash": "413701d20794", "vi": "Ở bến có người muốn lên tàu của bạn...", "status": "final", "note": ""}
 {"key": "events/root:255591/Description", "hash": "d14882855a62", "vi": "Chỉ có một con Fluke. Hai người không thể cùng có nó.", "status": "final", "note": ""}
 {"key": "events/root:255591/Name", "hash": "e771464647ab", "vi": "Bạn sẽ chở Lorn-Fluke đi đâu?", "status": "final", "note": ""}
 {"key": "events/root:255591/Teaser", "hash": "29efedf3b441", "vi": "Chỉ có một con Fluke...", "status": "final", "note": ""}

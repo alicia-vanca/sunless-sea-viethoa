@@ -35,12 +35,12 @@
 {"key": "events/ChildBranches:124192/Name", "hash": "a2097c279a9a", "vi": "Mua một Dinh Thự Bên Bờ Biển", "status": "final", "note": ""}
 {"key": "events/ChildBranches:124193/Description", "hash": "6283778517ca", "vi": "Thú sống của bậc quyền quý. [Nghỉ ở đây giảm Kinh Hãi, chữa lành mọi Vết Thương và cho bạn ba Đêm Yên Giấc nếu chưa có đủ ba đêm.]", "status": "final", "note": ""}
 {"key": "events/ChildBranches:124193/Name", "hash": "8204e891765a", "vi": "Nghỉ trong Dinh Thự Bên Bờ Biển", "status": "final", "note": ""}
-{"key": "events/ChildBranches:124194/Description", "hash": "64d10a9e92f7", "vi": "Có lẽ đã đến lúc rồi. [Bạn có thể xem kỹ những lựa chọn dẫn đến kết thúc trò chơi. Cứ yên tâm xem, chưa cần chọn ngay.]", "status": "final", "note": ""}
+{"key": "events/ChildBranches:124194/Description", "hash": "64d10a9e92f7", "vi": "Có lẽ đã đến lúc rồi. [Bạn có thể xem kỹ những lựa chọn dẫn đến kết thúc hành trình. Cứ yên tâm xem, chưa cần chọn ngay.]", "status": "final", "note": ""}
 {"key": "events/ChildBranches:124194/Name", "hash": "4c817953f48f", "vi": "Cân nhắc chuyện thôi nghề đi biển", "status": "final", "note": ""}
 {"key": "events/ChildBranches:125021/Description", "hash": "678e7ea390b3", "vi": "Bạn đã sa ngã. Trên bờ chẳng còn gì níu chân nữa. Một ân nhân giấu tên đã tìm cho bạn lối thoát này. Biết đâu ngoài khơi, bạn lại chế ngự được những ham muốn của mình. [Lựa chọn này tăng Trái Tim, kỹ năng chữa lành và vực dậy tinh thần.]", "status": "final", "note": ""}
 {"key": "events/ChildBranches:125021/Name", "hash": "098186852799", "vi": "Một linh mục đã thụ phong", "status": "final", "note": ""}
 {"key": "events/ChildBranches:125022/Description", "hash": "d1199df125c8", "vi": "Những học thuyết lạ lùng về thời gian, máu và ánh sao đã đưa bạn xuống Cõi Ngầm, hang động nơi London tọa lạc... và giờ lại đưa bạn ra biển. [Lựa chọn này tăng Gương, kỹ năng phát hiện và nhận biết.]", "status": "final", "note": ""}
-{"key": "events/ChildBranches:125022/Name", "hash": "cf238f68568e", "vi": "Một Nhà Khoa Học Tự Nhiên", "status": "final", "note": ""}
+{"key": "events/ChildBranches:125022/Name", "hash": "cf238f68568e", "vi": "Một nhà khoa học tự nhiên", "status": "final", "note": ""}
 {"key": "events/ChildBranches:127008/Description", "hash": "2e1935860161", "vi": "Có thư! '[q:Danh Xưng] - chúng tôi đã thẩm định... vân vân... chiếu theo luật biển... vân vân... hân hạnh gửi kèm một ngân phiếu trị giá...'", "status": "final", "note": ""}
 {"key": "events/ChildBranches:127008/Name", "hash": "49bdc5509e85", "vi": "Món tiền thưởng chiếm tàu mong mỏi bấy lâu", "status": "final", "note": ""}
 {"key": "events/ChildBranches:127503/Description", "hash": "a03a929ce969", "vi": "Một mảnh giấy da mỏng ám khói, nét chữ đề tay. Nữ Quỷ Bâng Khuâng đến thăm.", "status": "final", "note": ""}
@@ -172,7 +172,7 @@
 {"key": "events/DefaultEvent:143504/Teaser", "hash": "b25195b2050f", "vi": "Đêm đêm, lũ chuột cứ lầm bầm, ẩu đả, làm bạn chẳng ngủ được...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:143525/Description", "hash": "e055a4d44969", "vi": "Bạn sai đám thủy thủ khuân đồ từ quán Người Lái Tàu Mù về nhà mới. Nếu có vị khách đứng đắn nào đến thăm, cứ để họ đóng vai gia nhân. [Từ nay nghỉ ngơi tốn kém hơn, nhưng cũng công hiệu hơn.]", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:143525/Name", "hash": "02125908688a", "vi": "Thủy thủ làm gia nhân", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:143525/Teaser", "hash": "66b10742663e", "vi": "Bạn sai thủy thủ khuân đồ từ quán Người Lái Tàu Mù đến nhà mới...", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:143525/Teaser", "hash": "66b10742663e", "vi": "Bạn sai đám thủy thủ khuân đồ từ quán Người Lái Tàu Mù về nhà mới...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:143526/Description", "hash": "f0c34a269ac2", "vi": "Ra Vườn Bạo Chúa hưởng gió trời. Đến quán Caligula thưởng cà phê. Nhân có tiếng là thuyền trưởng đi biển mà hưởng đôi chút đặc ân. Sống thế này, e rồi cũng quen.", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:143526/Name", "hash": "d48f72aecf22", "vi": "Ngủ sớm, dậy muộn", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:143526/Teaser", "hash": "8a9f208d93cb", "vi": "Ra Vườn Bạo Chúa hưởng gió trời...", "status": "final", "note": ""}
@@ -202,7 +202,7 @@
 {"key": "events/DefaultEvent:149131/Teaser", "hash": "560f90dd5510", "vi": "Lên Bờ Nghỉ Ngơi ở London - hoặc cảng khác - cho bớt Kinh Hãi...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:149153/Description", "hash": "6930583db919", "vi": "Thả dơi biển ra, nó sẽ chỉ đường đến hòn đảo chưa khám phá gần nhất.\r\n\r\nXin lưu ý, nếu tàu đang chạy thì dơi chỉ đường kém chính xác hơn. Hãy tạm dừng trò chơi để được chỉ đường chính xác nhất.", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:149153/Name", "hash": "7019cf4b04ef", "vi": "Dơi biển ư?", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:149153/Teaser", "hash": "e22a8a3abbcb", "vi": "Thả dơi biển ra, nó sẽ chỉ đường đến đảo chưa khám phá gần nhất...", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:149153/Teaser", "hash": "e22a8a3abbcb", "vi": "Thả dơi biển ra, nó sẽ chỉ đường đến hòn đảo chưa khám phá gần nhất...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:149172/Description", "hash": "0d4cb803a3e7", "vi": "Bạn cần đăng ký tài khoản trên hệ thống của chúng tôi để tải truyện. TRÙNG HỢP THAY, tài khoản ấy cũng dùng để đăng nhập vào trò chơi trên trình duyệt của chúng tôi ở www.fallenlondon.com, một trò lạ lùng, phong phú và có cả một lớp người hâm mộ cuồng nhiệt. Nếu thích thế giới SUNLESS SEA, bạn rất nên chơi thử - còn chơi hay không thì 100% tùy bạn.", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:149172/Name", "hash": "518871d0811f", "vi": "Đăng ký tài khoản London Sa Ngã", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:149172/Teaser", "hash": "a45feb7516a9", "vi": "Bạn cần đăng ký tài khoản trên hệ thống của chúng tôi để tải truyện...", "status": "final", "note": ""}
@@ -237,13 +237,13 @@
 {"key": "events/DefaultEvent:155881/Name", "hash": "a64ef5adb1f5", "vi": "Chuyện chẳng đặng đừng", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:155881/Teaser", "hash": "39db5a56e457", "vi": "Người ta trả bao nhiêu, bạn bán bấy nhiêu...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:169493/Description", "hash": "61f0c8f725b2", "vi": "Nữ Thanh Tra phát hiện lô hàng của bạn, vẻ hả hê giấu chẳng khéo. Bà ta tịch thu hàng, bảo là để đem tiêu hủy. Bà ta gạch một vạch đen đậm cạnh tên bạn trong sổ rồi đòi phạt một khoản nặng. Bạn chỉ còn biết mong Người Bảo Trợ ở Đảo Mèo là người biết thông cảm.", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:169493/Teaser", "hash": "aa094861c061", "vi": "Nữ Thanh Tra phát hiện lô hàng, vẻ hả hê giấu chẳng khéo...", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:169493/Teaser", "hash": "aa094861c061", "vi": "Nữ Thanh Tra phát hiện lô hàng của bạn, vẻ hả hê giấu chẳng khéo...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:169494/Description", "hash": "e87c93c58841", "vi": "Người tù bổ nhào xuống chân viên chức trực ban, tố bạn bắt cóc mình. Bạn cố chống chế rằng đây chẳng qua là một trò đùa vô hại trót đi quá trớn. Viên chức trực ban răn bạn một trận ra trò rồi phạt cho một vố đau. Khi đi, họ dẫn cả người tù theo.", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:169494/Teaser", "hash": "bb0ea8bdbc71", "vi": "Người tù bổ nhào xuống chân viên chức trực ban, tố bạn bắt cóc mình...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:169502/Description", "hash": "0231f08a4d1f", "vi": "Họ di ủng thành vệt trên mặt boong vừa cọ sạch, lại lấy làm khoái chí lắm khi quấn rối cả đám dây buồm. Thứ nguy hiểm nhất họ tìm thấy là mấy mẩu bánh quy đi biển đã mốc.", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:169502/Teaser", "hash": "41f021533326", "vi": "Họ di ủng trên boong vừa cọ sạch, khoái chí quấn rối dây buồm...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:169503/Description", "hash": "41580b85652d", "vi": "Bạn đưa món tiền đút lót đắt cắt cổ. Viên chức trực ban đảo mắt qua boong mũi, thế là ông ta lấy làm mãn nguyện. Bạn cảm tạ ông ta đã cố tình làm phận sự qua loa đến thế.", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:169503/Teaser", "hash": "50a94d229db9", "vi": "Bạn đưa khoản hối lộ cắt cổ...", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:169503/Teaser", "hash": "50a94d229db9", "vi": "Bạn đưa món tiền đút lót đắt cắt cổ...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:169601/Description", "hash": "56f5dd797b03", "vi": "Nữ viên chức trực ban phát hiện lô hàng của bạn, vẻ hả hê giấu chẳng khéo. Cô ta tịch thu hàng, bảo là để đem tiêu hủy. Cô ta gạch một vạch đen đậm cạnh tên bạn trong sổ rồi đòi phạt một khoản nặng. ", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:169601/Teaser", "hash": "5636af490000", "vi": "Nữ viên chức trực ban tìm ra lô hàng, giấu chẳng khéo vẻ hả hê...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:181056/Description", "hash": "df3dee21639f", "vi": "Penstock, viên môi giới địa ốc, rầu rĩ ngắm nghía Dinh Thự. \"Mái nhà sắp hỏng rồi đấy,\" ông ta bóng gió. \"Được cái cũng khá rộng, tôi nghĩ vậy.\"", "status": "final", "note": ""}
@@ -299,8 +299,8 @@
 {"key": "events/root:143503/Description", "hash": "a2aeb8be0b32", "vi": "Ở đây, bạn có thể lo nốt đống thư từ còn đọng, nghỉ ngơi, hoặc gác hẳn chuyện đi biển. Nhà Trọ càng khang trang, tuổi già càng sung túc. Lẽ đương nhiên.", "status": "final", "note": ""}
 {"key": "events/root:143503/Name", "hash": "93bbd59ede58", "vi": "Nhà Trọ của bạn", "status": "final", "note": ""}
 {"key": "events/root:143503/Teaser", "hash": "7db66505af97", "vi": "Ở đây, bạn có thể lo thư từ, nghỉ ngơi hoặc thôi hẳn nghề đi biển...", "status": "final", "note": ""}
-{"key": "events/root:149127/Description", "hash": "edbe63bd3749", "vi": "M. Demeaux, người mà bao kẻ hằng thương tiếc, đã vùi thây dưới nước từ lâu, lâu lắm rồi. Kết cục của bạn có lẽ cũng chẳng khá hơn. Nhưng đọc cuốn sách đầy những lời khuyên vô giá này, bạn sẽ có thêm cơ may.", "status": "final", "note": ""}
-{"key": "events/root:149127/Name", "hash": "dc7323f06a57", "vi": "DẶN DÒ THUYỀN TRƯỞNG", "status": "final", "note": ""}
+{"key": "events/root:149127/Description", "hash": "edbe63bd3749", "vi": "Người mà bao kẻ hằng thương tiếc, M. Demeaux, đã vùi thây dưới nước từ lâu, lâu lắm rồi. Kết cục của bạn có lẽ cũng chẳng khá hơn. Nhưng đọc cuốn sách đầy những lời khuyên vô giá này, bạn sẽ có thêm cơ may.", "status": "final", "note": ""}
+{"key": "events/root:149127/Name", "hash": "dc7323f06a57", "vi": "CẨM NANG ĐI BIỂN", "status": "final", "note": ""}
 {"key": "events/root:149127/Teaser", "hash": "3803b27b2f9c", "vi": "Người mà bao kẻ hằng thương tiếc, M...", "status": "final", "note": ""}
 {"key": "events/root:150261/Description", "hash": "fdd18ddbf6fa", "vi": "\"Kính chúc thuyền trưởng một buổi tối thật đẹp. Người mà tôi tạm gọi là <i>ông thầy</i> của tôi ấy, ông ta quý những vị thuyền trưởng thích phiêu lưu lắm, nên muốn tặng thuyền trưởng một thứ mà tôi tạm gọi là <i>đặc ân</i>. Cũng bởi ông ta quý các vị thuyền trưởng đi biển đến thế đấy.\"\r\n\r\nSau lưng Tay Đấm Mù, trên bến, có một cỗ xe chất đầy Nhiên Liệu và Lương Thực.", "status": "final", "note": "XUNG-HO: Tay Đấm Mù xưng tôi, gọi thuyền trưởng, lời kể dùng hắn."}
 {"key": "events/root:150261/Name", "hash": "8c97f3e2eeb9", "vi": "Một món quà nhỏ", "status": "final", "note": ""}

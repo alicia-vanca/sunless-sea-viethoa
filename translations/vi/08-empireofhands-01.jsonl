@@ -94,7 +94,7 @@
 {"key": "events/ChildBranches:144899/Name", "hash": "c833bd9baf0c", "vi": "Chẳng con nào cả", "status": "final", "note": ""}
 {"key": "events/ChildBranches:144907/Description", "hash": "9291bd360728", "vi": "Đế chế của những Bàn tay còn lại gì? Khi nỗi khốn cùng tuôn ra thành dòng thì cần gì gián điệp.", "status": "final", "note": ""}
 {"key": "events/ChildBranches:144907/Name", "hash": "a05273379522", "vi": "Thu thập Thông Tin Chiến Lược cho Bộ Hải Quân", "status": "final", "note": ""}
-{"key": "events/ChildBranches:144908/Description", "hash": "fe2bc017bc47", "vi": "Lính lại chặn đường bạn.", "status": "final", "note": ""}
+{"key": "events/ChildBranches:144908/Description", "hash": "fe2bc017bc47", "vi": "Đám lính lại một lần nữa chặn đường bạn.", "status": "final", "note": ""}
 {"key": "events/ChildBranches:144908/Name", "hash": "65e6fba000e0", "vi": "Thử vào Triều Đình Wildweald", "status": "final", "note": ""}
 {"key": "events/ChildBranches:144958/Description", "hash": "db56ca642e76", "vi": "Thị Trưởng cười mím môi. Đường đường là con khỉ bốn hồn đầy tham vọng, ông ta phải tỏ ra thật xảo quyệt, thật nhẫn tâm, tham đến không còn biết ngượng. Cái phần từng là Nữ Phiêu Lưu Duyên Dáng trong ông ta chỉ càng cổ vũ. [Nhiên liệu này có giá đắt đỏ, mỗi thùng 60 Tiếng Vọng]", "status": "final", "note": ""}
 {"key": "events/ChildBranches:144958/Name", "hash": "08030049f179", "vi": "Kiếm nhiên liệu dùng gấp", "status": "final", "note": ""}
@@ -106,7 +106,7 @@
 {"key": "events/ChildBranches:145746/Name", "hash": "612fbff6c89a", "vi": "Túp lều của Con Nuôi Bầy Khỉ", "status": "final", "note": ""}
 {"key": "events/ChildBranches:145747/Description", "hash": "cf13e3cd4229", "vi": "Cô bé đang ngáy trong lều. Hai con khỉ Pentecost đứng gác bên ngoài, trừng mắt nhìn bạn, nửa ác ý, nửa thèm khát linh hồn như vẫn thường.", "status": "final", "note": ""}
 {"key": "events/ChildBranches:145747/Name", "hash": "612fbff6c89a", "vi": "Túp lều của Con Nuôi Bầy Khỉ", "status": "final", "note": ""}
-{"key": "events/ChildBranches:147110/Description", "hash": "fe2bc017bc47", "vi": "Lính lại chặn đường bạn.", "status": "final", "note": ""}
+{"key": "events/ChildBranches:147110/Description", "hash": "fe2bc017bc47", "vi": "Đám lính lại một lần nữa chặn đường bạn.", "status": "final", "note": ""}
 {"key": "events/ChildBranches:147110/Name", "hash": "65e6fba000e0", "vi": "Thử vào Triều Đình Wildweald", "status": "final", "note": ""}
 {"key": "events/ChildBranches:147112/Description", "hash": "9291bd360728", "vi": "Đế chế của những Bàn tay còn lại gì? Khi nỗi khốn cùng tuôn ra thành dòng thì cần gì gián điệp.", "status": "final", "note": ""}
 {"key": "events/ChildBranches:147112/Name", "hash": "a05273379522", "vi": "Thu thập Thông Tin Chiến Lược cho Bộ Hải Quân", "status": "final", "note": ""}
@@ -184,7 +184,7 @@
 {"key": "events/DefaultEvent:175736/Teaser", "hash": "5573dc47ae7f", "vi": "Chuyện đời con vẫn chưa ai viết...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:175737/Description", "hash": "1b8c7d9075c6", "vi": "Có bao nhiêu thủy thủ thì cũng có bấy nhiêu lý do để ra khơi. Vì tiền. Vì quyền thế. Vì thú khám phá. Để thẳng tiến PHƯƠNG BẮC, cần đ__ gì biết hậu quả. Phần đông chẳng bao giờ chạm được tới gần hoài bão của mình, nhưng bạn... bạn khác. Bạn biết mình muốn gì, và có một đoàn thủy thủ vững tay bên cạnh, bạn sẽ đạt được. Có lẽ sau này chẳng ai nhớ tên bạn. Thế đâu có nghĩa là bạn chẳng thể để lại dấu vết-\r\n\r\nKhoan! Tiếng gì thế? Nghe như... tiếng cười rúc rích?", "status": "final", "note": "CHOI-CHU: che bớt lời chửi bằng gạch dưới như nguyên tác."}
 {"key": "events/DefaultEvent:175737/Name", "hash": "5874d29c0ebd", "vi": "Mỗi ngày lại gần thêm một bước", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:175737/Teaser", "hash": "e097bb3883a0", "vi": "Có bao nhiêu thủy thủ thì có bấy nhiêu lý do ra khơi...", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:175737/Teaser", "hash": "e097bb3883a0", "vi": "Có bao nhiêu thủy thủ thì cũng có bấy nhiêu lý do để ra khơi...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:175738/Description", "hash": "aecf1dc2c728", "vi": "Đi cả đời cũng chẳng thấy hết những điều biển giấu. Mà biết đâu đã quá một đời rồi. Ngoài này thời gian trôi khác lắm, giữa màu đen bất động và thứ ánh sáng chẳng hề đổi thay của nến và những vì sao giả. Nếu được bắt đầu lại, bạn sẽ làm gì khác đi? Sẽ dấn bước trên những lối nào? Những việc gì bạn vẫn còn kịp-\r\n\r\nKhoan! Tiếng gì thế? Nghe như... tiếng cười rúc rích?", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:175738/Name", "hash": "c3fcd5664f91", "vi": "Cuộc phiêu lưu không dứt", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:175738/Teaser", "hash": "3a5fc6c23090", "vi": "Đi cả đời cũng chẳng thấy hết những điều biển giấu...", "status": "final", "note": ""}
@@ -286,7 +286,7 @@
 {"key": "events/RareDefaultEvent:176026/Teaser", "hash": "7a1e31152da4", "vi": "Hầm mộ trải dài qua rừng, mỗi khúc một kiểu tùy hứng khỉ Pentecost...", "status": "final", "note": ""}
 {"key": "events/RareSuccessEvent:175692/Description", "hash": "3aef1a977b60", "vi": "Những quả đỏ này đâu chỉ ngọt, chúng tan ngay trên lưỡi như đường. Nếu bạn không mang về một ít, các thủy thủ còn lại hẳn chẳng đời nào tha thứ.", "status": "final", "note": ""}
 {"key": "events/RareSuccessEvent:175692/Name", "hash": "cbf64a65963a", "vi": "Quả rừng của chư thần!", "status": "final", "note": ""}
-{"key": "events/RareSuccessEvent:175692/Teaser", "hash": "2c3aca058579", "vi": "Những quả đỏ đâu chỉ ngọt, chúng tan ngay trên lưỡi như đường...", "status": "final", "note": ""}
+{"key": "events/RareSuccessEvent:175692/Teaser", "hash": "2c3aca058579", "vi": "Những quả đỏ này đâu chỉ ngọt, chúng tan ngay trên lưỡi như đường...", "status": "final", "note": ""}
 {"key": "events/SuccessEvent:175689/Description", "hash": "a922140c6c14", "vi": "Quả ngọt, quả chua. Chẳng quả nào hấp dẫn bằng một đĩa thịt lợn muối đã nhặt sạch giòi, nhưng cũng đủ lót dạ, chẳng có gì đáng phàn nàn.", "status": "final", "note": ""}
 {"key": "events/SuccessEvent:175689/Name", "hash": "6a4357476f73", "vi": "Một bữa quả rừng", "status": "final", "note": ""}
 {"key": "events/SuccessEvent:175689/Teaser", "hash": "47e119ef0fdd", "vi": "Quả ngọt, quả chua...", "status": "final", "note": ""}
@@ -301,7 +301,7 @@
 {"key": "events/root:175466/Teaser", "hash": "ca6768a121dd", "vi": "Qua những bãi cát đen, cây tỏa ánh sáng dịu, hoa rữa tỏa hương...", "status": "final", "note": ""}
 {"key": "events/root:175471/Description", "hash": "d8907d8fa235", "vi": "Hôm nay, khu cung điện trải rộng ấy mang tên Triều Đình Wildweald. Ngày mai, ai biết được? Khỉ Pentecost sống trong một thế giới xoay vần theo những ý thích độc địa nhất thời. Mỗi phong tục vay trộm tồn tại vừa đúng chừng chúng còn thấy vui.", "status": "final", "note": ""}
 {"key": "events/root:175471/Name", "hash": "08bd68fa8b3e", "vi": "Đảo Đế Vương", "status": "final", "note": ""}
-{"key": "events/root:175471/Teaser", "hash": "bd00a6fa62be", "vi": "Hôm nay, khu cung điện ấy mang tên Triều Đình Wildweald...", "status": "final", "note": ""}
+{"key": "events/root:175471/Teaser", "hash": "bd00a6fa62be", "vi": "Hôm nay, khu cung điện trải rộng ấy mang tên Triều Đình Wildweald...", "status": "final", "note": ""}
 {"key": "events/root:175475/Description", "hash": "1c1b090d387d", "vi": "Cây cối lớn nhanh như thổi, rừng rậm ôm kín những phế tích cũ mới lẫn nhau. Đến cả những nơi chưa bị cướp phá cũng đã chi chít vết xà beng.", "status": "final", "note": ""}
 {"key": "events/root:175475/Name", "hash": "c127ba77ed21", "vi": "Đảo Đầu Nguồn", "status": "final", "note": ""}
 {"key": "events/root:175475/Teaser", "hash": "0a1c7ff7039d", "vi": "Rừng mọc mau, ôm kín những phế tích cũ mới lẫn nhau...", "status": "final", "note": ""}

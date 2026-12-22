@@ -16,7 +16,7 @@
 {"key": "events/ChildBranches:128877/Name", "hash": "258477b5ff6b", "vi": "Hẹn hò với Hoa Tiêu Ranh Mãnh", "status": "final", "note": "XUNG-HO: Hoa Tiêu Ranh Mãnh xưng tôi, gọi thuyền trưởng, lời kể dùng anh ta."}
 {"key": "events/ChildBranches:128878/Description", "hash": "5e726048f95b", "vi": "\"Sau nồi hơi, thưa thuyền trưởng. Ít nhất bốn mươi bảy phút nữa sẽ chẳng ai đi qua.\"", "status": "final", "note": ""}
 {"key": "events/ChildBranches:128878/Name", "hash": "343d4be229d9", "vi": "Hẹn hò với Thợ Cơ Khí Không Mỏi", "status": "final", "note": "XUNG-HO: Thợ Cơ Khí Không Mỏi xưng tôi, gọi thuyền trưởng, lời kể dùng ông ta."}
-{"key": "events/ChildBranches:128879/Description", "hash": "a7a918bd25ea", "vi": "\"Tôi sẽ phải nhanh thôi. Nhưng chúng ta có thể thong thả. Ồ, thuyền trưởng hiểu tôi nói gì mà.\"", "status": "final", "note": ""}
+{"key": "events/ChildBranches:128879/Description", "hash": "a7a918bd25ea", "vi": "\"Chúng ta sẽ phải nhanh thôi. Nhưng chúng ta có thể thong thả. Ồ, thuyền trưởng hiểu tôi nói gì mà.\"", "status": "final", "note": ""}
 {"key": "events/ChildBranches:128879/Name", "hash": "d4913d99da2a", "vi": "Hẹn hò với Ảo Thuật Gia", "status": "final", "note": "XUNG-HO: Ảo Thuật Gia xưng tôi, gọi thuyền trưởng, lời kể dùng ông ta."}
 {"key": "events/ChildBranches:128880/Description", "hash": "c3f579350520", "vi": "\"Trong nòng khẩu pháo phía mũi tàu,\" cô ta nói. \"Tôi sẽ mang đệm.\"", "status": "final", "note": ""}
 {"key": "events/ChildBranches:128880/Name", "hash": "f7004e28d87c", "vi": "Con Gái Maybe", "status": "final", "note": ""}
@@ -48,7 +48,7 @@
 {"key": "events/ChildBranches:146502/Name", "hash": "bf1372653ef8", "vi": "Thuyết phục Chàng Bảnh Bao ở lại với bạn", "status": "final", "note": ""}
 {"key": "events/ChildBranches:146503/Description", "hash": "6bc34258dd3e", "vi": "Cô ta có những lời cay nghiệt dành cho cả bạn và sĩ quan yêu thích. Sao cô ta biết được? \"Tôi <i>là</i> gián điệp mà,\" cô ta nhắc.", "status": "final", "note": ""}
 {"key": "events/ChildBranches:146503/Name", "hash": "a6f40b31f40c", "vi": "Thuyết phục Cô Nàng Sáng Giá ở lại với bạn", "status": "final", "note": ""}
-{"key": "events/ChildBranches:146504/Description", "hash": "1eb4b7048027", "vi": "Đáng ra thuyền trưởng không bao giờ phải thấy cảnh này. Có gì đó đã hỏng.", "status": "final", "note": ""}
+{"key": "events/ChildBranches:146504/Description", "hash": "1eb4b7048027", "vi": "Đáng ra bạn không bao giờ phải thấy dòng này. Có gì đó đã hỏng.", "status": "final", "note": ""}
 {"key": "events/ChildBranches:146504/Name", "hash": "ab428624bf20", "vi": "Ờ - ", "status": "final", "note": ""}
 {"key": "events/ChildBranches:146614/Description", "hash": "c3f579350520", "vi": "\"Trong nòng khẩu pháo phía mũi tàu,\" cô ta nói. \"Tôi sẽ mang đệm.\"", "status": "final", "note": ""}
 {"key": "events/ChildBranches:146614/Name", "hash": "035c9288c0b2", "vi": "Đối Thủ Maybe", "status": "final", "note": "XUNG-HO: Đối Thủ Maybe xưng tôi, gọi thuyền trưởng, lời kể dùng cô ta."}

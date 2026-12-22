@@ -16,7 +16,7 @@
 {"key": "events/ChildBranches:122985/Name", "hash": "553dbd502f2c", "vi": "Cấm ăn các loài gây hại", "status": "final", "note": ""}
 {"key": "events/ChildBranches:123077/Description", "hash": "9a1143299601", "vi": "Chuyện kể từ đáy biển.", "status": "final", "note": ""}
 {"key": "events/ChildBranches:123077/Name", "hash": "5ab8c46f0492", "vi": "Một Zhuyện Biển", "status": "final", "note": "CHOI-CHU: \"Zhuyện\" ghép \"chuyện\" với âm z kỳ quặc."}
-{"key": "events/ChildBranches:124814/Description", "hash": "916d3498756b", "vi": "Biển cũng đói.", "status": "final", "note": ""}
+{"key": "events/ChildBranches:124814/Description", "hash": "916d3498756b", "vi": "Cả biển nữa, biển cũng đang đói.", "status": "final", "note": ""}
 {"key": "events/ChildBranches:124814/Name", "hash": "de53199e6fbf", "vi": "Thả thi thể họ xuống biển", "status": "final", "note": ""}
 {"key": "events/ChildBranches:124815/Description", "hash": "8655c97f01b4", "vi": "Hứa rằng nếu họ dám chống lại bạn, họ sẽ chẳng bao giờ được thấy lại quê nhà.", "status": "final", "note": ""}
 {"key": "events/ChildBranches:124815/Name", "hash": "14877e80cbce", "vi": "Kỷ luật", "status": "final", "note": ""}
@@ -133,7 +133,7 @@
 {"key": "events/ChildBranches:183202/Name", "hash": "47715f926b25", "vi": "Mặc kệ nó", "status": "final", "note": ""}
 {"key": "events/ChildBranches:183204/Description", "hash": "e157bc49cc29", "vi": "Trông chẳng hấp dẫn, nhưng ít ra còn tươi.", "status": "final", "note": ""}
 {"key": "events/ChildBranches:183204/Name", "hash": "22d367ad0acd", "vi": "Ăn Mẫu Vật Sống", "status": "final", "note": ""}
-{"key": "events/ChildBranches:183206/Description", "hash": "916d3498756b", "vi": "Biển cũng đói.", "status": "final", "note": ""}
+{"key": "events/ChildBranches:183206/Description", "hash": "916d3498756b", "vi": "Cả biển nữa, biển cũng đang đói.", "status": "final", "note": ""}
 {"key": "events/ChildBranches:183206/Name", "hash": "de53199e6fbf", "vi": "Thả thi thể họ xuống biển", "status": "final", "note": ""}
 {"key": "events/Deck:8654/Description", "hash": "1bc4d666c7b5", "vi": "Đôi khi", "status": "final", "note": ""}
 {"key": "events/Deck:8654/Name", "hash": "1bc4d666c7b5", "vi": "Đôi khi", "status": "final", "note": ""}
@@ -228,7 +228,7 @@
 {"key": "events/DefaultEvent:146620/Teaser", "hash": "4cbcb471b476", "vi": "Tỉnh, ngủ, lại tỉnh...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:146622/Description", "hash": "6802ae0d7ef2", "vi": "Tàu đang vượt sa mạc chứ chẳng phải vượt biển. Cát đen thì thầm bên mạn tàu - cát như từng hạt đêm lấp lánh. Trên boong, thủy thủ ngồi quanh chiếc bàn dài thắp nến dọc hai bên, ăn một bữa tiệc thịnh soạn đỏ au. \"Chuyện tính sổ,\" một nữ thủy thủ vừa nói vừa lấy nĩa xiên một miếng thịt, \"không thể khất mãi được.\" Ở Phương Bắc, một quầng sáng phình lên như khối thoát vị bên trên đường chân trời. Một thứ nắng như thiêu như đốt...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:146622/Name", "hash": "b12988ba584b", "vi": "Giấc mơ cát", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:146622/Teaser", "hash": "42c86ff086e8", "vi": "Con tàu băng qua sa mạc, không phải biển...", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:146622/Teaser", "hash": "42c86ff086e8", "vi": "Tàu đang vượt sa mạc chứ chẳng phải vượt biển...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:146624/Description", "hash": "b6cb8beb2349", "vi": "Những cột trụ có nhiều mặt gương vươn quanh bạn tựa cây rừng - lại càng giống rừng vì mỗi cột đều tỏa một màu xanh lục biến ảo. Sóng biển vỗ nhẹ chân cột. Từ trên cao, một giọng nói cất lên bằng bảy thứ tiếng, thứ nào bạn cũng hiểu. \"Đây từng là gương mặt của Irem! Rồi chúng ta sẽ bị cướp mất nó!\"", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:146624/Name", "hash": "080c75541227", "vi": "Giấc mơ về những ngọn tháp", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:146624/Teaser", "hash": "317564c47e5b", "vi": "Những cột trụ mặt gương vươn lên tựa cây rừng - ánh lục biến ảo...", "status": "final", "note": ""}
@@ -243,13 +243,13 @@
 {"key": "events/DefaultEvent:147222/Teaser", "hash": "6534f4792703", "vi": "Nghi lễ diễn ra chóng vánh...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:147223/Description", "hash": "740da77f26f8", "vi": "Bạn loan tin vừa tìm lại được một thùng thịt muối tưởng đã thất lạc. Vài tiếng reo khe khẽ đáp lại. Chiều hôm ấy, thủy thủ lặng lẽ ăn phần súp thịt ít ỏi, không ai hé môi. Chẳng ai hỏi về thủy thủ Macfadzean.", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:147223/Name", "hash": "d3f90c9daee9", "vi": "Yên lặng quanh bàn ăn", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:147223/Teaser", "hash": "206650adfd0b", "vi": "Bạn báo vừa tìm lại được một thùng thịt muối thất lạc...", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:147223/Teaser", "hash": "206650adfd0b", "vi": "Bạn loan tin vừa tìm lại được một thùng thịt muối tưởng đã thất lạc...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:147225/Description", "hash": "8d4ec80e9669", "vi": "Bạn và đám môn đồ ăn thịt người đã chọn nạn nhân tiếp theo. Sau cánh cửa đóng kín, các bạn chờ, quan sát rồi ra tay. Bạn vẫn nhân từ: dao đã mài sắc. Thủy thủ đoàn còn lại sẽ được ăn một nồi hầm bổ dưỡng, không rõ nguồn gốc. Có lẽ họ chẳng biết gì: cũng có lẽ họ không muốn biết.", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:147225/Name", "hash": "473f5bf1e903", "vi": "Cơn đói được thỏa mãn", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:147225/Teaser", "hash": "27f885f71407", "vi": "Bạn và đám môn đồ ăn thịt người đã chọn nạn nhân tiếp theo...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:147226/Description", "hash": "bde0cd35bad8", "vi": "Một người tình nguyện dè dặt cắn thử một miếng nhỏ. \"Ngon đấy,\" cô nói. \"Hơi giống cá hồi.\" Cô cắn một miếng lớn hơn. \"Cứ như là, ực, ọe, khục, phự.\" Đến tiếng \"phự\" thì cô đã chết hẳn, mặt tím một màu hoa cà kỳ quái. Bạn đem chỗ còn lại của mẻ lưới đi vứt cho an toàn.", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:147226/Name", "hash": "585758f33a50", "vi": "Không dành cho người ăn", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:147226/Teaser", "hash": "ee2e3aaab33a", "vi": "Một người tình nguyện dè dặt nếm thử...", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:147226/Teaser", "hash": "ee2e3aaab33a", "vi": "Một người tình nguyện dè dặt cắn thử một miếng nhỏ...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:147227/Description", "hash": "26132c0f721a", "vi": "Khi Đầu Bếp mang nó tới nồi, nó bất ngờ nhanh nhẹn! Nó trốn thoát, quẫy đành đạch khắp bếp rồi chui qua ô cửa mạn đang mở trước khi Đầu Bếp kịp tóm lại.", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:147227/Name", "hash": "bec243071433", "vi": "Trốn thoát!", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:147227/Teaser", "hash": "6ecdb4818cc2", "vi": "Khi Đầu Bếp mang nó tới nồi, nó bỗng nhanh nhẹn lạ thường! - ", "status": "final", "note": ""}
@@ -261,7 +261,7 @@
 {"key": "events/DefaultEvent:147232/Teaser", "hash": "f731659f78f4", "vi": "Bạn xem sách nấu ăn của Đầu Bếp rồi thèm thuồng ghi vào nhật ký...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:149091/Description", "hash": "42c3fa448f62", "vi": "Bác sĩ báo rằng tất cả đều là người. Có lẽ Kẻ Tắt Nến đã nhảy qua mạn tàu trốn thoát. Trừ phi nó còn nấp đâu đó trên tàu. Trừ phi chính bác sĩ là kẻ... không. Bạn phải tin ai đó chứ. Mà bác sĩ thì bạn đã quá quen.", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:149091/Name", "hash": "7db0c32ee650", "vi": "Không thấy dấu vết", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:149091/Teaser", "hash": "a88d75e0bc16", "vi": "Bác sĩ báo rằng ai cũng là người...", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:149091/Teaser", "hash": "a88d75e0bc16", "vi": "Bác sĩ báo rằng tất cả đều là người...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:149093/Description", "hash": "7da55a4bec33", "vi": "Bạn thử nấu chảy mỡ của loài gần như lưỡng cư màu tím hoa cà để làm nến. Chẳng suôn sẻ. Bác sĩ bôi thuốc mỡ, băng bó cho bạn, miệng tặc lưỡi buồn bã.", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:149093/Name", "hash": "e0c20e109795", "vi": "Tai nạn!", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:149093/Teaser", "hash": "c259df709abd", "vi": "Bạn thử nấu chảy mỡ của loài gần như lưỡng cư màu tím hoa cà...", "status": "final", "note": ""}
@@ -295,7 +295,7 @@
 {"key": "events/DefaultEvent:158881/Name", "hash": "583522d3197d", "vi": "Khám xét kỹ lưỡng", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:158881/Teaser", "hash": "5dee9fbd0d23", "vi": "\"Cảm ơn! - ", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:158882/Description", "hash": "7c87e1a7b3a8", "vi": "\"Thứ gì bám dưới đáy thế? Một thứ nhớt màu tím nhạt à? Thuyền trưởng moi mấy thứ này lên từ tháp nấm à? ...thôi, tôi chẳng hỏi nữa. Biết ít vẫn hơn.\"", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:158882/Name", "hash": "04e1586c6c98", "vi": "Kiểm Tra Kỹ", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:158882/Name", "hash": "04e1586c6c98", "vi": "Kiểm tra kỹ", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:158882/Teaser", "hash": "858c9a5b4ec2", "vi": "\"Dưới đáy là thứ gì thế?", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:166262/Description", "hash": "57a5a90f5021", "vi": "\"Món này đã đi xa - xa lắm rồi! Tôi ngửi thấy kim cương, đồng, đá bazan. Hừm, ha ha. Cảm ơn.\"", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:166262/Name", "hash": "eea6091cf36c", "vi": "Cánh mũi giật giật", "status": "final", "note": ""}

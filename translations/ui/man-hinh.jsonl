@@ -9,7 +9,7 @@
 {"key": "ui/04c400ef3cbc", "hash": "04c400ef3cbc", "vi": "Tiếp tục mà không nhận Di Sản", "status": "final", "note": "Nhãn nút mở xác nhận tiếp tục mà không nhận di sản."}
 {"key": "ui/04c8af968e84", "hash": "04c8af968e84", "vi": "</b> Mảnh Tri Thức để có một Bí Mật", "status": "final", "note": "UI-PART; Mảnh kết thúc chú giải đóng thẻ đậm được mở ở mảnh đầu; giữ thẻ để ghép đủ câu."}
 {"key": "ui/051eefb668ef", "hash": "051eefb668ef", "vi": "Hiện chưa có truyện nào để hiển thị.", "status": "final", "note": "Mô tả sự kiện dự phòng khi chưa có truyện để mở."}
-{"key": "ui/0552c5a34823", "hash": "0552c5a34823", "vi": "Chỉ số chiến đấu ban đầu", "status": "final", "note": ""}
+{"key": "ui/0552c5a34823", "hash": "0552c5a34823", "vi": "Bản lĩnh ban đầu", "status": "final", "note": ""}
 {"key": "ui/05b3efc0dce5", "hash": "05b3efc0dce5", "vi": "Có thứ gì đó dưới nước", "status": "final", "note": "UI-PART; Mảnh mở đầu cảnh báo dơi biển về vật thể dưới nước."}
 {"key": "ui/05f2dc199bfb", "hash": "05f2dc199bfb", "vi": " (bạn)", "status": "final", "note": "UI-PART; Mảnh chú thích đối tượng là thuyền trưởng trong mô tả yêu cầu, giữ khoảng trắng đầu."}
 {"key": "ui/06c02a3c4283", "hash": "06c02a3c4283", "vi": "Một Thành Tựu! Giờ tôi là {0}.", "status": "final", "note": "Bản chia sẻ ngôi thứ nhất về Thành Tựu; giữ biến số."}
@@ -30,7 +30,7 @@
 {"key": "ui/0d9ebe7bef4f", "hash": "0d9ebe7bef4f", "vi": "Hiện Sĩ Quan", "status": "final", "note": "Nhãn chú giải mở bảng sĩ quan."}
 {"key": "ui/0deb9b1a381b", "hash": "0deb9b1a381b", "vi": "Đặt thuộc tính", "status": "final", "note": ""}
 {"key": "ui/0e5289e523cd", "hash": "0e5289e523cd", "vi": "Vũ khí từ đời trước", "status": "final", "note": ""}
-{"key": "ui/0ef0eac20ae5", "hash": "0ef0eac20ae5", "vi": "(Thử thách này đã quá quen thuộc — bạn sẽ không học được nhiều.) ", "status": "final", "note": "UI-PART; Mảnh giải thích khi thử thách đã quen thuộc; giữ khoảng trắng cuối trước phần tiếp theo."}
+{"key": "ui/0ef0eac20ae5", "hash": "0ef0eac20ae5", "vi": "(Thử thách này đã quá quen thuộc - bạn sẽ không học được nhiều.) ", "status": "final", "note": "UI-PART; Mảnh giải thích khi thử thách đã quen thuộc; giữ khoảng trắng cuối trước phần tiếp theo."}
 {"key": "ui/0f37ee5a58aa", "hash": "0f37ee5a58aa", "vi": "(bạn đang có)", "status": "final", "note": "Chú thích tooltip cho biết thuyền trưởng đã có vật phẩm hoặc chỉ số này."}
 {"key": "ui/0f60b399aacf", "hash": "0f60b399aacf", "vi": "Vật phẩm chiến đấu 5", "status": "final", "note": "Nhãn hiện trong màn hình gán phím; giữ nguyên chuỗi dùng để dò phím."}
 {"key": "ui/10070de6c9b5", "hash": "10070de6c9b5", "vi": "Gây ", "status": "final", "note": "UI-PART; Tiền tố trước lượng sát thương được gây ra."}
@@ -46,11 +46,11 @@
 {"key": "ui/140feda7065d", "hash": "140feda7065d", "vi": "{0} không đổi, vẫn ở mức {1}", "status": "final", "note": "Thông báo chỉ số không đổi và mức hiện tại; giữ hai biến số."}
 {"key": "ui/1420d193c0c5", "hash": "1420d193c0c5", "vi": "Bạn có cơ hội thay đổi diện mạo! Dùng tại trang Tôi.", "status": "final", "note": "Đổi câu để tránh đại từ “nó” gượng."}
 {"key": "ui/145d46c42ebc", "hash": "145d46c42ebc", "vi": "Điểm cộng Trái Tim", "status": "final", "note": "Nhãn điểm cộng chỉ số Trái Tim trong bảng thông tin tàu."}
-{"key": "ui/1473ae8be4ee", "hash": "1473ae8be4ee", "vi": "</strong> của tôi đang giảm...", "status": "final", "note": "UI-PART; Ghép với tên chỉ số in đậm và thêm sở hữu."}
+{"key": "ui/1473ae8be4ee", "hash": "1473ae8be4ee", "vi": "</strong> đang giảm...", "status": "final", "note": "UI-PART; Ghép với tên chỉ số in đậm trong thông báo cho người chơi."}
 {"key": "ui/14b46e8ec03c", "hash": "14b46e8ec03c", "vi": "1.11", "status": "final", "note": "GIU-NGUYEN"}
 {"key": "ui/14e292a3d179", "hash": "14e292a3d179", "vi": "Bạn cần thêm lượt Hành Động!", "status": "final", "note": "Chú giải trên biểu tượng báo thiếu lượt Hành Động."}
 {"key": "ui/153fab97c086", "hash": "153fab97c086", "vi": " ngày trước", "status": "final", "note": "UI-PART; Hậu tố thời gian có khoảng trắng đầu, nối sau số ngày trong bảng tin."}
-{"key": "ui/15a91d7dd379", "hash": "15a91d7dd379", "vi": "Người Bạn Qua Thư: Giữ lại 50% chỉ số Trang Sách và hải đồ của thuyền trưởng đời trước.", "status": "final", "note": "Lựa chọn di sản kế thừa một phần chỉ số Trang Sách và hải đồ."}
+{"key": "ui/15a91d7dd379", "hash": "15a91d7dd379", "vi": "Người Bạn Qua Thư: Giữ lại 50% Trang Sách và hải đồ.", "status": "final", "note": "Lựa chọn di sản kế thừa một phần chỉ số Trang Sách và hải đồ."}
 {"key": "ui/15b649b17c86", "hash": "15b649b17c86", "vi": "Kinh Hãi tăng thêm ", "status": "final", "note": "UI-PART; Mảnh mở đầu thông báo chỉ số tăng sau đòn đánh."}
 {"key": "ui/15f1a91c219c", "hash": "15f1a91c219c", "vi": " xu", "status": "final", "note": "UI-PART; Đơn vị tiền lẻ số nhiều có khoảng trắng đầu; tiếng Việt dùng cùng một dạng."}
 {"key": "ui/163e4913ca54", "hash": "163e4913ca54", "vi": "Các lượt hành động của bạn đã được làm mới!", "status": "final", "note": "Thông báo khi số lượt hành động được nạp lại."}
@@ -61,21 +61,21 @@
 {"key": "ui/17ba0791499d", "hash": "17ba0791499d", "vi": "11", "status": "final", "note": "GIU-NGUYEN"}
 {"key": "ui/184b9a8ba7e4", "hash": "184b9a8ba7e4", "vi": "Bạn đang ở xa ánh sáng và hy vọng. Kinh Hãi đang tăng rất nhanh.", "status": "final", "note": "Thông báo cảnh báo khi tàu ở nơi tối và Kinh Hãi tăng nhanh."}
 {"key": "ui/18de1e4ad4e4", "hash": "18de1e4ad4e4", "vi": "Nếu Thủy Thủ Đoàn còn dưới một nửa, tàu có thể không chạy hết tốc độ.", "status": "final", "note": "Chú giải thanh thủy thủ giải thích giới hạn tốc độ khi thiếu người."}
-{"key": "ui/1984888a4266", "hash": "1984888a4266", "vi": "DỒN TOÀN LỰC! (Coi chừng: động cơ tàu sẽ  thỉnh thoảng phát nổ.)", "status": "final", "note": "Cảnh báo khi tăng công suất động cơ; giữ nguyên hai khoảng trắng trong câu."}
-{"key": "ui/19864762eabd", "hash": "19864762eabd", "vi": "Chỉ số vũ khí", "status": "final", "note": ""}
+{"key": "ui/1984888a4266", "hash": "1984888a4266", "vi": "DỒN TOÀN LỰC! (Coi chừng: động cơ tàu sẽ thỉnh thoảng phát nổ.)", "status": "final", "note": "Cảnh báo khi tăng công suất động cơ; bỏ khoảng trắng kép gõ nhầm trong câu gốc."}
+{"key": "ui/19864762eabd", "hash": "19864762eabd", "vi": "Uy lực vũ khí", "status": "final", "note": ""}
 {"key": "ui/19cba14e5ea3", "hash": "19cba14e5ea3", "vi": "Hãy cùng nâng cốc tưởng nhớ ", "status": "final", "note": "UI-PART; Mảnh mở đầu lời chúc mừng sau khi hạ địch; giữ khoảng trắng cuối trước tên mục tiêu."}
 {"key": "ui/19ded5558063", "hash": "19ded5558063", "vi": "(Nhấp để đánh dấu trên hải đồ)", "status": "final", "note": "Chú giải nghiêng sau kết quả dơi biển trên mặt nước."}
 {"key": "ui/1a0b11576afe", "hash": "1a0b11576afe", "vi": "Cơn Đói: ", "status": "final", "note": "UI-PART; Mảnh nhãn chỉ chỉ số đói trên thanh trạng thái."}
 {"key": "ui/1a3046e1821f", "hash": "1a3046e1821f", "vi": "Chịu ", "status": "final", "note": "UI-PART; Mảnh mở thông báo sát thương trên bảng tin sau va chạm hoặc hiệu ứng gây hại; giữ khoảng trắng cuối."}
 {"key": "ui/1a787c03bc25", "hash": "1a787c03bc25", "vi": "Thực tập sinh Failbetter", "status": "final", "note": "Nhóm thực tập sinh được ghi công; tên đơn vị giữ nguyên."}
-{"key": "ui/1acc5285fd77", "hash": "1acc5285fd77", "vi": "Chao đảo! Khả năng ngắm bắn bị gián đoạn.", "status": "final", "note": "Thông báo chiến đấu khi loạng choạng làm chậm quá trình ngắm bắn."}
+{"key": "ui/1acc5285fd77", "hash": "1acc5285fd77", "vi": "Chao đảo! Đường ngắm bị đẩy lùi.", "status": "final", "note": "Thông báo chiến đấu khi loạng choạng làm chậm quá trình ngắm bắn."}
 {"key": "ui/1b0726eb1db2", "hash": "1b0726eb1db2", "vi": "Tàu Có Sẵn", "status": "final", "note": "Tiêu đề danh sách tàu có thể mua trong xưởng tàu."}
 {"key": "ui/1b5168a3ff64", "hash": "1b5168a3ff64", "vi": "Dơi biển", "status": "final", "note": "Nhãn thao tác hiển thị trong cài đặt; giữ khóa nhận phím nội bộ."}
 {"key": "ui/1c295a8aa571", "hash": "1c295a8aa571", "vi": "Vận May", "status": "final", "note": "Tên chỉ số hiện trên chữ thử thách; nơi chẩn đoán chỉ dùng để đối chiếu tên."}
 {"key": "ui/1c4aa3c8eaba", "hash": "1c4aa3c8eaba", "vi": "Phụ Trợ", "status": "final", "note": "Tên ô trang bị phụ trong bảng tàu."}
 {"key": "ui/1c61556fa27d", "hash": "1c61556fa27d", "vi": "Nhấp vào đây để thêm biểu tượng vào hải đồ.", "status": "final", "note": "Chú giải mục chỉ đường, nhấp vào sẽ đánh dấu hải đồ."}
 {"key": "ui/1c74158d3c5a", "hash": "1c74158d3c5a", "vi": " phút trước", "status": "final", "note": "UI-PART; Hậu tố thời gian có khoảng trắng đầu, nối sau số phút trong bảng tin."}
-{"key": "ui/1cd4b22ca60b", "hash": "1cd4b22ca60b", "vi": "Chỉ số ", "status": "final", "note": "UI-PART; Mảnh ghép đứng trước tên chỉ số trong lời giải thích xác suất."}
+{"key": "ui/1cd4b22ca60b", "hash": "1cd4b22ca60b", "vi": "Nhờ ", "status": "final", "note": "UI-PART; Mảnh ghép đứng trước tên chỉ số trong lời giải thích xác suất."}
 {"key": "ui/1cd9059287e4", "hash": "1cd9059287e4", "vi": "Một bước ngoặt trong câu chuyện của tôi! Tôi không còn là {0} nữa.", "status": "final", "note": "Bản chia sẻ ngôi thứ nhất về trạng thái đã mất; giữ biến số."}
 {"key": "ui/1d4d43cc6f3a", "hash": "1d4d43cc6f3a", "vi": "Dùng", "status": "final", "note": "Nhãn thao tác dùng vật phẩm và nút thao tác nhanh trên giao diện."}
 {"key": "ui/1da550f38da4", "hash": "1da550f38da4", "vi": "Thân tàu chưa cần sửa chữa.", "status": "final", "note": "Thông báo khi thân tàu không cần sửa chữa."}
@@ -84,14 +84,13 @@
 {"key": "ui/1e21e6d0ffa5", "hash": "1e21e6d0ffa5", "vi": "[?]", "status": "final", "note": "GIU-NGUYEN; Ký hiệu mức trợ giúp chưa xác định; chỉ là dấu hiển thị."}
 {"key": "ui/1f5523a8f535", "hash": "1f5523a8f535", "vi": "999999", "status": "final", "note": "GIU-NGUYEN"}
 {"key": "ui/1f5bafe1010d", "hash": "1f5bafe1010d", "vi": "Lùi", "status": "final", "note": "Nhãn hướng di chuyển hiển thị trong cài đặt; giữ khóa phím nội bộ."}
-{"key": "ui/1f98321df844", "hash": "1f98321df844", "vi": "Di Sản của ", "status": "final", "note": "UI-PART; Tiền tố tiêu đề phần di sản, ghép trước tên thuyền trưởng đời trước."}
+{"key": "ui/1f98321df844", "hash": "1f98321df844", "vi": "Với ", "status": "final", "note": "UI-PART; Tiền tố tiêu đề phần di sản, ghép trước tên thuyền trưởng đời trước."}
 {"key": "ui/1fa32bfcba53", "hash": "1fa32bfcba53", "vi": " của tôi đã giảm còn ", "status": "final", "note": "UI-PART; Ghép với tên chỉ số và thêm sở hữu."}
 {"key": "ui/1ff9e2f50536", "hash": "1ff9e2f50536", "vi": ". Làm tốt lắm.", "status": "final", "note": "UI-PART; Mảnh kết thúc sau tên mục tiêu trong thông báo hạ địch."}
 {"key": "ui/2038bdec9210", "hash": "2038bdec9210", "vi": "Lên", "status": "final", "note": "Tên hướng phím hiển thị trong cài đặt và gợi ý điều khiển."}
 {"key": "ui/20672f4dd9c9", "hash": "20672f4dd9c9", "vi": "Chuyện may rủi: cửa thắng thấp.", "status": "final", "note": "Mô tả mức thử thách mà phần thua chiếm ưu thế."}
 {"key": "ui/2099186d730e", "hash": "2099186d730e", "vi": "Đã phát hiện ", "status": "final", "note": "UI-PART; Mảnh đầu thông báo phát hiện sinh vật; ghép với tên sinh vật, nơi xuất hiện và dấu chấm than."}
-{"key": "ui/212336f0e6e8", "hash": "212336f0e6e8", "vi": ", hiện có ", "status": "final", "note": "UI-PART; Mảnh nối, cho biết mức chỉ số hiện tại trong thông báo yêu cầu."}
-{"key": "ui/215a5d2cd35c", "hash": "215a5d2cd35c", "vi": "Đối Thủ: Giữ lại 50% chỉ số Sắt và một vũ khí của thuyền trưởng đời trước.", "status": "final", "note": "Lựa chọn di sản kế thừa một phần chỉ số Sắt và vũ khí."}
+{"key": "ui/215a5d2cd35c", "hash": "215a5d2cd35c", "vi": "Đối Thủ: Giữ lại 50% Sắt và một vũ khí.", "status": "final", "note": "Lựa chọn di sản kế thừa một phần chỉ số Sắt và vũ khí."}
 {"key": "ui/21a4aed088dd", "hash": "21a4aed088dd", "vi": "Sát Thương Thân Tàu: ", "status": "final", "note": "UI-PART; Giữ rõ nghĩa sát thương trong tooltip."}
 {"key": "ui/21a4d9635879", "hash": "21a4d9635879", "vi": "Tổn Thất Thủy Thủ", "status": "final", "note": "Nhãn lượng thủy thủ bị mất trong chú giải vũ khí."}
 {"key": "ui/21b73bda12cc", "hash": "21b73bda12cc", "vi": "Bạn phải ra khơi xa hơn mới dùng được thứ này...", "status": "final", "note": "Thông báo cần ra xa bờ hơn để dùng vật phẩm."}
@@ -111,7 +110,7 @@
 {"key": "ui/28578faf0062", "hash": "28578faf0062", "vi": "Chữ mẫu", "status": "final", "note": ""}
 {"key": "ui/2888a0e33e73", "hash": "2888a0e33e73", "vi": "Bạn có một con tàu mới.", "status": "final", "note": "Thông báo sau khi đổi tàu."}
 {"key": "ui/28d7146c1d1f", "hash": "28d7146c1d1f", "vi": "Được Biết Đến", "status": "final", "note": "Nhãn mức quan hệ khi đối tượng đã được biết đến."}
-{"key": "ui/28dce62059d9", "hash": "28dce62059d9", "vi": "Bạn đã mất chỉ số: <strong>{0}</strong>.", "status": "final", "note": "Thông báo mất chỉ số; giữ thẻ đậm và biến số."}
+{"key": "ui/28dce62059d9", "hash": "28dce62059d9", "vi": "Bạn không còn <strong>{0}</strong>.", "status": "final", "note": "Thông báo mất chỉ số; giữ thẻ đậm và biến số."}
 {"key": "ui/2a1427be9b33", "hash": "2a1427be9b33", "vi": "Đuôi Tàu", "status": "final", "note": "Tên ô lắp vũ khí ở đuôi, hiển thị ở xưởng tàu và dải vũ khí khi giao chiến."}
 {"key": "ui/2a1f50f13cc5", "hash": "2a1f50f13cc5", "vi": "<b>Lương Thực:</b> ", "status": "final", "note": "UI-PART; Nhãn sửa chữa có thẻ đậm, đứng trước số Lương Thực."}
 {"key": "ui/2a38e56226aa", "hash": "2a38e56226aa", "vi": "Sát Thương Sinh Lực: +", "status": "final", "note": "Chỉ số sát thương cơ bản lên sinh lực."}
@@ -121,7 +120,7 @@
 {"key": "ui/2b7ee0f8e078", "hash": "2b7ee0f8e078", "vi": " Tiếng Vọng", "status": "final", "note": "UI-PART; Mảnh ghép có khoảng trắng đầu, nối số tiền với đơn vị Tiếng Vọng trong chú giải và giao dịch."}
 {"key": "ui/2b91b3f6e294", "hash": "2b91b3f6e294", "vi": "Danh sách thuộc tính", "status": "final", "note": ""}
 {"key": "ui/2b93fae75d3f", "hash": "2b93fae75d3f", "vi": "215/215", "status": "final", "note": "GIU-NGUYEN"}
-{"key": "ui/2bab299b9fb5", "hash": "2bab299b9fb5", "vi": " giây nhờ chỉ số Gương)", "status": "final", "note": "UI-PART; Mảnh kết thúc phần thời gian giảm nhờ chỉ số Gương đã duyệt."}
+{"key": "ui/2bab299b9fb5", "hash": "2bab299b9fb5", "vi": " giây nhờ Gương)", "status": "final", "note": "UI-PART; Mảnh kết thúc phần thời gian giảm nhờ chỉ số Gương đã duyệt."}
 {"key": "ui/2c22cb4ddd07", "hash": "2c22cb4ddd07", "vi": "Bạn bước ra từ bóng tối và làm điều ghê tởm với ", "status": "final", "note": "UI-PART; Mảnh mở đầu thông báo hạ địch; giữ khoảng trắng cuối trước tên mục tiêu."}
 {"key": "ui/2c4ec0dc34f4", "hash": "2c4ec0dc34f4", "vi": "Khoa Học Viễn Tưởng", "status": "final", "note": "Nhãn thể loại khoa học viễn tưởng."}
 {"key": "ui/2d3b1e6e7eea", "hash": "2d3b1e6e7eea", "vi": "1.99x", "status": "final", "note": "GIU-NGUYEN"}
@@ -129,7 +128,7 @@
 {"key": "ui/2dabb8334b6c", "hash": "2dabb8334b6c", "vi": "Biên kịch", "status": "final", "note": "Vai trò viết truyện trong phần ghi công."}
 {"key": "ui/2dee8aacacfd", "hash": "2dee8aacacfd", "vi": " (họ)", "status": "final", "note": "UI-PART; Mảnh chú thích đối tượng là phía bên kia trong mô tả yêu cầu, giữ khoảng trắng đầu."}
 {"key": "ui/2e02623966f9", "hash": "2e02623966f9", "vi": "Tiếp tục", "status": "final", "note": ""}
-{"key": "ui/2e0b45f2a456", "hash": "2e0b45f2a456", "vi": "Đi", "status": "final", "note": "Nhãn nút xác nhận đi tới nơi khác hoặc xác nhận tên tàu."}
+{"key": "ui/2e0b45f2a456", "hash": "2e0b45f2a456", "vi": "Chọn", "status": "final", "note": "Nhãn nút xác nhận đi tới nơi khác hoặc xác nhận tên tàu."}
 {"key": "ui/2e5c1cfd455c", "hash": "2e5c1cfd455c", "vi": "Nhạc bổ sung", "status": "final", "note": "Vai trò sáng tác phần nhạc bổ sung trong phần ghi công."}
 {"key": "ui/2eaae222657b", "hash": "2eaae222657b", "vi": "Số Phận có thể dùng để nhận thêm lượt Hành Động, Cơ Hội và những điều tốt đẹp khác. Hãy xem thẻ Nex ở phía trên.", "status": "final", "note": "Giữ giọng trung tính, tránh khẩu ngữ."}
 {"key": "ui/2f063f6483bb", "hash": "2f063f6483bb", "vi": "Mở khóa khi có ", "status": "final", "note": "UI-PART; Mảnh mở đầu điều kiện mở khóa theo yêu cầu."}
@@ -182,7 +181,7 @@
 {"key": "ui/3fb953f8740b", "hash": "3fb953f8740b", "vi": "<b>Thân Tàu:</b> ", "status": "final", "note": "UI-PART; Nhãn sửa chữa có thẻ đậm, đứng trước số Thân Tàu."}
 {"key": "ui/3fbaad891dd0", "hash": "3fbaad891dd0", "vi": " của tôi đang giảm...", "status": "final", "note": "UI-PART; Ghép với tên chỉ số và thêm sở hữu."}
 {"key": "ui/3fbfdb50f9ac", "hash": "3fbfdb50f9ac", "vi": "Món này không bán được ở các chợ London", "status": "final", "note": "Thông báo hàng hóa không bán được tại các chợ London."}
-{"key": "ui/3fe9dddf02e9", "hash": "3fe9dddf02e9", "vi": " + Nhấp để xếp lô 10)", "status": "final", "note": "UI-PART; Mảnh chú giải có khoảng trắng đầu, nối tên lệnh với gợi ý thao tác theo lô mười."}
+{"key": "ui/3fe9dddf02e9", "hash": "3fe9dddf02e9", "vi": " + Nhấp để chuyển 10 món)", "status": "final", "note": "UI-PART; Mảnh chú giải có khoảng trắng đầu, nối tên lệnh với gợi ý thao tác theo lô mười."}
 {"key": "ui/4012d53eca9f", "hash": "4012d53eca9f", "vi": " điểm sát thương!", "status": "final", "note": "UI-PART; Mảnh kết thúc thông báo sát thương trên bảng tin; ghép sau số lượng và giữ khoảng trắng đầu."}
 {"key": "ui/40f073237966", "hash": "40f073237966", "vi": "Cá Nhân", "status": "final", "note": "Nhãn nhóm hiển thị trong bộ phân loại chung; chỉ phạm vi cá nhân."}
 {"key": "ui/4144328e555f", "hash": "4144328e555f", "vi": "Vũ khí:", "status": "final", "note": ""}
@@ -206,7 +205,7 @@
 {"key": "ui/465f949e65b8", "hash": "465f949e65b8", "vi": "tây bắc", "status": "final", "note": "Hướng trên hải đồ viết thường."}
 {"key": "ui/4666b11e1cf0", "hash": "4666b11e1cf0", "vi": "Sát Thương Sinh Lực", "status": "final", "note": "Tiêu đề chỉ số sát thương lên sinh lực trong chú giải vũ khí."}
 {"key": "ui/467583e7d500", "hash": "467583e7d500", "vi": "Chỉ có thể trang bị 'Vật Phẩm'.", "status": "final", "note": "Thông báo thất bại khi người chơi thử lắp thứ không thuộc loại vật phẩm có thể trang bị."}
-{"key": "ui/4726fe423202", "hash": "4726fe423202", "vi": "</strong> của tôi đã giảm còn ", "status": "final", "note": "UI-PART; Ghép với tên chỉ số in đậm và thêm sở hữu."}
+{"key": "ui/4726fe423202", "hash": "4726fe423202", "vi": "</strong> đã giảm còn ", "status": "final", "note": "UI-PART; Ghép với tên chỉ số in đậm trong thông báo cho người chơi."}
 {"key": "ui/476a2f224ba3", "hash": "476a2f224ba3", "vi": "một quãng rất xa", "status": "final", "note": "Mức xa, ghép thành “cách một quãng rất xa về phía...”."}
 {"key": "ui/479faaf89147", "hash": "479faaf89147", "vi": "Đi thêm về phía bắc, băng giá hoặc cô độc sẽ hủy hoại bạn.", "status": "final", "note": "Cảnh báo nhật trình ở rìa phía bắc, nêu nguy cơ băng giá và cô độc."}
 {"key": "ui/486c2c4e2040", "hash": "486c2c4e2040", "vi": "<b>BÁN</b> (1):", "status": "final", "note": ""}
@@ -217,12 +216,12 @@
 {"key": "ui/498c86477920", "hash": "498c86477920", "vi": "CHÚC MỪNG! Bạn đã lấy được một thứ đặc biệt từ nạn nhân - <strong>", "status": "final", "note": "UI-PART; Mảnh mở thông báo chiến lợi phẩm và mở thẻ đậm; thẻ được đóng ở dòng kế tiếp."}
 {"key": "ui/4a240ec058b4", "hash": "4a240ec058b4", "vi": "cô ta", "status": "final", "note": "Đại từ ngôi thứ ba giống cái dùng trong thông báo kết quả."}
 {"key": "ui/4a9ad474e261", "hash": "4a9ad474e261", "vi": "Phát hiện ", "status": "final", "note": "UI-PART; Mảnh mở thông báo phát hiện sinh vật trên biển; giữ khoảng trắng cuối trước tên."}
-{"key": "ui/4ac42b58f5bf", "hash": "4ac42b58f5bf", "vi": "Bạn không còn thứ này nữa: '", "status": "final", "note": "UI-PART; Mảnh mở thông báo không còn vật phẩm; giữ dấu nháy."}
+{"key": "ui/4ac42b58f5bf", "hash": "4ac42b58f5bf", "vi": "Bạn không còn '", "status": "final", "note": "UI-PART; Mảnh mở thông báo không còn vật phẩm; giữ dấu nháy."}
 {"key": "ui/4aeab6c0b864", "hash": "4aeab6c0b864", "vi": "Tiêu đề trang", "status": "final", "note": ""}
 {"key": "ui/4b6a2eb3b3bd", "hash": "4b6a2eb3b3bd", "vi": "Nhiệt độ động cơ: ", "status": "final", "note": "UI-PART; Mảnh nhãn đứng trước giá trị nhiệt độ trong chú giải nhiên liệu."}
 {"key": "ui/4bae3da37cc8", "hash": "4bae3da37cc8", "vi": "Không thể gây sát thương lên thủy thủ đoàn của ", "status": "final", "note": "UI-PART; Tiền tố thông báo sát thương lên thủy thủ đoàn của mục tiêu."}
 {"key": "ui/4bd4c9d66eff", "hash": "4bd4c9d66eff", "vi": "Tôi đã khởi đầu một công cuộc mới!{0}", "status": "final", "note": "Bản chia sẻ ngôi thứ nhất; giữ chỗ nối không có khoảng trắng trước biến số theo nguồn."}
-{"key": "ui/4bf39b7f523c", "hash": "4bf39b7f523c", "vi": "Bạn nhận được chỉ số mới: <strong>{0}</strong> ở mức {1}", "status": "final", "note": "Thông báo nhận chỉ số mới và mức; giữ thẻ đậm và hai biến số."}
+{"key": "ui/4bf39b7f523c", "hash": "4bf39b7f523c", "vi": "Bạn có thêm <strong>{0}</strong>, mức {1}", "status": "final", "note": "Thông báo nhận chỉ số mới và mức; giữ thẻ đậm và hai biến số."}
 {"key": "ui/4c2760d5fe76", "hash": "4c2760d5fe76", "vi": "Chữ trên nút", "status": "final", "note": ""}
 {"key": "ui/4c4a2875841c", "hash": "4c4a2875841c", "vi": "Tàu bạn vừa hứng đòn chí mạng! ", "status": "final", "note": "Thông báo chiến đấu khi tàu bị trúng đòn chí mạng."}
 {"key": "ui/4c53e388246e", "hash": "4c53e388246e", "vi": "Quản lý tài khoản", "status": "final", "note": ""}
@@ -233,7 +232,7 @@
 {"key": "ui/4f4d419b659e", "hash": "4f4d419b659e", "vi": " đã cho bạn 1 x ", "status": "final", "note": "UI-PART; Mảnh nối sau tên người trao và trước tên chiến lợi phẩm; giữ số lượng, ký hiệu và khoảng trắng."}
 {"key": "ui/4f9be057f0ea", "hash": "4f9be057f0ea", "vi": "Nội dung", "status": "final", "note": ""}
 {"key": "ui/500495d44a9d", "hash": "500495d44a9d", "vi": "HỖ TRỢ: {url}", "status": "final", "note": ""}
-{"key": "ui/50360528470e", "hash": "50360528470e", "vi": "Bạn Tàu: Giữ lại 50% chỉ số Trái Tim và một sĩ quan của thuyền trưởng đời trước.", "status": "final", "note": "Lựa chọn di sản kế thừa một phần chỉ số Trái Tim và một sĩ quan."}
+{"key": "ui/50360528470e", "hash": "50360528470e", "vi": "Bạn Tàu: Giữ lại 50% Trái Tim và một sĩ quan.", "status": "final", "note": "Lựa chọn di sản kế thừa một phần chỉ số Trái Tim và một sĩ quan."}
 {"key": "ui/503a07cb28e4", "hash": "503a07cb28e4", "vi": "(Đây là cơ hội thứ hai, nên bạn đã học được từ lần trước.)", "status": "final", "note": "UI-PART; Mảnh giải thích khi dùng cơ hội thứ hai; nối sau thông báo thất bại."}
 {"key": "ui/504c2eebb17a", "hash": "504c2eebb17a", "vi": "Ô vũ khí ", "status": "final", "note": "UI-PART; Mảnh ghép đứng trước số ô vũ khí trong chú giải trang bị."}
 {"key": "ui/5101822ae21b", "hash": "5101822ae21b", "vi": "Có vật cản ngăn bạn ", "status": "final", "note": "UI-PART; Tiền tố cảnh báo trước động từ lặn hoặc lên mặt nước."}
@@ -242,13 +241,13 @@
 {"key": "ui/52124c073fcf", "hash": "52124c073fcf", "vi": "<b>Sắt:</b> 25", "status": "final", "note": ""}
 {"key": "ui/524cc15664f6", "hash": "524cc15664f6", "vi": "Sĩ quan từ đời trước", "status": "final", "note": ""}
 {"key": "ui/5267a94ccd78", "hash": "5267a94ccd78", "vi": "! ", "status": "final", "note": "GIU-NGUYEN; Dấu chấm than và khoảng trắng nối thông báo, giữ nguyên."}
-{"key": "ui/5269ceb81862", "hash": "5269ceb81862", "vi": " sẽ phải trả giá", "status": "final", "note": "UI-PART; Hậu tố sau tên mục tiêu, ghép thành câu đầy đủ."}
+{"key": "ui/5269ceb81862", "hash": "5269ceb81862", "vi": ".", "status": "final", "note": "UI-PART; Dấu chấm kết câu sau tên mục tiêu; ý “at X's expense” đã nằm ở mảnh trước."}
 {"key": "ui/52d3d7ce1702", "hash": "52d3d7ce1702", "vi": "\n\nLên mặt nước sẽ nạp đầy các bình Dưỡng Khí", "status": "final", "note": "UI-PART; Mảnh chú giải giữ hai dòng trống trước lời giải thích việc lên mặt nước."}
 {"key": "ui/530462f8547a", "hash": "530462f8547a", "vi": "Phân tích chất lượng", "status": "final", "note": "Vai trò đánh giá chất lượng trong phần ghi công."}
 {"key": "ui/53341b433356", "hash": "53341b433356", "vi": "Tôi đã chọn một Hoài Bão! {0}", "status": "final", "note": "Bản chia sẻ ngôi thứ nhất về Hoài Bão; dùng thuật ngữ đã duyệt và giữ biến số."}
 {"key": "ui/533b9475dc26", "hash": "533b9475dc26", "vi": " đã nghe tiếng gọi của bạn...", "status": "final", "note": "UI-PART; Hậu tố thông báo sau tên sinh vật được gọi đến."}
 {"key": "ui/5368d874f4d9", "hash": "5368d874f4d9", "vi": "Trình đơn chính", "status": "final", "note": ""}
-{"key": "ui/5368e79a488b", "hash": "5368e79a488b", "vi": "' đã được đặt lại: kết thúc, hay khởi đầu mới?", "status": "final", "note": "UI-PART; Mảnh kết thông báo đặt lại chỉ số; giữ dấu nháy, dấu hỏi và khoảng trắng đầu."}
+{"key": "ui/5368e79a488b", "hash": "5368e79a488b", "vi": "' trở về ban đầu: hồi kết, hay một khởi đầu mới?", "status": "final", "note": "UI-PART; Mảnh kết thông báo đặt lại chỉ số; giữ dấu nháy, dấu hỏi và khoảng trắng đầu."}
 {"key": "ui/5397e0583f14", "hash": "5397e0583f14", "vi": "Có", "status": "final", "note": ""}
 {"key": "ui/53cc45ea48be", "hash": "53cc45ea48be", "vi": "Chưa Xác Định", "status": "final", "note": "Nhãn thể loại khi chưa có phân loại."}
 {"key": "ui/54caabfdb21a", "hash": "54caabfdb21a", "vi": "Đã khởi đầu một công cuộc mới! <strong>{0}</strong>", "status": "final", "note": "Thông báo mở công cuộc mới; giữ thẻ đậm và biến số tên."}
@@ -256,7 +255,7 @@
 {"key": "ui/55f8ebc805e6", "hash": "55f8ebc805e6", "vi": "Mô tả", "status": "final", "note": ""}
 {"key": "ui/55fcd908a2e1", "hash": "55fcd908a2e1", "vi": "Tuyệt Mỹ", "status": "final", "note": "Nhãn mức chất lượng hình ảnh trong danh sách cài đặt đồ họa."}
 {"key": "ui/560900122a85", "hash": "560900122a85", "vi": "Quan hệ công chúng & tiếp thị", "status": "final", "note": "Vai trò truyền thông và tiếp thị trong phần ghi công."}
-{"key": "ui/57bfc4ab0aa8", "hash": "57bfc4ab0aa8", "vi": " VŨ KHÍ", "status": "final", "note": "UI-PART; Tên loại trang bị hiển thị sau ô lắp."}
+{"key": "ui/57bfc4ab0aa8", "hash": "57bfc4ab0aa8", "vi": " - VŨ KHÍ", "status": "final", "note": "UI-PART; Tên loại trang bị hiển thị sau ô lắp."}
 {"key": "ui/5829684c50e1", "hash": "5829684c50e1", "vi": "Qua đời ngày ", "status": "final", "note": "UI-PART; Tiền tố ngày qua đời trong giấy chứng nhận của thuyền trưởng."}
 {"key": "ui/59b0c53839cf", "hash": "59b0c53839cf", "vi": ".json\" và bản dự phòng có vẻ đều bị hỏng hoặc không hợp lệ. Hãy chọn tệp lưu khác để tải.", "status": "final", "note": "UI-PART; Hậu tố hộp thoại sau tên tệp bản lưu; giữ phần mở rộng và dấu nháy."}
 {"key": "ui/5a32705f66ec", "hash": "5a32705f66ec", "vi": "Sát Thương Thân Tàu: +", "status": "final", "note": "Chỉ số sát thương cơ bản lên thân tàu."}
@@ -268,7 +267,7 @@
 {"key": "ui/5c05775c9d03", "hash": "5c05775c9d03", "vi": "quý bà", "status": "final", "note": "Mô tả giới tính dùng trong phần hiển thị nhân vật."}
 {"key": "ui/5c2f0da22ecd", "hash": "5c2f0da22ecd", "vi": "Không có truyện nào để hiển thị", "status": "final", "note": "Tên sự kiện dự phòng khi không có truyện để mở."}
 {"key": "ui/5cf6eb06ca8e", "hash": "5cf6eb06ca8e", "vi": "! Đòn tấn công của bạn không thể tránh khỏi!", "status": "final", "note": "UI-PART; Mảnh kết thúc sau tên mục tiêu trong thông báo đòn đánh."}
-{"key": "ui/5d97511106f6", "hash": "5d97511106f6", "vi": "Hết Nhiên Liệu rồi! ", "status": "final", "note": "Nhật ký khi thùng nhiên liệu vừa cạn."}
+{"key": "ui/5d97511106f6", "hash": "5d97511106f6", "vi": "Hết Nhiên Liệu rồi!", "status": "final", "note": "Nhật ký khi thùng nhiên liệu vừa cạn."}
 {"key": "ui/5e0f45d3c24d", "hash": "5e0f45d3c24d", "vi": ", cách ", "status": "final", "note": "UI-PART; Thêm quan hệ từ để ghép khoảng cách tự nhiên."}
 {"key": "ui/5e22d8361c79", "hash": "5e22d8361c79", "vi": "Sao lưu thất bại! Hãy liên hệ bộ phận hỗ trợ.", "status": "final", "note": "Thông báo lỗi sao lưu bản lưu."}
 {"key": "ui/5e7da62494af", "hash": "5e7da62494af", "vi": "Bạn sẽ nhận được ", "status": "final", "note": "UI-PART; Tiền tố nút bán và chú giải phần thưởng, giữ khoảng trắng cuối trước số lượng."}
@@ -288,17 +287,16 @@
 {"key": "ui/62fdc67fedf1", "hash": "62fdc67fedf1", "vi": "Một thử thách khó nhằn", "status": "final", "note": "Mô tả mức thử thách khó."}
 {"key": "ui/63434b1d2e63", "hash": "63434b1d2e63", "vi": "Chuyện may rủi: chắc thắng. Hay là không?", "status": "final", "note": "Câu châm biếm cho mức thử thách gần như chắc chắn nhưng vẫn còn ngờ vực."}
 {"key": "ui/635a9f0a3333", "hash": "635a9f0a3333", "vi": "Dữ liệu tích hợp sẵn của ", "status": "final", "note": "Phần mở đầu hộp thoại lỗi nghiêm trọng khi dữ liệu trong bản cài bị hỏng; nối tiếp bằng tên kho dữ liệu rồi câu báo hỏng."}
-{"key": "ui/63653f63cb76", "hash": "63653f63cb76", "vi": "Mức tối đa là ", "status": "final", "note": "UI-PART; Mảnh mở thông báo yêu cầu mức chỉ số tối đa; tiếp theo là mức và tên chỉ số."}
 {"key": "ui/636ebe6736b6", "hash": "636ebe6736b6", "vi": "Có chuyện xảy ra!", "status": "final", "note": "Tiêu đề mặc định của thông báo thông tin."}
-{"key": "ui/63be7dc61994", "hash": "63be7dc61994", "vi": "Thuộc tính Di Sản đã mở khóa:", "status": "final", "note": ""}
+{"key": "ui/63be7dc61994", "hash": "63be7dc61994", "vi": "Di Sản đã mở khóa:", "status": "final", "note": ""}
 {"key": "ui/63c904559993", "hash": "63c904559993", "vi": "Hiệu Suất", "status": "final", "note": "Nhãn nhóm hiển thị trong bộ phân loại chung; dịch theo nghĩa hiệu quả thực hiện."}
 {"key": "ui/644d901a6959", "hash": "644d901a6959", "vi": "Một thử thách ít rủi ro", "status": "final", "note": "Mô tả mức thử thách có rủi ro thấp."}
 {"key": "ui/646a059adb5e", "hash": "646a059adb5e", "vi": "Đèn mũi tàu", "status": "final", "note": "Nhãn thao tác hiển thị trong cài đặt; giữ khóa nhận phím nội bộ."}
 {"key": "ui/64ff1e194d19", "hash": "64ff1e194d19", "vi": "Hiện tất cả nhãn", "status": "final", "note": "Nhãn danh sách và nút điều khiển hiển thị trong trình biên tập ô bản đồ."}
 {"key": "ui/6596c47e4319", "hash": "6596c47e4319", "vi": "Đã làm chậm ", "status": "final", "note": "UI-PART; Tiền tố trước tên mục tiêu bị giảm tốc độ."}
 {"key": "ui/65b9413874d4", "hash": "65b9413874d4", "vi": "Sunless Sea sẽ tiếp tục chạy và bạn có thể quay lại bất cứ lúc nào. Bạn có muốn tiếp tục không?", "status": "final", "note": "Nội dung hộp thoại xác nhận mở liên kết bên ngoài."}
-{"key": "ui/65e5d3c1415f", "hash": "65e5d3c1415f", "vi": " đơn vị này: '", "status": "final", "note": "UI-PART; Mảnh nối số lượng với tên vật phẩm trong dấu nháy; giữ dấu nháy và khoảng trắng."}
-{"key": "ui/662a3f80ac75", "hash": "662a3f80ac75", "vi": "Giết người thật ghê tởm. Mà cũng thật tao nhã. Kẻ bị hạ", "status": "final", "note": "UI-PART; Để hậu tố sau tên tạo câu “Kẻ bị hạ [tên] sẽ phải trả giá.”"}
+{"key": "ui/65e5d3c1415f", "hash": "65e5d3c1415f", "vi": " '", "status": "final", "note": "UI-PART; Mảnh nối số lượng với tên vật phẩm trong dấu nháy; giữ dấu nháy và khoảng trắng."}
+{"key": "ui/662a3f80ac75", "hash": "662a3f80ac75", "vi": "Giết người thật ghê tởm. Mà cũng thật tao nhã. Người lãnh đủ là ", "status": "final", "note": "UI-PART; Ghép với tên mục tiêu và dấu chấm thành “Người lãnh đủ là [tên].”"}
 {"key": "ui/666710dd2220", "hash": "666710dd2220", "vi": "Thành Tựu", "status": "final", "note": "Nhãn nhóm thành tựu trong giao diện; thống nhất với thông báo Thành Tựu."}
 {"key": "ui/6686ded24e2b", "hash": "6686ded24e2b", "vi": "Ít cảng ở Unterzee bán tàu. Hãy tìm nơi khác.", "status": "final", "note": "Lời hướng dẫn trên trang xưởng tàu trống; giữ nguyên tên riêng Unterzee."}
 {"key": "ui/66bd0f11ce17", "hash": "66bd0f11ce17", "vi": " có tệp JSON bị hỏng!", "status": "final", "note": "UI-PART; Mảnh nối sau tên mục dữ liệu trong cảnh báo lỗi; giữ khoảng trắng đầu để câu ghép thành “<tên mục> có tệp JSON bị hỏng!”."}
@@ -349,7 +347,7 @@
 {"key": "ui/77dfd2135f4d", "hash": "77dfd2135f4d", "vi": "Hủy", "status": "final", "note": ""}
 {"key": "ui/78313399f04e", "hash": "78313399f04e", "vi": "Bỏ hết bài\n", "status": "final", "note": ""}
 {"key": "ui/783e8d95d8a4", "hash": "783e8d95d8a4", "vi": "Bạn phải ở ", "status": "final", "note": "UI-PART; Mảnh mở đầu thông báo thao tác trang bị khi thuyền trưởng đang ở sai vùng."}
-{"key": "ui/7871b34ddab1", "hash": "7871b34ddab1", "vi": "Khôi phục mặc định", "status": "final", "note": ""}
+{"key": "ui/7871b34ddab1", "hash": "7871b34ddab1", "vi": "Mặc định", "status": "final", "note": ""}
 {"key": "ui/78b3c3d5cdca", "hash": "78b3c3d5cdca", "vi": "Được Đánh Giá Cao", "status": "final", "note": "Dịch well-regarded đúng sắc thái."}
 {"key": "ui/794145f030ff", "hash": "794145f030ff", "vi": "Nút", "status": "final", "note": ""}
 {"key": "ui/7970d8198064", "hash": "7970d8198064", "vi": "11-11", "status": "final", "note": "GIU-NGUYEN"}
@@ -362,12 +360,12 @@
 {"key": "ui/7bd67647960f", "hash": "7bd67647960f", "vi": " giây trì hoãn đường ngắm của đối thủ sau mỗi đòn trúng", "status": "final", "note": "UI-PART; Mô tả mức gián đoạn việc ngắm bắn mà mỗi đòn trúng gây ra."}
 {"key": "ui/7c254ee9c837", "hash": "7c254ee9c837", "vi": "Một Thành Tựu! Giờ bạn là <strong>{0}</strong>.", "status": "final", "note": "Thông báo đạt Thành Tựu; giữ thẻ đậm và biến số."}
 {"key": "ui/7c7f5d049fad", "hash": "7c7f5d049fad", "vi": "Cấp", "status": "final", "note": ""}
-{"key": "ui/7d552985dbab", "hash": "7d552985dbab", "vi": "Quan hệ của bạn với [Tên Thuyền Trưởng]:", "status": "final", "note": ""}
+{"key": "ui/7d552985dbab", "hash": "7d552985dbab", "vi": "Với [Tên Thuyền Trưởng], bạn từng là:", "status": "final", "note": ""}
 {"key": "ui/7e2794140b7a", "hash": "7e2794140b7a", "vi": "Chế độ cửa sổ:", "status": "final", "note": ""}
 {"key": "ui/7e8153746aa2", "hash": "7e8153746aa2", "vi": "đông nam", "status": "final", "note": "Hướng trên hải đồ viết thường."}
 {"key": "ui/7f5d63aa3999", "hash": "7f5d63aa3999", "vi": "Động Cơ", "status": "final", "note": "Tên ô trang bị động cơ trong bảng tàu."}
-{"key": "ui/7f67c6be4ab4", "hash": "7f67c6be4ab4", "vi": " chưa tăng: chỉ số này hiện không thể vượt quá  ", "status": "final", "note": "UI-PART; Mảnh nối sau tên chỉ số và trước giới hạn số; giữ khoảng trắng đầu và hai khoảng trắng cuối."}
-{"key": "ui/7fe1e9b05005", "hash": "7fe1e9b05005", "vi": "Học Trò: Giữ lại 50% chỉ số Gương và 50% số Tiếng Vọng của thuyền trưởng đời trước.", "status": "final", "note": "Lựa chọn di sản kế thừa một phần chỉ số Gương và tiền."}
+{"key": "ui/7f67c6be4ab4", "hash": "7f67c6be4ab4", "vi": " chưa tăng: hiện không thể vượt quá  ", "status": "final", "note": "UI-PART; Mảnh nối sau tên chỉ số và trước giới hạn số; giữ khoảng trắng đầu và hai khoảng trắng cuối."}
+{"key": "ui/7fe1e9b05005", "hash": "7fe1e9b05005", "vi": "Học Trò: Giữ lại 50% Gương và 50% Tiếng Vọng.", "status": "final", "note": "Lựa chọn di sản kế thừa một phần chỉ số Gương và tiền."}
 {"key": "ui/802aa6576577", "hash": "802aa6576577", "vi": "Tải bản lưu", "status": "final", "note": ""}
 {"key": "ui/802fe035c071", "hash": "802fe035c071", "vi": "...nhưng bạn đã dùng hết ", "status": "final", "note": "UI-PART; Mảnh mở đầu thông báo tiêu hao cơ hội thứ hai; giữ khoảng trắng cuối trước tên chỉ số."}
 {"key": "ui/80cf96ed4997", "hash": "80cf96ed4997", "vi": " đã thất bại trong một thử thách! Thử lại, có thể bạn sẽ gặp may hơn...", "status": "final", "note": "UI-PART; Mảnh nối sau tên và cấp chỉ số trong thông báo thất bại thử thách; giữ khoảng trắng đầu."}
@@ -384,9 +382,9 @@
 {"key": "ui/83b6f10ba227", "hash": "83b6f10ba227", "vi": " về phía ", "status": "final", "note": "UI-PART; Mảnh chỉ hướng dùng chung cho kết quả dò âm và dơi biển, giữ khoảng trắng hai đầu."}
 {"key": "ui/83c4af8d2f3a", "hash": "83c4af8d2f3a", "vi": "Hiện Thông Tin Chi Tiết", "status": "final", "note": "Nhãn nút mở phần thông tin chi tiết của tàu."}
 {"key": "ui/83e035d36023", "hash": "83e035d36023", "vi": " sát thương ", "status": "final", "note": "UI-PART; Mảnh nối giữa khoảng sát thương và phần cộng thêm."}
-{"key": "ui/84d3f4e3ac5b", "hash": "84d3f4e3ac5b", "vi": "Có lẽ không", "status": "final", "note": "Nhãn nút từ chối trong hộp thoại lựa chọn."}
+{"key": "ui/84d3f4e3ac5b", "hash": "84d3f4e3ac5b", "vi": "Thôi vậy", "status": "final", "note": "Nhãn nút từ chối trong hộp thoại lựa chọn."}
 {"key": "ui/851327fe6bbd", "hash": "851327fe6bbd", "vi": "Hiện toàn bộ địa hình", "status": "final", "note": "Nhãn danh sách và nút điều khiển hiển thị trong trình biên tập ô bản đồ."}
-{"key": "ui/85293936e95e", "hash": "85293936e95e", "vi": "Một biến cố! Chỉ số '", "status": "final", "note": "UI-PART; Mảnh mở thông báo biến cố và tên chỉ số; giữ dấu nháy để nối tên."}
+{"key": "ui/85293936e95e", "hash": "85293936e95e", "vi": "Một biến cố! '", "status": "final", "note": "UI-PART; Mảnh mở thông báo biến cố và tên chỉ số; giữ dấu nháy để nối tên."}
 {"key": "ui/859da4a2a2b5", "hash": "859da4a2a2b5", "vi": "Nhận tin qua email", "status": "final", "note": ""}
 {"key": "ui/85c8a2283143", "hash": "85c8a2283143", "vi": "<b>Thân Tàu:</b> 99/99", "status": "final", "note": ""}
 {"key": "ui/85cc003070cb", "hash": "85cc003070cb", "vi": "Điểm cộng Gương", "status": "final", "note": "Nhãn điểm cộng chỉ số Gương trong bảng thông tin tàu."}
@@ -395,14 +393,14 @@
 {"key": "ui/882c859b093a", "hash": "882c859b093a", "vi": "Đã gửi email để bắt đầu quá trình đặt lại mật khẩu", "status": "final", "note": "Thông báo sau khi gửi yêu cầu đặt lại mật khẩu."}
 {"key": "ui/886bbacaca64", "hash": "886bbacaca64", "vi": "Giờ bạn có ", "status": "final", "note": "UI-PART; Mảnh mở thông báo số lượng đang có; giữ khoảng trắng cuối trước số."}
 {"key": "ui/896bfd3a9add", "hash": "896bfd3a9add", "vi": "Hủy bổ nhiệm", "status": "final", "note": "Dùng cặp đối xứng với Bổ nhiệm."}
-{"key": "ui/897373d50a8b", "hash": "897373d50a8b", "vi": "Bạn đã mất chỉ số: <strong>{0}</strong>. (nhưng trang bị đang dùng vẫn cho bạn mức hiệu dụng là ", "status": "final", "note": "UI-PART; Mảnh thông báo mất chỉ số nhưng trang bị vẫn duy trì mức hiệu dụng; giữ thẻ, biến số và khoảng trắng cuối."}
+{"key": "ui/897373d50a8b", "hash": "897373d50a8b", "vi": "Bạn không còn <strong>{0}</strong>. (nhưng trang bị đang dùng vẫn cho bạn mức hiệu dụng là ", "status": "final", "note": "UI-PART; Mảnh thông báo mất chỉ số nhưng trang bị vẫn duy trì mức hiệu dụng; giữ thẻ, biến số và khoảng trắng cuối."}
 {"key": "ui/898122d9a46e", "hash": "898122d9a46e", "vi": "Có gì đó trục trặc!..nhưng mọi thứ vẫn ổn. Nhấp 'XONG' để tiếp tục.", "status": "final", "note": "Thông báo lỗi truyện dùng tên nút XONG đã được duyệt."}
 {"key": "ui/8a571856deb6", "hash": "8a571856deb6", "vi": "Có thứ gì đó vẫn bám theo chúng ta. Nó kiên nhẫn.", "status": "final", "note": "Lời nhật ký khi phát hiện thứ đang bám theo tàu."}
 {"key": "ui/8a920b56bd0a", "hash": "8a920b56bd0a", "vi": "Hoàn Cảnh", "status": "final", "note": "Nhãn nhóm hoàn cảnh trong giao diện; dịch theo nghĩa trực tiếp."}
 {"key": "ui/8ae1c34bd37f", "hash": "8ae1c34bd37f", "vi": "Trái", "status": "final", "note": "Dịch ở nhãn hướng phím; giữ nguyên chuỗi dùng để dò hướng di chuyển và ô bản đồ."}
 {"key": "ui/8b8965bf49c9", "hash": "8b8965bf49c9", "vi": "đông bắc", "status": "final", "note": "Hướng trên hải đồ viết thường."}
 {"key": "ui/8be3c943b160", "hash": "8be3c943b160", "vi": "Mật khẩu", "status": "final", "note": ""}
-{"key": "ui/8c51b04d082d", "hash": "8c51b04d082d", "vi": "Thời gian hồi: ", "status": "final", "note": "UI-PART; Nhãn trước thời gian hồi của vật phẩm chiến đấu."}
+{"key": "ui/8c51b04d082d", "hash": "8c51b04d082d", "vi": "Thời Gian Hồi: ", "status": "final", "note": "UI-PART; Nhãn trước thời gian hồi của vật phẩm chiến đấu."}
 {"key": "ui/8c794f6470e4", "hash": "8c794f6470e4", "vi": "Được Yêu Mến", "status": "final", "note": "Nhãn mức quan hệ khi đối tượng được yêu mến."}
 {"key": "ui/8cbdd7365561", "hash": "8cbdd7365561", "vi": " giây trước", "status": "final", "note": "UI-PART; Hậu tố thời gian có khoảng trắng đầu, nối sau số giây trong bảng tin."}
 {"key": "ui/8ce116a8e0db", "hash": "8ce116a8e0db", "vi": "Tệp lưu \"", "status": "final", "note": "UI-PART; Mảnh đầu nội dung cảnh báo; giữ dấu nháy kép mở và nối với tên tệp cùng phần sau."}
@@ -415,11 +413,11 @@
 {"key": "ui/8e071f734e5a", "hash": "8e071f734e5a", "vi": "Lừng Danh", "status": "final", "note": "Nhãn mức quan hệ khi đối tượng đã lừng danh."}
 {"key": "ui/8f29a107049f", "hash": "8f29a107049f", "vi": " cho mỗi lần dùng", "status": "final", "note": "UI-PART; Mảnh kết câu ghi tần suất tiêu hao."}
 {"key": "ui/8f8149ee2ae2", "hash": "8f8149ee2ae2", "vi": "Bật/tắt Xung Máy Dò Âm (tự động) ", "status": "final", "note": "Tooltip bật hoặc tắt xung dò âm tự động."}
-{"key": "ui/90002be94f0f", "hash": "90002be94f0f", "vi": "<b>Hàng hóa:</b> 9/9", "status": "final", "note": ""}
+{"key": "ui/90002be94f0f", "hash": "90002be94f0f", "vi": "<b>Hàng:</b> 9/9", "status": "final", "note": ""}
 {"key": "ui/908800b8dc65", "hash": "908800b8dc65", "vi": "Được Kính Trọng", "status": "final", "note": "Nhãn mức quan hệ khi đối tượng được kính trọng."}
 {"key": "ui/91e044d0ffb4", "hash": "91e044d0ffb4", "vi": "GIAO DỊCH", "status": "final", "note": ""}
 {"key": "ui/92c8471475a4", "hash": "92c8471475a4", "vi": "Một thử thách rất nhẹ", "status": "final", "note": "Mô tả mức thử thách rất dễ."}
-{"key": "ui/92d528c5551f", "hash": "92d528c5551f", "vi": "Tôi nhận được chỉ số mới: {0} ở mức {1}", "status": "final", "note": "Bản chia sẻ ngôi thứ nhất về chỉ số mới và mức; giữ hai biến số."}
+{"key": "ui/92d528c5551f", "hash": "92d528c5551f", "vi": "Tôi có thêm {0}, mức {1}", "status": "final", "note": "Bản chia sẻ ngôi thứ nhất về chỉ số mới và mức; giữ hai biến số."}
 {"key": "ui/92fbf67c13ce", "hash": "92fbf67c13ce", "vi": "' của bạn đã biến mất!", "status": "final", "note": "UI-PART; Mảnh kết tên chỉ số đã mất; giữ dấu nháy và dấu chấm than."}
 {"key": "ui/931bffc492e2", "hash": "931bffc492e2", "vi": "© Failbetter Games ", "status": "final", "note": "GIU-NGUYEN; Dòng bản quyền trên màn hình tiêu đề có hiển thị tên riêng, giữ nguyên ký hiệu và khoảng trắng nối."}
 {"key": "ui/943da041438d", "hash": "943da041438d", "vi": "Phát triển bởi Failbetter Games", "status": "final", "note": "Dòng ghi công đơn vị phát triển; tên đơn vị giữ nguyên."}
@@ -443,7 +441,7 @@
 {"key": "ui/9a78211436f6", "hash": "9a78211436f6", "vi": "@", "status": "final", "note": "GIU-NGUYEN; Dấu phân cách bị bộ định dạng loại bỏ trước khi hiển thị, nên không dịch."}
 {"key": "ui/9a7e16b41cc2", "hash": "9a7e16b41cc2", "vi": ".\n\n", "status": "final", "note": "GIU-NGUYEN; Dấu chấm và hai dòng trống phân cách chú giải thanh Kinh Hãi, giữ nguyên cấu trúc."}
 {"key": "ui/9aa8ff793a2c", "hash": "9aa8ff793a2c", "vi": "Ô Trang Bị:", "status": "final", "note": "Tiêu đề danh sách các ô lắp trang bị của tàu."}
-{"key": "ui/9ac49323fdce", "hash": "9ac49323fdce", "vi": " — vũ khí (", "status": "final", "note": "UI-PART; Đổi trật tự phần tooltip khi tên ô được bản địa hóa."}
+{"key": "ui/9ac49323fdce", "hash": "9ac49323fdce", "vi": " - vũ khí (", "status": "final", "note": "UI-PART; Đổi trật tự phần tooltip khi tên ô được bản địa hóa."}
 {"key": "ui/9add1389534f", "hash": "9add1389534f", "vi": "<b>Trang Sách:</b> ", "status": "final", "note": "UI-PART; Tiền tố tên chỉ số Trang Sách trong phần giá trị di sản; giữ thẻ đậm và khoảng trắng."}
 {"key": "ui/9b02d9974c14", "hash": "9b02d9974c14", "vi": "st", "status": "final", "note": "GIU-NGUYEN; Hậu tố thứ tự ngày thuộc mẫu định dạng cố định trong mã; giữ nguyên mảnh kỹ thuật để không làm sai cách ghép ngày."}
 {"key": "ui/9b3cd4bd8eb3", "hash": "9b3cd4bd8eb3", "vi": "Một thử thách may rủi", "status": "final", "note": "Mô tả mức thử thách phụ thuộc vào vận may."}
@@ -479,7 +477,7 @@
 {"key": "ui/a492f8f30e42", "hash": "a492f8f30e42", "vi": "Đặt tên cho tàu mới", "status": "final", "note": "Lời nhắc trong hộp thoại đặt tên tàu vừa mua."}
 {"key": "ui/a5711bf09a3e", "hash": "a5711bf09a3e", "vi": "Bạn đã mở ra một tuyến đường mới: <strong>{0}</strong>", "status": "final", "note": "Dịch route tự nhiên."}
 {"key": "ui/a5be899e3368", "hash": "a5be899e3368", "vi": "Hải Đồ ", "status": "final", "note": "Tooltip mở bản đồ hàng hải."}
-{"key": "ui/a648da834d95", "hash": "a648da834d95", "vi": "Vui lòng xác nhận các thông tin sau:", "status": "final", "note": ""}
+{"key": "ui/a648da834d95", "hash": "a648da834d95", "vi": "Xin xác nhận những điều sau:", "status": "final", "note": ""}
 {"key": "ui/a6e1aa52b1ba", "hash": "a6e1aa52b1ba", "vi": " đã tránh được dao của bạn. Vậy là bạn bắn ", "status": "final", "note": "UI-PART; Mảnh nối trước đại từ mục tiêu trong thông báo đòn đánh; giữ hai khoảng trắng ghép câu."}
 {"key": "ui/a798882f1c31", "hash": "a798882f1c31", "vi": "Đã khóa", "status": "final", "note": "Nhãn nút bị khóa trong danh sách lựa chọn."}
 {"key": "ui/a7abcd9ebcb1", "hash": "a7abcd9ebcb1", "vi": "Đang tải hình ảnh xuống...", "status": "final", "note": "Trạng thái thanh tiến trình khi tải các hình ảnh."}
@@ -502,7 +500,6 @@
 {"key": "ui/ad1ba35ee2bd", "hash": "ad1ba35ee2bd", "vi": "Nhận Di Sản", "status": "final", "note": "Nhãn nút mở xác nhận nhận di sản."}
 {"key": "ui/ad3861ecfcd1", "hash": "ad3861ecfcd1", "vi": "Nhập tên", "status": "final", "note": ""}
 {"key": "ui/ad3d5c6877d5", "hash": "ad3d5c6877d5", "vi": "SAO TÀU KHÔNG CHẠY? ...à, chúng ta chưa lắp động cơ.", "status": "final", "note": "Nhật ký đùa khô khi tàu không thể rời cảng vì thiếu động cơ."}
-{"key": "ui/ad87109bfff0", "hash": "ad87109bfff0", "vi": "trống", "status": "final", "note": "Nhãn trạng thái ô lựa chọn không có nội dung."}
 {"key": "ui/ae0a24ae8255", "hash": "ae0a24ae8255", "vi": "Thân Tàu: 999\nSức chứa Khoang Hàng: 999\nTrọng Lượng Tàu: 7000\nKhoang Ngủ: 40\nĐiểm cộng Mạng Che: 99\n", "status": "final", "note": ""}
 {"key": "ui/ae950f658008", "hash": "ae950f658008", "vi": "Bà", "status": "final", "note": "Danh xưng nữ trên giao diện, đồng bộ với bậc danh xưng đã duyệt."}
 {"key": "ui/ae9c2bdbcfd9", "hash": "ae9c2bdbcfd9", "vi": "Không có chỗ ẩn nào cho ", "status": "final", "note": "UI-PART; Mảnh mở đầu thông báo đòn đánh không thể tránh; giữ khoảng trắng cuối trước tên mục tiêu."}
@@ -522,7 +519,7 @@
 {"key": "ui/b37718a05517", "hash": "b37718a05517", "vi": "Động cơ chậm lại trong Rong Héo! Động cơ ì ạch: thủy thủ kêu lên rồi ngã xuống.", "status": "final", "note": "Rong Héo là thuật ngữ đã duyệt. Giữ Engines labour là động cơ ì ạch."}
 {"key": "ui/b50e39738167", "hash": "b50e39738167", "vi": "Điểm cộng Mạng Che", "status": "final", "note": "Nhãn điểm cộng chỉ số Mạng Che trong bảng thông tin tàu."}
 {"key": "ui/b52b36b7269f", "hash": "b52b36b7269f", "vi": "Trở lại", "status": "final", "note": ""}
-{"key": "ui/b5d24e1872a0", "hash": "b5d24e1872a0", "vi": "Bấm chuột phải để nói chuyện với sĩ quan này.", "status": "final", "note": "Hướng dẫn thao tác trên chú giải sĩ quan."}
+{"key": "ui/b5d24e1872a0", "hash": "b5d24e1872a0", "vi": "Nhấp chuột phải để nói chuyện với sĩ quan này", "status": "final", "note": "Hướng dẫn thao tác trên chú giải sĩ quan."}
 {"key": "ui/b7353a71e042", "hash": "b7353a71e042", "vi": "Đang nhập...", "status": "final", "note": "Trạng thái thanh tiến trình khi nhập dữ liệu vào trò chơi."}
 {"key": "ui/b7ba3b13165e", "hash": "b7ba3b13165e", "vi": "Nghỉ hưu ngày ", "status": "final", "note": "UI-PART; Tiền tố ngày nghỉ hưu trong giấy chứng nhận của thuyền trưởng."}
 {"key": "ui/b8d403b7ac36", "hash": "b8d403b7ac36", "vi": "°f", "status": "final", "note": "GIU-NGUYEN; Đơn vị nhiệt độ giữ nguyên ký hiệu gốc trong chú giải."}
@@ -549,7 +546,7 @@
 {"key": "ui/bea91dc7e491", "hash": "bea91dc7e491", "vi": "Bạn có chắc muốn tiếp tục mà không nhận Di Sản nào không?", "status": "final", "note": "Câu hỏi xác nhận tiếp tục mà không nhận loại di sản nào."}
 {"key": "ui/bf8549c2076d", "hash": "bf8549c2076d", "vi": "Còi tàu", "status": "final", "note": "Nhãn thao tác hiển thị trong cài đặt; giữ khóa nhận phím nội bộ."}
 {"key": "ui/bf93e5ce8bc1", "hash": "bf93e5ce8bc1", "vi": "Xuống", "status": "final", "note": "Tên hướng phím hiển thị trong cài đặt và gợi ý điều khiển."}
-{"key": "ui/c00f2a2cb343", "hash": "c00f2a2cb343", "vi": "Tôi đã mất chỉ số: {0}. (nhưng trang bị đang dùng vẫn cho tôi mức hiệu dụng là ", "status": "final", "note": "UI-PART; Mảnh chia sẻ về chỉ số mất nhưng trang bị vẫn duy trì mức hiệu dụng; giữ biến số và khoảng trắng cuối."}
+{"key": "ui/c00f2a2cb343", "hash": "c00f2a2cb343", "vi": "Tôi không còn {0}. (nhưng trang bị đang dùng vẫn cho tôi mức hiệu dụng là ", "status": "final", "note": "UI-PART; Mảnh chia sẻ về chỉ số mất nhưng trang bị vẫn duy trì mức hiệu dụng; giữ biến số và khoảng trắng cuối."}
 {"key": "ui/c088873970ed", "hash": "c088873970ed", "vi": "Mở khóa khi ", "status": "final", "note": "UI-PART; Mảnh mở đầu điều kiện mở khóa theo trạng thái."}
 {"key": "ui/c09c2583be50", "hash": "c09c2583be50", "vi": "Vật Lạ", "status": "final", "note": "Nhãn nhóm các món kỳ lạ trong giao diện; dùng cách gọi ngắn."}
 {"key": "ui/c0b130cf98d9", "hash": "c0b130cf98d9", "vi": " để bán 10</i>", "status": "final", "note": "UI-PART; Mảnh kết thúc chú giải bán theo lô; thẻ nghiêng đóng ở đây ghép với thẻ mở của dòng 13."}
@@ -559,7 +556,7 @@
 {"key": "ui/c1dfd96eea8c", "hash": "c1dfd96eea8c", "vi": "6", "status": "final", "note": "GIU-NGUYEN"}
 {"key": "ui/c242c18982e8", "hash": "c242c18982e8", "vi": "Adam Myers, Chris Gardiner, Kevin O’Connor, Marcus Starling, Caolain Porter, James Long, những người chơi Sunless Sea", "status": "final", "note": "Danh sách ghi công gồm tên riêng và nhóm người chơi; chỉ dịch nhóm, giữ nguyên tên riêng."}
 {"key": "ui/c3003c3d5185", "hash": "c3003c3d5185", "vi": " chạy tán loạn như chuột! Nhưng bạn có mặt khắp nơi! Bạn đã đánh bại ", "status": "final", "note": "UI-PART; Mảnh mở đầu và nối giữa hai ý trong thông báo hạ địch; giữ khoảng trắng đầu và cuối."}
-{"key": "ui/c30d302493d9", "hash": "c30d302493d9", "vi": " từ chỉ số Sắt)", "status": "final", "note": "UI-PART; Mảnh kết thúc phần thưởng từ chỉ số Sắt đã duyệt."}
+{"key": "ui/c30d302493d9", "hash": "c30d302493d9", "vi": " nhờ Sắt)", "status": "final", "note": "UI-PART; Mảnh kết thúc phần thưởng từ chỉ số Sắt đã duyệt."}
 {"key": "ui/c3bf0df89eab", "hash": "c3bf0df89eab", "vi": "Vật phẩm chiến đấu 3", "status": "final", "note": "Nhãn hiện trong màn hình gán phím; giữ nguyên chuỗi dùng để dò phím."}
 {"key": "ui/c4575e10b441", "hash": "c4575e10b441", "vi": "Tôi đã mở ra một tuyến đường mới: {0}", "status": "final", "note": "Đồng bộ bản chia sẻ."}
 {"key": "ui/c4b8a6dc0b2c", "hash": "c4b8a6dc0b2c", "vi": "DLC", "status": "final", "note": "GIU-NGUYEN; Nhãn viết tắt chỉ nội dung bổ sung, hiển thị như ký hiệu; giữ nguyên."}
@@ -585,16 +582,15 @@
 {"key": "ui/cbd7060ffbe8", "hash": "cbd7060ffbe8", "vi": "Đang kiểm tra bản tải xuống...", "status": "final", "note": "Trạng thái thanh tiến trình khi kiểm tra dữ liệu đã tải."}
 {"key": "ui/cbfc3bacbbcf", "hash": "cbfc3bacbbcf", "vi": "Cập nhật nội dung", "status": "final", "note": ""}
 {"key": "ui/cc5ddda9904d", "hash": "cc5ddda9904d", "vi": "Đổi dạng tàu", "status": "final", "note": "Nhãn thao tác đổi giữa dạng tàu nổi và tàu ngầm; chuỗi hiển thị trong cài đặt, còn khóa thao tác nội bộ giữ nguyên."}
-{"key": "ui/ccbfc64b2940", "hash": "ccbfc64b2940", "vi": "Nội dung hiện đã ở phiên bản mới nhất.", "status": "final", "note": "Thông báo tiến độ cho biết nội dung hiện hành đã sẵn sàng và không còn bản mới cần tải."}
+{"key": "ui/ccbfc64b2940", "hash": "ccbfc64b2940", "vi": "Nội dung đã mới nhất", "status": "final", "note": "Thông báo tiến độ cho biết nội dung hiện hành đã sẵn sàng và không còn bản mới cần tải."}
 {"key": "ui/cd160cd9a0c2", "hash": "cd160cd9a0c2", "vi": "Chuyện may rủi: cửa thắng rất thấp.", "status": "final", "note": "Mô tả mức thử thách mà phần thua chiếm ưu thế rõ rệt."}
-{"key": "ui/cd56e239a0d7", "hash": "cd56e239a0d7", "vi": "Tôi đã mất chỉ số: {0}.", "status": "final", "note": "Bản chia sẻ ngôi thứ nhất về chỉ số đã mất; giữ biến số."}
-{"key": "ui/cdc215b25b56", "hash": "cdc215b25b56", "vi": " — vũ khí ", "status": "final", "note": "UI-PART; Đổi trật tự phần tooltip khi tên ô được bản địa hóa."}
+{"key": "ui/cd56e239a0d7", "hash": "cd56e239a0d7", "vi": "Tôi không còn {0}.", "status": "final", "note": "Bản chia sẻ ngôi thứ nhất về chỉ số đã mất; giữ biến số."}
+{"key": "ui/cdc215b25b56", "hash": "cdc215b25b56", "vi": " - vũ khí ", "status": "final", "note": "UI-PART; Đổi trật tự phần tooltip khi tên ô được bản địa hóa."}
 {"key": "ui/cde748985dbe", "hash": "cde748985dbe", "vi": "Âm thanh", "status": "final", "note": ""}
 {"key": "ui/cdf989a42448", "hash": "cdf989a42448", "vi": "Nhập dữ liệu thất bại :(", "status": "final", "note": "Thông báo trên thanh tiến trình của cửa sổ gỡ lỗi."}
 {"key": "ui/ce1a6d79ed56", "hash": "ce1a6d79ed56", "vi": "Đòn chí mạng! ", "status": "final", "note": "UI-PART; Mảnh mở đầu thông báo chiến đấu, có khoảng trắng cuối."}
 {"key": "ui/d11204a038fb", "hash": "d11204a038fb", "vi": "{0} {1} (hiện {2})", "status": "final", "note": "Thông báo giao tranh gồm tên, mức thay đổi và mức hiện tại; giữ ba biến số."}
 {"key": "ui/d1a946bf8b2f", "hash": "d1a946bf8b2f", "vi": "Lập trình", "status": "final", "note": "Vai trò trong phần ghi công."}
-{"key": "ui/d1bd2e04314f", "hash": "d1bd2e04314f", "vi": "Mức tối thiểu là ", "status": "final", "note": "UI-PART; Mảnh mở thông báo yêu cầu mức chỉ số tối thiểu; tiếp theo là mức và tên chỉ số."}
 {"key": "ui/d2f4031e2aa7", "hash": "d2f4031e2aa7", "vi": "Bạn đã giết ", "status": "final", "note": "UI-PART; Mảnh mở đầu một trong các thông báo hạ địch; giữ khoảng trắng cuối trước tên mục tiêu."}
 {"key": "ui/d3a172893a5a", "hash": "d3a172893a5a", "vi": " của tôi đã tăng lên ", "status": "final", "note": "UI-PART; Ghép thành “Chỉ số X của tôi đã tăng lên”."}
 {"key": "ui/d3ace018b24e", "hash": "d3ace018b24e", "vi": "Được Kính Nể", "status": "final", "note": "Nhãn mức quan hệ khi đối tượng được kính nể sâu sắc."}
@@ -624,7 +620,7 @@
 {"key": "ui/ddcb77ff769e", "hash": "ddcb77ff769e", "vi": "Tải", "status": "final", "note": ""}
 {"key": "ui/ddf176b136f6", "hash": "ddf176b136f6", "vi": "Tạm dừng ", "status": "final", "note": "Tooltip lệnh tạm dừng."}
 {"key": "ui/ddfb9ac25c82", "hash": "ddfb9ac25c82", "vi": "</strong> đã tăng lên ", "status": "final", "note": "UI-PART; Mảnh đóng thẻ đậm và nối trước cấp số mới; giữ thẻ và khoảng trắng cuối."}
-{"key": "ui/de5d80dedc74", "hash": "de5d80dedc74", "vi": "</strong> của tôi đang tăng...", "status": "final", "note": "UI-PART; Ghép với tên chỉ số in đậm và thêm sở hữu."}
+{"key": "ui/de5d80dedc74", "hash": "de5d80dedc74", "vi": "</strong> đang tăng...", "status": "final", "note": "UI-PART; Ghép với tên chỉ số in đậm trong thông báo cho người chơi."}
 {"key": "ui/de73eac0c305", "hash": "de73eac0c305", "vi": "một", "status": "final", "note": "UI-PART; Mạo từ đứng trước tên vật phẩm trong thông báo dùng hết vật phẩm cứu mạng; tiếng Việt dùng từ chỉ một món."}
 {"key": "ui/ded6555e5441", "hash": "ded6555e5441", "vi": "Cỡ giao diện:", "status": "final", "note": ""}
 {"key": "ui/df055c669423", "hash": "df055c669423", "vi": "của người đó", "status": "final", "note": "Đại từ sở hữu trung tính; dùng khi ghép vào mô tả nhân vật."}
@@ -638,7 +634,7 @@
 {"key": "ui/e30eff925100", "hash": "e30eff925100", "vi": "Alt", "status": "final", "note": "GIU-NGUYEN"}
 {"key": "ui/e3811b5a64e6", "hash": "e3811b5a64e6", "vi": "email không hợp lệ", "status": "final", "note": "Thông báo kiểm tra biểu mẫu đăng ký khi địa chỉ email sai."}
 {"key": "ui/e419ec58bdf5", "hash": "e419ec58bdf5", "vi": "Tiêu đề thuộc tính", "status": "final", "note": ""}
-{"key": "ui/e4622825b5a0", "hash": "e4622825b5a0", "vi": ":", "status": "final", "note": "UI-PART; Hậu tố đóng tiêu đề di sản sau tên thuyền trưởng đời trước."}
+{"key": "ui/e4622825b5a0", "hash": "e4622825b5a0", "vi": ", bạn từng là:", "status": "final", "note": "UI-PART; Hậu tố đóng tiêu đề di sản sau tên thuyền trưởng đời trước."}
 {"key": "ui/e4b143dd5de7", "hash": "e4b143dd5de7", "vi": "Mất ", "status": "final", "note": "UI-PART; Mảnh mở thông báo mất thủy thủ đoàn hoặc lương thực trong chú giải chiến đấu và bảng tin; giữ khoảng trắng cuối."}
 {"key": "ui/e6d75121d4e4", "hash": "e6d75121d4e4", "vi": "à, Ông-, ờ, Bà-, ờ, vâng", "status": "final", "note": "Lời lắp bắp khi chưa biết nên dùng danh xưng nào; giữ dấu gạch nối."}
 {"key": "ui/e7064f0b80f6", "hash": "e7064f0b80f6", "vi": ")", "status": "final", "note": "GIU-NGUYEN; Dấu đóng ngoặc dùng ở nhiều chuỗi ghép; có vị trí hiển thị nên giữ nguyên."}
@@ -659,7 +655,7 @@
 {"key": "ui/ede0a78845a4", "hash": "ede0a78845a4", "vi": "Sản xuất, thiết kế trưởng & biên kịch chính", "status": "final", "note": "Các vai trò chính trong phần ghi công."}
 {"key": "ui/ee7e1047d158", "hash": "ee7e1047d158", "vi": "Nội dung mẫu!", "status": "final", "note": ""}
 {"key": "ui/eeedeaeb2fcd", "hash": "eeedeaeb2fcd", "vi": "Chỉ số càng cao, cơ hội thành công càng lớn.", "status": "final", "note": "Chú giải thử thách giải thích quan hệ giữa mức chỉ số và cơ hội thành công."}
-{"key": "ui/ef049fc949a9", "hash": "ef049fc949a9", "vi": "Chỉ số '", "status": "final", "note": "UI-PART; Mảnh mở tên chỉ số sở hữu; giữ dấu nháy."}
+{"key": "ui/ef049fc949a9", "hash": "ef049fc949a9", "vi": "'", "status": "final", "note": "UI-PART; Mảnh mở tên chỉ số sở hữu; giữ dấu nháy."}
 {"key": "ui/ef36e7c6eaf0", "hash": "ef36e7c6eaf0", "vi": "Nếu bạn chưa có tài khoản:", "status": "final", "note": ""}
 {"key": "ui/ef7eb3b242b7", "hash": "ef7eb3b242b7", "vi": " thủy thủ mất sau mỗi đòn trúng nếu thân tàu đối thủ còn dưới 50%", "status": "final", "note": "UI-PART; Mô tả số thủy thủ mất khi đối thủ còn ít hơn nửa thân tàu."}
 {"key": "ui/ef97b3286c66", "hash": "ef97b3286c66", "vi": "Được Yêu Quý", "status": "final", "note": "Nhãn mức quan hệ khi đối tượng được yêu quý nồng nhiệt."}
@@ -683,7 +679,7 @@
 {"key": "ui/f4e50df39ede", "hash": "f4e50df39ede", "vi": "\n\n<b>Không đủ tiền!</b>", "status": "final", "note": "UI-PART; Cảnh báo in đậm sau nút mua khi người chơi không đủ tiền."}
 {"key": "ui/f5429f423e24", "hash": "f5429f423e24", "vi": "Tổn Thất Thủy Thủ: ", "status": "final", "note": "UI-PART; Chỉ số số thủy thủ bị mất trong đòn đánh."}
 {"key": "ui/f59aa8b10fed", "hash": "f59aa8b10fed", "vi": "Mô tả Di Sản", "status": "final", "note": "Nhãn dự phòng trên màn hình chọn Di Sản."}
-{"key": "ui/f60841b16ea9", "hash": "f60841b16ea9", "vi": " cho bạn ", "status": "final", "note": "UI-PART; Mảnh ghép nối sau tên chỉ số và trước phần trăm cơ hội thành công."}
+{"key": "ui/f60841b16ea9", "hash": "f60841b16ea9", "vi": ", bạn có ", "status": "final", "note": "UI-PART; Mảnh ghép nối sau tên chỉ số và trước phần trăm cơ hội thành công."}
 {"key": "ui/f63f96efcf4d", "hash": "f63f96efcf4d", "vi": "CHỌN", "status": "final", "note": ""}
 {"key": "ui/f657083265c9", "hash": "f657083265c9", "vi": "Không thể đọc dữ liệu quảng cáo.", "status": "final", "note": "Thông báo lỗi hiển thị khi dữ liệu quảng cáo không đọc được."}
 {"key": "ui/f65f17e85292", "hash": "f65f17e85292", "vi": "Lựa chọn A", "status": "final", "note": ""}
@@ -698,7 +694,7 @@
 {"key": "ui/f97b9ba9d9f9", "hash": "f97b9ba9d9f9", "vi": "Sẽ tốn ", "status": "final", "note": "UI-PART; Tiền tố nút mua và chú giải giá, giữ khoảng trắng cuối để nối số lượng và đơn vị."}
 {"key": "ui/fa6af6e97d01", "hash": "fa6af6e97d01", "vi": "th", "status": "final", "note": "GIU-NGUYEN; Hậu tố thứ tự ngày thuộc mẫu định dạng cố định trong mã; giữ nguyên mảnh kỹ thuật để không làm sai cách ghép ngày."}
 {"key": "ui/fa6d4b9ba2f4", "hash": "fa6d4b9ba2f4", "vi": "một đoạn ngắn", "status": "final", "note": "Mức gần, ghép thành “cách một đoạn ngắn về phía...”."}
-{"key": "ui/fb40c5844c5a", "hash": "fb40c5844c5a", "vi": "Thợ Trục Vớt: Giữ lại 50% chỉ số Mạng Che và 50% số Tiếng Vọng của thuyền trưởng đời trước.", "status": "final", "note": "Lựa chọn di sản kế thừa một phần chỉ số Mạng Che và tiền."}
+{"key": "ui/fb40c5844c5a", "hash": "fb40c5844c5a", "vi": "Thợ Trục Vớt: Giữ lại 50% Mạng Che và 50% Tiếng Vọng.", "status": "final", "note": "Lựa chọn di sản kế thừa một phần chỉ số Mạng Che và tiền."}
 {"key": "ui/fb987271f38b", "hash": "fb987271f38b", "vi": "Tải truyện mới nhất", "status": "final", "note": ""}
 {"key": "ui/fbb5e15a2b03", "hash": "fbb5e15a2b03", "vi": "Vật phẩm chiến đấu 6", "status": "final", "note": "Nhãn hiện trong màn hình gán phím; giữ nguyên chuỗi dùng để dò phím."}
 {"key": "ui/fc61c6659e7e", "hash": "fc61c6659e7e", "vi": "Trồi Lên", "status": "final", "note": "Nút đưa tàu từ vùng ngầm trở lại tầng mặt nước."}

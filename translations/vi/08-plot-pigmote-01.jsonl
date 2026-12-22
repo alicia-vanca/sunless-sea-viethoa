@@ -13,17 +13,17 @@
 {"key": "events/ChildBranches:163487/Description", "hash": "743186607a6b", "vi": "Thêm một sinh vật nữa trên đảo này thì có khác gì đâu?", "status": "final", "note": ""}
 {"key": "events/ChildBranches:163487/Name", "hash": "c24664df9561", "vi": "Thả một con Blemmigan", "status": "final", "note": ""}
 {"key": "events/ChildBranches:163495/Description", "hash": "1a98251b3dbc", "vi": "Một Người Đuối mục ruỗng và một phụ nữ đeo mặt nạ cá sấu đứng trên bến. Cả hai lấn át đám gặm nhấm đang quyết định phản ứng của [q:Đảo Pigmote: Chủ Quyền].", "status": "final", "note": ""}
-{"key": "events/ChildBranches:163495/Name", "hash": "1de540549897", "vi": "Giữa Hai Đế Quốc", "status": "final", "note": ""}
+{"key": "events/ChildBranches:163495/Name", "hash": "1de540549897", "vi": "Giữa hai đế quốc", "status": "final", "note": ""}
 {"key": "events/ChildBranches:163496/Description", "hash": "ca24d173d9bb", "vi": "Người Đuối cúi chào. \"Xin Đức Phức Tạp ban phước cho ngài. Chủ nhân của tôi sẽ mừng khi Thalassine vinh quang trở về đáy sâu. Để tỏ lòng biết ơn, ngài sẽ vươn bàn tay ướt sũng che chở Pigmote, vì công lý và bảo hộ.\" Ông ta nhìn chờ đợi, trước là bạn, rồi đến đám gặm nhấm.", "status": "final", "note": ""}
-{"key": "events/ChildBranches:163496/Name", "hash": "322064095215", "vi": "Ủng Hộ Yêu Sách của Vua Đáy Biển", "status": "final", "note": ""}
+{"key": "events/ChildBranches:163496/Name", "hash": "322064095215", "vi": "Ủng hộ yêu sách của Vua Đáy Biển", "status": "final", "note": ""}
 {"key": "events/ChildBranches:163497/Description", "hash": "1dfdb9e3ec15", "vi": "Nữ đại sứ cúi chào. \"Mắt Trái của Tuế Nguyệt Đơm Hoa đã gọi chúng tôi từ bên kia sóng. Theo quyền thừa kế, nó thuộc về chúng tôi và chúng tôi có quyền đòi lại, nhưng đừng ai bảo chúng tôi không rộng lượng. Đổi lại, chúng tôi trao cả tình hữu nghị lẫn trí tuệ. Những Bí Mật, thuyền trưởng, có thể bảo đảm một quốc gia phồn thịnh.\"", "status": "final", "note": ""}
-{"key": "events/ChildBranches:163497/Name", "hash": "e5c58f3fffab", "vi": "Ủng Hộ Yêu Sách của Visage", "status": "final", "note": ""}
+{"key": "events/ChildBranches:163497/Name", "hash": "e5c58f3fffab", "vi": "Ủng hộ yêu sách của Visage", "status": "final", "note": ""}
 {"key": "events/ChildBranches:163498/Description", "hash": "7ac4b0be6fa9", "vi": "Phần thưởng lớn đòi hỏi rủi ro lớn. Nhưng họ đã sẵn sàng.\r\n [Đây là một canh bạc. Sức Mạnh, Văn Minh và Tinh Thần của Đảo Pigmote càng cao, cơ hội càng lớn.]", "status": "final", "note": ""}
 {"key": "events/ChildBranches:163498/Name", "hash": "58be623686f9", "vi": "Ủng Hộ Độc Lập", "status": "final", "note": ""}
 {"key": "events/ChildBranches:163499/Description", "hash": "c2a06d3afb90", "vi": "Đây. Mảnh này được.", "status": "final", "note": ""}
 {"key": "events/ChildBranches:163499/Name", "hash": "9354d800b8f1", "vi": "Tìm thứ gì đó để đóng dấu", "status": "final", "note": ""}
 {"key": "events/ChildBranches:163502/Description", "hash": "c1d7d73e760d", "vi": "Lũ gặm nhấm tầm thường thì mong gì ngăn được bạn?", "status": "final", "note": ""}
-{"key": "events/ChildBranches:163502/Name", "hash": "a98bd24d63e2", "vi": "Cưỡng Ép Xông Vào", "status": "final", "note": ""}
+{"key": "events/ChildBranches:163502/Name", "hash": "a98bd24d63e2", "vi": "Cưỡng ép xông vào", "status": "final", "note": ""}
 {"key": "events/ChildBranches:163503/Description", "hash": "bfb8cce4a543", "vi": "Chủ yếu sẽ là chuyện cổng đóng thôi.", "status": "final", "note": ""}
 {"key": "events/ChildBranches:163503/Name", "hash": "8d3929871e52", "vi": "Soạn Báo Cáo Cảng", "status": "final", "note": ""}
 {"key": "events/ChildBranches:163504/Description", "hash": "bc53e9a3a1d6", "vi": "Thêm một con sâu bọ ở đây thì có khác gì đâu.", "status": "final", "note": ""}
@@ -31,13 +31,13 @@
 {"key": "events/ChildBranches:163507/Description", "hash": "968cd9e83181", "vi": "Ở đây chẳng còn gì để làm.", "status": "final", "note": ""}
 {"key": "events/ChildBranches:163507/Name", "hash": "4bf0de98bb63", "vi": "Rời khỏi nơi này", "status": "final", "note": ""}
 {"key": "events/ChildBranches:163510/Description", "hash": "533ce3d10a4c", "vi": "Pháo hoa thắp sáng mái vòm Cõi Ngầm. Những tiếng rít vui mừng vang lên, chờ đón tương lai.", "status": "final", "note": ""}
-{"key": "events/ChildBranches:163510/Name", "hash": "cea7b5c9fdd0", "vi": "Một Khởi Đầu Mới", "status": "final", "note": ""}
+{"key": "events/ChildBranches:163510/Name", "hash": "cea7b5c9fdd0", "vi": "Một khởi đầu mới", "status": "final", "note": ""}
 {"key": "events/ChildBranches:163511/Description", "hash": "27680a4c8586", "vi": "Loài gặm nhấm chẳng mấy dùng đến những viên ngọc trai chết đuối của ông ta. Ông ta hứa hẹn tỷ giá tuyệt hảo.", "status": "final", "note": ""}
 {"key": "events/ChildBranches:163511/Name", "hash": "d1f077b240ae", "vi": "Giao thương với Đại Sứ của Vua Đáy Biển", "status": "final", "note": ""}
 {"key": "events/ChildBranches:163512/Description", "hash": "52fa5a5669b4", "vi": "Bà ta có được chiếc mặt nạ cá sấu vì đã chia sẻ quá nhiều bí mật. Bán thêm một bí mật nữa cũng chẳng khiến bà ta mất gì.", "status": "final", "note": ""}
 {"key": "events/ChildBranches:163512/Name", "hash": "60c5c6b4afc0", "vi": "Giao thương với Đại Sứ Visage", "status": "final", "note": ""}
 {"key": "events/ChildBranches:164547/Description", "hash": "7be0e39c601f", "vi": "Hành động của nó có thể hiểu được, dù thật đáng tiếc.", "status": "final", "note": ""}
-{"key": "events/ChildBranches:164547/Name", "hash": "294e48fd359a", "vi": "Ủng Hộ Lòng Thương", "status": "final", "note": ""}
+{"key": "events/ChildBranches:164547/Name", "hash": "294e48fd359a", "vi": "Ủng hộ lòng thương", "status": "final", "note": ""}
 {"key": "events/ChildBranches:164549/Description", "hash": "70e873aaa115", "vi": "Lúc này ở đây không an toàn. Biển sôi sục giận dữ quanh thân tàu. Không khí lách tách vì căm hờn.", "status": "final", "note": ""}
 {"key": "events/ChildBranches:164549/Name", "hash": "51ea1e0fbae0", "vi": "Trở về tàu", "status": "final", "note": ""}
 {"key": "events/ChildBranches:164554/Description", "hash": "d3d9b6e34a17", "vi": "Việc này sẽ không lâu đâu.", "status": "final", "note": ""}
@@ -59,13 +59,13 @@
 {"key": "events/ChildBranches:164733/Description", "hash": "d1d623ca9dc4", "vi": "Một mảnh giấy là được.", "status": "final", "note": ""}
 {"key": "events/ChildBranches:164733/Name", "hash": "9354d800b8f1", "vi": "Tìm thứ gì đó để đóng dấu", "status": "final", "note": ""}
 {"key": "events/ChildBranches:164737/Description", "hash": "df908b9c2add", "vi": "Vua Gracegnaw và Đại Thần Edgar mời bạn cùng thủy thủ đoàn thưởng thức sản vật Pigmote.", "status": "final", "note": ""}
-{"key": "events/ChildBranches:164737/Name", "hash": "405ed020db2f", "vi": "Bữa Tiệc Vinh Dự", "status": "final", "note": ""}
+{"key": "events/ChildBranches:164737/Name", "hash": "405ed020db2f", "vi": "Bữa tiệc vinh dự", "status": "final", "note": ""}
 {"key": "events/ChildBranches:164850/Description", "hash": "5238b1894318", "vi": "Có lẽ nó đã sống sót qua sự sụp đổ của hòn đảo.", "status": "final", "note": ""}
 {"key": "events/ChildBranches:164850/Name", "hash": "e64b14e17175", "vi": "Tìm Scintillack Xanh Lam", "status": "final", "note": ""}
 {"key": "events/ChildBranches:164873/Description", "hash": "04b8e9baa5be", "vi": "Hy vọng họ đã quên chuyện lần trước.", "status": "final", "note": ""}
-{"key": "events/ChildBranches:164873/Name", "hash": "e63ffe37d736", "vi": "Một Chuyến Về Lặng Lẽ", "status": "final", "note": ""}
+{"key": "events/ChildBranches:164873/Name", "hash": "e63ffe37d736", "vi": "Một chuyến về lặng lẽ", "status": "final", "note": ""}
 {"key": "events/ChildBranches:164874/Description", "hash": "04b8e9baa5be", "vi": "Hy vọng họ đã quên chuyện lần trước.", "status": "final", "note": ""}
-{"key": "events/ChildBranches:164874/Name", "hash": "e63ffe37d736", "vi": "Một Chuyến Về Lặng Lẽ", "status": "final", "note": ""}
+{"key": "events/ChildBranches:164874/Name", "hash": "e63ffe37d736", "vi": "Một chuyến về lặng lẽ", "status": "final", "note": ""}
 {"key": "events/ChildBranches:164875/Description", "hash": "28e3ecd789ab", "vi": "Hải tặc phải biết [q:Đảo Pigmote: Chủ Quyền] sẽ đánh trả.", "status": "final", "note": ""}
 {"key": "events/ChildBranches:164875/Name", "hash": "de9d339042bd", "vi": "Khuyên tấn công sào huyệt của chúng", "status": "final", "note": ""}
 {"key": "events/ChildBranches:164876/Description", "hash": "a36ba53203ce", "vi": "Sẽ chẳng được lòng ai, nhưng an toàn phải đặt lên trước.", "status": "final", "note": ""}
@@ -73,19 +73,19 @@
 {"key": "events/ChildBranches:164877/Description", "hash": "153f83088c79", "vi": "Những người thu hoạch Scintillack sẽ phải làm việc vất vả hơn để bù phần thiếu hụt.", "status": "final", "note": ""}
 {"key": "events/ChildBranches:164877/Name", "hash": "b325e0c3f571", "vi": "Khuyên họ chấp nhận tổn thất", "status": "final", "note": ""}
 {"key": "events/ChildBranches:164878/Description", "hash": "f559b3cbc294", "vi": "Một quốc gia mới không thể để tiền lệ như vậy xảy ra.", "status": "final", "note": ""}
-{"key": "events/ChildBranches:164878/Name", "hash": "5e28e940a7f5", "vi": "Khăng Khăng Lấy Nó Làm Gương", "status": "final", "note": ""}
+{"key": "events/ChildBranches:164878/Name", "hash": "5e28e940a7f5", "vi": "Khăng khăng lấy nó làm gương", "status": "final", "note": ""}
 {"key": "events/ChildBranches:164879/Description", "hash": "7ef2e1794054", "vi": "Khăng khăng đòi treo cổ, moi ruột, phanh thây nó rồi đóng các mảnh xác lên cọc làm lời cảnh cáo cho tất cả! Cả gia đình nó nữa!", "status": "final", "note": ""}
-{"key": "events/ChildBranches:164879/Name", "hash": "4eca5558c063", "vi": "Không Nhân Nhượng!", "status": "final", "note": ""}
+{"key": "events/ChildBranches:164879/Name", "hash": "4eca5558c063", "vi": "Không nhân nhượng!", "status": "final", "note": ""}
 {"key": "events/ChildBranches:164883/Description", "hash": "fc36ecf9dcc2", "vi": "Đảo Pigmote chưa sẵn sàng gánh hậu quả của việc bỏ tù hoặc hành quyết công dân một quốc gia khác.", "status": "final", "note": ""}
-{"key": "events/ChildBranches:164883/Name", "hash": "ff7ade01777c", "vi": "Ủng Hộ Việc Thả Hắn", "status": "final", "note": ""}
+{"key": "events/ChildBranches:164883/Name", "hash": "ff7ade01777c", "vi": "Ủng hộ việc thả hắn", "status": "final", "note": ""}
 {"key": "events/ChildBranches:164932/Description", "hash": "a829773c8857", "vi": "Loài gặm nhấm phải chọn hình phạt xứng với tội.", "status": "final", "note": ""}
-{"key": "events/ChildBranches:164932/Name", "hash": "b0b3a24d79ba", "vi": "Ủng Hộ Việc Bắt Hắn", "status": "final", "note": ""}
+{"key": "events/ChildBranches:164932/Name", "hash": "b0b3a24d79ba", "vi": "Ủng hộ việc bắt hắn", "status": "final", "note": ""}
 {"key": "events/ChildBranches:165644/Description", "hash": "e443c2152d93", "vi": "Hắn nói mình đến từ một hòn đảo tên Visage. Ngoài chuyện đó, đám gặm nhấm chẳng biết gì thêm.", "status": "final", "note": ""}
-{"key": "events/ChildBranches:165644/Name", "hash": "33dc1f904c90", "vi": "Nói chuyện với Người Đeo Mặt Nạ Bí Ẩn", "status": "final", "note": ""}
+{"key": "events/ChildBranches:165644/Name", "hash": "33dc1f904c90", "vi": "Nói chuyện với người đeo mặt nạ bí ẩn", "status": "final", "note": ""}
 {"key": "events/ChildBranches:165645/Description", "hash": "63ef8c27f9d7", "vi": "Bạn hiểu cung cách của Visage hơn hầu hết mọi người.", "status": "final", "note": ""}
-{"key": "events/ChildBranches:165645/Name", "hash": "54d45ae5f6f0", "vi": "Nói Chuyện với Hà Mã", "status": "final", "note": ""}
+{"key": "events/ChildBranches:165645/Name", "hash": "54d45ae5f6f0", "vi": "Nói chuyện với Hà Mã", "status": "final", "note": ""}
 {"key": "events/ChildBranches:165646/Description", "hash": "9869594e5ee8", "vi": "Cõi Ngầm còn có những phong tục kỳ lạ hơn.", "status": "final", "note": ""}
-{"key": "events/ChildBranches:165646/Name", "hash": "3421871745ac", "vi": "Giảng về Lòng Khoan Dung", "status": "final", "note": ""}
+{"key": "events/ChildBranches:165646/Name", "hash": "3421871745ac", "vi": "Giảng về lòng khoan dung", "status": "final", "note": ""}
 {"key": "events/ChildBranches:165647/Description", "hash": "4d701f5c48fd", "vi": "Chuyện này chẳng lành gì. Phải ngăn lại.", "status": "final", "note": ""}
 {"key": "events/ChildBranches:165647/Name", "hash": "8d5a00589945", "vi": "Đề nghị Biện Pháp Cứng Rắn", "status": "final", "note": ""}
 {"key": "events/ChildBranches:165649/Description", "hash": "9fd314a96d1b", "vi": "Mỗi con gặm nhấm đều xứng đáng có một mái nhà để tự hào.", "status": "final", "note": ""}
@@ -103,19 +103,19 @@
 {"key": "events/ChildBranches:166737/Description", "hash": "6ab83780944a", "vi": "Sẽ chẳng được lòng ai. Nhưng dứt khoát.", "status": "final", "note": ""}
 {"key": "events/ChildBranches:166737/Name", "hash": "0276f5391c63", "vi": "Cho đốt khu bị nhiễm trong thị trấn", "status": "final", "note": ""}
 {"key": "events/ChildBranches:166738/Description", "hash": "32446eb13974", "vi": "Lực lượng lao động tỉnh táo sẽ làm việc chăm chỉ hơn. Có lẽ không vui hơn.", "status": "final", "note": ""}
-{"key": "events/ChildBranches:166738/Name", "hash": "473467ac9a1a", "vi": "Khuyên Cấm Rượu", "status": "final", "note": ""}
+{"key": "events/ChildBranches:166738/Name", "hash": "473467ac9a1a", "vi": "Khuyên cấm rượu", "status": "final", "note": ""}
 {"key": "events/ChildBranches:166793/Description", "hash": "51a8d91ceb8f", "vi": "Nhắc chúng nhớ vì sao đã tới đây và chúng còn có thể trở thành gì.", "status": "final", "note": ""}
-{"key": "events/ChildBranches:166793/Name", "hash": "aacd23af1ae8", "vi": "Khuyên Khơi Dậy Lòng Yêu Nước", "status": "final", "note": ""}
+{"key": "events/ChildBranches:166793/Name", "hash": "aacd23af1ae8", "vi": "Khuyên khơi dậy lòng yêu nước", "status": "final", "note": ""}
 {"key": "events/ChildBranches:166794/Description", "hash": "7227607017bc", "vi": "Nếu đã khẩn thiết muốn đi, họ sẽ trả tiền cho chuyến vượt biển.", "status": "final", "note": ""}
-{"key": "events/ChildBranches:166794/Name", "hash": "151efc1b9296", "vi": "Một Cơ Hội Vẫy Gọi", "status": "final", "note": ""}
+{"key": "events/ChildBranches:166794/Name", "hash": "151efc1b9296", "vi": "Một cơ hội vẫy gọi", "status": "final", "note": ""}
 {"key": "events/ChildBranches:166803/Description", "hash": "6ede54b36180", "vi": "Không muốn hoặc không thể, câu trả lời của bạn là không.", "status": "final", "note": ""}
 {"key": "events/ChildBranches:166803/Name", "hash": "3eb80c1e8645", "vi": "Từ chối", "status": "final", "note": ""}
 {"key": "events/ChildBranches:166804/Description", "hash": "dab47014ef16", "vi": "Vũ khí tốt nhất chống lại nỗi sợ vô lý là một trò vui để phân tâm. Một bữa tiệc chẳng hạn!", "status": "final", "note": ""}
-{"key": "events/ChildBranches:166804/Name", "hash": "7cfa0da707b9", "vi": "Tuyên Bố Nỗi Sợ Chỉ Là Mê Tín", "status": "final", "note": ""}
+{"key": "events/ChildBranches:166804/Name", "hash": "7cfa0da707b9", "vi": "Tuyên bố nỗi sợ chỉ là mê tín", "status": "final", "note": ""}
 {"key": "events/ChildBranches:166805/Description", "hash": "812f5ce936e7", "vi": "Xây bệnh viện sẽ điều công nhân khỏi những việc khác, nhưng chứng tỏ lòng trắc ẩn của [q:Đảo Pigmote: Chủ Quyền].", "status": "final", "note": ""}
 {"key": "events/ChildBranches:166805/Name", "hash": "cbffb954ba1d", "vi": "Khuyên cách ly người bệnh", "status": "final", "note": ""}
 {"key": "events/ChildBranches:166813/Description", "hash": "317c36fe1bb5", "vi": "Ngay cả loài gặm nhấm cũng cần thứ gì đó để làm dịu bớt những nhọc nhằn của cuộc sống.", "status": "final", "note": ""}
-{"key": "events/ChildBranches:166813/Name", "hash": "35af1fc713db", "vi": "Khuyên Nhắm Mắt Làm Ngơ", "status": "final", "note": ""}
+{"key": "events/ChildBranches:166813/Name", "hash": "35af1fc713db", "vi": "Khuyên nhắm mắt làm ngơ", "status": "final", "note": ""}
 {"key": "events/ChildBranches:167769/Description", "hash": "e97b34547fe1", "vi": "Đã ở đây thì tiện thể làm luôn.", "status": "final", "note": ""}
 {"key": "events/ChildBranches:167769/Name", "hash": "8d3929871e52", "vi": "Soạn Báo Cáo Cảng", "status": "final", "note": ""}
 {"key": "events/ChildBranches:168606/Description", "hash": "545fc47ff67d", "vi": "Scintillack Xanh Lam! Chuột Lang canh nó rất gắt, nhưng có thể vẫn có cách. Hoặc những phương án vòng vo hơn, có lẽ vậy. [Hạ Sức Mạnh của Đảo Pigmote để việc này dễ hơn]", "status": "final", "note": ""}
@@ -132,8 +132,8 @@
 {"key": "events/DefaultEvent:208089/Name", "hash": "3888038233a6", "vi": "Khôi phục Trật Tự", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:208089/Teaser", "hash": "0a864b5b4bfe", "vi": "Lũ chuột vá chỗ rò, nện thân tàu cho ra hình...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:208090/Description", "hash": "d8bdc90df6ac", "vi": "Chuột lang giật giật ria mép đầy tự hào khi bạn đưa mắt qua mẻ thu hoạch của chúng và chọn những mảnh đẹp nhất.", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:208090/Name", "hash": "888e7d685452", "vi": "Sản Vật của Biển", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:208090/Teaser", "hash": "a9008d733a3b", "vi": "Chuột lang hãnh diện chọn những mảnh đẹp nhất...", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:208090/Name", "hash": "888e7d685452", "vi": "Sản vật của biển", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:208090/Teaser", "hash": "a9008d733a3b", "vi": "Chuột lang hãnh diện rung râu khi bạn chọn những mảnh đẹp nhất...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:208093/Description", "hash": "ee3b71371ec1", "vi": "Bạn bịt miệng tên lính gác trước khi tiếng thét của nó gây quá nhiều chú ý. Nó vùng vẫy tuyệt vọng, cào bạn rách da chảy máu, rồi mới tắt thở trong tay bạn. Khốn kiếp. Chẳng mấy chốc sẽ có thêm dân Murinia tới xem chuyện gì mà ầm ĩ thế. Sao Chuột đành phải đợi.", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:208093/Name", "hash": "0026acb282cb", "vi": "\"Báo độ-!\"", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:208093/Teaser", "hash": "f876a460280e", "vi": "Bạn làm người gác im tiếng trước khi tiếng hét...", "status": "final", "note": ""}
@@ -150,19 +150,19 @@
 {"key": "events/DefaultEvent:208107/Name", "hash": "fa138b406a1f", "vi": "Hoan nghênh Visage!", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:208107/Teaser", "hash": "e8c57837cf48", "vi": "Trao 'Mắt Trái' xong, Đảo Pigmote chấp nhận đề nghị...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:208108/Description", "hash": "ec8fc1bb7c29", "vi": "Người Đuối trở về tàu, đôi chân phình to nhóp nhép mỗi bước giận dữ. Đại sứ Visage im lặng sau mặt nạ. Chẳng vị chủ nào của họ chịu để lời lăng mạ này trôi qua.", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:208108/Name", "hash": "1c42a43c928c", "vi": "Ván Đã Đóng Thuyền", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:208108/Name", "hash": "1c42a43c928c", "vi": "Ván đã đóng thuyền", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:208108/Teaser", "hash": "d4f004ab75b5", "vi": "Người Đuối trở về tàu, đôi chân phình to nhóp nhép...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:208110/Description", "hash": "1834f302cb8f", "vi": "Chuột lang hãnh diện đóng con dấu khắc từ nấm lên tờ giấy của bạn. \"Chào mừng đến Cavia,\" nó tuyên bố, rồi chào kiểu nhà binh. \"Chúc bạn vui vẻ.\"", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:208110/Name", "hash": "68e3745538d4", "vi": "Trở Về Đảo Pigmote", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:208110/Teaser", "hash": "6c67e772798f", "vi": "Chuột lang hãnh diện đóng con dấu khắc từ nấm lên tờ giấy của bạn...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:208114/Description", "hash": "fc966b898c7b", "vi": "Một tiểu đoàn gặm nhấm nhỏ bé nhưng quyết tâm đáp lại việc bạn trở về bằng ý chí sắt đá.", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:208114/Name", "hash": "354b39dca36b", "vi": "Đông Là Có Sức", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:208114/Name", "hash": "354b39dca36b", "vi": "Đông là có sức", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:208114/Teaser", "hash": "a754cddd98c5", "vi": "Một tiểu đoàn gặm nhấm nhỏ bé nhưng quyết tâm...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:208115/Description", "hash": "d4f7af2b71c6", "vi": "Bộ Hải Quân khó mà tới đây đập cho lũ nhãi ranh xấc xược một trận. Dù vậy, cứ thử xem sao.", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:208115/Name", "hash": "4d889f148436", "vi": "\"Mối Đe Dọa Ngoại Bang Nghiêm Trọng. Kiến Nghị Xâm Lược Ngay.\"", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:208115/Teaser", "hash": "f46e4ef62d76", "vi": "Bộ Hải Quân khó mà tới đây đập lũ nhãi ranh xấc xược...", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:208115/Name", "hash": "4d889f148436", "vi": "\"Mối đe dọa ngoại bang nghiêm trọng. Kiến nghị xâm lược ngay.\"", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:208115/Teaser", "hash": "f46e4ef62d76", "vi": "Bộ Hải Quân khó mà tới đây đập cho lũ nhãi ranh xấc xược một trận...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:208116/Description", "hash": "fc6f7a978dd2", "vi": "Thẳng tới kho lương thực. Ôi, thật đáng tiếc.", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:208116/Name", "hash": "bbac6194e0e5", "vi": "Blemmigan Chạy Lăng Xăng", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:208116/Name", "hash": "bbac6194e0e5", "vi": "Blemmigan chạy lăng xăng", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:208116/Teaser", "hash": "82ab9671f724", "vi": "Thẳng tới kho lương thực...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:208122/Description", "hash": "c6af2162f16c", "vi": "Vài mảnh Scintillack đập vào mắt khi bạn trở về tàu. Bạn mang chúng theo, cùng câu chuyện về nơi này.", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:208122/Name", "hash": "177d2b9f71a4", "vi": "Kết thúc một giấc mơ", "status": "final", "note": ""}
@@ -171,22 +171,22 @@
 {"key": "events/DefaultEvent:208128/Name", "hash": "f8beaaa241fd", "vi": "Lòng Biết Ơn", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:208128/Teaser", "hash": "1a4dd6624ab7", "vi": "Lễ mừng kéo dài ba ngày...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:208129/Description", "hash": "786d4ac9da69", "vi": "\"Xin Đức Phức Tạp ban phước cho ngài,\" Người Đuối khò khè, đếm những viên ngọc trai nhỏ vào túi da dầu. Bạn xách túi bằng dây rút, cẩn thận không chạm vào lớp thịt nhăn nhúm của nó.", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:208129/Name", "hash": "f065e22f6e20", "vi": "Kho Báu Nhớp Nháp", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:208129/Name", "hash": "f065e22f6e20", "vi": "Kho báu nhớp nháp", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:208129/Teaser", "hash": "a1d9ba3dd561", "vi": "\"Xin Đức Phức Tạp ban phước cho ngài,\" Người Đuối khò khè...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:208130/Description", "hash": "97230ef6c59d", "vi": "Nữ đại sứ nhấc mặt nạ lên để thì thầm. Trao đổi xong, bà tận hưởng một hơi không khí qua đôi môi không bị che chắn, rồi trở về gương mặt thật.", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:208130/Name", "hash": "e4648166d359", "vi": "Những Lời Khai Mở", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:208130/Teaser", "hash": "734ab916a1d6", "vi": "Nữ đại sứ nhấc mặt nạ lên để thì thầm...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:209686/Description", "hash": "9d8870b3c07b", "vi": "Con gặm nhấm có tội được thả về với gia đình, ai nấy đều rít lên nhẹ nhõm. Ít ai còn dám bảo công lý chưa được thực thi. Nhưng đây chưa phải vụ trộm cuối cùng, và sau mỗi vụ, dân [q:Đảo Pigmote: Chủ Quyền] càng khó biết ranh giới giữa khoan dung và yếu đuối nằm ở đâu.", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:209686/Name", "hash": "ff90f74f6aed", "vi": "Tha Thứ và Quên Đi", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:209686/Name", "hash": "ff90f74f6aed", "vi": "Tha thứ và quên đi", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:209686/Teaser", "hash": "fa5df62e5781", "vi": "Con gặm nhấm có tội được thả về với gia đình...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:209690/Description", "hash": "9f1d07459924", "vi": "Bạn đã làm hết sức. Giờ tùy đám gặm nhấm.", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:209690/Name", "hash": "52054c994506", "vi": "Tiếng Rít trong Đêm", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:209690/Name", "hash": "52054c994506", "vi": "Tiếng rít trong đêm", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:209690/Teaser", "hash": "bb7791fdd7cc", "vi": "Bạn đã làm hết sức...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:209697/Description", "hash": "d0bf7c964100", "vi": "Một câu chuyện buồn về hoài bão thất bại.", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:209697/Name", "hash": "21ae71837aed", "vi": "Ghi Chép về Vùng Hoang Tàn", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:209697/Name", "hash": "21ae71837aed", "vi": "Ghi chép về vùng hoang tàn", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:209697/Teaser", "hash": "7f89badd4828", "vi": "Một câu chuyện buồn về hoài bão thất bại...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:209698/Description", "hash": "ce3fef126a0c", "vi": "Blemmigan chạy lăng xăng đi, vui vẻ kêu lích chích. Tàn tích thị trấn có vô vàn chỗ làm tổ và thức ăn để nó gieo giống. Hoàn toàn mãn nguyện với nhà mới, nó bắt đầu bữa tiệc bằng cách cắm sâu mỏ vào xác con chuột gần nhất.", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:209698/Name", "hash": "7ec9ed364e65", "vi": "Cuộc Ăn Ngấu Nghiến", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:209698/Name", "hash": "7ec9ed364e65", "vi": "Cuộc ăn ngấu nghiến", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:209698/Teaser", "hash": "ec23f89e0979", "vi": "Blemmigan chạy lăng xăng đi, vui vẻ kêu lích chích...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:209700/Description", "hash": "bde0cc815a9a", "vi": "Vừa bước lên cầu tàu, bạn nghe tiếng ồn ào, tiếng la hét và tiếng súng; phía xa, khói bốc lên từ bên kia đồi, những đốm lửa rải trên đường chân trời. Hai hình thù nhỏ xíu đứng cách đó không xa trên cầu tàu. Bất động. Như thể đang chờ bạn đến.", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:209700/Name", "hash": "2dd41daa5b4a", "vi": "Chiến Tranh?", "status": "final", "note": ""}
@@ -210,91 +210,91 @@
 {"key": "events/DefaultEvent:209978/Name", "hash": "68e3745538d4", "vi": "Trở Về Đảo Pigmote", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:209978/Teaser", "hash": "6bd58b648957", "vi": "Con chuột hãnh diện đóng con dấu khắc từ nấm lên tờ giấy của bạn...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:209984/Description", "hash": "f159065e17d6", "vi": "Bạn phải quỳ bên chiếc bàn dài, nhưng chẳng ai đứng dậy trước khi ăn no thỏa. [q:Đảo Pigmote: Chủ Quyền] đang phồn thịnh. London có thể cười nhạo những láng giềng mới, nhưng các thế lực khác đã phái sứ giả tới thương lượng mua Scintillack.\r\n\r\nSúp tẩm gia vị được dọn sau đó là những miếng thịt đùi bóng mỡ bọc trong dải Chickenwoods mềm mại. Cả hai chỉ mới là món khai vị. Đến món tráng miệng, bạn sợ mình sẽ phải <i>lăn</i> trở lại tàu. Tổng Quản ra lệnh đưa đồ thừa xuống khoang hàng.", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:209984/Name", "hash": "c521b798ede9", "vi": "Bữa Ăn Dành cho Hoàng Đế", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:209984/Name", "hash": "c521b798ede9", "vi": "Bữa ăn dành cho hoàng đế", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:209984/Teaser", "hash": "8b5c67f5057d", "vi": "Bạn phải quỳ bên bàn dài, nhưng chẳng ai đứng dậy...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:210177/Description", "hash": "2489cf1b702f", "vi": "Những tia sáng li ti đánh dấu nơi kho báu của loài gặm nhấm đã tàn lụi. Những mảnh còn lại quá nhỏ, chẳng đáng công nhặt, dù chỉ làm quà lưu niệm.", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:210177/Name", "hash": "06c9937dba38", "vi": "Mảnh Vụn", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:210177/Teaser", "hash": "a5dc818855df", "vi": "Những tia sáng li ti đánh dấu nơi kho báu của loài gặm nhấm tàn lụi...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:210216/Description", "hash": "bc11e6a3b68c", "vi": "Con chuột cúi xuống đóng dấu vào tờ giấy của bạn. Nó ngẩng lên. Mấy sợi ria rung bần bật khi nó nhìn kỹ mặt bạn. Nó thét lên, rồi lại thét, rồi lại thét.\r\n\r\nVậy là 'không' rồi...", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:210216/Name", "hash": "c9133827a0a9", "vi": "Kẻ Không Được Hoan Nghênh", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:210216/Name", "hash": "c9133827a0a9", "vi": "Kẻ không được hoan nghênh", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:210216/Teaser", "hash": "07806d1bc134", "vi": "Con chuột cúi xuống đóng dấu lên tờ giấy của bạn...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:210217/Description", "hash": "147b749f6778", "vi": "Con chuột lang cúi xuống đóng dấu vào tờ giấy của bạn. Nó ngẩng lên. Mấy sợi ria rung bần bật khi nó nhìn kỹ mặt bạn. Nó rú lên một tiếng the thé. Ngay sau đó, các Hiệp Sĩ Triều Đình Chuột Lang đã có mặt để hộ tống bạn về thẳng tàu.\r\n\r\nVậy là 'không' rồi...", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:210217/Name", "hash": "c9133827a0a9", "vi": "Kẻ Không Được Hoan Nghênh", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:210217/Teaser", "hash": "91beb5fcd1ca", "vi": "Chuột lang cúi xuống đóng dấu lên tờ giấy của bạn...", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:210219/Description", "hash": "7e482f4542ff", "vi": "Pigmote phái những chiến binh giỏi nhất đối đầu hải tặc. Chỉ một người trở về. Trên một chiếc đĩa bạc. Phủ men mật ong.", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:210217/Name", "hash": "c9133827a0a9", "vi": "Kẻ không được hoan nghênh", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:210217/Teaser", "hash": "91beb5fcd1ca", "vi": "Con chuột lang cúi xuống đóng dấu vào tờ giấy của bạn...", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:210219/Description", "hash": "7e482f4542ff", "vi": "Pigmote phái những chiến binh giỏi nhất đối đầu hải tặc. Chỉ một người trở về. Trên một chiếc đĩa bạc. Phủ một lớp mật ong bóng.", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:210219/Name", "hash": "8a8cdb549cc0", "vi": "Thất bại!", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:210219/Teaser", "hash": "67025788ed6a", "vi": "Pigmote phái những chiến binh giỏi nhất đối đầu hải tặc...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:210221/Description", "hash": "cba908c327c0", "vi": "Cha mẹ dụi mõm vào con non để tiễn biệt, cố nén nước mắt vừa đủ lâu. Những người bị trưng binh lạch bạch về trại huấn luyện trong bộ giáp làm vội, không vừa vặn.", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:210221/Name", "hash": "359d34e1b3ba", "vi": "Những Người Lính Không Vui", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:210221/Name", "hash": "359d34e1b3ba", "vi": "Những người lính không vui", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:210221/Teaser", "hash": "bf4ad5ac14e8", "vi": "Cha mẹ dụi mõm vào con non để tiễn biệt, cố nén nước mắt...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:210222/Description", "hash": "933576bc95b1", "vi": "Viên phụ tá tiu nghỉu cúi đầu. \"Xin theo ý ngài, Cố Vấn Không Lông.\" Những trận tập kích vẫn tiếp diễn, mỗi lúc một dữ dội hơn khi lũ cướp biển nhận ra sức chống trả yếu ớt của [q:Đảo Pigmote: Chủ Quyền].", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:210222/Name", "hash": "7d34dbb88379", "vi": "Tổn Thất Có Thể Chấp Nhận?", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:210222/Teaser", "hash": "9c6866d2aa46", "vi": "Viên phụ tá cúi đầu, bại trận...", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:210222/Name", "hash": "7d34dbb88379", "vi": "Tổn thất có thể chấp nhận?", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:210222/Teaser", "hash": "9c6866d2aa46", "vi": "Viên phụ tá cúi đầu chịu thua...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:210223/Description", "hash": "cc8de9659979", "vi": "Họ cố khiến cuộc hành hình ít đau đớn nhất có thể, nhưng vẫn tiến hành công khai. Dân chúng cay đắng tranh cãi liệu cảnh tượng họ chứng kiến có thể gọi là công lý không, nhưng tác động của nó đã rõ: chẳng mấy ai dám liều trộm cắp nữa.", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:210223/Name", "hash": "be245692d5f9", "vi": "Luật Pháp và Trật Tự", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:210223/Name", "hash": "be245692d5f9", "vi": "Luật pháp và trật tự", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:210223/Teaser", "hash": "f9cecddb798b", "vi": "Cuộc hành hình ít đau đớn nhất có thể, nhưng diễn ra công khai...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:210224/Description", "hash": "7bda30d3437a", "vi": "Có một khoảng im lặng dài. Ria mép giật liên hồi. \"Theo... theo lời ngài, Cố Vấn Không Lông,\" viên cố vấn chỉ vừa đủ rít lên bằng giọng có phần kính trọng. Những tiếng thét sau đó sẽ chẳng sớm bị quên, dù là kẻ trộm hay bất kỳ ai khác.", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:210224/Name", "hash": "47d2a9ace8c4", "vi": "Bạo Lực Quá Mức", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:210224/Teaser", "hash": "e3a82386b240", "vi": "Một khoảng im lặng dài...", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:210224/Name", "hash": "47d2a9ace8c4", "vi": "Bạo lực quá mức", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:210224/Teaser", "hash": "e3a82386b240", "vi": "Có một khoảng im lặng dài...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:210230/Description", "hash": "d6730504e7b4", "vi": "Người Visage được thả, tự do kể lại những gì đã thấy ở đây. Chẳng bao lâu nữa, hẳn sẽ có người khác đến tận mắt xem. Điều đó sẽ củng cố tính chính danh của [q:Đảo Pigmote: Chủ Quyền]. Một vị tướng lông lá càu nhàu vì gánh nặng tiếp đón khách khứa.", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:210230/Name", "hash": "c323e99582a9", "vi": "Kho Báu Cho Mọi Người Chiêm Ngưỡng", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:210230/Name", "hash": "c323e99582a9", "vi": "Kho báu cho mọi người chiêm ngưỡng", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:210230/Teaser", "hash": "084a9acbcbbc", "vi": "Người Visage được thả, tự do kể lại những gì đã thấy ở đây...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:210301/Description", "hash": "405ae04c7f02", "vi": "Người đeo mặt nạ không chống cự khi lính gác dẫn đi. \"Chúng ta sẽ trói hắn lại trong lúc quyết định số phận hắn,\" viên phụ tá rít lên, ngồi chễm chệ trên vai bạn. \"Chúng ta không có nhà tù nào giữ nổi hắn, nhưng dây thừng thì chắc. Hy vọng chúng đủ chắc.\"", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:210301/Name", "hash": "ccd19e3d3512", "vi": "Bị Áp Giải dưới Họng Súng", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:210301/Name", "hash": "ccd19e3d3512", "vi": "Bị áp giải dưới họng súng", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:210301/Teaser", "hash": "baa91d3549cc", "vi": "Người đeo mặt nạ không chống cự khi lính gác dẫn đi...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:211454/Description", "hash": "4e6b44c4ebf7", "vi": "Hắn vươn thẳng người hết cỡ. \"Cầu Đơm Hoa ban phước cho ngài, hỡi Ếch cao quý. Ánh sáng của Mắt Trái thất lạc đã hướng ánh mắt chúng tôi về đây. Tôi chỉ đến để xác nhận điều các nhà tiên tri đã báo trước, và-\"\r\n\r\nBài diễn văn còn kéo dài một lúc. Khốn kiếp. Khắp Cõi Ngầm còn ai chẳng thèm khối Scintillack xanh lam của [q:Đảo Pigmote: Chủ Quyền]?", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:211454/Name", "hash": "a3328d0a028e", "vi": "Vị Khách từ Xứ Sở Mặt Nạ", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:211454/Teaser", "hash": "e0a10b80db7e", "vi": "Hắn đứng thẳng hết cỡ...", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:211454/Name", "hash": "a3328d0a028e", "vi": "Vị khách từ xứ sở mặt nạ", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:211454/Teaser", "hash": "e0a10b80db7e", "vi": "Hắn vươn thẳng người hết cỡ...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:211455/Description", "hash": "0f6185a62200", "vi": "Hắn vươn thẳng người hết cỡ. \"Cầu Đơm Hoa ban phước cho ngài, hỡi Ếch-\"\r\n\r\nBạn chặn họng hắn ngay. <i>Ếch ư?</i> Hà Mã ăn nói vượt phận! Xét theo mặt nạ, địa vị của hắn chỉ nhỉnh hơn một kẻ lưu đày. Hắn chẳng có quyền hành gì.\r\n\r\nHà Mã tiu nghỉu. \"Ngàn lần xin lỗi,\" hắn thì thầm. \"Tôi cảm thấy ánh sáng của Mắt Trái, thứ có thể chuộc cho tôi một chuyến về quê. Con Mắt sẽ gọi những kẻ khác tới, rồi họ sẽ dẫn Chó Rừng đến đây. Đừng nấn ná nơi này, hỡi Bướm Đêm Một Thuở, kẻo bóng tối êm ái của chúng cuốn cả ngài đi.\"", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:211455/Name", "hash": "6b5b607bf8c5", "vi": "Sứ Giả Bị Nguyền Rủa", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:211455/Teaser", "hash": "7797805d986b", "vi": "Hắn đứng thẳng hết cỡ...", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:211455/Name", "hash": "6b5b607bf8c5", "vi": "Sứ giả bị nguyền rủa", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:211455/Teaser", "hash": "7797805d986b", "vi": "Hắn vươn thẳng người hết cỡ...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:211457/Description", "hash": "2af44797ca77", "vi": "Viên phụ tá xem xét chiếc mặt nạ. Nó cắn thử, rồi rùng mình. \"Theo lời ngài, Cố Vấn Không Lông. Tạm thời chúng ta sẽ nhắm mắt cho qua. Dù tôi lo cho tương lai. Đám con non làm sao bảo vệ bờ biển nếu trái tim chúng hướng ra ngoài văn hóa của chúng ta?\"", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:211457/Name", "hash": "32006281665c", "vi": "Kiên Nhẫn", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:211457/Teaser", "hash": "f7de5d35815a", "vi": "Viên phụ tá xem xét chiếc mặt nạ...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:211458/Description", "hash": "7e4c0f7467bb", "vi": "Dân quân lông lá lục soát thị trấn tìm những chiếc mặt nạ khác. Họ chỉ tìm được một cái, đóng đinh trên đầu một người gác đã chết. Không nhân chứng nào đứng ra.", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:211458/Name", "hash": "75ed6980eecf", "vi": "Mối Lo Đang Lớn", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:211458/Name", "hash": "75ed6980eecf", "vi": "Mối lo đang lớn", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:211458/Teaser", "hash": "e485771143fd", "vi": "Dân quân lông lá lục soát thị trấn tìm những chiếc mặt nạ khác...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:211463/Description", "hash": "81f544b67bd9", "vi": "Người thu hoạch xoa vuốt mãn nguyện. Mỗi căn nhà mới lại khiến [q:Đảo Pigmote: Chủ Quyền] lớn mạnh. Chẳng bao lâu nữa nơi đây sẽ thành thành phố.", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:211463/Name", "hash": "ec976d1591dc", "vi": "Từ Hốc đến Nhà", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:211463/Name", "hash": "ec976d1591dc", "vi": "Từ hốc đến nhà", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:211463/Teaser", "hash": "989d63fb8d8f", "vi": "Người thu hoạch xoa vuốt mãn nguyện...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:211464/Description", "hash": "0997b28184d4", "vi": "Tái sử dụng mảnh vỡ từ <i>Chiên Bất Khả Thi</i> làm công sự phòng thủ bờ biển là việc khó nhọc và bẩn thỉu, nhưng đáng công. Con tàu hải tặc nào tiếp theo định trộm Scintillack của [q:Đảo Pigmote: Chủ Quyền] chắc chắn sẽ hối hận.", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:211464/Name", "hash": "83deb7b4f220", "vi": "Không Phải Con Mồi Dễ Ăn", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:211464/Name", "hash": "83deb7b4f220", "vi": "Không phải con mồi dễ ăn", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:211464/Teaser", "hash": "bfa8b02abb87", "vi": "Dùng mảnh từ <i>Chiên Bất Khả Thi</i> làm công sự bờ biển...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:211465/Description", "hash": "b7dda6beabb0", "vi": "Trong vài giờ, [q:Đảo Pigmote: Chủ Quyền] cùng nhau ăn mừng. Điều đó nhắc mọi người nhớ vì sao họ chiến đấu. Những người thu hoạch trở lại làm việc, tràn đầy sinh lực và sẵn sàng.", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:211465/Name", "hash": "e8c9f91d5821", "vi": "Tiệc Tùng Ngoài Phố", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:211465/Name", "hash": "e8c9f91d5821", "vi": "Tiệc tùng ngoài phố", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:211465/Teaser", "hash": "125e6b608c7c", "vi": "Trong vài giờ, [q:Đảo Pigmote: Chủ Quyền] cùng nhau ăn mừng...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:213196/Description", "hash": "674151310d8e", "vi": "Sự kháng cự quá dữ dội, quá tuyệt vọng. Vài con gặm nhấm hy sinh tự do để giữ phòng tuyến. Những tiếng rít buồn bã chào dũng khí của chúng, khi bè và thuyền trốn chạy từ từ biến mất vào bóng tối.", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:213196/Name", "hash": "b2b0b9344ad5", "vi": "Cuộc Tháo Chạy Thảm Họa", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:213196/Name", "hash": "b2b0b9344ad5", "vi": "Cuộc tháo chạy thảm họa", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:213196/Teaser", "hash": "bf3d4c7404b4", "vi": "Sự kháng cự quá dữ dội, quá tuyệt vọng...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:213198/Description", "hash": "7cbd04b8aff2", "vi": "Viên phụ tá gặp bạn bên tàu cùng đôi trợ lý đáng tin. Chẳng ai quen lao động tay chân, họ gần như không kéo nổi chiếc xe nhỏ chất nặng. Họ rít lên, trước vì cảm kích rồi vì kiệt sức, khi chậm chạp kéo xe về cổng thị trấn.", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:213198/Name", "hash": "21772e986776", "vi": "Một Chuyến Hàng Cẩn Trọng", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:213198/Name", "hash": "21772e986776", "vi": "Một chuyến hàng cẩn trọng", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:213198/Teaser", "hash": "04b972c58610", "vi": "Viên phụ tá gặp bạn bên tàu cùng đôi trợ lý đáng tin...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:213200/Description", "hash": "22cb5af2e947", "vi": "Lửa. Khói. Không có dấu hiệu quái vật, dù sống hay chết. Dẫu vậy, chuyến phiêu lưu đã cho binh lính của [q:Đảo Pigmote: Chủ Quyền] một kiểu rèn luyện mới, đại khái thế. Và nông dân sẽ chẳng còn sợ hãi khi đi theo con đường than mới tới cánh đồng nấm.", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:213200/Name", "hash": "7d6b3a702385", "vi": "Mùi Rừng Cháy", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:213200/Name", "hash": "7d6b3a702385", "vi": "Mùi rừng cháy", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:213200/Teaser", "hash": "525d148240cb", "vi": "Lửa...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:213202/Description", "hash": "8291990ec776", "vi": "Những túp lều đơn sơ bắt lửa dễ dàng, và ngọn lửa cuốn theo cả người chết. Đám gặm nhấm đứng xem đều đồng ý rằng phải làm vậy. Người rút phải lá xấu dùng vuốt dụi mắt, lặng lẽ lẩm bẩm gì đó về khói.", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:213202/Name", "hash": "f002b0d017d6", "vi": "Lửa Thanh Tẩy", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:213202/Name", "hash": "f002b0d017d6", "vi": "Lửa thanh tẩy", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:213202/Teaser", "hash": "f2080fdd40d8", "vi": "Những túp lều đơn sơ bắt lửa dễ dàng, ngọn lửa cuốn theo người chết...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:213204/Description", "hash": "809462a35933", "vi": "Những người lính bực bội giao thùng rượu cuối cùng ra bến. Viên phụ tá thở phào. \"Cố Vấn Không Lông, ngài có thể mang thứ đồ uống ma quỷ này đi không? Chúng tôi sẽ vô cùng biết ơn.\"", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:213204/Name", "hash": "641818c68e12", "vi": "Một Quyết Định Không Được Ưa Chuộng", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:213204/Name", "hash": "641818c68e12", "vi": "Một quyết định không được ưa chuộng", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:213204/Teaser", "hash": "790054b3b218", "vi": "Những người lính bực bội giao thùng rượu cuối cùng ra bến...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:213285/Description", "hash": "e1f0169b0939", "vi": "Kẻ phản bội không nghe. [q:Đảo Pigmote: Chủ Quyền] không đủ vũ lực để ngăn họ rời đi. Chúng ra biển trên những chiếc thuyền và bè làm vội, rồi biến mất vào bóng tối.", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:213285/Name", "hash": "7a5a3a690ccb", "vi": "Ngoại Giao Thất Bại", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:213285/Name", "hash": "7a5a3a690ccb", "vi": "Ngoại giao thất bại", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:213285/Teaser", "hash": "db66632d907f", "vi": "Kẻ phản bội không nghe...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:213286/Description", "hash": "aed2f0828811", "vi": "Chỉ cần rỉ đúng lời vào đôi tai thích hợp. Thêm chút đánh lạc hướng. Đảo Pigmote sẽ phải thiếu vài người lao động. Ít nhất là những người đủ tiền mua chuyến đi trên tàu bạn.", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:213286/Name", "hash": "ac0467284d18", "vi": "Lên Tàu Nào!", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:213286/Name", "hash": "ac0467284d18", "vi": "Lên tàu nào!", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:213286/Teaser", "hash": "9d3281e1f9e7", "vi": "Chỉ cần rỉ đúng lời vào một đôi tai lông lá thích hợp...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:213308/Description", "hash": "76f631d3b2d5", "vi": "Viên phụ tá rũ xuống; ria mép cụp hẳn. \"Được thôi, Cố Vấn Không Lông. Chúng tôi sẽ chịu đựng. Chúng tôi có niềm tin. Chúng tôi sẽ sống sót.\"", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:213308/Name", "hash": "212d48f1f0d9", "vi": "Đứng Một Mình", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:213308/Name", "hash": "212d48f1f0d9", "vi": "Đứng một mình", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:213308/Teaser", "hash": "ce8ff45a209b", "vi": "Viên phụ tá rũ xuống; ria mép cụp hẳn...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:213309/Description", "hash": "65381cd4d2cd", "vi": "Nó chảy máu nhện! Nó có cánh dơi! Khi nó cắn, người bạn phồng lên cho tới khi chỉ còn lại một sinh vật toàn răng và mủ nhỏ giọt! Những câu chuyện lan ra. Bữa tiệc vốn nhằm khiến họ quên con quái vật, nhưng chẳng bao lâu họ chẳng nghĩ được gì khác.\r\n\r\nSẽ còn lâu nữa mới có kẻ dám trở lại Chickenwoods.", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:213309/Name", "hash": "1fa44039f3cd", "vi": "Chuyện Kinh Hãi!", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:213309/Name", "hash": "1fa44039f3cd", "vi": "Chuyện kinh hãi!", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:213309/Teaser", "hash": "a7140bef416e", "vi": "Nó chảy máu nhện! - ", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:213311/Description", "hash": "41c610636364", "vi": "Rời xa nguồn nước nhiễm bẩn, triệu chứng bệnh chẳng bao lâu cũng phai. Nhưng sẽ còn lâu hơn nhiều trước khi người bệnh sẵn sàng trở lại làm việc.", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:213311/Name", "hash": "0ac3b0e65606", "vi": "Hồi Phục Chậm Chạp", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:213311/Name", "hash": "0ac3b0e65606", "vi": "Hồi phục chậm chạp", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:213311/Teaser", "hash": "774c8c1d5a39", "vi": "Rời xa nước nhiễm bẩn, triệu chứng bệnh chẳng bao lâu phai...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:213322/Description", "hash": "bfb469f38ea8", "vi": "Viên phụ tá có vẻ nhẹ nhõm hơn đôi chút. \"Rất tốt, Cố Vấn Không Lông,\" nó rít lên, nâng ly chúc mừng bạn. Bạn trở lại thị trấn, đi ngang qua một đống lính lông lá. Một con chuột lang đặc biệt nhỏ, đang ngủ trong chiếc cốc cỡ người, vui vẻ rít lên khi bạn đi qua.", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:213322/Name", "hash": "0258807f142d", "vi": "Một Chút Tự Do", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:213322/Name", "hash": "0258807f142d", "vi": "Một chút tự do", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:213322/Teaser", "hash": "d94190124020", "vi": "Viên phụ tá có vẻ nhẹ nhõm hơn đôi chút...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:214731/Description", "hash": "9330bafddb54", "vi": "Nghe đâu Bộ Hải Quân gọi bạn là 'Thuyền Trưởng Ria Mép'. Ít ra họ cũng chịu trả tiền để được cười nhạo báo cáo của bạn.", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:214731/Name", "hash": "05bdad81731d", "vi": "Nhiên Liệu cho Lò Sưởi của Đô Đốc", "status": "final", "note": ""}
@@ -323,20 +323,20 @@
 {"key": "events/SuccessEvent:209467/Description", "hash": "7447a8ea4a66", "vi": "Đám lính gác phân tán mỏng. Bạn dễ dàng hạ những con gặm nhấm còn non và hầu như chưa được huấn luyện giữa mình với kho báu xanh rực. Vài kẻ chạy tới ứng cứu khi nghe tiếng hét chỉ biết nhìn bạn lao về tàu, ôm chặt chiến lợi phẩm.", "status": "final", "note": ""}
 {"key": "events/SuccessEvent:209467/Name", "hash": "c8531b233eff", "vi": "\"Báo động! Cố Vấn phản bội chúng ta!\"", "status": "final", "note": ""}
 {"key": "events/SuccessEvent:209467/Teaser", "hash": "af0c0dc4b452", "vi": "Đám lính gác phân tán mỏng...", "status": "final", "note": ""}
-{"key": "events/SuccessEvent:210220/Description", "hash": "22dbd2ed7b3a", "vi": "Đội cướp trở về mang theo kho báu và đầu tên hải tặc chỉ huy. Người kế nhiệm của ả sẽ phải nghĩ kỹ trước khi mở một cuộc đột kích khác.", "status": "final", "note": ""}
+{"key": "events/SuccessEvent:210220/Description", "hash": "22dbd2ed7b3a", "vi": "Đội đột kích trở về mang theo kho báu và đầu tên hải tặc chỉ huy. Người kế nhiệm của ả sẽ phải nghĩ kỹ trước khi mở một cuộc đột kích khác.", "status": "final", "note": ""}
 {"key": "events/SuccessEvent:210220/Name", "hash": "25296a531b53", "vi": "Chiến thắng!", "status": "final", "note": ""}
-{"key": "events/SuccessEvent:210220/Teaser", "hash": "67be1ffcb3fe", "vi": "Đội cướp trở về mang theo kho báu và đầu tên hải tặc cầm đầu...", "status": "final", "note": ""}
+{"key": "events/SuccessEvent:210220/Teaser", "hash": "67be1ffcb3fe", "vi": "Đội đột kích trở về mang theo kho báu và đầu tên hải tặc chỉ huy...", "status": "final", "note": ""}
 {"key": "events/SuccessEvent:211461/Description", "hash": "67878c8a041a", "vi": "Dân quân lông lá đi từng nhà tìm những chiếc mặt nạ khác. Không tìm thấy cái nào. [q:Đảo Pigmote: Chủ Quyền] thở phào khi biết chuyện đang xảy ra ở đây chưa lan rộng.", "status": "final", "note": ""}
-{"key": "events/SuccessEvent:211461/Name", "hash": "bb4bb7d4e47b", "vi": "Siết Chặt", "status": "final", "note": ""}
+{"key": "events/SuccessEvent:211461/Name", "hash": "bb4bb7d4e47b", "vi": "Siết chặt", "status": "final", "note": ""}
 {"key": "events/SuccessEvent:211461/Teaser", "hash": "ea76fe4fadb6", "vi": "Dân quân lông lá đi từng nhà tìm những chiếc mặt nạ khác...", "status": "final", "note": ""}
 {"key": "events/SuccessEvent:213306/Description", "hash": "dd4418858a65", "vi": "Ngoại giao có tác dụng. Những kẻ di cư sững sờ trước những lời mềm mỏng, những vuốt chìa ra và lời hứa tha thứ. Vài kẻ vẫn liều ra biển giữa muôn vàn hiểm nguy, nhưng phần lớn chấp nhận lệnh ân xá của [q:Đảo Pigmote: Chủ Quyền] và quay về.", "status": "final", "note": ""}
-{"key": "events/SuccessEvent:213306/Name", "hash": "fd87ebfd9eb8", "vi": "Bài Diễn Văn Khuấy Động", "status": "final", "note": ""}
+{"key": "events/SuccessEvent:213306/Name", "hash": "fd87ebfd9eb8", "vi": "Bài diễn văn khuấy động", "status": "final", "note": ""}
 {"key": "events/SuccessEvent:213306/Teaser", "hash": "9e20dc883e81", "vi": "Ngoại giao có tác dụng...", "status": "final", "note": ""}
 {"key": "events/SuccessEvent:213307/Description", "hash": "9f40e4b409c0", "vi": "Kẻ phản bội đầu hàng. Thủ lĩnh của chúng bị trừng phạt nặng để làm gương. Những kẻ còn lại bị đưa trở lại làm việc, bị bắt làm việc quần quật với công cụ cho đến khi được tin tưởng trở lại.", "status": "final", "note": ""}
-{"key": "events/SuccessEvent:213307/Name", "hash": "0663588a6b3a", "vi": "Trật Tự Được Lập Lại", "status": "final", "note": ""}
+{"key": "events/SuccessEvent:213307/Name", "hash": "0663588a6b3a", "vi": "Trật tự được lập lại", "status": "final", "note": ""}
 {"key": "events/SuccessEvent:213307/Teaser", "hash": "272319b16b41", "vi": "Kẻ phản bội đầu hàng...", "status": "final", "note": ""}
 {"key": "events/SuccessEvent:213310/Description", "hash": "a0c62d7dbecf", "vi": "Bữa tiệc khiến đám gặm nhấm quên mối đe dọa trong bóng tối. Bên hơi ấm của đống lửa, điều chưa biết mơ hồ không còn khiến chúng rít lên hay giật ria. Có lẽ đó là sự huênh hoang nhiều hơn lòng can đảm thật, nhưng là kiểu can đảm vẫn còn đó ngay cả khi lửa đã cháy thành than.", "status": "final", "note": ""}
-{"key": "events/SuccessEvent:213310/Name", "hash": "27cadb48a60c", "vi": "Đồng Hành Để Vững Lòng", "status": "final", "note": ""}
+{"key": "events/SuccessEvent:213310/Name", "hash": "27cadb48a60c", "vi": "Đồng hành để vững lòng", "status": "final", "note": ""}
 {"key": "events/SuccessEvent:213310/Teaser", "hash": "c583b7afeef8", "vi": "Bữa tiệc khiến đám gặm nhấm quên mối đe dọa...", "status": "final", "note": ""}
 {"key": "events/SuccessEvent:216037/Description", "hash": "7447a8ea4a66", "vi": "Đám lính gác phân tán mỏng. Bạn dễ dàng hạ những con gặm nhấm còn non và hầu như chưa được huấn luyện giữa mình với kho báu xanh rực. Vài kẻ chạy tới ứng cứu khi nghe tiếng hét chỉ biết nhìn bạn lao về tàu, ôm chặt chiến lợi phẩm.", "status": "final", "note": ""}
 {"key": "events/SuccessEvent:216037/Name", "hash": "c8531b233eff", "vi": "\"Báo động! Cố Vấn phản bội chúng ta!\"", "status": "final", "note": ""}
@@ -362,7 +362,7 @@
 {"key": "events/root:208121/Description", "hash": "d7b98ebd1091", "vi": "Những ngày sau đó, Pigmote chết đói. Không đủ sức nuôi sống cư dân, nền Văn Minh của nó sụp đổ. Dịch bệnh lan ra. Thi thể nằm trên phố, từ từ phân hủy. Chẳng bao lâu chỉ còn vài kẻ sống sót, lục tìm thức ăn trong những tòa nhà đang rệu rã.", "status": "final", "note": ""}
 {"key": "events/root:208121/Name", "hash": "dc6e0d03261e", "vi": "Đảo Pigmote Sụp Đổ", "status": "final", "note": ""}
 {"key": "events/root:208121/Teaser", "hash": "77582ecc8302", "vi": "Những ngày sau đó, Pigmote chết đói...", "status": "final", "note": ""}
-{"key": "events/root:208123/Description", "hash": "29e1693ac14e", "vi": "Cách mạng! Trong những ngày sau đó, Pigmote nhanh chóng gục ngã trước cơn giận của những kẻ vỡ mộng và bị tước quyền. Trận chiến hung bạo và đầy thù hận, không bên nào còn ở thế có thể nhận chiến thắng. Chẳng bao lâu chỉ còn chuột và chuột lang bị đóng đinh trên những chiếc cọc khắp đảo, làm tượng đài cho thất bại của chúng.", "status": "final", "note": ""}
+{"key": "events/root:208123/Description", "hash": "29e1693ac14e", "vi": "Cách mạng! Trong những ngày sau đó, Pigmote nhanh chóng gục ngã trước cơn giận của những kẻ vỡ mộng và bị tước quyền. Trận chiến hung bạo và đầy thù hận, không bên nào còn ở thế có thể nhận chiến thắng. Chẳng bao lâu chỉ còn chuột và chuột lang bị xiên trên những chiếc cọc khắp đảo, làm tượng đài cho thất bại của chúng.", "status": "final", "note": ""}
 {"key": "events/root:208123/Name", "hash": "dc6e0d03261e", "vi": "Đảo Pigmote Sụp Đổ", "status": "final", "note": ""}
 {"key": "events/root:208123/Teaser", "hash": "31502389305a", "vi": "Cách mạng! - ", "status": "final", "note": ""}
 {"key": "events/root:208125/Description", "hash": "dc0cb32784bb", "vi": "Cuộc đấu tranh giành độc lập của Pigmote đã thất bại. Một màn sương sền sệt nguyền rủa những gì còn lại của nền văn minh, biến mọi thứ nước nó chạm vào thành hắc ín. Thi thể chuột và chuột lang co giật nằm trên phố, những chiếc mặt nạ chó rừng đen bị đóng đinh trên mặt chúng. Khi bạn rời đi, mùi lông cháy dai dẳng mắc lại trong cổ họng.", "status": "final", "note": ""}
@@ -373,7 +373,7 @@
 {"key": "events/root:208127/Teaser", "hash": "22c21bffcfd6", "vi": "Pigmote đẫm máu nhưng chiến thắng...", "status": "final", "note": ""}
 {"key": "events/root:209685/Description", "hash": "f3680be9ed4f", "vi": "Một con gặm nhấm có tội đứng đó, cúi gằm đầu. Viên phụ tá đẩy nó lên phía trước. \"Cố Vấn Không Lông, tên phản bội này đã trộm thức ăn trong kho của chúng ta. Nó nói là để nuôi một đứa trẻ bệnh. Chúng ta nên thương xót hay lấy tên khốn này làm gương?\"", "status": "final", "note": ""}
 {"key": "events/root:209685/Name", "hash": "3a7ca607f4af", "vi": "Một Nan Đề trên Đảo Pigmote", "status": "final", "note": ""}
-{"key": "events/root:209685/Teaser", "hash": "226baca8ac42", "vi": "Con gặm nhấm có tội đứng đó, cúi gằm đầu...", "status": "final", "note": ""}
+{"key": "events/root:209685/Teaser", "hash": "226baca8ac42", "vi": "Một con gặm nhấm có tội đứng đó, cúi gằm đầu...", "status": "final", "note": ""}
 {"key": "events/root:209689/Description", "hash": "02b71e2f6e15", "vi": "Cổng thị trấn đóng kín. Hai con gặm nhấm đứng gác. Một con chuột đang cố châm một điếu thuốc. Con chuột lang kia giữ ria con chuột tránh ngọn lửa từ que diêm sáp.\r\n\r\nCả hai cùng kêu lên khi thấy bạn đến gần. \"Ngàn lần xin lỗi, Cố Vấn Không Lông, nhưng đây là cuộc chiến của chúng tôi. Chúng tôi phải tự mình chiến đấu.\" Chúng gật đầu với nhau rồi kính cẩn nhưng dứt khoát hộ tống bạn rời khỏi cổng.", "status": "final", "note": ""}
 {"key": "events/root:209689/Name", "hash": "7a185affefb2", "vi": "Cuộc Đấu Tranh vì Đảo Pigmote", "status": "final", "note": ""}
 {"key": "events/root:209689/Teaser", "hash": "6a49276bab89", "vi": "Cổng thị trấn đóng kín...", "status": "final", "note": ""}

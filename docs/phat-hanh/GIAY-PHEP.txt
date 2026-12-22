@@ -1,0 +1,14 @@
+THÀNH PHẦN TRONG GÓI
+
+Nội dung gốc của Sunless Sea thuộc về Failbetter Games. Gói này chỉ chứa phần
+chữ tiếng Việt và phông chữ đã bổ sung dấu, không chứa phần mềm của trò chơi.
+
+Droid Serif (4 kiểu), Google. Giấy phép Apache 2.0:
+https://www.apache.org/licenses/LICENSE-2.0
+Đã sửa đổi: bổ sung chữ cái và dấu tiếng Việt.
+
+Trajan Pro Bold, Adobe. Phông đi kèm trò chơi, được bổ sung chữ tiếng Việt
+để hiện đúng trong trò chơi. Không tách ra dùng cho mục đích khác.
+
+Bản Việt hoá cần BepInEx 5 (LGPL-2.1), không kèm trong gói này:
+https://github.com/BepInEx/BepInEx

@@ -50,7 +50,7 @@
 {"key": "events/ChildBranches:147149/Name", "hash": "f208999be278", "vi": "Hỏi Thợ Cơ Khí cho ra lẽ xem có chuyện quái gì", "status": "final", "note": ""}
 {"key": "events/ChildBranches:147215/Description", "hash": "d12494a30b7b", "vi": "\"Chào anh bạn nhỏ. Xem ngươi có món gì ngon nào.\" Lưỡi dao phi lê sáng loáng. [Còn tùy vận may. Ông ta cần ít nhất hai nguyên liệu dùng được.]", "status": "final", "note": ""}
 {"key": "events/ChildBranches:147215/Name", "hash": "02735e336b68", "vi": "Giao một Mẻ Lưới Lạ để ông ta làm nên kiệt tác ẩm thực", "status": "final", "note": ""}
-{"key": "events/ChildBranches:147259/Description", "hash": "ba8c909ac279", "vi": "\"Tuyệt quá! Càng tươi càng tốt! Giữ nó lại một lát. Tôi đi lấy con dao thái lớn hơn.\" [Còn tùy vận may. Ông ta cần ít nhất hai nguyên liệu dùng được.]", "status": "final", "note": ""}
+{"key": "events/ChildBranches:147259/Description", "hash": "ba8c909ac279", "vi": "\"Tuyệt quá! Càng tươi càng tốt! Giữ nó lại một lát. Tôi đi lấy cái bàn bào lớn hơn.\" [Còn tùy vận may. Ông ta cần ít nhất hai nguyên liệu dùng được.]", "status": "final", "note": ""}
 {"key": "events/ChildBranches:147259/Name", "hash": "f8d11d12d366", "vi": "Giao một Mẫu Vật Sống để ông ta làm nên kiệt tác ẩm thực", "status": "final", "note": ""}
 {"key": "events/ChildBranches:147260/Description", "hash": "9dd1c631db21", "vi": "\"Thuyền trưởng mang Muối Câm về cho tôi chưa? Cả zzúp nữa? Tôi nóng lòng muốn xem có thể làm gì với chúng.\" Phía sau, chiếc Bình Chưng Cất Hầm Om cũng háo hức sôi sùng sục.", "status": "final", "note": "CHOI-CHU: tên món zzúp giữ chữ z theo lối viết lệch của Cõi Ngầm."}
 {"key": "events/ChildBranches:147260/Name", "hash": "20eb7b8035f5", "vi": "Ông ta ló đầu ra khỏi bếp", "status": "final", "note": ""}
@@ -74,7 +74,7 @@
 {"key": "events/ChildBranches:147496/Name", "hash": "bfb12917321e", "vi": "Bác sĩ trên tàu tìm đến", "status": "final", "note": ""}
 {"key": "events/ChildBranches:147497/Description", "hash": "b37d1257f7e9", "vi": "Giọng anh ta đờ đẫn. Ấn Chú đập nhịp, đỏ như than hồng trong màn u ám Cõi Ngầm. ", "status": "final", "note": ""}
 {"key": "events/ChildBranches:147497/Name", "hash": "91f5c355fb57", "vi": "\"Thuyền trưởng, cho tôi thưa đôi lời được không? Chuyện riêng thôi.\"", "status": "final", "note": ""}
-{"key": "events/ChildBranches:147498/Description", "hash": "c5c4383f1d6c", "vi": "Cũng là giải thoát - theo nghĩa nào đó - và cũng nên thơ, đẫm máu...", "status": "final", "note": ""}
+{"key": "events/ChildBranches:147498/Description", "hash": "c5c4383f1d6c", "vi": "Với anh ta, đó cũng là giải thoát - theo nghĩa nào đó - mà lại nên thơ, một thứ thơ đẫm máu...", "status": "final", "note": ""}
 {"key": "events/ChildBranches:147498/Name", "hash": "6cc7a212de90", "vi": "Đề nghị một phương án khác", "status": "final", "note": ""}
 {"key": "events/ChildBranches:147527/Description", "hash": "fb47805c3c84", "vi": "\"Thả tôi xuống Codex, nơi chẳng ai thắc mắc vì sao tôi im lặng. Hoặc Đế chế của những Bàn tay, nơi chẳng ai bận tâm.\"", "status": "final", "note": ""}
 {"key": "events/ChildBranches:147527/Name", "hash": "a261563a1f7a", "vi": "Hỏi anh ta muốn xuống tàu ở đâu", "status": "final", "note": ""}
@@ -136,7 +136,7 @@
 {"key": "events/DefaultEvent:149720/Teaser", "hash": "2f581d0e7c3d", "vi": "Còn trẻ đến thế mà cô ta biết nhiều đến lạ...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:149722/Description", "hash": "d2d76f10ac29", "vi": "Mới ăn được nửa món khai vị của đầu bếp, bạn đã gợi chuyện ấy. Cô ta chẳng nói chẳng rằng, đẩy đĩa ra, đứng dậy bỏ đi.", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:149722/Name", "hash": "fc4a642250ca", "vi": "Bữa ăn bỏ dở", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:149722/Teaser", "hash": "dff6f933a971", "vi": "Mới ăn được nửa món khai vị, bạn đã gợi chuyện ấy...", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:149722/Teaser", "hash": "dff6f933a971", "vi": "Mới ăn được nửa món khai vị của đầu bếp, bạn đã gợi chuyện ấy...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:152798/Description", "hash": "8f7ad7943977", "vi": "\"Đã ăn được thì tức là có thể bị ăn. Còn sống tức là phải ăn. Vậy bản chất của thứ không sống là phải <i>bị</i> ăn. Suy cho cùng, mọi thứ không sống đều có thể bị ăn - \"", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:152798/Name", "hash": "d092e510b092", "vi": "Triết lý ẩm thực", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:152798/Teaser", "hash": "4ce2a3acc56f", "vi": "\"Đã ăn được thì tức là có thể bị ăn...", "status": "final", "note": ""}
@@ -160,7 +160,7 @@
 {"key": "events/DefaultEvent:181078/Teaser", "hash": "7114f982a2f9", "vi": "Người Đất Sét gầm lên. Bạn chạy bổ về buồng Thợ Cơ Khí...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:181421/Description", "hash": "cf0d30a40eb4", "vi": "Đầu óc Thợ Cơ Khí dường như luôn giằng co giữa đam mê và xao lãng. Bạn không khỏi tự hỏi liệu tâm trí ông ta có đang ở nơi nào khác. Mà nghĩ lại, đôi tay ông ta quả thật khéo léo. Xong xuôi, ông ta thì thầm: \"Tiến hết tốc lực!\" rồi cười khúc khích mãi. Bạn hoàn toàn có thể đẩy ông ta khỏi giường. Dù sao, bạn cũng là thuyền trưởng. [Ngoài khơi sẽ còn những dịp hẹn hò vụng trộm, giúp giảm đáng kể Kinh Hãi. Nhưng nếu bạn có người tình ở cảng, người ấy có thể biết chuyện.]", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:181421/Name", "hash": "8ba1c8d8c9c2", "vi": "Không Mỏi", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:181421/Teaser", "hash": "95c4a03d8d8f", "vi": "Thợ Cơ Khí dường như luôn giằng co giữa đam mê và xao lãng...", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:181421/Teaser", "hash": "95c4a03d8d8f", "vi": "Đầu óc Thợ Cơ Khí dường như luôn giằng co giữa đam mê và xao lãng...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:181424/Description", "hash": "cd7b4555463c", "vi": "[Ra khơi sẽ còn dịp hẹn hò vụng trộm - nhưng chưa phải lúc này.]", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:181424/Name", "hash": "fd4a00a29ed8", "vi": "Sau này...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:181424/Teaser", "hash": "c8a3fb368fb2", "vi": "[Ra khơi sẽ còn dịp hẹn hò vụng trộm - nhưng chưa phải lúc này...", "status": "final", "note": ""}
@@ -172,7 +172,7 @@
 {"key": "events/DefaultEvent:181861/Teaser", "hash": "b91c9449a351", "vi": "\"Chà...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:181932/Description", "hash": "36c27043f231", "vi": "Ông ta hừ một tiếng thất vọng. \"Nó chỉ ngon thôi. Tôi cần thứ gì đó <i>phi thường</i>. Tôi cho rằng - đánh thành kem xốp, phết lên bánh quy hơi giòn, vắt thêm chút chanh - cũng tạm làm vừa lòng những người không mấy sành ăn.\" Thủy thủ đoàn thích thú hưởng thành quả từ nỗi thất vọng của ông ta.", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:181932/Name", "hash": "d6a456bd646e", "vi": "Tuyệt, nhưng chưa xuất sắc", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:181932/Teaser", "hash": "66eaa2d9c71a", "vi": "Ông ta làu bàu thất vọng...", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:181932/Teaser", "hash": "66eaa2d9c71a", "vi": "Ông ta hừ một tiếng thất vọng...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:181934/Description", "hash": "0ad21b307adb", "vi": "\"Tuyệt lắm!\" Ông ta lẩn vào bếp rồi khóa trái cửa. Ngày đêm, chiếc nồi chưng cất sôi sùng sục. Ánh đỏ từ ô cửa bếp hắt lên biển đen. Ông ta không mở cửa. Suốt một thời gian, tàu chỉ có bánh quy đi biển với nước đóng thùng.\r\n\r\nKhi bước ra, băng quấn đã vàng khói. \"Tôi thắng rồi! Món zzúp đã chống cự, nhưng tôi khuất phục được nó. Nấm mồng gà từ một xó ẩm sũng nào đó ngoài rìa London. Nước dùng ninh từ xương lợn. Một nhúm ớt bột cay nồng. Hành than khóc. Cánh hoa hồng lưu đày, mọc ở Địa Ngục. Và nước mắt! Của người bị treo cổ hoặc linh mục thất tình - tôi nghĩ thứ nào cũng được. Cách phối hợp nguyên liệu này có một không hai. Tôi nghĩ sẽ tận dụng được. Thuyền trưởng yêu quý, chúng ta đang mở lối đến những miền ẩm thực mới, nhưng Vua Đáy Biển chủ trì các Yến Tiệc Chết Đuối. Ngài đã quen với sự xa hoa. Chúng ta phải khiến Ngài kinh ngạc.\"\r\n\r\nĐêm đó, thủy thủ đoàn vui vẻ ăn cá hầm. Đầu Bếp Cá Quấn Băng rót thêm rượu cho bạn, rồi đến cuối bữa, ông ta rụt rè lại gần. \"Tôi e còn một lời thỉnh cầu nữa, thuyền trưởng. Tôi cần một thứ từ Trái Tim Khả Hãn. Một cuốn... sách dạy nấu ăn. Nếu chúng ta đi ngang qua đó...\" Ông ta bồn chồn vò những đầu băng, tránh ánh mắt bạn. Sao ông ta lại nói dối bạn? ", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:181934/Name", "hash": "14e351e1b01b", "vi": "Lương Thực", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:181934/Teaser", "hash": "1cd278688987", "vi": "\"Tuyệt lắm! - ", "status": "final", "note": ""}
@@ -245,9 +245,9 @@
 {"key": "events/DefaultEvent:187656/Description", "hash": "28551d4058e6", "vi": "\"Ở Cảng Carnelian, tôi là <i>kẻ không được hoan nghênh</i>,\" Kẻ Lưu Vong nói. \"Tôi từng quá thân cận với Tân Trình Tự và Cỗ Máy. Giờ tôi đã ăn năn, nhưng sẽ chẳng bao giờ được về nhà.\"\r\n\r\nCô ta ghé sát hơn. \"Khúc Ca Muối,\" cô ta thì thầm. \"Tôi nghe thấy trong gió. Lối sang Phương Đông. Con đường chân trời. Thuyền trưởng của tôi, thuyền trưởng sẽ đi về Phương Đông chứ? Có cho tôi đi cùng không?\"", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:187656/Name", "hash": "1a2d116e27f9", "vi": "Bữa tối gọn nhẹ", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:187656/Teaser", "hash": "77291c2aeb72", "vi": "\"Cảng Carnelian <i>không hoan nghênh</i> tôi,\" cô ta nói...", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:187752/Description", "hash": "25c1de1f9b24", "vi": "\"Thuyền trưởng hẳn đã thông thuộc bản đồ,\" cô ta dịu giọng. \"Đã bước vào nhà của mọi Thế Lực. Và thuyền trưởng cần mang theo một chân lý bốc cháy, sánh với cái Tên Bốc Cháy.", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:187752/Description", "hash": "25c1de1f9b24", "vi": "\"Thuyền trưởng phải thông thuộc bản đồ,\" cô ta dịu giọng. \"Phải bước vào nhà của mọi Thế Lực. Và thuyền trưởng cần mang theo một chân lý bốc cháy, sánh với cái Tên Bốc Cháy.", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:187752/Name", "hash": "c4df8a6327f4", "vi": "Qua cặp kính, chẳng hiểu sao bạn cảm thấy cô ta đã nhắm mắt", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:187752/Teaser", "hash": "591df8d21498", "vi": "\"Thuyền trưởng hẳn đã thông thuộc bản đồ,\" cô ta dịu giọng...", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:187752/Teaser", "hash": "591df8d21498", "vi": "\"Thuyền trưởng phải thông thuộc bản đồ,\" cô ta dịu giọng...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:187787/Description", "hash": "05663a33b561", "vi": "\"Phải.\"", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:187787/Name", "hash": "0db6bae2a426", "vi": "Cô ta đáp", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:187787/Teaser", "hash": "91d355fa0dcf", "vi": "\"Phải...", "status": "final", "note": ""}

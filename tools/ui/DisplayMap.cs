@@ -19,6 +19,9 @@ namespace VietHoa
 
         internal readonly Dictionary<string, Dictionary<string, string>> Literals =
             new Dictionary<string, Dictionary<string, string>>(StringComparer.Ordinal);
+        // Tên đổi lúc ghép câu hiển thị. Tên gốc vẫn dùng để tra cứu và so với bản lưu.
+        internal readonly Dictionary<string, string> Names = new Dictionary<string, string>(StringComparer.Ordinal);
+        internal readonly Dictionary<string, string> Places = new Dictionary<string, string>(StringComparer.Ordinal);
         private static readonly Regex MethodScope = new Regex(
             @"\A@il/(?:Sunless\.Game|Failbetter\.Core|Assembly-CSharp)/06(?!000000)[A-F0-9]{6}\z",
             RegexOptions.CultureInvariant);
@@ -86,6 +89,12 @@ namespace VietHoa
                     if (!Literals.TryGetValue(path, out literals))
                         Literals.Add(path, literals = new Dictionary<string, string>(StringComparer.Ordinal));
                     literals.Add(source, target);
+                    continue;
+                }
+                if (path == "@name" || path == "@place")
+                {
+                    if (fields.Length != 0) throw new InvalidDataException("Tên hiển thị không nhận tham số.");
+                    (path == "@name" ? Names : Places).Add(source, target);
                     continue;
                 }
                 if (fields.Length == 0)

@@ -7,7 +7,7 @@
 {"key": "events/DefaultEvent:203313/Teaser", "hash": "02b7e70ceb8a", "vi": "Sau lễ hiến tế, cổ thuyền trưởng bị chém lìa gọn ghẽ...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:203314/Description", "hash": "391a47d414c2", "vi": "Tiếng chuông rung chuyển màn đêm, át tiếng Tư Tế gào thét giận dữ. Bạn đã thấy thứ chờ trong Nhà Nguyện - một bù nhìn không da, không mắt, xương nâu lộ ra, thân thể rách tươm chỉ còn gân thịt bầy nhầy; nó vẫn siết chặt thanh kiếm khi lê bước tới, ấn tự trên sọ bốc cháy. Bạn sẽ không hóa thành thứ đó.", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:203314/Name", "hash": "a212e1c2bb17", "vi": "Thoát vào bóng tối", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:203314/Teaser", "hash": "93ec4c6147ad", "vi": "Tiếng chuông rung chuyển màn đêm, át tiếng Tư Tế gào giận dữ...", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:203314/Teaser", "hash": "93ec4c6147ad", "vi": "Tiếng chuông rung chuyển màn đêm, át tiếng Tư Tế gào thét giận dữ...", "status": "final", "note": ""}
 {"key": "events/root:203312/Description", "hash": "5035bd1d4a35", "vi": "Vị Tư Tế dẫn bạn tới bàn thờ. Hõm dâng lễ ở mép bàn - nếu bạn quỳ xuống, cổ bạn sẽ lọt vừa khít vào đó.\r\n\r\nCó người đứng ở cuối Nhà Nguyện. Rèm khẽ lay động. Thanh kiếm lấp lánh. Bạn không thấy mặt người ấy.", "status": "final", "note": ""}
 {"key": "events/root:203312/Name", "hash": "f77199a2164c", "vi": "Lời mời chém đầu", "status": "final", "note": ""}
 {"key": "events/root:203312/Teaser", "hash": "dff52956d99b", "vi": "Vị Tư Tế dẫn bạn tới bàn thờ...", "status": "final", "note": ""}

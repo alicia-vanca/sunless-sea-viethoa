@@ -21,3 +21,6 @@ fonts/*.otf
 
 # Hiện toàn bộ kết quả build trong Git.
 !build/**
+
+# Gói phát hành
+dist/

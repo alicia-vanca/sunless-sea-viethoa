@@ -30,7 +30,7 @@
 {"key": "events/DefaultEvent:166938/Teaser", "hash": "e7f09a02c1ab", "vi": "Ánh sáng xanh buồn bã dường như ngăn được Nhện Sầu vài phút...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:167007/Description", "hash": "cbbe2ca193b7", "vi": "Vùng Rìa chẳng phải nơi để khám phá nếu không có chút ánh sáng nào. Vô số Nhện Sầu vây quanh bạn; chúng chẳng giữ khoảng cách mà chỉ thưởng thức buổi diễn miễn phí.\r\n\r\nChẳng mấy chốc, bạn hiểu ra đây là chuyến đi vô ích. Bạn chẳng phải kẻ ngốc, ít nhất là hôm nay, nên quay về cảng tay trắng, run lẩy bẩy nhưng ít ra vẫn lành lặn.", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:167007/Name", "hash": "7923cfc188cd", "vi": "Lần mò trong bóng tối", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:167007/Teaser", "hash": "37e9292c343d", "vi": "Vùng Rìa đâu phải nơi để khám phá nếu không có ánh sáng...", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:167007/Teaser", "hash": "37e9292c343d", "vi": "Vùng Rìa chẳng phải nơi để khám phá nếu không có chút ánh sáng nào...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:167066/Description", "hash": "3f5b090f5bf5", "vi": "Cứ việc mà căm ghét!", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:167066/Name", "hash": "f617e40f3c93", "vi": "Gừ! Hừ! Hừ!", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:167066/Teaser", "hash": "a02b097022c4", "vi": "Cứ việc mà căm ghét! - ", "status": "final", "note": ""}
@@ -63,7 +63,7 @@
 {"key": "events/SuccessEvent:166943/Teaser", "hash": "9895bd0e3b61", "vi": "Lục tìm khắp hang hốc, bạn gom đủ tơ lụa để chất đầy một thùng...", "status": "final", "note": ""}
 {"key": "events/SuccessEvent:166984/Description", "hash": "d0767913dc82", "vi": "Trong vài phút quý giá, ánh nến dường như ngăn được Nhện Sầu. Khoảnh khắc ánh nến chập chờn, ảo tưởng ấy tan biến. Chúng đâu chờ trời tối, chỉ đợi tín hiệu thôi. May thay, bạn vẫn vừa... vừa... đủ gần tàu để mở đường thoát mà không hề hấn gì, ngoài vài ký ức ám ảnh về răng, lông và nọc độc sẽ tái hiện trong biết bao cơn ác mộng sau này.", "status": "final", "note": ""}
 {"key": "events/SuccessEvent:166984/Name", "hash": "9999f18133af", "vi": "Cơn cuồng nộ của Nhện Sầu", "status": "final", "note": ""}
-{"key": "events/SuccessEvent:166984/Teaser", "hash": "f68492761830", "vi": "Ánh nến dường như ngăn được Nhện Sầu vài phút...", "status": "final", "note": ""}
+{"key": "events/SuccessEvent:166984/Teaser", "hash": "f68492761830", "vi": "Trong vài phút quý giá, ánh nến dường như ngăn được Nhện Sầu...", "status": "final", "note": ""}
 {"key": "events/SuccessEvent:167210/Description", "hash": "8052e62c0e00", "vi": "Ở sâu trong bóng tối, cạnh một cây cầu bằng tơ nhện, một nhóm nhỏ Thợ Dệt thu gom tơ từ những mạng nhện bị các chủ nhân độc địa bỏ hoang. Dường như việc mù lòa chẳng ảnh hưởng đến sự chính xác lặng lẽ trong công việc; họ vẫn làm theo nhịp gõ của thứ gì đó chỉ mình họ nghe thấy. Khi rời đi, họ mang theo toàn bộ tơ thu hoạch, chỉ để lại vài mảnh vụn vô dụng.", "status": "final", "note": ""}
 {"key": "events/SuccessEvent:167210/Name", "hash": "72372f60de4e", "vi": "Một toán Thợ Dệt", "status": "final", "note": ""}
 {"key": "events/SuccessEvent:167210/Teaser", "hash": "06e22354ad22", "vi": "Trong bóng tối, Thợ Dệt thu gom tơ từ mạng nhện bị bỏ hoang...", "status": "final", "note": ""}

@@ -21,7 +21,7 @@
 {"key": "events/ChildBranches:187416/Description", "hash": "cc2781984315", "vi": "Cô ta nên biết sự thật.", "status": "final", "note": ""}
 {"key": "events/ChildBranches:187416/Name", "hash": "f0596670fb1e", "vi": "Kể cho cô ta nghe về lần gặp cha cô ta", "status": "final", "note": ""}
 {"key": "events/ChildBranches:187417/Description", "hash": "94fea0ec2ca6", "vi": "Thử thuyết phục cô ta từ bỏ ý nghĩ Ngài Sắt là cha mình. Cô ta vẫn tin chắc như đinh đóng cột. [Nếu chuyện không êm, bạn sẽ mất cô ta.]", "status": "final", "note": ""}
-{"key": "events/ChildBranches:187417/Name", "hash": "9fe93eeb0956", "vi": "Gặng hỏi thêm về lần gặp cha cô ta", "status": "final", "note": ""}
+{"key": "events/ChildBranches:187417/Name", "hash": "9fe93eeb0956", "vi": "Gặng hỏi cô ta về chuyện gặp cha", "status": "final", "note": ""}
 {"key": "events/ChildBranches:190855/Description", "hash": "0ed838b5d7e9", "vi": "Đặt lại rồi!", "status": "final", "note": ""}
 {"key": "events/ChildBranches:190855/Name", "hash": "c8c9de10e53b", "vi": "Đặt lại Người Thừa Kế Cladery", "status": "final", "note": ""}
 {"key": "events/ChildBranches:190912/Description", "hash": "98f0825f60c8", "vi": "\"Người tù này một lòng muốn báo thù. Tôi có thể khiến người ấy thôi muốn thế.\" [Bạn có thể mất một tù nhân và có thể được một kỷ vật.]", "status": "final", "note": ""}
@@ -144,7 +144,7 @@
 {"key": "events/RareDefaultEvent:287249/Teaser", "hash": "b22904ddef8b", "vi": "Bạn vừa bước vào, tiếng sáo nhại điệu hò thủy thủ bỗng im bặt...", "status": "final", "note": ""}
 {"key": "events/RareSuccessEvent:254204/Description", "hash": "15290f923360", "vi": "Người Thừa Kế Cladery bước ra khỏi phòng mổ, tay cầm một dái tai. Người tù vừa đi vừa huýt sáo về buồng giam.\r\n\r\n\"Từ thuở bé đến giờ, chẳng ngày nào người tù ấy không nghĩ đến chuyện giết một kẻ nọ,\" Người Thừa Kế nói. \"Giờ thì khỏi phải bận lòng nữa.\"", "status": "final", "note": ""}
 {"key": "events/RareSuccessEvent:254204/Name", "hash": "10463f59397f", "vi": "Đỡ hơn nhiều", "status": "final", "note": ""}
-{"key": "events/RareSuccessEvent:254204/Teaser", "hash": "cb25cb76b34d", "vi": "Người Thừa Kế Cladery ra khỏi phòng mổ, tay cầm một dái tai...", "status": "final", "note": ""}
+{"key": "events/RareSuccessEvent:254204/Teaser", "hash": "cb25cb76b34d", "vi": "Người Thừa Kế Cladery bước ra khỏi phòng mổ, tay cầm một dái tai...", "status": "final", "note": ""}
 {"key": "events/SuccessEvent:245649/Description", "hash": "a0016fa2a014", "vi": "Cô ta không cho bạn xem mình làm gì với những thứ trong rương. Xong việc, mặt cô ta sa sầm, miệng lầu bầu bóng gió. Người đời thật ngu ngốc. Chẳng ai dám nhìn thẳng vào chỗ bệnh của mình. Giấu mình một điều bí mật đâu có làm điều ấy tan biến. Vờ như cơn giận không hề có đâu phải là nhẫn nại. \r\n\r\nChẳng rõ cô ta vừa mổ thứ gì, chỉ biết có giữ lại một món kỷ vật, chẳng chịu cho ai xem. Cô ta lấy bông bọc kỹ, cất vào chiếc hộp sơn mài nhỏ còn lại sau vụ bán trà.", "status": "final", "note": ""}
 {"key": "events/SuccessEvent:245649/Name", "hash": "099de50e3f15", "vi": "Rương được đưa đến phòng mổ", "status": "final", "note": ""}
 {"key": "events/SuccessEvent:245649/Teaser", "hash": "d76f6eb042a5", "vi": "Cô ta không cho bạn xem mình làm gì với những thứ trong rương...", "status": "final", "note": ""}
@@ -198,7 +198,7 @@
 {"key": "events/root:254437/Teaser", "hash": "097cbb958054", "vi": "TAY PHÁO: Thú vị thật, phải không?", "status": "final", "note": ""}
 {"key": "events/root:254439/Description", "hash": "fac7c614c40e", "vi": "NỮ PHIÊU LƯU: Tôi không hiểu làm sao cô chịu nổi cảnh ở dưới nước.\r\nKẺ LƯU VONG: Rốt cuộc thì chẳng mấy chuyện là không chịu nổi. \r\nNỮ PHIÊU LƯU: Đừng giở cái giọng khắc kỷ ấy với tôi!\r\nKẺ LƯU VONG: Vì sao? Có gì bất ổn ư? Trông cô không được thư thái cho lắm. \r\nNỮ PHIÊU LƯU: Không ánh sáng. Không gió. Ngoài tiếng rên của cái... quan tài thép này ra, chẳng còn nghe thấy gì!  \r\nKẺ LƯU VONG: À. Rồi sao nữa?\r\nNỮ PHIÊU LƯU: Ối, cầu thần Muối bắt cô đi cho rồi!", "status": "final", "note": ""}
 {"key": "events/root:254439/Name", "hash": "389359093b81", "vi": "Chuyện lọt tai trên biển: Kiên nhẫn cạn dần ", "status": "final", "note": ""}
-{"key": "events/root:254439/Teaser", "hash": "391413901c25", "vi": "NỮ PHIÊU LƯU: Tôi không hiểu sao cô chịu nổi cảnh ở dưới nước...", "status": "final", "note": ""}
+{"key": "events/root:254439/Teaser", "hash": "391413901c25", "vi": "NỮ PHIÊU LƯU: Tôi không hiểu làm sao cô chịu nổi cảnh ở dưới nước...", "status": "final", "note": ""}
 {"key": "events/root:254444/Description", "hash": "50148888ff75", "vi": "NHÀ VẬN ĐỘNG: Cô ổn chứ? Trông cô xanh quá.\r\nKẺ LƯU VONG: Thưa bác sĩ, bà bảo cơ thể thích nghi được với hầu hết mọi hoàn cảnh, miễn là có 'đủ động lực'. Cơ thể tôi có vẻ chẳng mặn mà gì.\r\nNHÀ VẬN ĐỘNG: À! Cô cứ nghĩ xem, chúng ta đang lặn xuống sâu đến rợn người trong một cái hộp kim loại còn đang thử nghiệm, máy thủy lực chẳng lấy gì làm chắc chắn, dưỡng khí lại có hạn. Tôi thấy thế cũng đủ động lực lắm rồi.\r\nKẺ LƯU VONG: Vâng, cũng đỡ rồi đấy.", "status": "final", "note": ""}
 {"key": "events/root:254444/Name", "hash": "cd96de49a358", "vi": "Chuyện lọt tai trên biển: Điều chỉnh cần thiết ", "status": "final", "note": ""}
 {"key": "events/root:254444/Teaser", "hash": "328be4f79bbc", "vi": "NHÀ VẬN ĐỘNG: Cô ổn chứ?", "status": "final", "note": ""}

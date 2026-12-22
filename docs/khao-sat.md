@@ -66,8 +66,10 @@ Trường chữ chính: `Name`, `Description`, `Teaser` (events);
 
 ## 4. Teaser
 
-`AvailableStorylet` hiển thị `theEvent.TeaserMax(70)`: dùng trường `Teaser` có sẵn, cắt còn 70 ký tự.
-Dịch thẳng trường `Teaser`. (`TeaserMax` nằm trong `Failbetter.Core.dll`, chưa đọc code.)
+`AvailableStorylet` hiển thị `theEvent.TeaserMax(70)`. Quan sát trong game bản 3.0.0.31: dòng này lấy từ đầu
+`Description`, dừng ở dấu chấm đầu tiên hoặc ở 70 ký tự rồi thêm `...`; trường `Teaser` không hiện ở đây.
+Vì vậy `Description` không nên mở đầu bằng chữ viết tắt có dấu chấm: câu mở "M. Demeaux…" chỉ còn "M...".
+Trường `Teaser` vẫn được dịch cho khớp. (`TeaserMax` nằm trong `Failbetter.Core.dll`, chưa đọc code.)
 
 ## 5. Font
 

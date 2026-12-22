@@ -26,7 +26,7 @@
 {"key": "events/ChildBranches:128738/Name", "hash": "3626b9a3c087", "vi": "Cố lờ tiếng hát đi", "status": "final", "note": ""}
 {"key": "events/ChildBranches:128741/Description", "hash": "919a7328360b", "vi": "Đồ hèn! Quân khốn nạn! M__ kiếp cả lũ! [Nếu thất bại ở đây, bạn sẽ thua cuộc.]", "status": "final", "note": ""}
 {"key": "events/ChildBranches:128741/Name", "hash": "381bd3cbbf25", "vi": "Hạ hết bọn chúng!", "status": "final", "note": ""}
-{"key": "events/ChildBranches:128743/Description", "hash": "5fbf4041cb59", "vi": "Muốn sống mà trở về nhà, họ chỉ còn trông cậy vào bạn. Hãy làm cho họ hiểu. [Tiện thể xin nhắc, thất bại ở đây cũng sẽ kết thúc trò chơi.]", "status": "final", "note": ""}
+{"key": "events/ChildBranches:128743/Description", "hash": "5fbf4041cb59", "vi": "Muốn sống mà trở về nhà, họ chỉ còn trông cậy vào bạn. Hãy làm cho họ hiểu. [Tiện thể xin nhắc, thất bại ở đây cũng sẽ kết thúc hành trình.]", "status": "final", "note": ""}
 {"key": "events/ChildBranches:128743/Name", "hash": "c5efb55ac3f2", "vi": "Cố thuyết phục họ về phe mình", "status": "final", "note": ""}
 {"key": "events/ChildBranches:129133/ButtonText", "hash": "638648aabcf2", "vi": "NHANH LÊN", "status": "final", "note": ""}
 {"key": "events/ChildBranches:129133/Description", "hash": "e5a163884ce8", "vi": "Làm những gì có thể -", "status": "final", "note": ""}
@@ -72,7 +72,7 @@
 {"key": "events/ChildBranches:183208/Name", "hash": "3be60df0bdf9", "vi": "Bắn nó qua cửa khoang", "status": "final", "note": ""}
 {"key": "events/ChildBranches:183222/Description", "hash": "c4543711f5e1", "vi": "Bạn không thể bỏ họ lại lần nữa.", "status": "final", "note": ""}
 {"key": "events/ChildBranches:183222/Name", "hash": "8aa4f37fd4bd", "vi": "Về với họ", "status": "final", "note": ""}
-{"key": "events/ChildBranches:183223/Description", "hash": "13e94b5d3135", "vi": "Bỏ họ lại. Bạn sẽ chẳng chết chìm theo họ đâu.", "status": "final", "note": ""}
+{"key": "events/ChildBranches:183223/Description", "hash": "13e94b5d3135", "vi": "Bỏ họ lại. Nấm mồ nước ấy là của họ, không phải của bạn.", "status": "final", "note": ""}
 {"key": "events/ChildBranches:183223/Name", "hash": "1fd2d09755e6", "vi": "Tiếp than cho động cơ", "status": "final", "note": ""}
 {"key": "events/ChildBranches:183224/Description", "hash": "84b5e54d6852", "vi": "Ở độ sâu này, không thể mềm lòng.", "status": "final", "note": ""}
 {"key": "events/ChildBranches:183224/Name", "hash": "62ea87a17223", "vi": "Phải trị một kẻ để răn đe", "status": "final", "note": ""}
@@ -108,7 +108,7 @@
 {"key": "events/DefaultEvent:150646/Name", "hash": "75ba5569772d", "vi": "Bạn tưởng tượng ra à?", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:150646/Teaser", "hash": "c8b8ff9a43f1", "vi": "Biển lặng...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:150649/Description", "hash": "ea069d46e267", "vi": "Không khí rời phổi bạn với một vẻ trang nghiêm, tựa người ta rời nhà lần cuối, thong thả khóa từng cánh cửa một. Một lúc lâu, đau đớn vô cùng. Rồi chẳng còn đau chút nào nữa.", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:150649/Name", "hash": "00419cf9e49f", "vi": "Dưới Sóng", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:150649/Name", "hash": "00419cf9e49f", "vi": "Dưới sóng", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:150649/Teaser", "hash": "7c0609488ec5", "vi": "Không khí rời phổi bạn với một vẻ trang nghiêm...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:150650/Description", "hash": "4f32ac276993", "vi": "Vô ích. Ý nghĩ dâng trào như sóng biển. Miệng đầy muối. Tít đằng xa có ai đang vùng vẫy. Có lẽ là bạn. Vẫy tay đi. Chào từ biệt đi. Suỵt.", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:150650/Name", "hash": "97d45198f3cf", "vi": "Khó quá, khó quá", "status": "final", "note": ""}
@@ -127,7 +127,7 @@
 {"key": "events/DefaultEvent:150658/Teaser", "hash": "87de34ea1846", "vi": "Dù ở dưới đó là gì, tốt hơn hết đừng biết...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:150660/Description", "hash": "954ec9c07406", "vi": "Không thấy bóng dáng con thú đâu. \"Lưới trống, khoang trống, nhà trống,\" người gác nói. Bạn trừng mắt nhìn anh ta, nhưng đã muộn.", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:150660/Name", "hash": "5f3c4510b522", "vi": "Lưới trống", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:150660/Teaser", "hash": "066c898317d3", "vi": "Không thấy con thú đâu...", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:150660/Teaser", "hash": "066c898317d3", "vi": "Không thấy bóng dáng con thú đâu...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:150664/Description", "hash": "c9afe5c0d466", "vi": "Bài ca của Người Đuối làm cánh tay mỏi nhừ, tinh thần rã rời. Hít vào một hơi, bạn ngửi thấy bùn đáy biển. Có ai đó rơi xuống biển! Những cái đầu bóng mượt tụ lại quanh thân hình đang quẫy đạp, rồi tất cả biến mất.", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:150664/Name", "hash": "bb3371f361ec", "vi": "Giấc mơ báo tử", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:150664/Teaser", "hash": "70d9cc1d2ff2", "vi": "Bài ca của Người Đuối làm cánh tay mỏi nhừ, tinh thần rã rời...", "status": "final", "note": ""}
@@ -212,9 +212,9 @@
 {"key": "events/DefaultEvent:239182/Description", "hash": "8277da9afc30", "vi": "Đàn cá đói mặc kệ ngư lôi. Những vụ nổ xé toạc hàng ngũ ngay ngắn của chúng, nhưng cá răng khác lập tức bơi vào lấp chỗ trống. Hết lần này đến lần khác, tàu ngầm bị chúng tàn phá khi lũ cá tự lao vào thân tàu, điên cuồng đào xuyên lớp kim loại. Trước mắt bạn, một con cá vảy ngọc phá vỡ ô cửa sổ và cắm phập vào cổ một thủy thủ.\r\n\r\nBạn cuống cuồng rút lui. Khi tàu ngầm tập tễnh bỏ đi, triều răng mất hứng, không đuổi theo nữa. Lúc đặt thi thể thủy thủ lên bàn, bạn vẫn thấy hình thù con cá răng đang quẫy dưới da anh ta.", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:239182/Name", "hash": "7ecec7593b41", "vi": "Mồi cho cả đàn", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:239182/Teaser", "hash": "ad716751f720", "vi": "Đàn cá đói mặc kệ ngư lôi của bạn...", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:239186/Description", "hash": "dd45e59661f1", "vi": "Sức ép siết chặt, thủy thủ đoàn cuống cuồng làm việc. Con tàu chồm lên ở một góc dốc dựng đứng. Khi lên vùng nước nông, vòng siết của đại dương dần buông lỏng. Thân tàu thôi rên kẽo kẹt. Qua những con sóng dập dềnh, các vì sao giả hiện ra. Thủy thủ dần thở dễ dàng trở lại. Chẳng ai nhắc đến cơn hoảng loạn vừa bóp nghẹt bạn.", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:239186/Description", "hash": "dd45e59661f1", "vi": "Nỗi căng thẳng lây khắp tàu, thủy thủ đoàn cuống cuồng làm việc. Con tàu chồm lên ở một góc dốc dựng đứng. Khi lên vùng nước nông, vòng siết của đại dương dần buông lỏng. Thân tàu thôi rên kẽo kẹt. Qua những con sóng dập dềnh, các vì sao giả hiện ra. Thủy thủ dần thở dễ dàng trở lại. Chẳng ai nhắc đến cơn hoảng loạn vừa bóp nghẹt bạn.", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:239186/Name", "hash": "fb05db4f27f9", "vi": "Nhanh, nhưng mất thể diện", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:239186/Teaser", "hash": "afd13c0bdace", "vi": "Sức ép siết chặt, thủy thủ đoàn cuống cuồng làm việc...", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:239186/Teaser", "hash": "afd13c0bdace", "vi": "Nỗi căng thẳng lây khắp tàu, thủy thủ đoàn cuống cuồng làm việc...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:239187/Description", "hash": "3904fdb699b4", "vi": "Bạn tập hợp thủy thủ đoàn để xoa dịu nỗi sợ. Nhưng khi ca ngợi sự an toàn của tàu ngầm và lòng can trường của thủy thủ đoàn, bạn nghe tiếng gào của một nữ pháo thủ mất trí vang khắp tàu.\r\n\r\n\"Chúng ta là kẻ xâm nhập! Ở đây chẳng có gì ngoài khổ đau, đoạn kết, và lời nguyền của Quý Bà Áo Đen!\"\r\n\r\nBạn lao đến chỗ cô ta, vừa kịp ngăn cô cho nổ kho đạn. Tiếng khóc của cô vọng dọc hành lang khi người ta lôi cô vào ngục giam.", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:239187/Name", "hash": "acd754959765", "vi": "Không nghe lọt lời khuyên", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:239187/Teaser", "hash": "086ee5db05ec", "vi": "Bạn tập hợp thủy thủ đoàn để xoa dịu nỗi sợ...", "status": "final", "note": ""}
@@ -328,7 +328,7 @@
 {"key": "events/root:150647/Teaser", "hash": "50aa4f93c8fb", "vi": "Ông ta lên boong trong bộ lễ phục dự tiệc tối...", "status": "final", "note": ""}
 {"key": "events/root:150648/Description", "hash": "e87ce9010069", "vi": "Giờ đây, Người Đuối bơi theo tàu. Khúc hát của họ mang vị muối, trăm sắc của bóng tối, vòng ôm âu yếm của dòng nước xoáy. Về nhà đi, họ bảo. Về nhà với chúng tôi.", "status": "final", "note": ""}
 {"key": "events/root:150648/Name", "hash": "c0942443a84d", "vi": "Lời chào đón của Người Đuối", "status": "final", "note": ""}
-{"key": "events/root:150648/Teaser", "hash": "ed6451ec19fa", "vi": "Người Đuối giờ bơi cùng tàu...", "status": "final", "note": ""}
+{"key": "events/root:150648/Teaser", "hash": "ed6451ec19fa", "vi": "Giờ đây, Người Đuối bơi theo tàu...", "status": "final", "note": ""}
 {"key": "events/root:150653/Description", "hash": "98f8227ddce0", "vi": "Người gác hoảng hốt rít lên! Đèn glim ở mũi tàu chập chờn, tóe lửa điện, xì xèo tỏa ánh xanh. Ngay trước mắt bạn, sắc xanh nhạt dần. Điềm chẳng lành.", "status": "final", "note": ""}
 {"key": "events/root:150653/Name", "hash": "ad9440d677eb", "vi": "Lửa xanh", "status": "final", "note": ""}
 {"key": "events/root:150653/Teaser", "hash": "0d6839445f53", "vi": "Người gác hoảng hốt rít lên! - ", "status": "final", "note": ""}

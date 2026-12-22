@@ -70,7 +70,7 @@
 {"key": "events/DefaultEvent:158885/Teaser", "hash": "3bf956852247", "vi": "Con Blemmigan nhảy chân sáo lên sườn đá bọt, vừa đi vừa hát...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:182325/Description", "hash": "2a7c0760f1ef", "vi": "Những nếp gấp nơi lòng bàn tay bạn phủ xám tro. Thủy thủ đoàn ho khù khụ không ngớt. Bạn chẳng tìm thấy gì ngoài những thửa ruộng hoang tàn và kệ hàng trống trơn.", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:182325/Name", "hash": "4536aeaf7d3d", "vi": "Trống rỗng", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:182325/Teaser", "hash": "358434786d50", "vi": "Lòng bàn tay phủ xám tro...", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:182325/Teaser", "hash": "358434786d50", "vi": "Những nếp gấp nơi lòng bàn tay bạn phủ xám tro...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:187794/Description", "hash": "a0292fe694e9", "vi": "Bạn làm ám hiệu với kẻ trùm mũ. Kẻ đó rít lên câu đáp như bạn đã đoán. Bạn trao chiếc thùng, nhận lại một tấm phiếu có dấu đạo chích... [Bạn sẽ nhận khoản thù lao đã hứa ở London.]", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:187794/Name", "hash": "b98310b7be39", "vi": "Một cuộc trao đổi vội vàng", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:187794/Teaser", "hash": "1aa8662f6381", "vi": "Bạn làm ám hiệu với kẻ trùm mũ...", "status": "final", "note": ""}
@@ -96,4 +96,4 @@
 {"key": "events/root:138473/Teaser", "hash": "135dfb30c41b", "vi": "Ánh đèn u ám tỏa sắc xanh lục bên mép cầu tàu...", "status": "final", "note": ""}
 {"key": "events/root:138512/Description", "hash": "0fea224bca3f", "vi": "Một ánh sáng dần bừng lên ở phía tây nam xa xôi. Ban đầu trông nó như một đống lửa ở tít xa, nhưng chẳng mấy chốc đã sáng hơn, rực rỡ hơn. Cảnh tượng hệt như bình minh. Vài thủy thủ quỳ sụp xuống; những người khác núp sau vật chắn hoặc che mắt. Một người hét lên: \"Cỗ Máy Bình Minh đang thức tỉnh!\"", "status": "final", "note": ""}
 {"key": "events/root:138512/Name", "hash": "ebf4ff41cad9", "vi": "Vết rạn cực quang", "status": "final", "note": ""}
-{"key": "events/root:138512/Teaser", "hash": "77ce22c7642f", "vi": "Ánh sáng dần bừng lên ở phía tây nam xa xôi...", "status": "final", "note": ""}
+{"key": "events/root:138512/Teaser", "hash": "77ce22c7642f", "vi": "Một ánh sáng dần bừng lên ở phía tây nam xa xôi...", "status": "final", "note": ""}

@@ -20,9 +20,9 @@
 {"key": "events/ChildBranches:183830/Name", "hash": "708b306763ef", "vi": "Nói chuyện với Nữ Thám Tử", "status": "final", "note": ""}
 {"key": "events/ChildBranches:183831/Description", "hash": "ef620fd8853f", "vi": "Đây là truyền thống lâu đời ở Nook. Dân chúng rất phản đối việc để Kẻ Xâm Nhập xem, nhưng với bạn thì họ phá lệ. Các đấu sĩ vật lộn trong im lặng, cuộn vào nhau như cá sấu.", "status": "final", "note": ""}
 {"key": "events/ChildBranches:183831/Name", "hash": "fc6f35435ad9", "vi": "Xem một trận đấu", "status": "final", "note": ""}
-{"key": "events/ChildBranches:184085/Description", "hash": "dff936339eca", "vi": "Nuốt nốt rong phổi rồi bước vào khoang khóa khí.", "status": "final", "note": ""}
+{"key": "events/ChildBranches:184085/Description", "hash": "dff936339eca", "vi": "Bạn cố nuốt cho hết chỗ rong phổi cuối cùng, rồi bước vào khoang khóa khí.", "status": "final", "note": ""}
 {"key": "events/ChildBranches:184085/Name", "hash": "366bcbc9c1ae", "vi": "Thăm Nook", "status": "final", "note": ""}
-{"key": "events/ChildBranches:184086/Description", "hash": "dff936339eca", "vi": "Nuốt nốt rong phổi rồi bước vào khoang khóa khí.", "status": "final", "note": ""}
+{"key": "events/ChildBranches:184086/Description", "hash": "dff936339eca", "vi": "Bạn cố nuốt cho hết chỗ rong phổi cuối cùng, rồi bước vào khoang khóa khí.", "status": "final", "note": ""}
 {"key": "events/ChildBranches:184086/Name", "hash": "366bcbc9c1ae", "vi": "Thăm Nook", "status": "final", "note": ""}
 {"key": "events/ChildBranches:184096/Description", "hash": "9112b61c46fb", "vi": "Tiếng máy đào vang khắp nơi. Chỗ khác đỡ khó chịu hơn.", "status": "final", "note": ""}
 {"key": "events/ChildBranches:184096/Name", "hash": "d5c6061d8cc1", "vi": "Trở lại Hốc Răng", "status": "final", "note": ""}
@@ -64,7 +64,7 @@
 {"key": "events/ChildBranches:186087/Description", "hash": "10926ad653da", "vi": "Ướt sũng, nhưng còn nguyên.", "status": "final", "note": ""}
 {"key": "events/ChildBranches:186087/Name", "hash": "bb6048710481", "vi": "Một thùng gỗ nặng", "status": "final", "note": ""}
 {"key": "events/ChildBranches:186088/Description", "hash": "c18829adc369", "vi": "Hầu hết các trang đều không đọc được. Nhưng mặt trong bìa da vẫn còn thứ gì đó.", "status": "final", "note": ""}
-{"key": "events/ChildBranches:186088/Name", "hash": "552a204f6236", "vi": "Nhật Ký Ngấm Nước", "status": "final", "note": ""}
+{"key": "events/ChildBranches:186088/Name", "hash": "552a204f6236", "vi": "Nhật ký ngấm nước", "status": "final", "note": ""}
 {"key": "events/ChildBranches:186089/Description", "hash": "8d83fc78066e", "vi": "Chiếc bao gần mục nát hết. Dưới đáy có chỗ phồng lên, trông khá hứa hẹn.", "status": "final", "note": ""}
 {"key": "events/ChildBranches:186089/Name", "hash": "93618e02ac76", "vi": "Một bao gai dầu", "status": "final", "note": ""}
 {"key": "events/ChildBranches:186090/Description", "hash": "ae8f84493811", "vi": "Chiếc rương rỉ sét đến mức đục bỏ kim loại còn dễ hơn mở khóa. Bên trong có thể là gì?", "status": "final", "note": ""}
@@ -85,7 +85,7 @@
 {"key": "events/ChildBranches:187474/Name", "hash": "18dc5d7bab50", "vi": "LOCK Thăm Nook", "status": "final", "note": ""}
 {"key": "events/ChildBranches:187475/Description", "hash": "76eecf180622", "vi": "Nuốt nốt rong phổi rồi bước vào khoang khóa khí. Người bán rong phổi bế đứa trẻ Nook đang ngủ trên tay.", "status": "final", "note": ""}
 {"key": "events/ChildBranches:187475/Name", "hash": "366bcbc9c1ae", "vi": "Thăm Nook", "status": "final", "note": ""}
-{"key": "events/ChildBranches:187476/Description", "hash": "dff936339eca", "vi": "Nuốt nốt rong phổi rồi bước vào khoang khóa khí.", "status": "final", "note": ""}
+{"key": "events/ChildBranches:187476/Description", "hash": "dff936339eca", "vi": "Bạn cố nuốt cho hết chỗ rong phổi cuối cùng, rồi bước vào khoang khóa khí.", "status": "final", "note": ""}
 {"key": "events/ChildBranches:187476/Name", "hash": "366bcbc9c1ae", "vi": "Thăm Nook", "status": "final", "note": ""}
 {"key": "events/ChildBranches:187491/Description", "hash": "206150348528", "vi": "Khoang khóa khí mở ra, một người Nook hốt hoảng xông vào. Ông ta hét qua vai bạn: \"Con ơi! Con có trong đó không? Đừng đùa thế chứ.\"", "status": "final", "note": ""}
 {"key": "events/ChildBranches:187491/Name", "hash": "98dc73f8b334", "vi": "LOCK Có tiếng gõ trên vỏ tàu", "status": "final", "note": ""}
@@ -190,14 +190,14 @@
 {"key": "events/DefaultEvent:243605/Name", "hash": "2f511d4f04d1", "vi": "Đến Anthe", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:243606/Name", "hash": "e418359e8f51", "vi": "Rời xa Anthe", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:243608/Description", "hash": "7c238ecf050e", "vi": "Than cốc! Khoa Giãn Nở Địa Ngục của Viện Đại Học hẳn sẽ mừng vì nó được bảo quản tốt đến thế. Chỉ cần để trước lò hơi vài phút là sẵn sàng cho lò đốt.", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:243608/Name", "hash": "12b4811247a6", "vi": "Thùng Nhiên Liệu", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:243608/Name", "hash": "12b4811247a6", "vi": "Thùng nhiên liệu", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:243608/Teaser", "hash": "728934f14318", "vi": "Than cốc! - ", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:243609/Description", "hash": "1d5f1718869f", "vi": "<i>'Chúng tôi tìm ra Wrack, thoát khỏi lũ Tàu Xác từng săn đuổi. Nhưng ở Thành Phố Lạc Thú còn những hiểm nguy ngọt ngào hơn. Chúng tôi nếm thử rong tơ duyên, rồi muốn có thêm, bèn bán những phần tàu có thể thiếu mà vẫn sống được. Chỉ cần tàu đưa chúng tôi đến cảng kế tiếp là đủ.'</i>", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:243609/Name", "hash": "a456636ebde1", "vi": "Lời cảnh báo", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:243609/Teaser", "hash": "60dbb4439ec2", "vi": "<i>'Chúng tôi tìm ra Wrack, thoát khỏi lũ Tàu Xác từng săn đuổi... ", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:243610/Description", "hash": "0f8243e088d8", "vi": "Từ đáy bao, một đống Scintillack lấp lánh đầy mời gọi. Thủy thủ đoàn xúm quanh, rì rầm tán thưởng.", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:243610/Name", "hash": "66abb8c2cf09", "vi": "Một nắm Scintillack", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:243610/Teaser", "hash": "9d98d28f5601", "vi": "Một đống Scintillack lấp lánh dưới đáy bao...", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:243610/Teaser", "hash": "9d98d28f5601", "vi": "Từ đáy bao, một đống Scintillack lấp lánh đầy mời gọi...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:243611/Description", "hash": "1c25bcc40635", "vi": "Ánh đèn hắt ngược lại vào bạn. Tinh thể này chỉ là một mảnh lớn vỡ ra từ thứ gì đó còn lớn hơn; những cạnh lởm chởm cho thấy nó bị bẻ gãy. Bên dưới đỉnh tinh thể là một cụm mảnh nhỏ, sắc nhọn, trông chẳng khác gì răng.", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:243611/Name", "hash": "020525f7ad94", "vi": "Một tinh thể nhợt nhạt", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:243611/Teaser", "hash": "bc67b526d174", "vi": "Ánh đèn của bạn phản chiếu ngược lại...", "status": "final", "note": ""}
@@ -218,10 +218,10 @@
 {"key": "events/DefaultEvent:245711/Teaser", "hash": "e7c4153cf399", "vi": "Có tiếng cót két khi thứ gì đó bị đẩy vào vách...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:245737/Description", "hash": "d78e05a3e191", "vi": "Người bán rong phổi nhìn cô bé trong tay. \"Cũng không tệ lắm. Chuyện này vẫn xảy ra, nên chúng tôi biết phải làm gì. Thuyền trưởng thấy đấy, chẳng có luật nào cấm bỏ đi. Chỉ có lời cảnh báo thôi. Con bé lì lắm - rồi sẽ ổn thôi. Còn thuyền trưởng cẩn thận dưới đó - Hàm Ngoác dạo này đặc biệt hay trở mình. Chắc không sao đâu. Chỉ là không bình thường thôi, hiểu chứ?\" \r\n\r\nMặt nước khép lại trên đầu. Những nhịp thở đầu tiên rời rạc, sặc sụa khiến bạn buồn nôn. Rồi cảm giác ấy qua đi. Ngực và cổ họng thả lỏng khi nước tràn đầy phổi. [Rong phổi giúp bạn thở được trong Nước Nook, nhưng chỉ trong thời gian ngắn.]", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:245737/Name", "hash": "a3c54afea3a9", "vi": "\"Trả con bé về nhà, thuyền trưởng làm đúng lắm.\"", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:245737/Teaser", "hash": "8c5cf3aed0d0", "vi": "Người bán rong phổi nhìn cô bé trong tay...", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:245737/Teaser", "hash": "8c5cf3aed0d0", "vi": "Người bán rong phổi xem xét cô bé trong tay mình...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:245738/Description", "hash": "4a1001fc4af5", "vi": "Người bán rong phổi xem xét cô bé trong tay mình. \"Cũng chẳng nặng lắm. Chuyện này vẫn xảy ra, nên chúng tôi biết phải làm gì. Thuyền trưởng thấy đấy, chẳng có luật nào cấm bỏ đi. Chỉ có lời cảnh báo thôi. Nhưng con bé này thì tôi biết. Nó lì lắm - rồi sẽ ổn thôi.\"\r\n\r\nNước Nook ấm tràn vào phổi khi mặt nước khép lại trên đầu bạn. Có lẽ chính hơi ấm từ thân thể Hàm Ngoác khiến Nước Nook ấm đến mức gần như dễ chịu. Nghĩ thế cũng gần như yên lòng.", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:245738/Name", "hash": "bb5047e7229a", "vi": "\"Cảm ơn thuyền trưởng đã đưa con bé về.\"", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:245738/Teaser", "hash": "8c5cf3aed0d0", "vi": "Người bán rong phổi nhìn cô bé trong tay...", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:245738/Teaser", "hash": "8c5cf3aed0d0", "vi": "Người bán rong phổi xem xét cô bé trong tay mình...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:245739/Description", "hash": "5a39b7d5dc25", "vi": "Nước Nook ấm tràn vào phổi khi mặt nước khép lại trên đầu. Có lẽ thân nhiệt của Hàm Ngoác khiến Nước Nook ấm đến mức gần như dễ chịu. Nghĩ thế cũng thấy yên lòng đôi chút.", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:245739/Name", "hash": "ca87406ddc52", "vi": "Lại ngụp trong nước", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:245739/Teaser", "hash": "2c809da9d72f", "vi": "Nước Nook ấm tràn vào phổi khi mặt nước khép lại trên đầu...", "status": "final", "note": ""}
@@ -268,7 +268,7 @@
 {"key": "events/DefaultEvent:254134/Name", "hash": "3706f3040e67", "vi": "\"Chắc thuyền trưởng sẽ thấy mọi người quý mến mình hơn rồi.\"", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:254134/Teaser", "hash": "9f505011d1c0", "vi": "Thuyền trưởng tìm được bọn trẻ, chấm dứt động đất của Hàm Ngoác...", "status": "final", "note": ""}
 {"key": "events/RareDefaultEvent:244659/Description", "hash": "a09ba52afc55", "vi": "Thủy thủ đoàn rên rỉ khi bạn đào lên những chồng bánh quy khô, không dính giọt nước, chẳng hề bị thời gian tàn phá. Khổ nỗi, chúng còn ăn được nhiều ngày.", "status": "final", "note": ""}
-{"key": "events/RareDefaultEvent:244659/Name", "hash": "c48fd4d059b9", "vi": "Thùng Lương Thực", "status": "final", "note": ""}
+{"key": "events/RareDefaultEvent:244659/Name", "hash": "c48fd4d059b9", "vi": "Thùng lương thực", "status": "final", "note": ""}
 {"key": "events/RareDefaultEvent:244659/Teaser", "hash": "477da4f42016", "vi": "Thủy thủ đoàn rên rỉ khi bạn đào lên những chồng bánh quy khô...", "status": "final", "note": ""}
 {"key": "events/RareDefaultEvent:244662/Description", "hash": "06fc07f825ca", "vi": "<i>'...chúng tôi đến Dahut trong tình cảnh khốn cùng. Họ đón tiếp nồng hậu, mời chúng tôi dự tiệc. Thủy thủ trưởng của tôi nằm bên cô dâu giữa cánh đồng hoa trắng, và tôi bỏ anh lại đó. Hoa tiêu không chịu bơi cùng chúng tôi, tôi cũng bỏ người ấy lại. Cậu phụ tàu gia nhập dàn hợp xướng của nhà thờ; mắt cậu sáng lên khi phổi tràn đầy tiếng hát, rồi tôi bỏ cậu lại đó. Lẽ ra tôi nên ở lại.'</i>", "status": "final", "note": ""}
 {"key": "events/RareDefaultEvent:244662/Name", "hash": "21dd8fae3bb2", "vi": "Một cuộc ra đi", "status": "final", "note": ""}
@@ -310,7 +310,7 @@
 {"key": "events/root:239995/Teaser", "hash": "5f26e9a97ff8", "vi": "Thợ mỏ lần lượt khai thác từng chiếc răng, cắt dây thần kinh...", "status": "final", "note": ""}
 {"key": "events/root:240002/Description", "hash": "cf08af58cba7", "vi": "Một mũi khoan khổng lồ đang khoét sâu vào vách Yết Hầu. Máu loang mù mịt trong nước. Những đứa trẻ phờ phạc bị xích vào một guồng bơi, quạt nước cho mũi khoan quay. Một nhóm khác ngồi xếp bằng lơ lửng, nối những đoạn dây thần kinh lại thành một sợi dài. ", "status": "final", "note": ""}
 {"key": "events/root:240002/Name", "hash": "3e08c84da97f", "vi": "Khe Nứt", "status": "final", "note": ""}
-{"key": "events/root:240002/Teaser", "hash": "6fae6b9eecba", "vi": "Một mũi khoan khổng lồ đang khoét vào vách Yết Hầu...", "status": "final", "note": ""}
+{"key": "events/root:240002/Teaser", "hash": "6fae6b9eecba", "vi": "Một mũi khoan khổng lồ đang khoét sâu vào vách Yết Hầu...", "status": "final", "note": ""}
 {"key": "events/root:240069/Description", "hash": "e5345a100c80", "vi": "Nơi này đang rung chuyển đến tan tành. ", "status": "final", "note": ""}
 {"key": "events/root:240069/Name", "hash": "0f100f53a4ba", "vi": "(THỪA) Khe Nứt sụp đổ (THỪA)", "status": "final", "note": ""}
 {"key": "events/root:240069/Teaser", "hash": "c484adc98c6b", "vi": "Nơi này đang rung chuyển đến tan tành...", "status": "final", "note": ""}

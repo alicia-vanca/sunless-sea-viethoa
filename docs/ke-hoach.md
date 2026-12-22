@@ -63,12 +63,13 @@ dịch tay toàn bộ khoảng 230 ngày công (2.000 từ/ngày).
 ## Giai đoạn 4: font và giao diện
 
 - [x] Bổ sung chữ Việt vào bốn mặt Droid Serif và Trajan Pro Bold gốc. Kiểm tra đủ 134 chữ Việt trong cả chín đối tượng font.
-- [ ] Dịch 143 chuỗi prefab và chữ viết cứng trong code.
-- [ ] Kiểm tra tràn chữ (tiếng Việt dài hơn tiếng Anh khoảng 20–30%).
+- [x] Dịch chuỗi prefab và chữ viết cứng trong code (1.173 quy tắc hiển thị).
+- [x] Kiểm tra tràn chữ ở các thẻ cảng và năm truyện tại London. Màn hình chiến đấu chưa xem trực tiếp.
 
 ## Giai đoạn 5: kiểm thử và phát hành
 
 - [ ] Chơi thử theo từng vùng biển.
+- [x] Đóng gói phát hành bằng `tools/release.py`.
 - [x] Kiểm tra chuyển bản cài cũ, sao lưu và hoàn tác khi xác minh thất bại.
 - [ ] Sau mỗi bản cập nhật game, đối chiếu dữ liệu và điểm can thiệp, dịch phần mới rồi dựng lại plugin.
 

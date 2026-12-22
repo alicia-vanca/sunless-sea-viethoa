@@ -115,7 +115,7 @@
 {"key": "events/DefaultEvent:148818/Description", "hash": "ad2f5447963b", "vi": "Dân Chelonate là những chiến binh dữ dằn, đã xoay chuyển trận chiến chống lại cả bạn lẫn người Hãn Quốc. Bạn vội rút về nơi an toàn trên tàu.", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:148818/Name", "hash": "a7478b0064a6", "vi": "Một thất bại", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:148818/Teaser", "hash": "879a99d89c95", "vi": "Dân Chelonate đánh bại cả bạn lẫn người Hãn Quốc...", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:148819/Description", "hash": "388a3bb701ec", "vi": "Dân Chelonate là những tay đánh nhau dữ dằn, nhưng người Hãn Quốc có kỷ luật và súng ngắn. Họ đánh tan cả hai bên! Bạn rút về nơi an toàn trên tàu.", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:148819/Description", "hash": "388a3bb701ec", "vi": "Dân Chelonate là những tay đánh nhau dữ dằn, nhưng người Hãn Quốc có kỷ luật và súng ngắn. Họ đánh tan cả bạn lẫn dân Chelonate! Bạn rút về nơi an toàn trên tàu.", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:148819/Name", "hash": "8a8cdb549cc0", "vi": "Thất bại!", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:148819/Teaser", "hash": "5f7e73e66f8d", "vi": "Dân Chelonate đánh hăng, nhưng Hãn Quốc có kỷ luật và súng ngắn...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:148820/Description", "hash": "be22a0356d16", "vi": "Người nước ngoài nổi giận. Có xô xát, và đâu đó trong lúc hỗn loạn, có người bị đâm! Bạn vội lùi về tàu, để họ tiếp tục đánh nhau.", "status": "final", "note": ""}
@@ -138,7 +138,7 @@
 {"key": "events/DefaultEvent:148994/Teaser", "hash": "af09f4eb903a", "vi": "Bạn chỉ đáp là không...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:148995/Description", "hash": "41500108eb37", "vi": "Thú nhận chuyện ấy khó hơn bạn tưởng. Bạn không kể tỉ mỉ, bà ta cũng chẳng gặng hỏi.\r\n\r\n\"Dù sao, nếu chuyện đủ tệ thì trước sau gì tôi cũng biết,\" bà ta nói, liếc nhìn bạn qua cặp kính bảo hộ, mắt lấp lánh.", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:148995/Name", "hash": "ceab80c50b92", "vi": "Một khoảnh khắc im lặng", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:148995/Teaser", "hash": "ec2fff64d5cb", "vi": "Lời thú nhận khó hơn bạn tưởng...", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:148995/Teaser", "hash": "ec2fff64d5cb", "vi": "Thú nhận chuyện ấy khó hơn bạn tưởng...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:148997/Description", "hash": "ec3692aac92f", "vi": "Bà ta lịch sự lắng nghe bạn kể đầu đuôi câu chuyện, chẳng sót một chi tiết ghê rợn nào. Cả răng vỡ lẫn mẹo nấu nướng, đủ cả.\r\n\r\n\"Tôi từng nghe những chuyện như thế rồi,\" bà ta nói khi bạn kể xong. \"Thuyền trưởng chẳng phải người đầu tiên, cũng sẽ chẳng phải người cuối cùng.\"", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:148997/Name", "hash": "c0f0be0fce00", "vi": "Không giấu giếm gì", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:148997/Teaser", "hash": "cb31e2bba92d", "vi": "Bà ta lịch sự lắng nghe bạn kể từng chi tiết ghê rợn...", "status": "final", "note": ""}
@@ -180,7 +180,7 @@
 {"key": "events/SuccessEvent:148085/Teaser", "hash": "d783159761fa", "vi": "Môn Đồ rạch chỗ phồng trên xác, để lộ khối cầu bạc...", "status": "final", "note": ""}
 {"key": "events/SuccessEvent:149011/Description", "hash": "c0dbd6a681c5", "vi": "Bạn mở đầu bằng cái thứ nằm trong nôi. Những vết giác hút in trên cánh tay mẹ. Bà đỡ mất tích. Mẩu tin viết bằng mật mã trên báo hôm sau. Chuyện xảy đến với chân cha bạn. Lời khai gian trước quan tòa, rồi đức giám mục đứng ra can thiệp. Những khoản tiền từ thiện quyên được nhờ bịa chuyện.\r\n\r\nChuyện có đủ cả, từ nhơ nhớp, báng bổ cho đến những điều quái đản xét về mặt sinh học.\r\n\r\nMôn Đồ say sưa lắng nghe. Khó biết bà ta tin thật hay chỉ mê mẩn vì tài kể chuyện của bạn. Dù sao thì đằng nào cũng được việc.", "status": "final", "note": ""}
 {"key": "events/SuccessEvent:149011/Name", "hash": "382abbab283f", "vi": "Một trong những chuyện hay nhất của bạn", "status": "final", "note": ""}
-{"key": "events/SuccessEvent:149011/Teaser", "hash": "169029a41b15", "vi": "Bạn bắt đầu bằng thứ nằm trong nôi...", "status": "final", "note": ""}
+{"key": "events/SuccessEvent:149011/Teaser", "hash": "169029a41b15", "vi": "Bạn mở đầu bằng cái thứ nằm trong nôi...", "status": "final", "note": ""}
 {"key": "events/SuccessEvent:149340/Description", "hash": "cae13705c7f9", "vi": "Sự nhanh nhẹn không biết sợ của Mèo Khốn Kiếp cho nó lợi thế lớn. Nó nhảy từ tên hải tặc này sang đỉnh nhọn kia rồi sang tên khác, để lại một vệt mắt bị cào, da đầu chảy máu và những lời nguyền bằng đủ thứ tiếng. Trong hỗn loạn và kinh hoàng, kẻ địch bỏ chạy! Mèo Khốn Kiếp trở lại vai bạn, liếm tai bạn bằng chiếc lưỡi ráp. Hơi thở nó có mùi cá hang đã để một tuần.", "status": "final", "note": ""}
 {"key": "events/SuccessEvent:149340/Name", "hash": "fb769f3873f9", "vi": "Vũ khí bí mật!", "status": "final", "note": ""}
 {"key": "events/SuccessEvent:149340/Teaser", "hash": "093013d890e6", "vi": "Sự nhanh nhẹn không biết sợ của Mèo Khốn Kiếp cho nó lợi thế lớn...", "status": "final", "note": ""}

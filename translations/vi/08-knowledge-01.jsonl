@@ -22,8 +22,8 @@
 {"key": "events/DefaultEvent:155199/Description", "hash": "c6305ce4ee03", "vi": "Mũi kim vàng châm vào da. Lily Clathermont khe khẽ ngân nga. Kia là... bơ dính trên đầu quân Mã cờ vua à? Cô nhún vai. \"Đường đi nước bước trong Ván Cờ Lớn rối ren lắm.\" Cô chẳng có vẻ gì đang giễu bạn. Một gã Ba Lan mắt lồi ở phía bên kia tiệm nhìn thấy hình xăm mới, khẽ rít lên rồi cúi đầu kính cẩn.", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:155199/Teaser", "hash": "c84fb72215b3", "vi": "Mũi kim vàng châm vào da...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:155200/Description", "hash": "7d050538efb0", "vi": "Bạn chẳng cần mực xăm hay kim châm. Làn da thuộc về bạn, số phận cũng vậy.", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:155200/Name", "hash": "5556057407a2", "vi": "Tự Do, Nhẹ Nhõm", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:155200/Name", "hash": "5556057407a2", "vi": "Tự do, nhẹ nhõm", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:155200/Teaser", "hash": "a5258954e2c3", "vi": "Bạn chẳng cần mực xăm hay kim châm...", "status": "final", "note": ""}
-{"key": "events/root:155194/Description", "hash": "0d0e71c353ee", "vi": "Giờ thì bạn cũng là thủy thủ thực thụ. Có thể ghé một trong những quán hút thuốc, cầu kinh gần bến cảng, nhưng giá ở tiệm Clathermont khá phải chăng, còn các cô con gái ông quả thật có hoa tay. Nhưng chọn hình xăm nào?", "status": "final", "note": ""}
+{"key": "events/root:155194/Description", "hash": "0d0e71c353ee", "vi": "Giờ thì bạn cũng là thủy thủ thực thụ. Có thể ghé một trong những chỗ xăm bằng nước thuốc lá rồi phó mặc cho Trời gần bến cảng, nhưng giá ở tiệm Clathermont khá phải chăng, còn các cô con gái ông quả thật có hoa tay. Nhưng chọn hình xăm nào?", "status": "final", "note": ""}
 {"key": "events/root:155194/Name", "hash": "d57d33dff23a", "vi": "Ghé Thăm Tiệm Xăm Clathermont", "status": "final", "note": ""}
 {"key": "events/root:155194/Teaser", "hash": "ddd179cf6cb6", "vi": "Giờ thì bạn cũng là thủy thủ thực thụ...", "status": "final", "note": ""}

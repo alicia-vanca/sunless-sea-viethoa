@@ -6,7 +6,7 @@
 {"key": "events/ChildBranches:146661/Name", "hash": "7f17f05e646f", "vi": "Lấy thuốc điều trị cho Nhà Vận Động Nhanh Nhảu", "status": "final", "note": ""}
 {"key": "events/ChildBranches:146664/Description", "hash": "4be1071db05f", "vi": "Bà ta có góc nhìn độc nhất về căn bệnh, vì - theo những gì bạn biết - bà ta là người duy nhất sống sót.", "status": "final", "note": ""}
 {"key": "events/ChildBranches:146664/Name", "hash": "790b2815f642", "vi": "Nhờ Nhà Vận Động Nhanh Nhảu chỉ bảo các tu sĩ", "status": "final", "note": ""}
-{"key": "events/ChildBranches:146665/Description", "hash": "92f602c4f479", "vi": "Nơi các bệnh nhân hấp hối rên rỉ trên giường đá.", "status": "final", "note": ""}
+{"key": "events/ChildBranches:146665/Description", "hash": "92f602c4f479", "vi": "Nơi các bệnh nhân hấp hối mê sảng trên giường đá.", "status": "final", "note": ""}
 {"key": "events/ChildBranches:146665/Name", "hash": "4d99a414da17", "vi": "Gánh nước trong Nhà Nguyện Giàn Thiêu", "status": "final", "note": ""}
 {"key": "events/ChildBranches:146666/Description", "hash": "adaddbdaebc5", "vi": "Thầy quản kho nhặt được mấy mẩu thơ tình trên sàn chạn. Bề Trên muốn tìm cho ra tác giả trước khi những vần thơ ấy khơi dậy trong lòng các bệnh nhân những đam mê nguy hiểm.", "status": "final", "note": ""}
 {"key": "events/ChildBranches:146666/Name", "hash": "fdf010c54125", "vi": "Lùng một thi sĩ liều lĩnh", "status": "final", "note": ""}
@@ -113,9 +113,9 @@
 {"key": "events/DefaultEvent:181055/Description", "hash": "cbf8aeb6d6c6", "vi": "Một thứ hồ nhão lạnh ngắt. Ba lọ thuốc làm se, uống theo đúng thứ tự và liều lượng. Một câu châm ngôn phải đọc khi dùng thuốc. Thứ nhảm nhí này thật sự có tác dụng sao?", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:181055/Name", "hash": "40af7a4080d6", "vi": "\"Chúng tôi có thể dành chút ít, nếu thuyền trưởng cần lắm.\"", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:181055/Teaser", "hash": "d8096ea1f10c", "vi": "Một thứ hồ nhão lạnh ngắt. Ba lọ thuốc làm se...", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:181058/Description", "hash": "1e5553404a92", "vi": "\"Phương thuốc của tôi không thể - và cũng không nên - được nhân rộng. Nhưng trong quá trình tìm ra nó, tôi đã học được rất nhiều về tình trạng của mình.\"\r\n\r\nCác tu sĩ lắng nghe say sưa. Sau đó, họ bày tỏ lòng cảm kích bằng một bao đậu đen trơn tuột. Cà phê của tu viện nổi tiếng vì vị đậm và thơm. Bề Trên vui vẻ kể bí quyết. \"Chúng tôi cho đậu ăn một giống lười nhất định trong thung lũng. Dịch tiêu hoá của chúng hoà tan những hạt chưa đủ chín, đồng thời phủ lên những hạt sống sót, hảo hạng một vị bùi riêng biệt. Rồi, khi hạt đậu đã đi hết một vòng qua con lười, chúng tôi...\"", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:181058/Description", "hash": "1e5553404a92", "vi": "\"Phương thuốc của tôi không thể - và cũng không nên - được lặp lại. Nhưng trong quá trình tìm ra nó, tôi đã học được rất nhiều về căn bệnh của mình.\"\r\n\r\nCác tu sĩ lắng nghe say sưa. Sau đó, họ bày tỏ lòng cảm kích bằng một bao hạt đen trơn tuột. Cà phê của tu viện nổi tiếng vì vị đậm và thơm. Bề Trên vui vẻ kể bí quyết. \"Chúng tôi cho một giống lười nhất định trong thung lũng ăn hạt. Dịch tiêu hoá của chúng hoà tan những hạt chưa đủ chín, đồng thời phủ lên những hạt sống sót, hảo hạng một vị bùi riêng biệt. Rồi, khi hạt đã đi hết một vòng qua con lười, chúng tôi...\"", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:181058/Name", "hash": "a68cc65e3b54", "vi": "Hai bài giảng", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:181058/Teaser", "hash": "ef6b3d5539c8", "vi": "\"Phương thuốc của tôi không thể - và cũng không nên - nhân rộng...", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:181058/Teaser", "hash": "ef6b3d5539c8", "vi": "\"Phương thuốc của tôi không thể - và cũng không nên - được lặp lại...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:181059/Description", "hash": "1c57b2cca5bd", "vi": "Một bệnh nhân xăm trổ khàn giọng nói bí mật cuối cùng, giấu kín suốt đời. Môi người ấy nứt nẻ. Da khô như giấy. Bạn ghé lại lắng nghe. Người ấy rùng mình. Hơi thở cuối cùng, rách nát, nóng như cửa lò, bật ra. Một tu sĩ kéo bạn đi. Linh hồn cháy dữ dội nhất khi thân xác chết. Lại gần quá, chính linh hồn bạn có thể bén lửa. Ở đây nóng à?", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:181059/Name", "hash": "75a014a1a1b1", "vi": "Thoát hiểm trong gang tấc?", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:181059/Teaser", "hash": "b59ba89c8f83", "vi": "Bệnh nhân xăm trổ khàn giọng nói bí mật cuối đời...", "status": "final", "note": ""}
@@ -134,34 +134,34 @@
 {"key": "events/DefaultEvent:181068/Name", "hash": "fbc06d846dbf", "vi": "Bị Phát Hiện", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:181068/Teaser", "hash": "02ac8de31c41", "vi": "Bạn rón rén lại gần, mắt dán vào xương trụ bên chân ghế...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:181069/Description", "hash": "9585242e6bbe", "vi": "Bạn trò chuyện lịch sự với một bà cô gần như điếc. Những miếng thịt đến tay bạn nạc, nhưng vẫn hồng. Vẫn mọng nước. Bạn ăn sạch đĩa.\r\n\r\nSau đó, họ tặng bạn một vật kỷ niệm: một mấu xương khắc ngày tháng. Bạn vui vẻ nhận lấy. Một người trong thủy thủ đoàn đang đứng giữa đám người ngó nghiêng, nhìn bạn bằng đôi mắt kinh hãi chăng?", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:181069/Name", "hash": "7d61f7ad66a2", "vi": "Được Hoan Nghênh", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:181069/Name", "hash": "7d61f7ad66a2", "vi": "Được hoan nghênh", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:181069/Teaser", "hash": "cc2924a10cd5", "vi": "Bạn trò chuyện lịch sự với một bà cô gần như điếc...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:181176/Description", "hash": "3ecd75a36702", "vi": "Bạn được phần đầu tiên và ngon nhất. Nước thịt chảy ròng, còn bốc hơi. Khi bạn thấy một viên đạn chôn trong miếng thịt, những người cùng bàn coi đó là điềm may.\r\n\r\nVị trí nổi bật của bạn bên bàn bị chú ý. Chắc chắn tin này sẽ đến tai thủy thủ đoàn.", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:181176/Name", "hash": "339ad608fe2e", "vi": "Được Tôn Kính", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:181176/Teaser", "hash": "b57ea7e2984a", "vi": "Bạn được phần đầu tiên và ngon nhất. Nước thịt chảy ròng...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:181177/Description", "hash": "870e747c5859", "vi": "\"Ngài nếm thấy rồi chứ? Khói. Tinh tế. Và trí tuệ của ông ấy đã trở về với gia đình. Với cả ngài một chút, hả? Nhưng ly của ngài cạn rồi! Để tôi rót thêm.\"\r\n\r\nVị trí nổi bật của bạn bên bàn bị chú ý. Chắc chắn tin này sẽ đến tai thủy thủ đoàn.", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:181177/Name", "hash": "58e08c3aea0b", "vi": "Trở Về Đàn", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:181177/Name", "hash": "58e08c3aea0b", "vi": "Trở về đàn", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:181177/Teaser", "hash": "106c9a7c6bac", "vi": "\"Ngài nếm thấy rồi chứ?", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:181180/Description", "hash": "8bff1b9b23b5", "vi": "Thịt đậm đà, nước sốt đặc quánh. Cà rốt luộc nhừ. \"Tôi luôn nhận ra,\" bà ta thì thầm, vỗ đầu gối bạn, \"khi gặp một người khác biết điều chúng ta biết. Có gì đó trong đôi mắt.\"\r\n\r\nVị trí nổi bật của bạn bên bàn bị chú ý. Chắc chắn tin này sẽ đến tai thủy thủ đoàn.", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:181180/Name", "hash": "34b8555b2397", "vi": "Bạn Dùng Bữa", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:181180/Name", "hash": "34b8555b2397", "vi": "Bạn dùng bữa", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:181180/Teaser", "hash": "59c824a14c77", "vi": "Thịt đậm đà, nước sốt đặc quánh...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:181181/Description", "hash": "24271453e4b4", "vi": "Rượu cay nồng, thịt mọng nước, chuyện trò thân mật. Một quý bà tự hào kể mọi người nghe cậu Frederick bé bỏng của bà ở trường nội trú tiến bộ ra sao. Một bà cô có ý tốt nhầm bạn với người anh em họ đời thứ hai. Bạn ăn sạch đĩa. Ăn thêm nhé?\r\n\r\nVị trí nổi bật của bạn bên bàn bị chú ý. Chắc chắn tin này sẽ đến tai thủy thủ đoàn.", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:181181/Name", "hash": "cdb222ed3ced", "vi": "Một Người Trong Gia Đình", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:181181/Name", "hash": "cdb222ed3ced", "vi": "Một người trong gia đình", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:181181/Teaser", "hash": "badb8b18dba1", "vi": "Rượu cay nồng, thịt mọng nước, chuyện trò thân mật...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:181205/Description", "hash": "3eeee81c0fc1", "vi": "\"Mấy tiên tri thắt nút đó, hừ! Nuốt tôi vào, ắt chúng phảải nghẹn. Mà như thế thì tôi có được lợi lộc gì đââu. Chẳng nhờ thuyền trưởng, hẳn giờ này tôi đang nằm trong bụng chúng, cứ thế từ từ tiêu đi. Tôi thấy bạn tôi cũng ở trêên tàu. Chúng ta sắp làm nên chuyện lớớn, phải không, bạn tôi? Biết đâu đấy, có khi là <i>chính</i> Đại Công Trình. Chúng ta sẽ đáánh thức những sức mạnh ấy. Thuyền trưởng có mẫu chưa? Tôi nóóng lòng lắm rồi.\"", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:181205/Name", "hash": "da4a753a8bd2", "vi": "\"Tôôi xin đội ơn thuyềền trưởng.\"", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:181205/Teaser", "hash": "820707057e62", "vi": "\"Mấy tiên tri thắt nút đó, hừ! - ", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:181206/Description", "hash": "e9de321a0bc3", "vi": "\"Tôi đứng đầu danh sách cho bữa tối của các nhà tiên tri. Họ không thể nói bằng ngôn ngữ con người trừ khi được cho ăn sinh lực con người - và nếu họ không nói được ngôn ngữ con người, Thống Đốc đâu thể đem những bí mật ra giao dịch, phải không?\"\r\n\r\n\"Cảm ơn ngài. Tôi không muốn kết thúc đời mình trong họng của tiên tri thắt nút. Nếu ngài đưa tôi đến Rừng Cướp Biển, tôi sẽ thưởng ngài được bao nhiêu hay bấy nhiêu. Nhưng có lẽ chuyện này sẽ khiến ngài quan tâm hơn. Tôi nghe lỏm được điều này khi lần gần nhất các nhà tiên tri mở tiệc - \"", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:181206/Description", "hash": "e9de321a0bc3", "vi": "\"Tôi đứng đầu danh sách cho bữa tối của các nhà tiên tri. Họ không thể nói bằng ngôn ngữ con người trừ khi được cho ăn mạng người - và nếu họ không nói được ngôn ngữ con người, Thống Đốc đâu thể đem những bí mật ra giao dịch, phải không?\"\r\n\r\n\"Cảm ơn ngài. Tôi không muốn kết thúc đời mình trong họng của tiên tri thắt nút. Nếu ngài đưa tôi đến Rừng Cướp Biển, tôi sẽ thưởng ngài được bao nhiêu hay bấy nhiêu. Nhưng có lẽ chuyện này sẽ khiến ngài quan tâm hơn. Tôi nghe lỏm được điều này khi lần gần nhất các nhà tiên tri mở tiệc - \"", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:181206/Name", "hash": "c950ca40139e", "vi": "\"Cảm ơn ngài!\"", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:181206/Teaser", "hash": "45b69c8fd1be", "vi": "\"Tôi đứng đầu danh sách cho bữa tối của các nhà tiên tri...\"", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:181261/Description", "hash": "475a7df2fb77", "vi": "Ông ta chớp mắt ngạc nhiên. \"Lạy trời. Tôi phải thú nhận, tôi đã nghĩ thuyền trưởng sẽ nói dối. Thôi, không sao, không sao. Giờ biết thuyền trưởng rõ như vậy rồi,\" ông ta nhìn sổ tay, ngượng đến mức không dám nhìn vào mắt bạn, \"tôi nghĩ chúng ta có thể làm ăn.\" [Bạn có thể nhận lời ủy thác của Tay Môi Giới ở Lối Adam.]", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:181261/Name", "hash": "00e066ed995b", "vi": "Một Nước Cờ Bất Ngờ", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:181261/Name", "hash": "00e066ed995b", "vi": "Một nước cờ bất ngờ", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:181261/Teaser", "hash": "df5142df5856", "vi": "Ông ta chớp mắt ngạc nhiên...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:181263/Description", "hash": "f1bb283f93a7", "vi": "Nó lấp đầy tai bạn, nhưng không khí đứng yên.", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:181263/Name", "hash": "2e672df7c29e", "vi": "Gió tru", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:181263/Teaser", "hash": "f0bc14a5d064", "vi": "Nó lấp đầy tai bạn, nhưng không khí đứng yên...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:181348/Description", "hash": "9f393bcb2da4", "vi": "\"Rất hân hạnh được gặp thuyền trưởng. Chắc chúng ta còn dịp liên lạc.\" Nghe chẳng có gì hứa hẹn.", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:181348/Name", "hash": "1700f59f7363", "vi": "Tin Đáng Thất Vọng", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:181348/Name", "hash": "1700f59f7363", "vi": "Tin đáng thất vọng", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:181348/Teaser", "hash": "bff08c6f72bc", "vi": "\"Rất hân hạnh được gặp thuyền trưởng...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:181373/Description", "hash": "4c593c91e599", "vi": "Phòng Thư Chết vẫn ở đây, cỗ máy vẫn hoạt động, những giỏ thư vẫn đầy những lời mời bị bỏ lỡ và di chúc để nhầm chỗ. Chẳng lẽ nó không bị thổi bay, bị huỷ diệt bởi sức mạnh của thứ nằm bên dưới sao?", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:181373/Name", "hash": "b3f4667706ff", "vi": "Trên Mặt Đất", "status": "final", "note": ""}
@@ -180,9 +180,9 @@
 {"key": "events/DefaultEvent:181379/Teaser", "hash": "eb53726bb965", "vi": "Một đôi trợ lý cảnh giác canh lều, đuổi trẻ con và người dễ mắc...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:181384/Description", "hash": "20b6079b1810", "vi": "Đây là bản đúc thạch cao của một trong những tấm bia dưới chân Núi. Một tấm biển hữu ích cung cấp bản dịch. 'GIÁO VƯƠNG PHÁN: Khi ta chết, ta vẫn sẽ không chết. Giờ chết của ta sẽ được chọn, nhưng không ai được chọn nó. Ta là vĩnh hằng, vậy mà triều đại của ta bị luật lệ và Định Mệnh giới hạn. Ta sẽ dự tiệc trong tang lễ của mình, và con ta sẽ làm người rót rượu cho ta.'", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:181384/Name", "hash": "662a03e01374", "vi": "Giáo Vương phán", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:181384/Teaser", "hash": "986fec9e77ef", "vi": "Đây là bản đúc thạch cao của một tấm bia dưới chân Núi...", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:181384/Teaser", "hash": "986fec9e77ef", "vi": "Đây là bản đúc thạch cao của một trong những tấm bia dưới chân Núi...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:181386/Description", "hash": "cac6b3dd5830", "vi": "Một thanh kiếm lỗ chỗ nằm trên bệ. Theo tấm biển bằng đồng: 'Truyền thuyết (và lời chứng của những thổ dân có phẩm hạnh) cho rằng đây là thanh kiếm vị Giáo Vương đầu tiên dùng để giết vua Người No Nê. Sau đó ngài cưới hoàng hậu của họ, sáp nhập Người No Nê vào vương quốc của mình. Sử liệu xác nhận rằng Giáo Vương chỉ ăn bánh mì và phô mai trong tiệc cưới. Cô dâu cùng họ hàng ăn vị vua đã ngã xuống.'", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:181386/Name", "hash": "51ac87ed0b94", "vi": "Lời Thề Xưa", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:181386/Name", "hash": "51ac87ed0b94", "vi": "Lời thề xưa", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:181386/Teaser", "hash": "5bb6cd8a601f", "vi": "Một thanh kiếm lỗ chỗ nằm trên bệ...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:181387/Description", "hash": "05370777b635", "vi": "'Một mảnh của Núi!' tấm biển chữ khuôn tuyên bố. Nó bừng sáng làm sao! Ánh sáng vàng như bơ, nhưng lạnh. Bạn che mắt, xem xét hòn đá qua lớp vải tay áo.\r\n\r\nĐó là đồ giả. Chỉ là thủy tinh đặt dưới một dàn đèn và thấu kính. Bạn phàn nàn với Ông Bầu Đứng Đắn. Ông ta xin lỗi, hoàn lại Tiếng Vọng và tặng bạn một cổ vật bí ẩn do một nhà thám hiểm quen biết ông ta khai quật. Có phải những dấu vân tay cổ xưa đã in lên bề mặt như kính của nó không?", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:181387/Teaser", "hash": "97a0049e9c73", "vi": "'Một mảnh của Núi! - ", "status": "final", "note": ""}
@@ -208,13 +208,13 @@
 {"key": "events/DefaultEvent:181439/Name", "hash": "68b8d436c080", "vi": "Bối Rối", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:181439/Teaser", "hash": "a24ed6fd363d", "vi": "Bạn đang ở đâu?", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:181440/Description", "hash": "a0682dbbdeb7", "vi": "Đúng vậy, màu xanh này là một rào chắn mong manh mà dữ dằn. Chạm vào, nó sẽ vỡ tung, hất bạn vào Hoang Vực Trên Cao. Những vì sao đang đói, và một nỗi kinh hoàng phủ lên bạn. Đầu bạn quay cuồng. [Tăng Kinh Hãi thêm để tiến sâu hơn vào Frostfound. Vật phẩm phù hợp có thể giúp bạn không phải hy sinh điểm kỹ năng.]", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:181440/Name", "hash": "5cd32db0c37c", "vi": "Nỗi Kinh Hoàng của Hư Không", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:181440/Name", "hash": "5cd32db0c37c", "vi": "Nỗi kinh hoàng của hư không", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:181440/Teaser", "hash": "3132c9f7a178", "vi": "Đúng vậy, màu xanh này là một rào chắn mong manh mà dữ dằn...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:181453/Description", "hash": "ef0fa30da7b8", "vi": "Có một nỗi kinh hoàng bạn từng gặp ngoài biển. Bạn nhớ rất rõ. Nhưng căn phòng này, nơi này có ý nghĩa gì? Frostfound run rẩy quanh bạn. Ký ức mong manh.", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:181453/Name", "hash": "d7b855c1058c", "vi": "Xao Nhãng", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:181453/Teaser", "hash": "74f6c65c674d", "vi": "Có một nỗi kinh hoàng bạn từng gặp ngoài biển...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:181454/Description", "hash": "78e1de96642f", "vi": "Mọi sinh vật đều nối vào Sợi Xích: người và khỉ, ong và hoa hồng, sứ giả và các vì sao. Khi Khoa Học Đỏ bẻ gãy nó, ngay cả thời gian cũng mang sẹo. Giờ vết sẹo ấy đã chạm vào tinh thần bạn.", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:181454/Name", "hash": "a53085bd4ac4", "vi": "Nghệ Thuật Ấy", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:181454/Name", "hash": "a53085bd4ac4", "vi": "Nghệ thuật ấy", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:181454/Teaser", "hash": "8fb560c73788", "vi": "Mọi sinh vật đều nối vào Sợi Xích: người và khỉ, ong và hoa hồng...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:181457/Description", "hash": "c28194df0af3", "vi": "Những thứ này không thể có thật. Biển là thật. Frostfound là gì? Cơn mê sảng bằng băng. Chẳng có gì thật cả.", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:181457/Name", "hash": "88b2df2408ef", "vi": "Bất Định", "status": "final", "note": ""}
@@ -223,13 +223,13 @@
 {"key": "events/DefaultEvent:181458/Name", "hash": "1414cd73c6bd", "vi": "Nỗi kinh hoàng dưới vực sâu", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:181458/Teaser", "hash": "1315fe90c51a", "vi": "Những con mắt khổng lồ, u buồn, chết lặng như hồ nước tù...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:181461/Description", "hash": "73cecaef813e", "vi": "Ánh sáng này là gì? Bên dưới không có mặt trời. Một trò lừa, ảo ảnh. Frostfound chẳng có gì thật.", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:181461/Name", "hash": "d8d3f91572fd", "vi": "Ánh Rực Rỡ Mong Manh", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:181461/Name", "hash": "d8d3f91572fd", "vi": "Ánh rực rỡ mong manh", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:181461/Teaser", "hash": "bf5287090661", "vi": "Ánh sáng này là gì?", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:181462/Description", "hash": "0388c6791eff", "vi": "Bạn loạng choạng xuyên qua màn sợ hãi dâng lên. Ánh sáng xé toạc bạn. Suy nghĩ héo úa như giấy cháy sém. Qua bên kia, vào ánh sáng chỉ đơn thuần rực rỡ của Frostfound bên trong.", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:181462/Name", "hash": "ef0f6f48a2dc", "vi": "Ánh Chói Ăn Mòn", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:181462/Name", "hash": "ef0f6f48a2dc", "vi": "Ánh chói ăn mòn", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:181462/Teaser", "hash": "368eb10bf6b7", "vi": "Bạn loạng choạng xuyên qua màn sợ hãi dâng lên...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:181464/Description", "hash": "34b36c59555f", "vi": "Không khí lạnh. Mùi thông.", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:181464/Name", "hash": "97d800b7624d", "vi": "Bóng Lá Chuyển Động", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:181464/Name", "hash": "97d800b7624d", "vi": "Bóng lá chuyển động", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:181464/Teaser", "hash": "612f7d5e977a", "vi": "Không khí lạnh...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:181466/Description", "hash": "60c345f97512", "vi": "Lời hứa màu xanh này là gì? Chẳng có gì. Frostfound là lời dối trá, một ký ức, còn bí mật của bạn chỉ là bí mật.", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:181466/Name", "hash": "7bd4caf64706", "vi": "Hoang Mang", "status": "final", "note": ""}
@@ -244,30 +244,30 @@
 {"key": "events/DefaultEvent:181957/Name", "hash": "4b04d9198911", "vi": "Một hộp đầy ký ức", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:181957/Teaser", "hash": "e7ea57613fe3", "vi": "Ông ta hoài niệm kể về những buổi chiều Bombay...", "status": "final", "note": ""}
 {"key": "events/SuccessEvent:181060/Description", "hash": "66285846f804", "vi": "Nhà Nguyện nồng mùi như một quán thịt vào giờ ăn trưa. Bạn len qua các giường, nhỏ từng ngụm nước giữa đôi môi khô khát, nắm những bàn tay nóng như ấm đun. Trong cơn sốt cuối cùng, bệnh nhân thì thầm nỗi hối tiếc, bí mật, niềm an ủi.", "status": "final", "note": ""}
-{"key": "events/SuccessEvent:181060/Name", "hash": "ba913f633fdf", "vi": "Lời Thú Tội Trên Giường Chết", "status": "final", "note": ""}
+{"key": "events/SuccessEvent:181060/Name", "hash": "ba913f633fdf", "vi": "Lời thú tội trên giường chết", "status": "final", "note": ""}
 {"key": "events/SuccessEvent:181060/Teaser", "hash": "86313ec99ea3", "vi": "Nhà Nguyện nồng mùi như một lò mổ vào giờ ăn trưa...", "status": "final", "note": ""}
 {"key": "events/SuccessEvent:181062/Description", "hash": "f1c5fe860a11", "vi": "Bạn bắt quả tang nữ thi sĩ đang ngồi làm thơ dưới ánh nến trong tủ. Tóc cô ta đẫm mồ hôi. Biết bạn sắp giằng lấy trang giấy còn viết dở, cô ta ghì chặt lấy nó. Bạn trông thấy các góc giấy cong lên vì hơi nóng từ người cô ta.\r\n\r\nCác tu sĩ buồn bã bẻ bút, đổ mực của cô ta đi. Họ trao cho bạn kiệt tác của cô ta, <i>Ước Nguyện của Sứ Giả</i>, nhờ đem đi tiêu hủy.", "status": "final", "note": ""}
-{"key": "events/SuccessEvent:181062/Name", "hash": "ea16754b1a43", "vi": "Thủ Phạm", "status": "final", "note": ""}
-{"key": "events/SuccessEvent:181062/Teaser", "hash": "a9ad422d547b", "vi": "Bạn bắt gặp thi sĩ sáng tác bên nến trong tủ...", "status": "final", "note": ""}
+{"key": "events/SuccessEvent:181062/Name", "hash": "ea16754b1a43", "vi": "Thủ phạm", "status": "final", "note": ""}
+{"key": "events/SuccessEvent:181062/Teaser", "hash": "a9ad422d547b", "vi": "Bạn bắt quả tang nữ thi sĩ đang ngồi làm thơ dưới ánh nến trong tủ...", "status": "final", "note": ""}
 {"key": "events/SuccessEvent:181064/Description", "hash": "ae3d07e45c44", "vi": "Bạn phỏng vấn, ghi lại quan sát, theo dõi tiến triển âm ỉ, không sao cưỡng lại của hàng chục ca bệnh. Bệnh nhân điềm đạm chịu đựng tốt hơn người u sầu và người nhiệt huyết.\r\n\r\nBề Trên khen bạn chú ý đến chi tiết. Các tu sĩ không giàu, nhưng trả công cho sự giúp đỡ của bạn bằng những thùng nước giếng trong lành, bánh mì phủ vỏ vàng và một hộp chanh nhỏ quý giá.", "status": "final", "note": ""}
 {"key": "events/SuccessEvent:181064/Name", "hash": "da33d8906282", "vi": "Phân Loại", "status": "final", "note": ""}
 {"key": "events/SuccessEvent:181064/Teaser", "hash": "dbb7d892cac7", "vi": "Bạn phỏng vấn, ghi chép, theo dõi tiến triển của hàng chục ca bệnh...", "status": "final", "note": ""}
 {"key": "events/SuccessEvent:181178/Description", "hash": "18f1e6111bd6", "vi": "Bạn lao nhanh, chộp lấy một khúc xương còn dính những mảnh thịt dai. Bạn giấu nó dưới áo khoác rồi về phòng riêng, nơi bạn mở một bữa tiệc nhỏ cho riêng mình.\r\n\r\nThịt chẳng có gì đặc biệt. Ăn hết, bạn đập xương để lấy tuỷ. Bạn nuốt sạch - từng mẩu bột bở. Có ích gì không? Bạn đã thay đổi ư?", "status": "final", "note": ""}
-{"key": "events/SuccessEvent:181178/Name", "hash": "4ef9eef4a589", "vi": "Chiến Lợi Phẩm", "status": "final", "note": ""}
-{"key": "events/SuccessEvent:181178/Teaser", "hash": "ec76d1a19bdd", "vi": "Bạn lao nhanh, chộp lấy khúc xương còn dính những mảnh thịt dai...", "status": "final", "note": ""}
+{"key": "events/SuccessEvent:181178/Name", "hash": "4ef9eef4a589", "vi": "Chiến lợi phẩm", "status": "final", "note": ""}
+{"key": "events/SuccessEvent:181178/Teaser", "hash": "ec76d1a19bdd", "vi": "Bạn lao nhanh, chộp lấy một khúc xương còn dính những mảnh thịt dai...", "status": "final", "note": ""}
 {"key": "events/SuccessEvent:181495/Description", "hash": "dd68efc3cfc2", "vi": "Đúng vậy, màu xanh này là một rào chắn mong manh mà dữ dằn. Chạm vào, nó sẽ vỡ tung, hất bạn vào Hoang Vực Trên Cao. Nhưng bạn an toàn trong bóng tối. Bạn sợ hãi, nhưng đã chế ngự được nỗi sợ. [Tăng Kinh Hãi thêm để tiến sâu hơn vào Frostfound.]", "status": "final", "note": ""}
 {"key": "events/SuccessEvent:181495/Name", "hash": "0d537390e9a8", "vi": "Sống chung với nỗi sợ", "status": "final", "note": ""}
 {"key": "events/SuccessEvent:181495/Teaser", "hash": "3132c9f7a178", "vi": "Đúng vậy, màu xanh này là một rào chắn mong manh mà dữ dằn...", "status": "final", "note": ""}
 {"key": "events/SuccessEvent:181496/Description", "hash": "f852029a7c4c", "vi": "Những con mắt khổng lồ, u buồn, chết lặng như hồ nước tù trong miệng núi lửa. Những cái miệng uống cạn được cả sông. Trên cái chi bé nhất của lũ sinh vật này, cả con tàu của bạn cũng chỉ là một đốm sáng trên hạt bụi trong một vết rỗ. Nhưng bạn là thuyền trưởng đi biển. Kẻ thù, người bạn đồng hành của bạn là Unterzee, so với nó ngay cả con quái thú cổ xưa nhất cũng chẳng đáng kể.", "status": "final", "note": ""}
-{"key": "events/SuccessEvent:181496/Name", "hash": "06fc189e1567", "vi": "Một Nỗi Sợ Quen Thuộc Từ Lâu", "status": "final", "note": ""}
+{"key": "events/SuccessEvent:181496/Name", "hash": "06fc189e1567", "vi": "Một nỗi sợ quen thuộc từ lâu", "status": "final", "note": ""}
 {"key": "events/SuccessEvent:181496/Teaser", "hash": "1315fe90c51a", "vi": "Những con mắt khổng lồ, u buồn, chết lặng như hồ nước tù...", "status": "final", "note": ""}
 {"key": "events/SuccessEvent:181497/Description", "hash": "bac8a8add6da", "vi": "Mọi sinh vật đều nối vào Sợi Xích: người và khỉ, ong và hoa hồng, sứ giả và các vì sao. Khi Khoa Học Đỏ bẻ gãy nó, ngay cả thời gian cũng mang sẹo. Chuyện đó đã xảy ra, và đó là nỗi kinh hoàng trên bầu trời: nhưng chỉ là một câu chuyện khác, như chuyện của bạn. Nó đã qua rồi.", "status": "final", "note": ""}
 {"key": "events/SuccessEvent:181497/Teaser", "hash": "8fb560c73788", "vi": "Mọi sinh vật đều nối vào Sợi Xích: người và khỉ, ong và hoa hồng...", "status": "final", "note": ""}
 {"key": "events/SuccessEvent:181498/Description", "hash": "270f9e28a771", "vi": "Có những đổi thay sẽ cuốn trôi tất cả những gì bạn từng là và đang là. Chẳng gì quen thuộc. Mọi thứ mới tinh như buổi sớm. Nhưng bạn có thứ để bám víu.", "status": "final", "note": ""}
-{"key": "events/SuccessEvent:181498/Name", "hash": "474a6df2638e", "vi": "Đá Giữa Dòng Lũ", "status": "final", "note": ""}
+{"key": "events/SuccessEvent:181498/Name", "hash": "474a6df2638e", "vi": "Đá giữa dòng lũ", "status": "final", "note": ""}
 {"key": "events/SuccessEvent:181498/Teaser", "hash": "7bad38a53700", "vi": "Đổi thay sẽ cuốn trôi mọi điều bạn từng là và đang là...", "status": "final", "note": ""}
 {"key": "events/SuccessEvent:181707/Description", "hash": "c69250bd4751", "vi": "Ông ta có vẻ vô cùng hài lòng với câu trả lời của bạn. \"Tuyệt! Nhiệm vụ tôi đang nghĩ tới cần một người kín đáo, sáng suốt và có khả năng nói dối thuyết phục. Tôi nghĩ chúng ta có thể làm ăn.\" [Bạn có thể nhận lời ủy thác của Tay Môi Giới ở Lối Adam.]", "status": "final", "note": ""}
-{"key": "events/SuccessEvent:181707/Name", "hash": "ad6feb07ebcc", "vi": "Ấn Tượng Tốt", "status": "final", "note": ""}
+{"key": "events/SuccessEvent:181707/Name", "hash": "ad6feb07ebcc", "vi": "Ấn tượng tốt", "status": "final", "note": ""}
 {"key": "events/SuccessEvent:181707/Teaser", "hash": "8a83ff01c1f4", "vi": "Ông ta có vẻ vô cùng hài lòng với câu trả lời...", "status": "final", "note": ""}
 {"key": "events/root:181006/Description", "hash": "aee0ae519dab", "vi": "Ánh sáng! Một trăm sắc màu rực rỡ chói loà lọc qua băng. Như uống cả kính vạn hoa. Như bị cầu vồng bắt cóc. Mỗi bước chân làm màu sắc chuyển dịch, để lộ những hành lang lấp lánh. Trong từng hành lang, hình bóng của bạn đang chờ.", "status": "final", "note": ""}
 {"key": "events/root:181006/Name", "hash": "eb5e3396564b", "vi": "Hành Lang Frostfound", "status": "final", "note": ""}
@@ -288,7 +288,7 @@
 {"key": "events/root:181260/Name", "hash": "7f65da65755d", "vi": "Một cuộc chuyện trò với Tay Môi Giới Hiền Hậu", "status": "final", "note": ""}
 {"key": "events/root:181260/Teaser", "hash": "18fe98646095", "vi": "Ông ta gặp bạn trên ban công của một quán cà phê ven bờ...", "status": "final", "note": ""}
 {"key": "events/root:181372/Description", "hash": "62189f9e628f", "vi": "Bạn chậm chạp leo lên, mãi chẳng tới nơi. Chẳng lẽ khi nãy mình đã xuống sâu đến thế? Không thể nào. Hơi thở đứt quãng, hai chân co rút.", "status": "final", "note": ""}
-{"key": "events/root:181372/Name", "hash": "41d0cf79e880", "vi": "Leo Lên", "status": "final", "note": ""}
+{"key": "events/root:181372/Name", "hash": "41d0cf79e880", "vi": "Leo lên", "status": "final", "note": ""}
 {"key": "events/root:181372/Teaser", "hash": "f98d38b1b58c", "vi": "Bạn chậm chạp leo lên, mãi chẳng tới nơi...", "status": "final", "note": ""}
 {"key": "events/root:181438/Description", "hash": "c75b83281841", "vi": "Mỗi mặt cắt của bức tường tinh thể băng là màu xanh cứng, không đáy của bầu trời sa mạc. Bạn bước thêm một bước, màu xanh ấy khều vào giác quan. Chóng mặt quay cuồng. Một giọng đều đều cất lên: ĐÂY TỪNG LÀ BẦU TRỜI.", "status": "final", "note": ""}
 {"key": "events/root:181438/Name", "hash": "fc567d818fc6", "vi": "Phòng Lam Ngọc", "status": "final", "note": ""}

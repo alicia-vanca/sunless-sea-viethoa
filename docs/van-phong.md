@@ -19,6 +19,7 @@ Các ví dụ minh họa được viết riêng cho tài liệu. Tra cách viế
 | Surgeon, Gunnery Officer | **Bác Sĩ** và **Pháo Thủ** trên giao diện. Trong câu kể dùng "bác sĩ" và "pháo thủ". | Mục 4.1 |
 | Neath, Neathers | Cõi Ngầm, dân Cõi Ngầm | Bảng thuật ngữ |
 | Echo, Echoes, Echo Bazaar | Tiếng Vọng, Chợ Tiếng Vọng | Bảng thuật ngữ |
+| Một lượt chơi (game, new game) | **hành trình**. Không dùng "ván": chữ ấy chỉ dành cho cờ, bài, cá cược. | Mục 6 |
 | Drownie | Người Đuối. Dùng cùng tên trong Tình Ca Người Đuối, Khúc Đối Âm Người Đuối và Thánh Ca Người Đuối. | Bảng thuật ngữ |
 | zee, zailor, zubmarine | biển, thủy thủ, tàu ngầm | Mục 5 |
 
@@ -35,6 +36,13 @@ Tên trạng thái **Có Gì Đó Đang Đợi** giữ nguyên cả khi ghép c�
 
 - Văn kể chuẩn mực, hơi cổ điển, giống truyện dịch văn học thế kỷ 19. Câu ngắn và câu dài xen nhau như bản gốc;
   câu chốt ngắn ở cuối đoạn giữ đúng chỗ cuối đoạn.
+- **Uyển chuyển, không gọt câu:** câu phải có nhịp, có hình ảnh, đọc lên trôi chảy. Không rút câu cho ngắn.
+  Câu mở cảnh giữ "Một…" khi cần giới thiệu sự vật; giữ những chữ gợi hình như hoang vu, chực chờ, thăm thẳm.
+  Câu gốc ngắn vẫn có thể thành một câu Việt đầy đặn. Chỉ nhãn giao diện mới cần ngắn.
+  Khi trau chuốt, đặt bản mới cạnh bản cũ; bản mới không hay hơn rõ rệt thì giữ bản cũ.
+  Câu cũ thiếu ý hoặc mất hình ảnh so với gốc thì viết bù; câu cũ sai nghĩa thì sửa đúng chỗ sai.
+- **Uyển chuyển nhưng lạnh:** tránh cả cộc lốc lẫn dài dòng, ướt át, ủy mị. Giữ chất gothic: u ám, điềm tĩnh,
+  mỉa mai khô. Không chồng tính từ, không chêm từ láy cho êm tai, không than vãn hộ nhân vật.
 - **Hài hước khô:** nói giảm, giọng tỉnh bơ. Không thêm từ cảm thán, không giải thích câu đùa, không thêm dấu `!`
   mà gốc không có.
 - **Rùng rợn tiết chế:** tả đúng mức gốc. Gốc nói "khó chịu" thì đừng viết "kinh hoàng tột độ".
@@ -59,6 +67,9 @@ Tên trạng thái **Có Gì Đó Đang Đợi** giữ nguyên cả khi ghép c�
 > Nên: Có gì đó gõ vào thân tàu. Hai lần. Cảng gần nhất còn xa lắm.
 > Tránh: Một tiếng gõ rợn người, ghê rợn đến kinh hoàng vang lên từ thân tàu...
 
+> Nên: Một thành phố lạnh lẽo bên cánh đồng muối hoang vu.
+> Tránh: Thành phố lạnh lẽo bên hoang mạc muối. (cụt, mất nhịp)
+
 ## 2. Ngôi kể
 
 Người kể nói với người chơi ở ngôi thứ hai, thì hiện tại, có lúc thân tình, có lúc mỉa mai
@@ -73,7 +84,8 @@ Người kể nói với người chơi ở ngôi thứ hai, thì hiện tại, 
 
 > Bạn châm tẩu, lặng nhìn đám thủy thủ. Chẳng ai dám nhìn lại. Phải nói thật, ván này bạn đang thua.
 
-Nhịp câu ngắn giúp giữ giọng mỉa mai. Khi câu có nhiều người cùng hành động, nói rõ ai làm gì.
+Giọng mỉa mai đến từ cách chọn chữ và nhịp trầm bổng, không đến từ câu cụt. Chỉ lược chủ ngữ khi câu vẫn mềm;
+đọc lên thấy cộc thì trả chủ ngữ lại. Khi câu có nhiều người cùng hành động, nói rõ ai làm gì.
 
 ## 3. Bảng xưng hô theo cặp vai
 
@@ -276,7 +288,7 @@ Khi nhân vật hoặc tên đồ vật cố tình chèn z vào một từ khác
 | `Name` của branch (nút lựa chọn) | Câu ngắn, **mở đầu bằng động từ**, lược chủ ngữ, không "bạn"; không thêm dấu chấm cuối khi gốc không có, giữ `!`, `?`, `...` cuối như gốc. Gốc là cụm danh từ hay tiêu đề cố ý (tên nơi, tiêu đề một mục) thì giữ dạng cụm danh từ. Gốc là lời thoại trong ngoặc kép thì giữ ngoặc kép, dịch như lời thoại (không ép mở đầu bằng động từ) | hướng dẫn mềm: không dài hơn gốc quá 30% (`check` không kiểm) |
 | `Description` của branch | Câu gợi ý trước khi chọn; giữ nguyên điều kiện và hệ quả, kể cả phần trong `[...]` | – |
 | `Name` của event | Tiêu đề ngắn, cụm danh từ hoặc câu cảm thán như gốc; gốc có ngoặc kép thì giữ | – |
-| `Teaser` | Dòng mồi của event, thường là đoạn mở của `Description`. Viết lại cho gọn, giữ cái móc câu; gốc kết `...` thì giữ `...` | **≤ 70 ký tự** (game cắt ở 70; `check` chỉ cảnh báo `TEASER_LONG`, mức warn; 1.943/5.633 teaser gốc đã dài hơn 70) |
+| `Teaser` | Dòng mồi của event, thường là đoạn mở của `Description`. Lấy trọn một vế mềm mại của câu mở, giữ cái móc câu, đừng cắt cụt; câu mở của `Description` vừa 70 ký tự thì dùng nguyên câu; gốc kết `...` thì giữ `...` | **≤ 70 ký tự** (game cắt ở 70; `check` chỉ cảnh báo `TEASER_LONG`, mức warn; 1.943/5.633 teaser gốc đã dài hơn 70) |
 | `Name` của quality: (a) 63 quality code dùng trực tiếp, (b) quality có tên gốc ≤ 24 ký tự | Cụm danh từ, viết hoa như tên riêng (mục 4.3), duy nhất | **≤ 24 ký tự, bắt buộc** |
 | `Name` của quality khác (tên gốc > 24 ký tự) | Như trên | **không dài hơn tên gốc**, cố gắng ngắn hơn |
 | `LevelDescriptionText`, `ChangeDescriptionText` | Dạng `N\|chữ~N\|chữ`: giữ số, `\|`, `~`, thứ tự và khoảng trắng lạ đúng như gốc, chỉ dịch phần chữ | `check` báo `LEVEL_FORMAT` |
