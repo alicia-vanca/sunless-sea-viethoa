@@ -71,6 +71,9 @@ Trường chữ chính: `Name`, `Description`, `Teaser` (events);
 Vì vậy `Description` không nên mở đầu bằng chữ viết tắt có dấu chấm: câu mở "M. Demeaux…" chỉ còn "M...".
 Trường `Teaser` vẫn được dịch cho khớp. (`TeaserMax` nằm trong `Failbetter.Core.dll`, chưa đọc code.)
 
+**Tiêu đề sót ở thẻ Cửa Hàng.** Lỗi có sẵn của game: khi cảng không có cửa hàng, `ExchangeProvider.DisplayExchange`
+chỉ đổi tiêu đề trang phải, nên tiêu đề trang trái của thẻ vừa xem còn lại. Plugin ẩn tiêu đề đó ở `tools/ui/EmptyShop.cs`.
+
 ## 5. Font
 
 - Giao diện dùng uGUI `Text` với font kiểu cũ (`Font`), không dùng TextMeshPro, không nạp font lúc chạy.

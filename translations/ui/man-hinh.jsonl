@@ -674,7 +674,7 @@
 {"key": "ui/f3751173cf41", "hash": "f3751173cf41", "vi": "911", "status": "final", "note": "GIU-NGUYEN"}
 {"key": "ui/f3c04535d1e1", "hash": "f3c04535d1e1", "vi": "Đã cho thủy thủ đoàn ăn.", "status": "final", "note": "Nhật ký sau khi cho thủy thủ đoàn ăn."}
 {"key": "ui/f44f1389ef5a", "hash": "f44f1389ef5a", "vi": "\n(", "status": "final", "note": "GIU-NGUYEN; Mảnh xuống dòng và ngoặc mở của chú giải; giữ nguyên định dạng ghép."}
-{"key": "ui/f45ef81a052e", "hash": "f45ef81a052e", "vi": "Nói chuyện với", "status": "final", "note": "Nhãn thao tác mở cuộc trò chuyện với sĩ quan."}
+{"key": "ui/f45ef81a052e", "hash": "f45ef81a052e", "vi": "Nói chuyện", "status": "final", "note": "Nhãn thao tác mở cuộc trò chuyện với sĩ quan."}
 {"key": "ui/f4c9c33ecfe3", "hash": "f4c9c33ecfe3", "vi": "quý ông", "status": "final", "note": "Mô tả giới tính dùng trong phần hiển thị nhân vật."}
 {"key": "ui/f4e50df39ede", "hash": "f4e50df39ede", "vi": "\n\n<b>Không đủ tiền!</b>", "status": "final", "note": "UI-PART; Cảnh báo in đậm sau nút mua khi người chơi không đủ tiền."}
 {"key": "ui/f5429f423e24", "hash": "f5429f423e24", "vi": "Tổn Thất Thủy Thủ: ", "status": "final", "note": "UI-PART; Chỉ số số thủy thủ bị mất trong đòn đánh."}

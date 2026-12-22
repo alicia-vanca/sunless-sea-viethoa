@@ -64,6 +64,7 @@ namespace VietHoa
                     patches.Patch(AccessTools.DeclaredMethod(label, "Init"),
                         postfix: new HarmonyMethod(typeof(VietHoaPlugin), "ApplySeaFont"));
                 PrintedText.Install(patches, faces, text => log.LogWarning(text));
+                EmptyShop.Install(patches, text => log.LogWarning(text));
                 var replace = new HarmonyMethod(typeof(VietHoaPlugin), "ReadForDisplay");
                 patches.Patch(AccessTools.DeclaredMethod(typeof(Text), "OnPopulateMesh", new [] { typeof(VertexHelper) }),
                     prefix: new HarmonyMethod(typeof(VietHoaPlugin), "KeepLastLine"),
