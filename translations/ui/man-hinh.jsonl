@@ -31,7 +31,7 @@
 {"key": "ui/0deb9b1a381b", "hash": "0deb9b1a381b", "vi": "Đặt thuộc tính", "status": "final", "note": ""}
 {"key": "ui/0e5289e523cd", "hash": "0e5289e523cd", "vi": "Vũ khí từ đời trước", "status": "final", "note": ""}
 {"key": "ui/0ef0eac20ae5", "hash": "0ef0eac20ae5", "vi": "(Thử thách này đã quá quen thuộc - bạn sẽ không học được nhiều.) ", "status": "final", "note": "UI-PART; Mảnh giải thích khi thử thách đã quen thuộc; giữ khoảng trắng cuối trước phần tiếp theo."}
-{"key": "ui/0f37ee5a58aa", "hash": "0f37ee5a58aa", "vi": "(bạn đang có)", "status": "final", "note": "Chú thích tooltip cho biết thuyền trưởng đã có vật phẩm hoặc chỉ số này."}
+{"key": "ui/0f37ee5a58aa", "hash": "0f37ee5a58aa", "vi": " (bạn đang có)", "status": "final", "note": "Dấu cách đầu là cố ý: game nối thẳng vào sau tên cấp. Chú thích tooltip cho biết thuyền trưởng đã có vật phẩm hoặc chỉ số này."}
 {"key": "ui/0f60b399aacf", "hash": "0f60b399aacf", "vi": "Vật phẩm chiến đấu 5", "status": "final", "note": "Nhãn hiện trong màn hình gán phím; giữ nguyên chuỗi dùng để dò phím."}
 {"key": "ui/10070de6c9b5", "hash": "10070de6c9b5", "vi": "Gây ", "status": "final", "note": "UI-PART; Tiền tố trước lượng sát thương được gây ra."}
 {"key": "ui/100efac46359", "hash": "100efac46359", "vi": "Vũ khí boong tàu (phím tắt)", "status": "final", "note": ""}
