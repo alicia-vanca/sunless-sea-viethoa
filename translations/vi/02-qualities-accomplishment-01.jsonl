@@ -28,10 +28,10 @@
 {"key": "qualities/root:109754/Description", "hash": "bcef85b05d42", "vi": "Bạn đã thấy phía sau Cỗ Máy Bình Minh", "status": "final", "note": ""}
 {"key": "qualities/root:109754/LevelDescriptionText", "hash": "1711412f3066", "vi": "1|Bạn mang Dấu Hằn Phương Tây", "status": "final", "note": ""}
 {"key": "qualities/root:109754/Name", "hash": "723c474785a9", "vi": "Dấu Hằn Phương Tây", "status": "final", "note": ""}
-{"key": "qualities/root:109755/ChangeDescriptionText", "hash": "644d912f7b22", "vi": "1|Bạn đã nhận Cái Chạm Phương Nam.", "status": "final", "note": ""}
+{"key": "qualities/root:109755/ChangeDescriptionText", "hash": "644d912f7b22", "vi": "1|Bạn đã nhận Cái Chạm của Phương Nam.", "status": "final", "note": ""}
 {"key": "qualities/root:109755/Description", "hash": "a4a949cc9fa3", "vi": "Ánh đèn Lục Địa Cổ dập dềnh trong máu bạn.", "status": "final", "note": ""}
-{"key": "qualities/root:109755/LevelDescriptionText", "hash": "a47ef5e49456", "vi": "1|Bạn đã nhận Cái Chạm Phương Nam", "status": "final", "note": ""}
-{"key": "qualities/root:109755/Name", "hash": "bc99743c9479", "vi": "Cái Chạm Phương Nam", "status": "final", "note": ""}
+{"key": "qualities/root:109755/LevelDescriptionText", "hash": "a47ef5e49456", "vi": "1|Bạn đã nhận Cái Chạm của Phương Nam", "status": "final", "note": ""}
+{"key": "qualities/root:109755/Name", "hash": "bc99743c9479", "vi": "Cái Chạm của Phương Nam", "status": "final", "note": ""}
 {"key": "qualities/root:109758/ChangeDescriptionText", "hash": "00396481e5bb", "vi": "1|Bạn mang Sẹo Phương Bắc.", "status": "final", "note": ""}
 {"key": "qualities/root:109758/Description", "hash": "ce5d026da339", "vi": "Chốn không nơi nào ấy đã ghì lấy bạn, nghiền nát bạn. Những vết thương vẫn còn đó.", "status": "final", "note": ""}
 {"key": "qualities/root:109758/LevelDescriptionText", "hash": "a66584726344", "vi": "1|Bạn mang Sẹo Phương Bắc", "status": "final", "note": ""}
@@ -53,9 +53,9 @@
 {"key": "qualities/root:110060/Description", "hash": "c0133bc936c3", "vi": "Có lời khuyên đang chờ bạn. [Bạn nhận được lời khuyên này từ London Sa Ngã. Mọi nhân vật mới đều có thể nghe lời khuyên ấy.]", "status": "final", "note": ""}
 {"key": "qualities/root:110060/Name", "hash": "4c4ece58bcdd", "vi": "Lời Khuyên Hoa Tiêu", "status": "final", "note": ""}
 {"key": "qualities/root:110460/Description", "hash": "e7810a3dd374", "vi": "Bạn đã thấy nơi cử hành Lễ Giếng.", "status": "final", "note": ""}
-{"key": "qualities/root:110460/Name", "hash": "d31f9bae4f41", "vi": "KS: Nhà Nguyện Ánh Sáng", "status": "final", "note": ""}
+{"key": "qualities/root:110460/Name", "hash": "d31f9bae4f41", "vi": "Khảo Sát: Nhà Nguyện Ánh Sáng", "status": "final", "note": ""}
 {"key": "qualities/root:110461/Description", "hash": "345b37ed8297", "vi": "Bạn đã thấy nơi tận cùng thế giới. Sau những chóp băng kia, có thứ còn lạnh hơn gấp bội.", "status": "final", "note": ""}
-{"key": "qualities/root:110461/Name", "hash": "a435a63690ce", "vi": "KS: Chân Trời Khát Khao", "status": "final", "note": ""}
+{"key": "qualities/root:110461/Name", "hash": "a435a63690ce", "vi": "Khảo Sát: Chân Trời Khát Khao", "status": "final", "note": ""}
 {"key": "qualities/root:110462/Description", "hash": "e293d9600c7d", "vi": "Bạn đã tận mắt chứng kiến Cuộc Chiến Loài Gặm Nhấm.", "status": "final", "note": ""}
 {"key": "qualities/root:110462/Name", "hash": "6d75ae4b7496", "vi": "Khảo Sát: Đảo Pigmote", "status": "final", "note": ""}
 {"key": "qualities/root:110463/Description", "hash": "24f1cb78f6b2", "vi": "Bạn đã thấy thành phố nơi Người Đất Sét được nặn ra để làm lụng.", "status": "final", "note": ""}
@@ -63,7 +63,7 @@
 {"key": "qualities/root:110464/Description", "hash": "ded94aa5fc46", "vi": "Bạn đã thấy Thành Trì Đổ Nát nằm giữa biển.", "status": "final", "note": ""}
 {"key": "qualities/root:110464/Name", "hash": "3c50aa1a145f", "vi": "Khảo Sát: Godfall", "status": "final", "note": ""}
 {"key": "qualities/root:110471/Description", "hash": "a4275e8d1165", "vi": "Bạn đã đến Trái Tim Khả Hãn, nơi đèn điện rực sáng và các thị tộc mài vuốt.", "status": "final", "note": ""}
-{"key": "qualities/root:110471/Name", "hash": "bdbd9f64e433", "vi": "KS: Trái Tim Khả Hãn", "status": "final", "note": ""}
+{"key": "qualities/root:110471/Name", "hash": "bdbd9f64e433", "vi": "Khảo Sát: Trái Tim Khả Hãn", "status": "final", "note": ""}
 {"key": "qualities/root:111573/Description", "hash": "768be66174b1", "vi": "Bạn đã đến chỗ Mẹ Muôn Loài Nấm.", "status": "final", "note": ""}
 {"key": "qualities/root:111573/Name", "hash": "41e4d6e99626", "vi": "Khảo Sát: Uttershroom", "status": "final", "note": ""}
 {"key": "qualities/root:111868/Description", "hash": "659cb2585a99", "vi": "Đâu đâu cũng sinh sôi, đâu đâu cũng sung túc.", "status": "final", "note": ""}
@@ -117,7 +117,7 @@
 {"key": "qualities/root:115591/Description", "hash": "d41ebaf3486d", "vi": "Bạn đã thấy dòng máu chảy ra từ tim Lục Địa.", "status": "final", "note": ""}
 {"key": "qualities/root:115591/Name", "hash": "001a5de86513", "vi": "Khảo Sát: Lối Adam", "status": "final", "note": ""}
 {"key": "qualities/root:115592/Description", "hash": "b7f6500f2af7", "vi": "Bạn đã thấy nơi ở của những kẻ được Cỗ Máy Bình Minh chọn.", "status": "final", "note": ""}
-{"key": "qualities/root:115592/Name", "hash": "a00c29f1cac8", "vi": "KS: Hốc Tinh Thể Lớn", "status": "final", "note": ""}
+{"key": "qualities/root:115592/Name", "hash": "a00c29f1cac8", "vi": "Khảo Sát: Hốc Tinh Thể Lớn", "status": "final", "note": ""}
 {"key": "qualities/root:115593/Description", "hash": "2851f3116f94", "vi": "Bạn sẽ từ Irem trở về.", "status": "final", "note": ""}
 {"key": "qualities/root:115593/Name", "hash": "c3ef4a9d3713", "vi": "Khảo Sát: Irem", "status": "final", "note": ""}
 {"key": "qualities/root:115594/Description", "hash": "469e985be090", "vi": "Bạn đã thấy sào huyệt của quân nổi loạn Hãn Quốc.", "status": "final", "note": ""}
@@ -155,6 +155,7 @@
 {"key": "qualities/root:125720/Name", "hash": "39c2320c723e", "vi": "Khảo Sát: Aigul", "status": "final", "note": ""}
 {"key": "qualities/root:125849/Description", "hash": "7380b28ce144", "vi": "Một chốn đầy những của ngon vật lạ do chính tay người làm ra. Thứ nào cũng có giá.", "status": "final", "note": ""}
 {"key": "qualities/root:125849/Name", "hash": "f416745e67d2", "vi": "Khảo Sát: Cổng Hồng", "status": "final", "note": ""}
+{"key": "qualities/root:126409/AvailableAt", "hash": "d83548fdfed2", "vi": "Nộp Báo Cáo Cảng về Dahut cho Bộ Hải Quân.", "status": "final", "note": ""}
 {"key": "qualities/root:126409/Description", "hash": "956446b06d00", "vi": "Bạn đã khám phá Dahut.", "status": "final", "note": ""}
 {"key": "qualities/root:126409/Name", "hash": "25d2a18ce150", "vi": "Khảo Sát: Dahut", "status": "final", "note": ""}
 {"key": "qualities/root:126767/Description", "hash": "cc16139e974d", "vi": "Bạn đã đến nơi các loài thú biển tìm về để chết.", "status": "final", "note": ""}
@@ -163,8 +164,10 @@
 {"key": "qualities/root:126779/Name", "hash": "3f3e226d8f77", "vi": "Khảo Sát: Chốn Ẩn Náu", "status": "final", "note": ""}
 {"key": "qualities/root:126781/Description", "hash": "2d2f80fe706e", "vi": "Bạn đã đến Hàm Ngoác Vĩ Đại.", "status": "final", "note": ""}
 {"key": "qualities/root:126781/Name", "hash": "9f336446396c", "vi": "Khảo Sát: Nook", "status": "final", "note": ""}
+{"key": "qualities/root:127129/AvailableAt", "hash": "ac83fb8786f3", "vi": "Nộp Báo Cáo Cảng về Low Barnet cho Bộ Hải Quân.", "status": "final", "note": ""}
 {"key": "qualities/root:127129/Description", "hash": "138a21097606", "vi": "Bạn đã khám phá Low Barnet.", "status": "final", "note": ""}
 {"key": "qualities/root:127129/Name", "hash": "184910b7b786", "vi": "Khảo Sát: Low Barnet", "status": "final", "note": ""}
+{"key": "qualities/root:127573/AvailableAt", "hash": "458af9a54aaf", "vi": "Lập Báo Cáo Cảng ở Anthe rồi nộp cho Bộ Hải Quân.", "status": "final", "note": ""}
 {"key": "qualities/root:127573/Description", "hash": "6bcbd03ce88a", "vi": "Bạn đã nộp Báo Cáo Cảng về Anthe chưa?", "status": "final", "note": ""}
 {"key": "qualities/root:127573/Name", "hash": "e69687a391d4", "vi": "Khảo Sát: Anthe", "status": "final", "note": ""}
 {"key": "qualities/root:127724/Description", "hash": "0a192ca13f11", "vi": "Bạn đã thấy chốn trở về của những thân tàu vỡ đôi.", "status": "final", "note": ""}

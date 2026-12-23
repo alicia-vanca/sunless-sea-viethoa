@@ -8,6 +8,7 @@
 {"key": "qualities/root:108574/Name", "hash": "462c6cef973c", "vi": "Hiểm Họa: Đói Bụng Lạ Lùng", "status": "final", "note": ""}
 {"key": "qualities/root:108665/Description", "hash": "d0f624f062b3", "vi": "Bạn đã lùng khắp biển tìm những câu chuyện cùng bao của báu khác.", "status": "final", "note": ""}
 {"key": "qualities/root:108665/Name", "hash": "1f42ff5761ac", "vi": "Ân Huệ: Người Chơi Đồ Cổ", "status": "final", "note": ""}
+{"key": "qualities/root:109033/AvailableAt", "hash": "3a63b0ec5933", "vi": "Mục này dành chỗ cho một tuyến truyện gắn với hành trình của một nhân vật.", "status": "final", "note": ""}
 {"key": "qualities/root:109033/Description", "hash": "3a63b0ec5933", "vi": "Mục này dành chỗ cho một tuyến truyện gắn với hành trình của một nhân vật.", "status": "final", "note": ""}
 {"key": "qualities/root:109033/Name", "hash": "bd9c3b2a2b8b", "vi": "Chìa Khóa Muôn Mặt", "status": "final", "note": ""}
 {"key": "qualities/root:109123/Description", "hash": "79382816aed3", "vi": "Cô ta canh giữ Hội Nghị Lưu Huỳnh. Nghe đâu là vậy.", "status": "final", "note": ""}
@@ -21,6 +22,7 @@
 {"key": "qualities/root:109366/Name", "hash": "0adf205294ca", "vi": "Trạm III: Buôn Rương Dài", "status": "final", "note": ""}
 {"key": "qualities/root:109398/Description", "hash": "4b1b2014ed66", "vi": "Mối giao tình giữa bạn và Môn Đồ Khắc Khổ.", "status": "final", "note": ""}
 {"key": "qualities/root:109398/Name", "hash": "13fa4bdfc0a6", "vi": "Trạm III: Lấy Lòng Môn Đồ", "status": "final", "note": ""}
+{"key": "qualities/root:109505/AvailableAt", "hash": "fa3993c8b22e", "vi": "Việc buôn bán Rương Dài có thể giúp bạn quen thêm người mới.", "status": "final", "note": ""}
 {"key": "qualities/root:109505/Description", "hash": "5be14bfd37f1", "vi": "Nhờ làm việc cho Môn Đồ Khắc Khổ, bạn quen thêm những người khác trên đảo.", "status": "final", "note": ""}
 {"key": "qualities/root:109505/Name", "hash": "4d43ba8e5bd2", "vi": "Trạm III: Quen Một Thợ Rèn Tâm Kim", "status": "final", "note": ""}
 {"key": "qualities/root:109510/Description", "hash": "80b0fe82717a", "vi": "Đâu đó trên tàu có một con quái vật chuyên cướp mặt người. Đây là số nạn nhân nó đã hạ sát.", "status": "final", "note": ""}
@@ -36,8 +38,8 @@
 {"key": "qualities/root:109921/Description", "hash": "aca285b88f66", "vi": "Lắng nghe.", "status": "final", "note": ""}
 {"key": "qualities/root:109921/Name", "hash": "c3989179556d", "vi": "Sunless Sea: Lời Khuyên cho Hoa Tiêu", "status": "final", "note": ""}
 {"key": "qualities/root:109947/Description", "hash": "bbe111d6e7a6", "vi": "Bạn đã gửi gắm số phận mình cho lũ chuột.", "status": "final", "note": ""}
-{"key": "qualities/root:109947/LevelDescriptionText", "hash": "b2d498dc13ee", "vi": "1|Bạn chọn giúp loài chuột~3|Bạn đã giảng hòa cho chuột và chuột lang~2|Bạn không thể giảng hòa cho chuột và chuột lang~4|Tình thế trên Đảo Pigmote đã đổi thay", "status": "final", "note": ""}
-{"key": "qualities/root:109947/Name", "hash": "7397af843aef", "vi": "Hồi Ký: Sắp Thành Chuột", "status": "final", "note": ""}
+{"key": "qualities/root:109947/LevelDescriptionText", "hash": "b2d498dc13ee", "vi": "1|Bạn chọn giúp loài chuột~3|Bạn đã giảng hòa cho chuột và chuột lang~2|Bạn không thể giảng hòa cho chuột và chuột lang~4|Tình thế trên Đảo Pigmote đã thay đổi", "status": "final", "note": ""}
+{"key": "qualities/root:109947/Name", "hash": "7397af843aef", "vi": "Hồi Ký: Một Con Chuột Tập Sự", "status": "final", "note": ""}
 {"key": "qualities/root:109950/Description", "hash": "90a7ac18b6d2", "vi": "Anh em ruột với Người Giữ Gương Chính Phía Tây, mê rượu và mê cả những chàng trai mắt huyền.", "status": "final", "note": ""}
 {"key": "qualities/root:109950/Name", "hash": "c2a568c2059f", "vi": "Varchas: Tay Thắp Đèn Trễ Giờ", "status": "final", "note": ""}
 {"key": "qualities/root:109951/Description", "hash": "04c3a066f924", "vi": "Bạn đã biết đường đến Bệnh Viện, Đồn Gác và đền thờ Mihir.", "status": "final", "note": ""}
@@ -170,6 +172,7 @@
 {"key": "qualities/root:113381/Name", "hash": "f747cf474921", "vi": "Đảo Mèo: Isery Bảo Trợ", "status": "final", "note": ""}
 {"key": "qualities/root:113385/Description", "hash": "8da69a562fb2", "vi": "Việc bạn làm quái gở đến nỗi ngay cả luật pháp cũng chưa hẳn đã kịp cấm.", "status": "final", "note": ""}
 {"key": "qualities/root:113385/Name", "hash": "ba128e7f17a4", "vi": "Đảo Mèo: Buôn Lậu Mật Đỏ", "status": "final", "note": ""}
+{"key": "qualities/root:113395/AvailableAt", "hash": "ede0c0571df0", "vi": "Người Bảo Trợ gợi ý bạn đến Kênh Cumaean. ", "status": "final", "note": ""}
 {"key": "qualities/root:113395/Description", "hash": "295cdcef74e5", "vi": "Đến Vua Hải Tặc cũng thích người ta biết lễ", "status": "final", "note": ""}
 {"key": "qualities/root:113395/LevelDescriptionText", "hash": "cae01dda62b7", "vi": "2|Bạn đang giam một thủy thủ Mặt Đất dưới boong~3|Bạn đã giao món hàng đẫm lệ cho người bảo trợ~1|Bạn đang tìm quà biếu Vua Hải Tặc", "status": "final", "note": ""}
 {"key": "qualities/root:113395/Name", "hash": "eda00b21e020", "vi": "Mục Tiêu: Tìm Quà Biếu Vua Hải Tặc", "status": "final", "note": ""}
@@ -224,6 +227,7 @@
 {"key": "qualities/root:114889/Name", "hash": "804310cb849f", "vi": "Đế chế của những Bàn tay: Khảo Cổ Duyên Dáng", "status": "final", "note": ""}
 {"key": "qualities/root:114890/Description", "hash": "56139688a276", "vi": "Đế chế của những Bàn tay giao cho bạn thu xếp việc chở khí hyđrô từ Cộng Hòa Sắt về.", "status": "final", "note": ""}
 {"key": "qualities/root:114890/Name", "hash": "2e59f159be47", "vi": "Đế chế của những Bàn tay: Thương Ước Địa Ngục", "status": "final", "note": ""}
+{"key": "qualities/root:114891/AvailableAt", "hash": "49bf0cf525bf", "vi": "Tăng nó bằng cách buôn bán, tiếp tế cho chiếc Zeppelin hoặc mua vui cho lũ khỉ Pentecost với tính khí thất thường.", "status": "final", "note": ""}
 {"key": "qualities/root:114891/Description", "hash": "4412b2d80c8f", "vi": "Địa vị hiện thời của bạn trong triều đình loài khỉ.", "status": "final", "note": ""}
 {"key": "qualities/root:114891/Name", "hash": "1e2d0fb92fe0", "vi": "Đế chế của những Bàn tay: Bậc ở Wildweald", "status": "final", "note": ""}
 {"key": "qualities/root:114904/Description", "hash": "76a64d106531", "vi": "Trẻ con cũng giải được. Sớm muộn gì...", "status": "final", "note": ""}
@@ -355,9 +359,9 @@
 {"key": "qualities/root:124602/Name", "hash": "551cfbafb92d", "vi": "Tay Đấm Mới", "status": "final", "note": ""}
 {"key": "qualities/root:124606/Description", "hash": "415d1ce712b2", "vi": "Bạn chỉ kịp cứu được chừng ấy người trước khi cả đảo bị phong tỏa.", "status": "final", "note": ""}
 {"key": "qualities/root:124606/Name", "hash": "d26bd706e1a1", "vi": "Đảo Thịt Cừu: Dân Chạy Loạn", "status": "final", "note": ""}
-{"key": "qualities/root:124620/ChangeDescriptionText", "hash": "ba4d9de0fd1a", "vi": "1|Bạn đang tìm Cảnh Binh Cuối Cùng.", "status": "final", "note": ""}
+{"key": "qualities/root:124620/ChangeDescriptionText", "hash": "ba4d9de0fd1a", "vi": "1|Bạn đang tìm Người Cảnh Binh Cuối Cùng.", "status": "final", "note": ""}
 {"key": "qualities/root:124620/Description", "hash": "2f0d14aa38f6", "vi": "Bạn tìm cô ta chốn này, bạn tìm cô ta chốn nọ.", "status": "final", "note": ""}
-{"key": "qualities/root:124620/Name", "hash": "14550b7fdb27", "vi": "Cảnh Binh Cuối Cùng: Lần Dấu", "status": "final", "note": ""}
+{"key": "qualities/root:124620/Name", "hash": "14550b7fdb27", "vi": "Người Cảnh Binh Cuối Cùng: Lần Dấu", "status": "final", "note": ""}
 {"key": "qualities/root:124672/Name", "hash": "fd8808e6e967", "vi": "Xin Rà Lại!", "status": "final", "note": ""}
 {"key": "qualities/root:124673/Name", "hash": "d9ab5350e224", "vi": "Rà Soát ĐẠT", "status": "final", "note": ""}
 {"key": "qualities/root:124756/ChangeDescriptionText", "hash": "0c34ab3298f6", "vi": "1|Bạn đã có thứ mình đến tìm.~0|Bạn đã làm tròn bổn phận với Gã Vui Tính.", "status": "final", "note": ""}
@@ -395,16 +399,21 @@
 {"key": "qualities/root:125686/Description", "hash": "a57663c9d3c2", "vi": "Thiếu lá cuốn, điếu xì gà chẳng ra gì.", "status": "final", "note": ""}
 {"key": "qualities/root:125686/LevelDescriptionText", "hash": "f8668f0692ec", "vi": "1|Vị căm thù~2|Vị đam mê~3|Tiêu tan", "status": "final", "note": ""}
 {"key": "qualities/root:125686/Name", "hash": "7efba83f51fb", "vi": "Cổng Hồng: Vị Cuối Cùng", "status": "final", "note": ""}
+{"key": "qualities/root:125703/AvailableAt", "hash": "4a5a9201c66f", "vi": "Làm quen ở Aigul.", "status": "final", "note": ""}
 {"key": "qualities/root:125703/Description", "hash": "cca91aa6d43a", "vi": "Bạn quen thân với Thuyền Phó tàu Fortas Kettle đến đâu?", "status": "final", "note": ""}
 {"key": "qualities/root:125703/LevelDescriptionText", "hash": "84636f901da5", "vi": "20|Đã giúp Thuyền Phó làm trọn ít nhất một nhiệm vụ~30|Đã biết vài bí mật sâu kín hơn của Thuyền Phó~40|Người quen lâu năm~50|Đã đặt một câu hỏi quan trọng~60|Đã thuyết phục Thuyền Phó rời bỏ Aigul~5|Được tiếp đãi nhờ biếu Quả An Ủi~10|Đã tận mắt thấy gai mọc", "status": "final", "note": ""}
 {"key": "qualities/root:125703/Name", "hash": "77785f0a17f4", "vi": "Aigul: Quen Biết Thuyền Phó", "status": "final", "note": ""}
+{"key": "qualities/root:125704/AvailableAt", "hash": "779afbb27e09", "vi": "Nhận ở Núi Palmerston hoặc Scrimshander, tiếp tục ở Aigul.", "status": "final", "note": ""}
 {"key": "qualities/root:125704/Description", "hash": "296f30dce7ff", "vi": "Người Em Hống Hách nhờ bạn tìm hiểu những nỗi ân hận của anh trai bà ta.", "status": "final", "note": ""}
 {"key": "qualities/root:125704/LevelDescriptionText", "hash": "7ae22e3a8296", "vi": "10|Đã nhận lời ủy thác~20|Bắt đầu khoan tìm một nỗi ân hận~30|Đã khoan được nửa đường tới một nỗi ân hận~60|Đã chuyển một nỗi ân hận qua Miền Biên Gương~70|Đã chuyển một nỗi ân hận nhờ Mật Ong Tù Nhân~80|Đã trao một nỗi ân hận dưới dạng gai~40|Đã bỏ dở việc khoan tìm một nỗi ân hận — bạn có thể báo cho người em ở Tháp Thợ Săn~45|Đã báo với người em ở Tháp Thợ Săn rằng bạn đã bỏ cuộc~5|Đã dừng lại nghe Người Em Hống Hách nói~55|Đã nuôi một nỗi ân hận thành gai~90|Đã biết kết quả của việc gửi đi một giấc mơ~50|Đã lấy được một nỗi ân hận. Bạn sẽ trao nó dưới hình hài nào?", "status": "final", "note": ""}
 {"key": "qualities/root:125704/Name", "hash": "8e067b729669", "vi": "Aigul: Nhận Tìm Một Nỗi Ân Hận", "status": "final", "note": ""}
+{"key": "qualities/root:125705/AvailableAt", "hash": "70123436f20b", "vi": "Aigul", "status": "final", "note": "GIU-NGUYEN"}
 {"key": "qualities/root:125705/Description", "hash": "2b6543d317f5", "vi": "Câu nhất thiết phải hỏi Thuyền Phó tàu Fortas Kettle.", "status": "final", "note": ""}
 {"key": "qualities/root:125705/Name", "hash": "fc29bf15be83", "vi": "Aigul: Biết Câu Phải Hỏi Thuyền Phó", "status": "final", "note": ""}
+{"key": "qualities/root:125707/AvailableAt", "hash": "70123436f20b", "vi": "Aigul", "status": "final", "note": "GIU-NGUYEN"}
 {"key": "qualities/root:125707/Description", "hash": "3b23dea35c64", "vi": "Nỗi đau buồn của Thuyền Phó hiện hình khi người ấy tìm hiểu bao nỗi đắng cay ở Aigul.", "status": "final", "note": ""}
 {"key": "qualities/root:125707/Name", "hash": "5308cdaddfb7", "vi": "Aigul: Kim Fortas", "status": "final", "note": ""}
+{"key": "qualities/root:125708/AvailableAt", "hash": "70123436f20b", "vi": "Aigul", "status": "final", "note": "GIU-NGUYEN"}
 {"key": "qualities/root:125708/Description", "hash": "b8ab344af590", "vi": "Trong lúc thám hiểm Aigul, Thuyền Phó mọc Kim Fortas. Nhưng mọc bao nhiêu chiếc?", "status": "final", "note": ""}
 {"key": "qualities/root:125708/Name", "hash": "d9659fbc8bf0", "vi": "Aigul: Thuyền Phó Nhạy Cảm", "status": "final", "note": ""}
 {"key": "qualities/root:126005/Description", "hash": "393a0c9c82d2", "vi": "Bạn đã gieo Blemmigan ở Cổng Hồng. Mong chúng chẳng ngại khói.", "status": "final", "note": ""}
@@ -429,14 +438,18 @@
 {"key": "qualities/root:126177/LevelDescriptionText", "hash": "c342638cb73a", "vi": "1|Người Mơ Mộng Hoạt Bát đã ngỏ lời nhờ cậy~2|Đã phó mặc cho biển~3|Thống Đốc đã nhận lời", "status": "final", "note": ""}
 {"key": "qualities/root:126177/Name", "hash": "5c8f0d791b54", "vi": "Chốn Ẩn Náu: Người Mơ Mộng Hoạt Bát Nhờ Cậy", "status": "final", "note": ""}
 {"key": "qualities/root:126178/Name", "hash": "028af7d4dca3", "vi": "Chốn Ẩn Náu: Dân Tị Nạn", "status": "final", "note": ""}
+{"key": "qualities/root:126405/AvailableAt", "hash": "ac4d34cedb9a", "vi": "Có thể có được khả năng này ở Dahut hoặc một vài nơi khác.", "status": "final", "note": ""}
 {"key": "qualities/root:126405/Description", "hash": "e06bd25d54a9", "vi": "Khả năng nhìn thấu bùa mê của Người Đuối.", "status": "final", "note": ""}
 {"key": "qualities/root:126405/Name", "hash": "a4dd1fca3425", "vi": "Dahut: Tỉnh Trí", "status": "final", "note": ""}
+{"key": "qualities/root:126406/AvailableAt", "hash": "89ef9eb7a530", "vi": "Tăng lên khi bạn giao tiếp với cư dân Dahut.", "status": "final", "note": ""}
 {"key": "qualities/root:126406/Description", "hash": "f8b5f18e5562", "vi": "Bạn đã trót say mê vẻ đẹp của Dahut đến nhường nào.", "status": "final", "note": ""}
 {"key": "qualities/root:126406/Name", "hash": "dfa6cfaef2df", "vi": "Dahut: Mê Đắm", "status": "final", "note": ""}
+{"key": "qualities/root:126407/AvailableAt", "hash": "16a71da02b79", "vi": "Tăng dần ở Dahut. Muốn đặt lại từ đầu, hãy rời đi rồi trở lại khi Có Gì Đó Đang Đợi.", "status": "final", "note": ""}
 {"key": "qualities/root:126407/Description", "hash": "72e77cba7b05", "vi": "Bạn đã ở trên những cánh đồng Dahut bao lâu rồi?", "status": "final", "note": ""}
 {"key": "qualities/root:126407/Name", "hash": "e17447158f50", "vi": "Dahut: Thời Gian Lưu Lại", "status": "final", "note": ""}
 {"key": "qualities/root:126408/Description", "hash": "07031a2e96d6", "vi": "Bạn đã gieo Blemmigan ở Dahut.", "status": "final", "note": ""}
 {"key": "qualities/root:126408/Name", "hash": "32c913162c69", "vi": "Gieo Giống: Dahut", "status": "final", "note": ""}
+{"key": "qualities/root:126435/AvailableAt", "hash": "9d7d75d3f118", "vi": "Sức khỏe của Rosina thay đổi tùy theo những chuyện xảy ra ở Anthe.", "status": "final", "note": ""}
 {"key": "qualities/root:126435/Description", "hash": "a0d695d935c8", "vi": "Bệnh cháy hồn đã đẩy Rosina đến gần cái chết chừng nào?", "status": "final", "note": ""}
 {"key": "qualities/root:126435/LevelDescriptionText", "hash": "b9d1548fc324", "vi": "0|Thập tử nhất sinh~3|Nóng lên rất nhanh~6|Đang lên cơn sốt~9|Hơi nóng~10|Gần ổn định~17|Sắp bình phục~11|Có dấu hiệu thuyên giảm~14|Sắp hạ hết sốt", "status": "final", "note": ""}
 {"key": "qualities/root:126435/Name", "hash": "acb2f0ccec36", "vi": "Anthe: Sức Khỏe Rosina", "status": "final", "note": ""}
@@ -455,12 +468,14 @@
 {"key": "qualities/root:126609/Name", "hash": "fddddb3387af", "vi": "Duyệt Thiết Kế SS ĐẠT", "status": "final", "note": ""}
 {"key": "qualities/root:126627/Description", "hash": "fb79edcb5861", "vi": "Giữa đám người chết, con Blemmigan sẽ sống khỏe.", "status": "final", "note": ""}
 {"key": "qualities/root:126627/Name", "hash": "cddf86cbdaa8", "vi": "Gieo Giống: Gant Pole", "status": "final", "note": ""}
+{"key": "qualities/root:126629/AvailableAt", "hash": "ee22b717b451", "vi": "Câu chuyện bắt đầu ở Wrack và tiếp diễn ở Dahut.", "status": "final", "note": ""}
 {"key": "qualities/root:126629/Description", "hash": "a8f1ca9b15d2", "vi": "Bạn được nhờ tìm một người đang bị giam ở Dahut.", "status": "final", "note": ""}
 {"key": "qualities/root:126629/LevelDescriptionText", "hash": "94f04d32e886", "vi": "1|Được nhờ tìm và giải thoát một tù nhân ở Dahut~10|Đã giải thoát một tù nhân ở Dahut~20|Đã đưa một tù nhân của Dahut tới Cổng Hồng~30|Đã về báo với Nhà Soạn Nhạc ở Wrack rằng tù nhân ở Dahut đã được tự do~2|Bắt đầu hỏi thăm về một tù nhân ở Dahut~15|Đã đưa một nữ tù từ Dahut đến Wrack thăm bạn của cô ta~3|Đã thấy một tù nhân trong Hầm Mộ", "status": "final", "note": ""}
 {"key": "qualities/root:126629/Name", "hash": "34b57579e26d", "vi": "Dahut: Tìm Một Tù Nhân ở Dahut", "status": "final", "note": ""}
 {"key": "qualities/root:126668/Description", "hash": "158a992c8517", "vi": "Cố đừng nghĩ xem nước này đã đi qua bao nhiêu lá phổi, quả thận và đoạn ruột dưới.", "status": "final", "note": ""}
 {"key": "qualities/root:126668/LevelDescriptionText", "hash": "9461f1356ddb", "vi": "1|Nước lợ, vị nhạt muối hơn nước biển thường", "status": "final", "note": ""}
 {"key": "qualities/root:126668/Name", "hash": "0e11267c34e3", "vi": "Nook: Nếm Nước Dội Ngược", "status": "final", "note": ""}
+{"key": "qualities/root:20279/AvailableAt", "hash": "16fac9783719", "vi": "Nếm thử Mật Ong Tù Nhân ở Veilgarden", "status": "final", "note": ""}
 {"key": "qualities/root:20279/Description", "hash": "659d9a322553", "vi": "Rốt cuộc Mật Ong Tù Nhân mở được bao nhiêu cánh cửa? Có lẽ bạn sẽ có thêm lựa chọn khởi đầu trong Zero Summer (xem thanh bên trên) và các thế giới khác của StoryNexus...", "status": "final", "note": ""}
 {"key": "qualities/root:20279/Name", "hash": "978cf07a7f8b", "vi": "Thoáng Thấy Muôn Cõi qua Kính Phủ Mật\r\nThoáng Thấy Muôn Cõi qua Kính Phủ Mật", "status": "final", "note": ""}
 {"key": "qualities/root:231/ChangeDescriptionText", "hash": "1871dd82cfd3", "vi": "0|Bạn không còn là \"Kẻ Lạ Mặt\" nữa. Mừng bạn đến với thế giới này!~1|Từ lúc khởi đầu, bạn đã có thuộc tính \"Kẻ Lạ Mặt\". Nay thuộc tính ấy vừa chuyển sang bậc 1. Thêm nhiều câu chuyện sẽ mở ra.~2|Từ lúc khởi đầu, bạn đã có thuộc tính \"Kẻ Lạ Mặt\". Nay thuộc tính ấy vừa chuyển sang bậc 2. Thêm nhiều câu chuyện sẽ mở ra.~3|Từ lúc khởi đầu, bạn đã có thuộc tính \"Kẻ Lạ Mặt\". Nay thuộc tính ấy vừa chuyển sang bậc 3. Thêm nhiều câu chuyện sẽ mở ra.~4|Từ lúc khởi đầu, bạn đã có thuộc tính \"Kẻ Lạ Mặt\". Nay thuộc tính ấy vừa chuyển sang bậc 4. Thêm nhiều câu chuyện sẽ mở ra.~5|Từ lúc khởi đầu, bạn đã có thuộc tính \"Kẻ Lạ Mặt\". Nay thuộc tính ấy vừa chuyển sang bậc 5. Thêm nhiều câu chuyện sẽ mở ra.~6|Từ lúc khởi đầu, bạn đã có thuộc tính \"Kẻ Lạ Mặt\". Nay thuộc tính ấy vừa chuyển sang bậc 6. Thêm nhiều câu chuyện sẽ mở ra.~7|Từ lúc khởi đầu, bạn đã có thuộc tính \"Kẻ Lạ Mặt\". Nay thuộc tính ấy vừa chuyển sang bậc 7. Thêm nhiều câu chuyện sẽ mở ra.~8|Từ lúc khởi đầu, bạn đã có thuộc tính \"Kẻ Lạ Mặt\". Nay thuộc tính ấy vừa chuyển sang bậc 8. Thêm nhiều câu chuyện sẽ mở ra.~9|Từ lúc khởi đầu, bạn đã có thuộc tính \"Kẻ Lạ Mặt\". Nay thuộc tính ấy vừa chuyển sang bậc 9. Thêm nhiều câu chuyện sẽ mở ra.~10|Từ lúc khởi đầu, bạn đã có thuộc tính \"Kẻ Lạ Mặt\". Nay thuộc tính ấy vừa chuyển sang bậc 10. Thêm nhiều câu chuyện sẽ mở ra.~11|Từ lúc khởi đầu, bạn đã có thuộc tính \"Kẻ Lạ Mặt\". Nay thuộc tính ấy vừa chuyển sang bậc 11. Thêm nhiều câu chuyện sẽ mở ra.~12|Từ lúc khởi đầu, bạn đã có thuộc tính \"Kẻ Lạ Mặt\". Nay thuộc tính ấy vừa chuyển sang bậc 12. Thêm nhiều câu chuyện sẽ mở ra.~1000|Hoan nghênh.", "status": "final", "note": ""}
@@ -476,5 +491,6 @@
 {"key": "qualities/root:953/Name", "hash": "c8e5d687a50c", "vi": "Chuột: Chẳng Còn Bao Lâu", "status": "final", "note": ""}
 {"key": "qualities/root:954/Description", "hash": "af981643b740", "vi": "Tăng chỉ số này lên 50 trước khi Chuột về 1...", "status": "final", "note": ""}
 {"key": "qualities/root:954/Name", "hash": "30ba353fd715", "vi": "Mèo: Gần Đến Nơi Rồi", "status": "final", "note": ""}
+{"key": "qualities/root:995/AvailableAt", "hash": "f42be80d1d11", "vi": "Chưa thể chọn lối này! Rồi một ngày sẽ được.", "status": "final", "note": ""}
 {"key": "qualities/root:995/Description", "hash": "f42be80d1d11", "vi": "Chưa thể chọn lối này! Rồi một ngày sẽ được.", "status": "final", "note": ""}
 {"key": "qualities/root:995/Name", "hash": "4f9ae6ea1abe", "vi": "Bất Khả Thi!", "status": "final", "note": ""}

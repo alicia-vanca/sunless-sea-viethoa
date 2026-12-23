@@ -57,7 +57,7 @@ Maenad-class Frigate	Khinh Hạm Lớp Maenad	vat-pham	Xương sống của Hả
 Leucothea-class Steam-Yacht	Du Thuyền Lớp Leucothea	vat-pham	Du thuyền hơi nước cho ngoại giao, buôn bán, do thám. Bỏ "hơi nước" để ≤ 24 ký tự	approved	
 Eschatologue-class Dreadnaught	Chiến Hạm Eschatologue	vat-pham	Thiết giáp hạm mạnh nhất, đủ sức chống thủy quái. Bỏ chữ "Lớp" để ≤ 24 ký tự	approved	
 Cladery Heart	Trái Tim Cladery	vat-pham	Con tàu sống The Cladery Heart (quality 127975, bỏ "The"): đập, lang thang, hôi. Cladery là tên dòng họ, giữ nguyên	approved	
-Port Report	Báo Cáo Cảng	vat-pham	Báo cáo về các cảng, nộp cho Bộ Hải Quân lấy tiền. Dịch nghĩa, ngắn Chỉ rút thành BC trước tên địa danh nếu cả cụm vượt trần tên. Đã áp dụng cho 110317, 110472, 116122 và 126190.	approved	
+Port Report	Báo Cáo Cảng	vat-pham	Báo cáo về các cảng, nộp cho Bộ Hải Quân lấy tiền. Dịch nghĩa. Tên món đồ kèm nơi chốn ghi "Báo Cáo: nơi chốn", không viết tắt thành BC. Trong lời kể vẫn dùng Báo Cáo Cảng.	approved	
 Strategic Information	Thông Tin Chiến Lược	vat-pham	Tin tình báo Bộ Hải Quân thu mua	approved	
 Vital Intelligence	Tin Tình Báo Sống Còn	vat-pham	Tin tình báo quý; gốc chơi chữ "vitality and intelligence", không giữ được ở tên, xử lý ở mô tả nếu cần	approved	
 Recent News	Tin Mới	vat-pham	Tin tức từ London, thuộc địa xa thèm có. Chỉ áp khi viết hoa là tên quality	approved	
@@ -334,7 +334,7 @@ Hairless Adviser	Cố Vấn Không Lông	nhan-vat	Cố vấn người (không l�
 Blind Bruiser	Tay Đấm Mù	nhan-vat	Kẻ đánh thuê mù đòi nợ XUNG-HO: Tay Đấm Mù xưng tôi, gọi thuyền trưởng, lời kể dùng hắn.	approved	
 Smiling Priest	Thầy Tu Tươi Cười	nhan-vat	Thầy tu luôn mỉm cười XUNG-HO: Thầy Tu Tươi Cười xưng tôi khi trò chuyện, xưng ta trong lời giảng, gọi thuyền trưởng, lời kể dùng ông ta.	approved	
 Wandering Parson	Mục Sư Lang Thang	nhan-vat	Mục sư đi khắp nơi Riêng nhãn 127206 dùng Mục Sư Rong Ruổi. Trong lời kể giữ Mục Sư Lang Thang. XUNG-HO: Mục Sư Lang Thang tự xưng tôi, gọi thuyền trưởng là thuyền trưởng, kể: ông ta.	approved	
-Last Constable	Cảnh Binh Cuối Cùng	nhan-vat	Viên cảnh binh cuối cùng còn lại. "Cảnh binh" hợp thời đại Trong bốn tên truy tìm theo địa điểm 124616–124619, rút thành Cảnh Binh Cuối. XUNG-HO: Cảnh Binh Cuối Cùng tự xưng tôi, gọi thuyền trưởng là thuyền trưởng, kể: cô ta	approved	
+Last Constable	Người Cảnh Binh Cuối Cùng	nhan-vat	Viên cảnh binh cuối cùng còn lại. "Cảnh binh" hợp thời đại Trong bốn tên truy tìm theo địa điểm 124616–124619, rút thành Cảnh Binh Cuối. XUNG-HO: Người Cảnh Binh Cuối Cùng tự xưng tôi, gọi thuyền trưởng là thuyền trưởng, kể: cô ta	approved	
 Cheery Man	Gã Vui Tính	nhan-vat	Ông trùm có thế lực ở London, ngồi bên lò sưởi, què một chân ("his Cheeriness" → "ngài Vui Tính" giọng mỉa); có tin đồn chết rồi lại mời thuyền trưởng. "Gã" theo thái độ truyện XUNG-HO: Gã Vui Tính tự xưng tôi, gọi thuyền trưởng là thuyền trưởng, kể: gã. XUNG-HO: người của Gã Vui Tính xưng tôi, gọi thuyền trưởng là thuyền trưởng, kể: hắn.	approved	
 Dapper Chap	Chàng Bảnh Bao	nhan-vat	Một người tình có thể có của thuyền trưởng XUNG-HO: Chàng Bảnh Bao xưng tôi, gọi thuyền trưởng là người yêu dấu trong thư từ biệt.	approved	
 Likely Lass	Cô Nàng Sáng Giá	nhan-vat	Một người tình có thể có của thuyền trưởng	approved	
@@ -632,7 +632,7 @@ Surveyed	Khảo Sát	co-che	Tiền tố thành tựu ghi nhận việc nộp Bá
 Admiralty Records Office	Phòng Văn Khố Bộ Hải Quân	phe	Nơi xác nhận chuyến ghé cảng, phân biệt Phòng Khảo Sát tiếp nhận báo cáo.	approved	
 Quaker's Haven	Bến Quaker	dia-danh	Bến cảng trên Đảo Thịt Cừu.	approved	
 Western Stigma	Dấu Hằn Phương Tây	co-che	Dấu của Phương Tây, gắn với Cỗ Máy Bình Minh.	approved	
-Touch of the South	Cái Chạm Phương Nam	co-che	Dấu của Phương Nam, gắn với Lục Địa Cổ.	approved	
+Touch of the South	Cái Chạm của Phương Nam	co-che	Dấu của Phương Nam, gắn với Lục Địa Cổ.	approved	
 Scars of the North	Sẹo Phương Bắc	co-che	Vết tích để lại từ Phương Bắc.	approved	
 Romance	Tình Duyên	co-che	Tiền tố tên các tình tiết tình duyên.	approved	
 Mark of the East	Dấu Ấn Phương Đông	co-che	Dấu của Phương Đông.	approved	
@@ -722,10 +722,10 @@ His Complexity	Đức Phức Tạp	nhan-vat	Cách tôn xưng có ý giễu nhạ
 Sacks and Snow	Bao Tải và Tuyết	co-che	Tuyến truyện Ngài Bao Tải và Đứa Trẻ Tuyết.	approved	
 Bruiser	Tay Đấm	nhan-vat	Gọi tắt Tay Đấm Mù.	approved	
 Once-Great Poet	Thi Hào Một Thuở	nhan-vat	Nhà thơ ở Bóng Khả Hãn. XUNG-HO: Thi Hào Một Thuở xưng tôi, gọi thuyền trưởng, lời kể dùng ông ta	approved	
-The Last Constable: Venderbight	Cảnh Binh Cuối: Venderbight	co-che	Chỉ rút Cảnh Binh Cuối Cùng trong bốn tên truy tìm nhân vật theo địa điểm.	approved	
-The Last Constable: Khan's Heart	Cảnh Binh Cuối: Trái Tim Khả Hãn	co-che	Chỉ rút Cảnh Binh Cuối Cùng trong bốn tên truy tìm nhân vật theo địa điểm.	approved	
-The Last Constable: Gaider's Mourn	Cảnh Binh Cuối: Gaider's Mourn	co-che	Chỉ rút Cảnh Binh Cuối Cùng trong bốn tên truy tìm nhân vật theo địa điểm.	approved	
-The Last Constable: Demeaux Island	Cảnh Binh Cuối: Đảo Demeaux	co-che	Chỉ rút Cảnh Binh Cuối Cùng trong bốn tên truy tìm nhân vật theo địa điểm.	approved	
+The Last Constable: Venderbight	Cảnh Binh Cuối: Venderbight	co-che	Chỉ rút Người Cảnh Binh Cuối Cùng trong bốn tên truy tìm nhân vật theo địa điểm.	approved	
+The Last Constable: Khan's Heart	Cảnh Binh Cuối: Trái Tim Khả Hãn	co-che	Chỉ rút Người Cảnh Binh Cuối Cùng trong bốn tên truy tìm nhân vật theo địa điểm.	approved	
+The Last Constable: Gaider's Mourn	Cảnh Binh Cuối: Gaider's Mourn	co-che	Chỉ rút Người Cảnh Binh Cuối Cùng trong bốn tên truy tìm nhân vật theo địa điểm.	approved	
+The Last Constable: Demeaux Island	Cảnh Binh Cuối: Đảo Demeaux	co-che	Chỉ rút Người Cảnh Binh Cuối Cùng trong bốn tên truy tìm nhân vật theo địa điểm.	approved	
 City of Freedom	Thành Phố Tự Do	dia-danh		approved	
 City of Flowers	Thành Phố Hoa	dia-danh		approved	
 City of Refuge	Thành Phố Nương Thân	dia-danh		approved	
@@ -1064,7 +1064,7 @@ Ragged Crow	Quạ Xơ Xác	dia-danh	Ngọn hải đăng tại vùng Xương Bão
 Tyrant Moths	Ngài Bạo Chúa	sinh-vat		approved	
 the Calumnies	Lời Vu Khống	dia-danh		approved	
 the Snares	Cạm Bẫy	dia-danh		approved	
-Angler	Quái Cần Câu	sinh-vat	Loài mang cần câu phát sáng, có mai.	approved	
+Angler	Cua Lồng Đèn	sinh-vat	Loài mang cần câu phát sáng, có mai.	approved	
 the Birth	Sự Chào Đời	khai-niem	Một trong ba tên được nữ tư tế nhắc đến ở Lối Adam.	approved	
 the Heart	Trái Tim	khai-niem	Một trong ba tên được nữ tư tế nhắc đến ở Lối Adam.	approved	
 the Chain	Sợi Xích	khai-niem	Một trong ba tên được nữ tư tế nhắc đến ở Lối Adam.	approved	
@@ -1301,7 +1301,7 @@ Salted	Ngấm Muối	khai-niem	Trạng thái đã thích nghi với nước Nook
 honeysponge	bọt biển mật ong	vat-pham	Món ăn của dân Nook.	approved	
 fluke-revenant	Fluke sống lại từ cõi chết	sinh-vat	Fluke sống lại từ cõi chết trong chuyện kể.	approved	
 Underwater Entrance to Crow	Lối vào dưới nước của Crow	dia-danh	Tên lối vào.	approved	
-Irrepressible!	Bất Khuất!	giao-dien	Tên giao diện hoặc vật thể.	approved	
+Irrepressible!	Kẻ Bất Khuất!	giao-dien	Tên giao diện hoặc vật thể.	approved	
 Constant Companion	Bạn Đồng Hành Bền Bỉ	giao-dien	Tên giao diện hoặc vật thể.	approved	
 crystal people	Người Pha Lê	phe	Tên phe.	approved	
 crystal fugitives	Kẻ Đào Tẩu Tinh Thể	phe	Tên phe.	approved	
@@ -1320,7 +1320,7 @@ Unctuous Overseer	Quản Đốc Xun Xoe	nhan-vat	Người trông coi thợ đậ
 High Gate	Cổng Cao	dia-danh	Cánh cổng ở Chân Trời Khát Khao. Khi gọi tắt dùng Cổng.	approved	
 Watchers	Kẻ Canh Gác	sinh-vat	Những kẻ canh Cổng Cao. Cổng mở khi họ không nhìn thấy.	approved	
 Storm's Temple	Đền Thờ Bão	dia-danh	Đền ở Chelonate thờ vị thần Bão.	approved	
-angler-crab	Quái Cần Câu	sinh-vat	Chỉ loài Angler có mai và càng.	approved	
+angler-crab	Cua Lồng Đèn	sinh-vat	Chỉ loài Angler có mai và càng.	approved	
 Sniffers	Đội Đánh Hơi	phe	Nhóm chuyên đánh hơi ở Chelonate.	approved	
 Sounders	Đội Dò Âm	phe	Nhóm dò xét bằng âm thanh ở Chelonate.	approved	
 hearts-licker spy	gián điệp liếm tim	khai-niem	Cách dân Chelonate gọi kẻ do thám của Polythreme.	approved	
@@ -1369,7 +1369,7 @@ Confirmation of Consolation	Nghi Thức Xác Nhận An Ủi	co-che	Nghi thức k
 Venturer's Executor	Người Thi Hành Di Chúc của Thương Gia	nhan-vat	Người thay mặt Thương Gia nhận hàng và hoàn thành các di nguyện. XUNG-HO: Người Thi Hành Di Chúc của Thương Gia xưng tôi, gọi thuyền trưởng, lời kể dùng bà ta.	approved	
 Executor	Người Thi Hành Di Chúc	nhan-vat	Gọi tắt Người Thi Hành Di Chúc của Thương Gia.	approved	
 Murgatroyd's Fungal Crackers	Bánh Quy Nấm Murgatroyd	vat-pham	Bánh quy nấm mang nhãn Murgatroyd ở trại bỏ hoang trên Sư Tử Muối.	approved	
-Salt's Attention	Muối Để Mắt	co-che	Tên ngắn của trạng thái 109513, thần biển Muối đang để mắt tới thuyền trưởng.	approved	
+Salt's Attention	Sự Chú Ý Của Muối	co-che	Tên ngắn của trạng thái 109513, thần Muối đang để mắt tới thuyền trưởng.	approved	
 Glory's End	Kết Cục của Vinh Quang	khai-niem	Tên chuyện kể về cái chết của Vinh Quang, con thú có mai rùa ở Chelonate.	approved	
 Ferret	Chồn Sương	sinh-vat	Tên gọi ngắn của Chồn Sương Hôn Mê trên tàu.	approved	
 Serpent Image	Hình Rắn	vat-pham	Hình rắn mà Ảo Thuật Gia cần tìm ở Irem hoặc Venderbight.	approved	
@@ -1709,13 +1709,13 @@ Crack Pirate Steam-Pinnace	Xuồng Hơi Nước Hải Tặc Thiện Chiến	vat-
 Rat-Barge	Sà Lan Chuột	vat-pham	Sà lan do lũ chuột điều khiển.	approved	
 Crack Pirate Frigate	Khinh Hạm Hải Tặc Thiện Chiến	vat-pham	Biến thể thiện chiến của khinh hạm hải tặc.	approved	
 Young Stags	Hươu Non	phe	Tên hội ở London.	approved	
-Eastern Angler Crab	Quái Cần Câu Phương Đông	sinh-vat	Loài Quái Cần Câu ở phương đông.	approved	
+Eastern Angler Crab	Cua Lồng Đèn Phương Đông	sinh-vat	Loài Cua Lồng Đèn ở phương đông.	approved	
 Faustic Corsair	Tàu Hải Tặc Faustic	vat-pham	Loại tàu hải tặc gắn với Faustic.	approved	
-Elder Angler Crab	Quái Cần Câu Cổ Đại	sinh-vat	Biến thể cổ đại của Quái Cần Câu.	approved	
+Elder Angler Crab	Cua Lồng Đèn Cổ Đại	sinh-vat	Biến thể cổ đại của Cua Lồng Đèn.	approved	
 The Mountain's Blood	Máu Núi	khai-niem	Tên gọi máu của Núi, gắn với những kẻ hành hương.	approved	
 Pilgrim-Wakers	Người Đánh Thức Khách Hành Hương	nhan-vat	Những người đánh thức khách hành hương ở Núi. XUNG-HO: Người Đánh Thức Khách Hành Hương xưng chúng tôi, gọi thuyền trưởng, kể họ.	approved	
 Bound Shark	Cá Mập Bị Trói	sinh-vat	Loài cá mập bị trói trong lồng.	approved	
-Angler Crab	Quái Cần Câu	sinh-vat	Tên loài, dùng chung với các biến thể phương đông và cổ đại.	approved	
+Angler Crab	Cua Lồng Đèn	sinh-vat	Tên loài, dùng chung với các biến thể phương đông và cổ đại.	approved	
 mithridacy	thuật Mithridate	khai-niem	Thuật đánh lạc hướng người ngoại quốc ở Lục Địa Cổ.	approved	
 Enigma	Bí Ẩn	vat-pham	Vật dùng trả giá cho Thất Xà.	approved	
 Treasure	Báu Vật	vat-pham	Báu vật đem đổi lấy khúc ca.	approved	
@@ -1894,8 +1894,8 @@ City of Broken Mirrors	Thành Gương Vỡ	dia-danh	Biệt danh của Varchas kh
 sturricles	sturricles	sinh-vat	Tên loài sinh vật hư cấu trên nóc ống khói. Giữ cách viết gốc.	approved	
 Free Evening	Buổi Tối Rảnh	chi-so	Trạng thái cho phép về thăm con ở Nhà Trọ.	approved	
 House of the Question	Nhà Câu Hỏi	dia-danh	Nơi hỏi chuyện các môn đồ và hóa giải lời nguyền của các thần biển, ở tây bắc Whither.	approved	
-Storm's Attention	Bão Để Mắt	co-che	Trạng thái 109552 trong nhóm Các Vị Thần Biển, tương ứng Muối Để Mắt.	approved	
-Stone's Attention	Đá Để Mắt	co-che	Trạng thái 109509 trong nhóm Các Vị Thần Biển, tương ứng Muối Để Mắt.	approved	
+Storm's Attention	Sự Chú Ý Của Bão	co-che	Trạng thái 109552 trong nhóm Các Vị Thần Biển, tương ứng Sự Chú Ý Của Muối.	approved	
+Stone's Attention	Sự Chú Ý Của Đá	co-che	Trạng thái 109509 trong nhóm Các Vị Thần Biển, tương ứng Sự Chú Ý Của Muối.	approved	
 preceptress	nữ giáo trưởng	chuc-danh	Người phụ trách nghi lễ của Đá tại Nhà Câu Hỏi. Cách gọi theo chức vụ, dùng chữ thường trong lời kể.	approved	
 Storm's Curse	Lời Nguyền Bão	co-che	Tên trạng thái 109715. Trong văn kể dùng lời nguyền của Bão.	approved	
 Stone's Curse	Lời Nguyền Đá	co-che	Tên trạng thái 109826. Trong văn kể dùng lời nguyền của Đá.	approved	
@@ -2002,3 +2002,15 @@ Gant Pool	Hồ Gant	dia-danh	Hồ trong trái tim ở Gant Pole. Trong mô tả 
 Rite of the Light and the Feather	Nghi Lễ Ánh Sáng và Lông Vũ	khai-niem	Nghi thức dùng Mảnh Núi và lông Tiên Tri Lam để triệu hồi Núi Du Mục.	approved	
 Garden of Cages	Khu Vườn Lồng	dia-danh	Khu vườn ở chỗ Zaira giam giữ người, từ lời kể của Isery.	approved	
 mirror-phrase	câu mật phản chiếu	khai-niem	Câu mật phản chiếu dùng trong một nhánh riêng, phân biệt với câu mật ở hai nhánh kia.	approved	
+Western Angler Crab	Cua Lồng Đèn Phương Tây	sinh-vat	Loài Cua Lồng Đèn ở phương tây.	approved	
+Alcaeus-class Corvette	Hộ Tống Hạm Lớp Alcaeus	vat-pham	Tên tàu khi phát hiện hoặc giao chiến.	approved	
+Khanate Submarine	Tàu Ngầm Hãn Quốc	vat-pham	Tên tàu khi phát hiện hoặc giao chiến.	approved	
+Khanate War Trimaran	Chiến Thuyền Ba Thân Hãn Quốc	vat-pham	Tên tàu khi phát hiện hoặc giao chiến.	approved	
+Particularly Tormented Bound-Shark	Cá Mập Bị Trói Đau Đớn Tột Cùng	sinh-vat	Biến thể của Cá Mập Bị Trói.	approved	
+Savage Lorn-Fluke	Lorn-Fluke Hung Tợn	sinh-vat	Biến thể của Lorn-Fluke.	approved	
+Soultaker	Kẻ Đoạt Hồn	vat-pham	Tên một con tàu địch.	approved	
+The Irrepressible	Kẻ Bất Khuất	vat-pham	Tàu ngầm thử nghiệm.	approved	
+Adam's Cape	Mũi Adam	dia-danh		approved	
+Gossamer Way	Lối Tơ Nhện	dia-danh		approved	
+Sea of Wings	Biển Lông Vũ	dia-danh	Cùng vùng với Feathered Sea.	approved	
+Stonesoul Isles	Quần Đảo Hồn Đá	dia-danh		approved	

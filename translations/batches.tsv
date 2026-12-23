@@ -20,6 +20,7 @@ id	nhom	words	trang_thai	diem	ghi_chu
 05-exchanges-01	exchanges	853	xong	4/4/4/4/5	
 06-personas-01	personas	264	xong	4/4/4/4/4	Giữ PlayerInit vì game tra tên này khi tạo thuyền trưởng. Ba tên liên kết theo vật phẩm được cấp.
 07-associations-01	Associations	57	xong	5/4/5/5/5	
+07-spawnedentities-01	SpawnedEntities	92	xong		Tên tàu và quái, dùng khi phát hiện và giao chiến.
 07-tiles-01	Tiles	952	xong	4/4/4/5/4	
 08-id-143-01	id-143	4720	xong	4/4/4/4/5	
 08-id-143-02	id-143	5765	xong	4/4/4/4/5	

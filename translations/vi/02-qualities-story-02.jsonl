@@ -63,6 +63,7 @@
 {"key": "qualities/root:126775/Name", "hash": "4c55c6686327", "vi": "Gant Pole: Lạc trong Bóng Tối", "status": "final", "note": ""}
 {"key": "qualities/root:126776/Description", "hash": "d353722bfeea", "vi": "Bạn thở được trong làn nước giàu dưỡng khí của Nook - ít ra là lúc này.", "status": "final", "note": ""}
 {"key": "qualities/root:126776/Name", "hash": "fd20c9a449d0", "vi": "XXXXXXNook: Quen Thở Nước Nook", "status": "final", "note": ""}
+{"key": "qualities/root:126778/AvailableAt", "hash": "deced3071930", "vi": "Anthe", "status": "final", "note": "GIU-NGUYEN"}
 {"key": "qualities/root:126778/LevelDescriptionText", "hash": "3890219d5723", "vi": "10|Đang đưa một kẻ lưu vong về Polythreme~20|Đã đưa một kẻ lưu vong về Polythreme~5|Đã gặp một Kẻ Lưu Vong Polythreme sắc nhọn cả phổi lẫn xương", "status": "final", "note": ""}
 {"key": "qualities/root:126778/Name", "hash": "bef51effd9db", "vi": "Anthe: Lạc Xứ Polythreme", "status": "final", "note": ""}
 {"key": "qualities/root:126782/LevelDescriptionText", "hash": "2558eee4841c", "vi": "2|Bạn mang một bức thư giấy sáp của Conodont ở Nook cho một người bạn ở Anthe~3|Bạn mang thư hồi âm về cho Conodont, do người chị em gái ở Anthe gửi.", "status": "final", "note": ""}
@@ -73,7 +74,7 @@
 {"key": "qualities/root:126785/Name", "hash": "635b57d4644d", "vi": "Gant Pole: Điềm Báo Vực Sâu", "status": "final", "note": ""}
 {"key": "qualities/root:126883/Description", "hash": "06c0b7e6d4d4", "vi": "Bạn đang thám hiểm mê cung đầy lối quanh co này.", "status": "final", "note": ""}
 {"key": "qualities/root:126883/Name", "hash": "9afe03e0e912", "vi": "Gant Pole: Hành Lang trong Tim", "status": "final", "note": ""}
-{"key": "qualities/root:126884/ChangeDescriptionText", "hash": "7403398ee635", "vi": "1|Bạn nhận được lời nhắn.~2|Bạn đã chuyển lời.", "status": "final", "note": ""}
+{"key": "qualities/root:126884/ChangeDescriptionText", "hash": "7403398ee635", "vi": "1|Bạn nhận được một lời nhắn.~2|Bạn đã chuyển lời.", "status": "final", "note": ""}
 {"key": "qualities/root:126884/Description", "hash": "8a2997727936", "vi": "Có người nhờ bạn chuyển lời đến Gaider's Mourn.", "status": "final", "note": ""}
 {"key": "qualities/root:126884/LevelDescriptionText", "hash": "757b5c41f095", "vi": "1|Có người nhờ bạn chuyển lời đến Gaider's Mourn~2|Bạn đã chuyển lời", "status": "final", "note": ""}
 {"key": "qualities/root:126884/Name", "hash": "47d34a311a0c", "vi": "Gant Pole: Lời Nhắn của Người Chết", "status": "final", "note": ""}
@@ -84,6 +85,7 @@
 {"key": "qualities/root:127207/LevelDescriptionText", "hash": "93bfe1b1daad", "vi": "10|Đang đưa một Mục Sư Lang Thang đến Low Barnet~20|Bạn đã đưa một Mục Sư Lang Thang đến Low Barnet~30|Mục Sư Lang Thang đã sẵn sàng rời Low Barnet~40|Bạn đã đưa Mục Sư đến Mỏm Đá Tu Viện~50|Bạn đã đưa Mục Sư đến Đảo Mục Đồng~100|Quả chuông ở Low Barnet đã nuốt chửng Mục Sư~35|Đang đưa một Mục Sư Lang Thang đến Mỏm Đá Tu Viện~45|Đang đưa một Mục Sư Lang Thang đến Đảo Mục Đồng~25|Mục Sư muốn tìm hiểu thêm về quả chuông ở Low Barnet", "status": "final", "note": ""}
 {"key": "qualities/root:127207/Name", "hash": "601a9bec718f", "vi": "Low Barnet: Đức Tin Sinh Lợi", "status": "final", "note": ""}
 {"key": "qualities/root:127239/Description", "hash": "f07bbe4548ed", "vi": "Bạn đã ghé một ngôi nhà thờ phụng những câu chuyện.", "status": "final", "note": ""}
+{"key": "qualities/root:127258/AvailableAt", "hash": "10712961deb3", "vi": "Kể chuyện ở Low Barnet để tăng, cao nhất là bảy.", "status": "final", "note": ""}
 {"key": "qualities/root:127258/Description", "hash": "37261a68e376", "vi": "Chuyện bạn kể khiến người nghe mê mẩn.", "status": "final", "note": ""}
 {"key": "qualities/root:127258/Name", "hash": "0ad0df7eabc2", "vi": "Low Barnet: Kể Chuyện", "status": "final", "note": ""}
 {"key": "qualities/root:127259/Description", "hash": "b782dff83dca", "vi": "Bạn hiểu sức mạnh của lời nói.", "status": "final", "note": ""}
@@ -144,10 +146,12 @@
 {"key": "qualities/root:127553/Name", "hash": "3ef8cd6e5f01", "vi": "Undercrow: Aurelian Vô Song", "status": "final", "note": ""}
 {"key": "qualities/root:127567/Description", "hash": "a6ade20b22de", "vi": "Người Gần Chết đón nhận giờ phút cuối ra sao?", "status": "final", "note": ""}
 {"key": "qualities/root:127567/Name", "hash": "905368fd9977", "vi": "Undercrow: Lâm Chung", "status": "final", "note": ""}
+{"key": "qualities/root:127568/AvailableAt", "hash": "deced3071930", "vi": "Anthe", "status": "final", "note": "GIU-NGUYEN"}
 {"key": "qualities/root:127568/ChangeDescriptionText", "hash": "6f962d836186", "vi": "1|Lá lách bạn là một tinh thể sáu cạnh.", "status": "final", "note": ""}
 {"key": "qualities/root:127568/Description", "hash": "da9f5dc734a2", "vi": "Có được ở gian đầu tiên của Anthe.", "status": "final", "note": ""}
 {"key": "qualities/root:127568/LevelDescriptionText", "hash": "55f748a25484", "vi": "1|Lách sắc nhọn", "status": "final", "note": ""}
 {"key": "qualities/root:127568/Name", "hash": "10e58381f1f6", "vi": "Anthe: Lá Lách Sắc Nhọn", "status": "final", "note": ""}
+{"key": "qualities/root:127570/AvailableAt", "hash": "14d8df815abd", "vi": "Có được ở gian đầu tiên của Anthe", "status": "final", "note": ""}
 {"key": "qualities/root:127570/ChangeDescriptionText", "hash": "b24adc92175d", "vi": "1|Gan bạn đã hóa thành một cái rây pha lê.", "status": "final", "note": ""}
 {"key": "qualities/root:127570/Description", "hash": "edd99a0b71d3", "vi": "Giờ thì bạn có hành hạ lá gan đến mấy cũng chẳng hề hấn gì.", "status": "final", "note": ""}
 {"key": "qualities/root:127570/LevelDescriptionText", "hash": "51fcd89a1661", "vi": "1|Gan kết tinh", "status": "final", "note": ""}
@@ -156,10 +160,13 @@
 {"key": "qualities/root:127571/Description", "hash": "789e00f1743b", "vi": "Anh hùng đến rồi đi, thời loạn đẩy họ dạt vào bờ, con nước sau lại cuốn họ đi. Dàn Đồng Ca Người Đuối ở hí trường Scrimshander sẽ trả hậu hĩ nếu bạn tìm ra những quy luật ấy từ các câu chuyện trong Văn Khố Ngà.", "status": "final", "note": ""}
 {"key": "qualities/root:127571/LevelDescriptionText", "hash": "b10eb838f2cf", "vi": "10|Tìm những quy luật của lịch sử trong Văn Khố Ngà~20|Kể lại những quy luật lịch sử vừa tìm ra cho Dàn Đồng Ca Người Đuối ở hí trường Scrimshander", "status": "final", "note": ""}
 {"key": "qualities/root:127571/Name", "hash": "6ced6f5cfc76", "vi": "Scrimshander: Văn Khố Ngà: Căn Do Biến Đổi", "status": "final", "note": ""}
+{"key": "qualities/root:127572/AvailableAt", "hash": "deced3071930", "vi": "Anthe", "status": "final", "note": "GIU-NGUYEN"}
 {"key": "qualities/root:127572/Description", "hash": "d2aaaf549012", "vi": "Bạn đã gieo Blemmigan ở Anthe.", "status": "final", "note": ""}
 {"key": "qualities/root:127572/Name", "hash": "06f9bbcab680", "vi": "Gieo Giống: Anthe", "status": "final", "note": ""}
+{"key": "qualities/root:127574/AvailableAt", "hash": "b76041f24896", "vi": "Gặp gỡ Rosina ở Anthe.", "status": "final", "note": ""}
 {"key": "qualities/root:127574/Description", "hash": "479f65c64b9d", "vi": "Bạn thân với Rosina đến đâu?", "status": "final", "note": ""}
 {"key": "qualities/root:127574/Name", "hash": "814b34861742", "vi": "Anthe: Người Quen Rosina", "status": "final", "note": ""}
+{"key": "qualities/root:127575/AvailableAt", "hash": "c9f8ec7ba2b2", "vi": "Bắt đầu ở Vinh Quang Khả Hãn, tiếp tục ở Anthe.", "status": "final", "note": ""}
 {"key": "qualities/root:127575/ChangeDescriptionText", "hash": "e5dd1c173df6", "vi": "10|Bạn đang thu thập tin tức ở Anthe cho Vinh Quang Khả Hãn.~20|Bạn đang dò la trong những gian phòng đầy miệng lưỡi sắc bén ở Anthe để mang tin về Vinh Quang Khả Hãn.~30|Bạn đang mang tin từ Anthe về Vinh Quang Khả Hãn.~40|Bạn đã báo cho Vinh Quang Khả Hãn tin xác thực về một chuyện ở Anthe.", "status": "final", "note": ""}
 {"key": "qualities/root:127575/Description", "hash": "e175a24e6c1b", "vi": "Một bản báo cáo cho Vinh Quang Khả Hãn", "status": "final", "note": ""}
 {"key": "qualities/root:127575/LevelDescriptionText", "hash": "7df5a7054f57", "vi": "10|Bạn đang thu thập tin tức ở Anthe cho Vinh Quang Khả Hãn.~15|Bạn đang dò la trong những gian phòng đầy miệng lưỡi sắc bén ở Anthe để mang tin về Vinh Quang Khả Hãn.~20|Bạn đang mang tin từ Anthe về Vinh Quang Khả Hãn.~30|Bạn đã báo cho Vinh Quang Khả Hãn tin xác thực về một chuyện ở Anthe.", "status": "final", "note": ""}
@@ -190,6 +197,7 @@
 {"key": "qualities/root:127661/ChangeDescriptionText", "hash": "9d9aa909bf75", "vi": "1|Sọ người thì thầm~11|Xương khua lách cách~31|Bóng chập chờn~41|Chuyện đến hồi kết~51|Tim lỡ nhịp~61|Đế quốc sụp đổ~21|Xác thịt rã rời~71|Ánh sáng lụi dần~81|Tình yêu chết~91|Giấc mơ nói dối~100|Ký ức gạt người", "status": "final", "note": ""}
 {"key": "qualities/root:127661/LevelDescriptionText", "hash": "bc4fe16b785f", "vi": "1|Quanh bạn là tàn tích của biết bao câu chuyện", "status": "final", "note": ""}
 {"key": "qualities/root:127661/Name", "hash": "3255cb7732c9", "vi": "Lại Một Ngày: Xương Tàn và Chuyện Rợn", "status": "final", "note": ""}
+{"key": "qualities/root:127691/AvailableAt", "hash": "d14d20612ebf", "vi": "Có ở những nơi Người Thừa Kế Cladery có thể mổ cho người ta.", "status": "final", "note": ""}
 {"key": "qualities/root:127691/Description", "hash": "7c18863bd1f6", "vi": "Kỷ vật từ một trong những ca cắt bỏ của Người Thừa Kế Cladery.", "status": "final", "note": ""}
 {"key": "qualities/root:127691/Name", "hash": "19f61d5fa971", "vi": "Kỷ Vật Cladery", "status": "final", "note": ""}
 {"key": "qualities/root:127692/Description", "hash": "0470e2f858b5", "vi": "Bạn từng gặp cha của Người Thừa Kế Cladery.", "status": "final", "note": ""}
@@ -214,10 +222,13 @@
 {"key": "qualities/root:128200/ChangeDescriptionText", "hash": "6b9e9685841b", "vi": "1|Các thuyền trưởng đời sau của bạn có thể cải hoán tàu thành tàu ngầm mà chẳng tốn đồng nào.", "status": "final", "note": ""}
 {"key": "qualities/root:128200/Description", "hash": "ceb9ac204ce2", "vi": "Muốn cải hoán tàu thành tàu ngầm, hãy ghé xưởng chế tác lam ngọc cũ ở Cảng Carnelian.", "status": "final", "note": ""}
 {"key": "qualities/root:128200/Name", "hash": "8cf5ff6aea74", "vi": "Bí Mật Tàu Ngầm", "status": "final", "note": "CHOI-CHU: hai chữ z đầu từ trong tên gốc không giữ được khi dùng Tàu Ngầm."}
+{"key": "qualities/root:128213/AvailableAt", "hash": "94a9586f33cb", "vi": "Cảng Carnelian", "status": "final", "note": ""}
 {"key": "qualities/root:128213/Description", "hash": "7a6584b07409", "vi": "Người Thừa Kế Cladery đã chữa trị cho ai chưa?", "status": "final", "note": ""}
 {"key": "qualities/root:128213/Name", "hash": "73f2d23a10b1", "vi": "Cladery Chữa Trị: Cảng Carnelian", "status": "final", "note": ""}
+{"key": "qualities/root:128214/AvailableAt", "hash": "1066f56ef215", "vi": "Ca chữa trị sẽ diễn ra ở Irem.", "status": "final", "note": ""}
 {"key": "qualities/root:128214/Description", "hash": "d99351548152", "vi": "Người Thừa Kế Cladery đã chữa trị cho ai ở Irem chưa?", "status": "final", "note": ""}
 {"key": "qualities/root:128214/Name", "hash": "13d252e0bf97", "vi": "Cladery Chữa Trị: Irem", "status": "final", "note": ""}
+{"key": "qualities/root:128215/AvailableAt", "hash": "d5a14abd0924", "vi": "Có ở Trạm Tập Kết Kênh Cumaean.", "status": "final", "note": ""}
 {"key": "qualities/root:128215/Description", "hash": "034779556fb1", "vi": "Người Thừa Kế Cladery đã chữa trị cho ai ở Âu Tàu Cumaean chưa?", "status": "final", "note": ""}
 {"key": "qualities/root:128215/Name", "hash": "21441ec20059", "vi": "Cladery Chữa Trị: Âu Tàu Cumaean", "status": "final", "note": ""}
 {"key": "qualities/root:128277/ChangeDescriptionText", "hash": "8b77bc268d08", "vi": "1|Thợ Săn Chân Lý Chelonate bước lên tàu, háo hức dõi mắt tìm Scrimshander giữa trùng khơi", "status": "final", "note": ""}
@@ -235,8 +246,10 @@
 {"key": "qualities/root:128302/Name", "hash": "5503d931064d", "vi": "Điều Tra Cùng Người Thừa Kế Cladery", "status": "final", "note": ""}
 {"key": "qualities/root:128348/Description", "hash": "cd41adaf7702", "vi": "Văn Khố Ngà có người canh giữ rất ngặt. Ai nấn ná quá lâu dễ gặp kết cục thảm khốc, hệt như phần đông nhân vật có tên trong văn khố.", "status": "final", "note": ""}
 {"key": "qualities/root:128348/Name", "hash": "298177a9cc0a", "vi": "Scrimshander: Thời Gian ở Văn Khố", "status": "final", "note": ""}
+{"key": "qualities/root:128349/AvailableAt", "hash": "d884930a16de", "vi": "Càng làm nhiều việc ở Nook, chỉ số này càng tăng. Nhưng càng làm nhiều, Nook càng khiến bạn đổi khác.", "status": "final", "note": ""}
 {"key": "qualities/root:128349/Description", "hash": "66d8dd4614e7", "vi": "Càng hít thở thứ nước ấy, bạn càng quên dần không khí.", "status": "final", "note": ""}
 {"key": "qualities/root:128349/Name", "hash": "c841eae13dfb", "vi": "Nook: Quen Thở Nước Nook", "status": "final", "note": ""}
+{"key": "qualities/root:128350/AvailableAt", "hash": "02ce355a42fe", "vi": "Ở Nook lâu sẽ bị ảnh hưởng. Đến Aigul, nơi người ta hiến dâng ký ức, có thể làm dịu bớt.", "status": "final", "note": ""}
 {"key": "qualities/root:128350/Description", "hash": "37793a9327ef", "vi": "Dư vị có khi đắng ngắt.", "status": "final", "note": ""}
 {"key": "qualities/root:128350/LevelDescriptionText", "hash": "ed169f031ebb", "vi": "15|Nán lại lâu hơn chút nữa, bạn sẽ chẳng bao giờ rời đi", "status": "final", "note": ""}
 {"key": "qualities/root:128350/Name", "hash": "c4efbe207266", "vi": "Nook: Mùi Vị Tự Do", "status": "final", "note": ""}
@@ -265,35 +278,44 @@
 {"key": "qualities/root:128382/Name", "hash": "b38d2c5bcab5", "vi": "Scrimshander: Sử Anh Hùng", "status": "final", "note": ""}
 {"key": "qualities/root:128384/Description", "hash": "5cd8dbb7c42b", "vi": "Các học giả Người Đuối tin rằng lịch sử là vòng tuần hoàn bất tận của những trào lưu và thế lực trong xã hội. Sử gia khôn ngoan biết học cách dong buồm vượt những con nước dữ của từng thời đại.", "status": "final", "note": ""}
 {"key": "qualities/root:128384/Name", "hash": "cb433de198ff", "vi": "Scrimshander: Sóng Thời Đại", "status": "final", "note": ""}
+{"key": "qualities/root:128391/AvailableAt", "hash": "deced3071930", "vi": "Anthe", "status": "final", "note": "GIU-NGUYEN"}
 {"key": "qualities/root:128391/ChangeDescriptionText", "hash": "0d9ba06aa434", "vi": "1|Lưỡi bạn trong suốt, các cạnh vuông thành sắc góc.", "status": "final", "note": ""}
 {"key": "qualities/root:128391/Description", "hash": "35cd8fe2adc1", "vi": "Lưỡi bạn có phải một viên kim cương dẻo mềm? Lời bạn nói có lấp lánh, có đâm người?", "status": "final", "note": ""}
 {"key": "qualities/root:128391/LevelDescriptionText", "hash": "5addb97de9fb", "vi": "1|Lưỡi cứng", "status": "final", "note": ""}
 {"key": "qualities/root:128391/Name", "hash": "c143fe0948fb", "vi": "Anthe: Lưỡi Vót Nhọn", "status": "final", "note": ""}
+{"key": "qualities/root:128392/AvailableAt", "hash": "deced3071930", "vi": "Anthe", "status": "final", "note": "GIU-NGUYEN"}
 {"key": "qualities/root:128392/ChangeDescriptionText", "hash": "b4c505ac0aaf", "vi": "1|Nhịp thở chậm dần. Hơi thở ra khô và lạnh.", "status": "final", "note": ""}
 {"key": "qualities/root:128392/Description", "hash": "5e9dad0297f5", "vi": "Đôi phổi bạn có như hốc đá kết tinh, rỗng lòng và lấp lánh?", "status": "final", "note": ""}
 {"key": "qualities/root:128392/LevelDescriptionText", "hash": "a3d58ff94263", "vi": "1|Phổi có ngạnh", "status": "final", "note": ""}
 {"key": "qualities/root:128392/Name", "hash": "c54708e032e8", "vi": "Anthe: Phổi Mọc Ngạnh", "status": "final", "note": ""}
+{"key": "qualities/root:128393/AvailableAt", "hash": "deced3071930", "vi": "Anthe", "status": "final", "note": "GIU-NGUYEN"}
 {"key": "qualities/root:128393/ChangeDescriptionText", "hash": "c99cd1372a4d", "vi": "1|Xương cốt bạn đã sắc hơn và trong hơn.", "status": "final", "note": ""}
 {"key": "qualities/root:128393/Description", "hash": "71bec3fbbd74", "vi": "Xương cốt bạn đã sắc hết mức chưa?", "status": "final", "note": ""}
 {"key": "qualities/root:128393/LevelDescriptionText", "hash": "27ec5330f08b", "vi": "1|Đầy gai", "status": "final", "note": ""}
 {"key": "qualities/root:128393/Name", "hash": "c0c4a17da68d", "vi": "Anthe: Xương Mọc Gai", "status": "final", "note": ""}
+{"key": "qualities/root:128394/AvailableAt", "hash": "deced3071930", "vi": "Anthe", "status": "final", "note": "GIU-NGUYEN"}
 {"key": "qualities/root:128394/ChangeDescriptionText", "hash": "91121cf761aa", "vi": "1|Kích thước vẫn như cũ. Chỉ có chất liệu là đổi khác.", "status": "final", "note": ""}
 {"key": "qualities/root:128394/Description", "hash": "e1c1f406a445", "vi": "Bộ phận nào trên người cũng có thể hóa sắc nhọn.", "status": "final", "note": ""}
 {"key": "qualities/root:128394/LevelDescriptionText", "hash": "699d2c385952", "vi": "1|Hạ bộ tua tủa gai", "status": "final", "note": ""}
 {"key": "qualities/root:128394/Name", "hash": "cc81585f36cd", "vi": "Anthe: Hạ Bộ Nở Hoa", "status": "final", "note": ""}
+{"key": "qualities/root:128395/AvailableAt", "hash": "86999812e148", "vi": "Rèn luyện ở Anthe.", "status": "final", "note": ""}
 {"key": "qualities/root:128395/ChangeDescriptionText", "hash": "847cef0e6210", "vi": "1|Giờ bạn có thể để một chỗ trên người hóa sắc nhọn.~2|Giờ bạn có thể để thêm một chỗ hóa sắc nhọn.~7|Bạn chịu được bảy chỗ sắc nhọn. Bảy là cùng.", "status": "final", "note": ""}
 {"key": "qualities/root:128395/Description", "hash": "2745cd80c7f8", "vi": "Bạn chịu được đến đâu khi thân thể hóa sắc nhọn?", "status": "final", "note": ""}
 {"key": "qualities/root:128395/LevelDescriptionText", "hash": "6e23e53196c9", "vi": "1|Cơ thể bạn có thể hóa sắc nhọn, nhưng chỉ ở một chỗ.~2|Bạn có thể hóa sắc nhọn ở hai chỗ.~3|Ba chỗ sắc nhọn cũng chẳng hại gì. Bạn chịu được.~4|Bốn chỗ sắc nhọn ư? Được chứ. Sao lại không? Nửa người bạn sẽ sắc nhọn, nhưng liệu bạn có bận lòng?~5|Hơn nửa người bạn có thể hóa thành pha lê.~6|Sáu. Sáu chỗ sắc nhọn.~7|Toàn thân", "status": "final", "note": ""}
 {"key": "qualities/root:128395/Name", "hash": "1da21aaaf384", "vi": "Anthe: Sức Chịu Sắc Nhọn", "status": "final", "note": ""}
+{"key": "qualities/root:128396/AvailableAt", "hash": "ad8a5ff3b741", "vi": "Tìm thấy ở Anthe.", "status": "final", "note": ""}
 {"key": "qualities/root:128396/ChangeDescriptionText", "hash": "d0da0ee1ce8f", "vi": "1|Mỗi cử động của bạn đều phát ra tiếng lách tách.", "status": "final", "note": ""}
 {"key": "qualities/root:128396/Description", "hash": "ee974953e774", "vi": "Bạn có trong suốt không? Thiên hạ có nhìn rõ từng sợi dây chằng trong người bạn không?", "status": "final", "note": ""}
 {"key": "qualities/root:128396/LevelDescriptionText", "hash": "c4b81a7b593e", "vi": "1|Trong suốt", "status": "final", "note": ""}
 {"key": "qualities/root:128396/Name", "hash": "b783d7225eac", "vi": "Anthe: Làn Da Trong Suốt", "status": "final", "note": ""}
+{"key": "qualities/root:128398/AvailableAt", "hash": "a5643933865c", "vi": "Ở Anthe, bạn có cơ hội hóa sắc nhọn.", "status": "final", "note": ""}
 {"key": "qualities/root:128398/Description", "hash": "9fa9b0b1ba8d", "vi": "Trên người bạn đã có bao nhiêu chỗ hóa sắc nhọn?", "status": "final", "note": ""}
 {"key": "qualities/root:128398/Name", "hash": "77ea93616188", "vi": "Anthe: Số Chỗ Sắc Nhọn", "status": "final", "note": ""}
+{"key": "qualities/root:128407/AvailableAt", "hash": "5cf622b5cbdc", "vi": "Phải bỏ công lâu dài ở Anthe mới có được lợi thế của dân Anthe.", "status": "final", "note": ""}
 {"key": "qualities/root:128407/Description", "hash": "a39b5a403e49", "vi": "Bạn đã tận dụng những chỗ sắc nhọn để trau dồi một tài nghệ nào chưa?", "status": "final", "note": ""}
 {"key": "qualities/root:128407/LevelDescriptionText", "hash": "ad7ada2ce773", "vi": "1|Gương~2|Trang Sách~3|Trái Tim~4|Sắt", "status": "final", "note": ""}
 {"key": "qualities/root:128407/Name", "hash": "4887966be39b", "vi": "Anthe: Lợi Thế Dân Anthe", "status": "final", "note": ""}
+{"key": "qualities/root:128423/AvailableAt", "hash": "0a2233d7685a", "vi": "Có được ở Anthe.", "status": "final", "note": ""}
 {"key": "qualities/root:128423/ChangeDescriptionText", "hash": "44526d521f26", "vi": "1|Giờ đám Conflagranti cứ lởn vởn khắp Anthe.~2|Anthe đã thoát khỏi đám Conflagranti.", "status": "final", "note": ""}
 {"key": "qualities/root:128423/Description", "hash": "9ed98c3a7d1a", "vi": "Đám Khán Giả của Rosina nay đã nhiễm bệnh cháy hồn và cứ lởn vởn nơi đây.", "status": "final", "note": ""}
 {"key": "qualities/root:128423/LevelDescriptionText", "hash": "5e682cdceda0", "vi": "1|Đám Conflagranti lang thang trong các gian phòng ở Anthe, khổ sở vì bệnh cháy hồn mà vẫn cố lây bệnh cho người khác.~2|Anthe đã sạch bóng Conflagranti.", "status": "final", "note": ""}
@@ -310,6 +332,7 @@
 {"key": "qualities/root:128438/Description", "hash": "cdbf0ff5fb62", "vi": "Bà đợi trong bóng tối.", "status": "final", "note": ""}
 {"key": "qualities/root:128438/LevelDescriptionText", "hash": "d3b55902bb00", "vi": "1|Bạn đã cử hành Lễ Chào Hỏi~2|Bạn đã cử hành Lễ Bếp Lửa~3|Bạn đã cử hành Lễ Yến Tiệc~5|Bạn đang đối diện Quý Bà~4|Bà đã đến~10|Quý Bà Áo Đen sẽ nhớ đến bạn", "status": "final", "note": ""}
 {"key": "qualities/root:128438/Name", "hash": "723b1d8f128f", "vi": "Lễ Vực Thẳm: Đến Gần Quý Bà", "status": "final", "note": ""}
+{"key": "qualities/root:128484/AvailableAt", "hash": "deced3071930", "vi": "Anthe", "status": "final", "note": "GIU-NGUYEN"}
 {"key": "qualities/root:128484/ChangeDescriptionText", "hash": "586f9fd1caa2", "vi": "1|Bạn đã xem những gian phòng bên ngoài và biết Anthe là nơi thế nào.", "status": "final", "note": ""}
 {"key": "qualities/root:128484/Description", "hash": "81559c0cb370", "vi": "Bạn đã dạo xem những gian phòng ngoài cùng ở Anthe.", "status": "final", "note": ""}
 {"key": "qualities/root:128484/LevelDescriptionText", "hash": "586f9fd1caa2", "vi": "1|Bạn đã xem những gian phòng bên ngoài và biết Anthe là nơi thế nào.", "status": "final", "note": ""}

@@ -416,7 +416,7 @@
 {"key": "ui/90002be94f0f", "hash": "90002be94f0f", "vi": "<b>Hàng:</b> 9/9", "status": "final", "note": ""}
 {"key": "ui/908800b8dc65", "hash": "908800b8dc65", "vi": "Được Kính Trọng", "status": "final", "note": "Nhãn mức quan hệ khi đối tượng được kính trọng."}
 {"key": "ui/91e044d0ffb4", "hash": "91e044d0ffb4", "vi": "GIAO DỊCH", "status": "final", "note": ""}
-{"key": "ui/92c8471475a4", "hash": "92c8471475a4", "vi": "Một thử thách rất nhẹ", "status": "final", "note": "Mô tả mức thử thách rất dễ."}
+{"key": "ui/92c8471475a4", "hash": "92c8471475a4", "vi": "Một thử thách nhẹ", "status": "final", "note": "Mô tả mức thử thách rất dễ."}
 {"key": "ui/92d528c5551f", "hash": "92d528c5551f", "vi": "Tôi có thêm {0}, mức {1}", "status": "final", "note": "Bản chia sẻ ngôi thứ nhất về chỉ số mới và mức; giữ hai biến số."}
 {"key": "ui/92fbf67c13ce", "hash": "92fbf67c13ce", "vi": "' của bạn đã biến mất!", "status": "final", "note": "UI-PART; Mảnh kết tên chỉ số đã mất; giữ dấu nháy và dấu chấm than."}
 {"key": "ui/931bffc492e2", "hash": "931bffc492e2", "vi": "© Failbetter Games ", "status": "final", "note": "GIU-NGUYEN; Dòng bản quyền trên màn hình tiêu đề có hiển thị tên riêng, giữ nguyên ký hiệu và khoảng trắng nối."}

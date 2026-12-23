@@ -150,10 +150,13 @@
 {"key": "qualities/root:474/Description", "hash": "e284ddf1271f", "vi": "Chưa ai có Chìa Khóa Giấc Mơ. Thứ này sắp ra mắt.", "status": "final", "note": ""}
 {"key": "qualities/root:108974/Name", "hash": "9b22513facb9", "vi": "Cổ Vật Kỳ Dị", "status": "final", "note": ""}
 {"key": "qualities/root:108974/Description", "hash": "cc51ad7f1096", "vi": "Thứ này phải nằm trong viện bảo tàng! Ấy là nếu coi việc chiếm đoạt theo lối thực dân-đế quốc nhằm áp đặt một hệ thống phân loại bá quyền là cách ứng xử thỏa đáng trước vấn đề tiếp xúc liên văn hóa. Mà chắc là thỏa đáng thật, vì bảo tàng là những định chế tráng lệ.  [Nếu đã lập Di Chúc Sắt Đá, bạn có thể đổi một bộ sưu tập những món này thành một Gia Bảo cho người kế nghiệp.]", "status": "final", "note": ""}
+{"key": "qualities/root:126415/AvailableAt", "hash": "56c63b902439", "vi": "Tìm thấy ở Dahut.", "status": "final", "note": ""}
 {"key": "qualities/root:126415/Name", "hash": "dcc585989779", "vi": "Tình Ca Người Đuối", "status": "final", "note": ""}
 {"key": "qualities/root:126415/Description", "hash": "aa5939096809", "vi": "Khúc ca về sóng ngầm và bùn non.", "status": "final", "note": ""}
+{"key": "qualities/root:126416/AvailableAt", "hash": "8841667400e4", "vi": "Có được ở Dahut, nhưng phải trả giá.", "status": "final", "note": ""}
 {"key": "qualities/root:126416/Name", "hash": "acf36e403b63", "vi": "Khúc Đối Âm Người Đuối", "status": "final", "note": ""}
 {"key": "qualities/root:126416/Description", "hash": "9d6347dd6759", "vi": "Khúc ca về nỗi cô độc và tình gắn bó, về sự vĩ đại và lòng khiêm nhường.", "status": "final", "note": ""}
+{"key": "qualities/root:126628/AvailableAt", "hash": "6d8b619289a7", "vi": "Có được ở Dahut trong một số hoàn cảnh.", "status": "final", "note": ""}
 {"key": "qualities/root:126628/Name", "hash": "a296b380de28", "vi": "Thánh Ca Người Đuối", "status": "final", "note": ""}
 {"key": "qualities/root:126628/Description", "hash": "8900f2107ca9", "vi": "Khúc ca tôn thờ và sùng kính vọng lên từ đáy sâu.", "status": "final", "note": ""}
 {"key": "qualities/root:109882/Name", "hash": "18f33e0fb9e6", "vi": "Tiếng Động Lạ", "status": "final", "note": ""}

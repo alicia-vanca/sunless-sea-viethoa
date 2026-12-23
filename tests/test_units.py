@@ -62,8 +62,7 @@ def test_tokens_kept_verbatim(load):
 
 def test_only_text_keys_are_extracted(load):
     fields = {u.field for u in iter_units("events.json", load("events_mini.json"))}
-    assert fields <= {"Name", "Description", "Teaser", "ButtonText"}
-    assert "MoveMessage" not in fields
+    assert fields == {"Name", "Description", "Teaser", "ButtonText", "MoveMessage"}
 
 
 def test_qualities_fixture(load):
@@ -92,7 +91,8 @@ def test_nested_name_in_name_keyed_file_is_skipped_but_still_owns_the_key():
 def test_nested_name_is_skipped_at_every_depth_in_name_keyed_files():
     data = [{"Name": "Group", "Tiles": [{"Name": "T1", "HumanName": "Tile One",
                                          "TerrainData": [{"Name": "Shoal", "Teaser": "Shallow."}]}]}]
-    assert keys_of("TileRules.json", data) == ["TileRules/TerrainData:@Shoal/Teaser"]
+    assert keys_of("TileRules.json", data) == ["TileRules/Tiles:@T1/HumanName",
+                                                "TileRules/TerrainData:@Shoal/Teaser"]
 
 
 def test_nested_name_in_name_free_files_and_tutorials_is_kept():

@@ -19,11 +19,11 @@
 {"key": "events/ChildBranches:128729/Description", "hash": "03692b01a59f", "vi": "Mong về nhà, mong được ngồi bên bếp lửa, mong lành bệnh, thủy thủ đều khấn Đá. Một vị nữ thần như thế, hẳn bạn cũng muốn được phù hộ.", "status": "final", "note": ""}
 {"key": "events/ChildBranches:128729/Name", "hash": "8ee06caf5a37", "vi": "Chọn cách chắc ăn", "status": "final", "note": ""}
 {"key": "events/ChildBranches:129165/Description", "hash": "b332070dc27e", "vi": "Miếu thờ Bão đỏ lòm máu và rượu. Cho miếu ăn đi.", "status": "final", "note": ""}
-{"key": "events/ChildBranches:129165/Name", "hash": "32dd407e46bf", "vi": "Xin Bão Để Mắt", "status": "final", "note": ""}
+{"key": "events/ChildBranches:129165/Name", "hash": "32dd407e46bf", "vi": "Thu Hút Sự Chú Ý Của Bão", "status": "final", "note": ""}
 {"key": "events/ChildBranches:129166/Description", "hash": "97b24ff69242", "vi": "Trong miếu thờ Đá, vị nữ thần sáng ngời phù hộ cho mái ấm và người đau ốm, có một ngọn lửa cháy mãi không tàn. Hãy mang Nhiên Liệu đến nuôi lửa, cùng một vật làm tin từ Phương Nam, nơi nữ thần ngự trị.", "status": "final", "note": ""}
-{"key": "events/ChildBranches:129166/Name", "hash": "a07039675b69", "vi": "Xin Đá Để Mắt", "status": "final", "note": ""}
+{"key": "events/ChildBranches:129166/Name", "hash": "a07039675b69", "vi": "Thu Hút Sự Chú Ý Của Đá", "status": "final", "note": ""}
 {"key": "events/ChildBranches:129167/Description", "hash": "7e56eb9c57a8", "vi": "Chuyện kể chép kín tường quanh miếu Muối. Hãy mang đến một câu chuyện.", "status": "final", "note": ""}
-{"key": "events/ChildBranches:129167/Name", "hash": "1ef5ea60b5b1", "vi": "Xin Muối Để Mắt", "status": "final", "note": ""}
+{"key": "events/ChildBranches:129167/Name", "hash": "1ef5ea60b5b1", "vi": "Thu Hút Sự Chú Ý Của Muối", "status": "final", "note": ""}
 {"key": "events/ChildBranches:129168/Description", "hash": "95c385d014b3", "vi": "Các môn đồ trong Nhà ngại nhắc đến vị ấy. Nhưng nếu đút lót đủ hậu, có lẽ bạn cũng moi được đôi mẩu chuyện, dẫu chẳng có gì xác thực.", "status": "final", "note": ""}
 {"key": "events/ChildBranches:129168/Name", "hash": "7eeebe82d2ba", "vi": "Hỏi về Kẻ Chết Đuối", "status": "final", "note": ""}
 {"key": "events/ChildBranches:129169/Description", "hash": "ce7b74d25df5", "vi": "\"Cảnh này sẽ ghê lắm đấy,\" một môn đồ báo trước. \"Mà thuyền trưởng nhắm mắt là chúng tôi phải làm lại từ đầu. Chuyện nguyền rủa, Bão chẳng coi là trò đùa đâu.\"", "status": "final", "note": ""}

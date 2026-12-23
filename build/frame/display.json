@@ -232,12 +232,15 @@
 "asset/level2:35":"Loading Canvas/Loading Panel/HintBar/Tip"
 },
 "pins":{
-"tools/ui/ContentMap.cs":"763ace619bb5324f28964090360c384e18ea4b82913b7c089137984466f63190",
+"tools/ui/ContentMap.cs":"2ba9e335cc2da2ce0d9c88af81d20c56d844edc8bd962cdcf3034d0da9b65b4e",
 "tools/ui/DisplayInstructions.cs":"43eb654a7132d293d287bc9f7674e4957469ec512cc7f026750e82475cc38ac1",
 "tools/ui/DisplayMap.cs":"f0d275f9e9fe2015207a47b7e12189bb883734fa55759dbb0ec28e9ad6021a5f",
+"tools/ui/EmptyRequirement.cs":"00b57dfcce5bacaf9ed347f42f1ffcba85531c6f0373424df2c43f6d7e126d6b",
 "tools/ui/EmptyShop.cs":"81b81bc55c9e201095ca7174ddca6e9d6b05236f76e88253cc8e4b7397664da5",
+"tools/ui/LevelText.cs":"01a82508925d6b6ae0c62145dea3badf324d5f58edb4f6c3862e33ffba8257fd",
 "tools/ui/PrintedText.cs":"11b1391b32b43ad13a18f7f5f97cee3624e39d962c2f6db71d7407aa95c4fc9e",
-"tools/ui/VietHoaPlugin.cs":"1f221101e1054876bbc62bb10ab6c155cae465c38e0bda76fbc47d2a9ef5971a",
+"tools/ui/TooltipEnd.cs":"916fdee8c6e955343720de929b65f043bccfec554c5efe5e0d3ab3cd94ffd486",
+"tools/ui/VietHoaPlugin.cs":"1fbd3e190ac3ded10e9b81aaa86644144957fe75129599135562a09f69dc24af",
 "build/fonts/DroidSerif-Bold.ttf":"ccbe9fb8fb4cc4078c6c1647f670cf212dfa8a79176922d237a79874575185b3",
 "build/fonts/DroidSerif-BoldItalic.ttf":"507c37823e64ec03f9033e40c4c54262faae694656fd2e6943c9eca3a7ad041b",
 "build/fonts/DroidSerif-Italic.ttf":"6dc19bab742df16b01d0fdb5883e884665fa4edce38f961b6cdbcf5d1d08b55f",

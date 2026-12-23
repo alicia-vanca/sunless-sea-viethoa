@@ -94,6 +94,7 @@
 {"key": "qualities/root:110135/Name", "hash": "dad6af6479a8", "vi": "Bẫy Rắn", "status": "final", "note": ""}
 {"key": "qualities/root:110188/Description", "hash": "cef709a5ddff", "vi": "Một quầng sáng viric u uất rỉ ra từ bên trong. Thỉnh thoảng hộp lại kêu lạch cạch. Tốt hơn hết là đừng mở.", "status": "final", "note": ""}
 {"key": "qualities/root:110188/Name", "hash": "20699a4924c5", "vi": "Hộp Bẫy Gương Đầy Rắn Mộng Nổi Trận Lôi Đình", "status": "final", "note": ""}
+{"key": "qualities/root:110233/AvailableAt", "hash": "17cfdfb87e76", "vi": "Mua ở Hiệu Tiếp Tế Bến Tàu Bà Sung Túc.", "status": "final", "note": ""}
 {"key": "qualities/root:110233/Description", "hash": "9c119638a957", "vi": "Ai trong chúng ta mà chẳng từng lầm lỗi. Giá cứ để được những lỗi lầm ấy trong bóng tối.", "status": "final", "note": ""}
 {"key": "qualities/root:110233/Name", "hash": "58d1ec08991e", "vi": "Nến Ma Trơi", "status": "final", "note": ""}
 {"key": "qualities/root:110435/Description", "hash": "d3f16cd9008a", "vi": "Họ làm thứ này trên các mái nhà, còn vì sao thì chẳng chịu nói. [Vật phẩm dùng một lần, xóa hết Độ Rọi của cả hai bên khi giao chiến.]", "status": "final", "note": ""}
@@ -204,5 +205,6 @@
 {"key": "qualities/root:118651/Name", "hash": "aa98376cc818", "vi": "Tượng Ushabti Tạc Tay", "status": "final", "note": ""}
 {"key": "qualities/root:124605/Description", "hash": "653dc34a460c", "vi": "Họ đã lên được thuyền của bạn. Hãy đưa họ đến Đảo Mục Đồng.", "status": "final", "note": ""}
 {"key": "qualities/root:124605/Name", "hash": "2e706180f8a4", "vi": "Đảo Thịt Cừu: Dân Tị Nạn", "status": "final", "note": ""}
+{"key": "qualities/root:126434/AvailableAt", "hash": "838c77010aa7", "vi": "Người tù đang bị giam ở Dahut.", "status": "final", "note": ""}
 {"key": "qualities/root:126434/Description", "hash": "5e61a234ad4d", "vi": "Người tù vừa được thả này đang trên đường đến Cổng Hồng.", "status": "final", "note": ""}
 {"key": "qualities/root:126434/Name", "hash": "4d7a3993b207", "vi": "Tù Nhân Thoát Tay Người Đuối", "status": "final", "note": ""}

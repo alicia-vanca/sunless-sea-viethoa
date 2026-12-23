@@ -28,7 +28,10 @@ Lúc chạy, game chép ra `%USERPROFILE%\AppData\LocalLow\Failbetter Games\Sunl
 | **Tổng** | **~460.000** | **~24.800** |
 
 Trường chữ chính: `Name`, `Description`, `Teaser` (events);
-`Name`, `Description`, `LevelDescriptionText`, `ChangeDescriptionText` (qualities).
+`Name`, `Description`, `LevelDescriptionText`, `ChangeDescriptionText`, `AvailableAt` (qualities).
+`AvailableAt` là dòng chú thích nghiêng ở cuối tooltip điều kiện.
+`HumanName` (SpawnedEntities, Tiles) là tên tàu, quái và vùng biển, hiện khi phát hiện và khi giao chiến.
+`MoveMessage` (areas) hiện ở trang kết quả khi đổi vùng. `Tooltip` (Associations) là gợi ý di sản và lời hành khách không vứt được.
 
 ### Định dạng phải giữ nguyên
 
@@ -77,6 +80,11 @@ chỉ đổi tiêu đề trang phải, nên tiêu đề trang trái của thẻ 
 **Dòng thừa cuối tooltip.** Lỗi có sẵn của game: ở trang kết quả, `CoreMessage.StoreQualityInfo` ghép
 `Name + "\n" + Description + "\n" + EnhancementsDescription`. Phần cuối thường trống nên khung thừa một dòng.
 Plugin cắt khoảng trắng ở cuối chuỗi trong `tools/ui/TooltipEnd.cs`.
+
+**Điều kiện bị trống sau "là:".** Lỗi có sẵn của game: `QualityRequirementWithoutLevelAsRange` chỉ liệt kê các mục
+`LevelDescriptionText` bắt đầu trong khoảng mức yêu cầu, không có mục nào thì để trống. Dữ liệu 3.0.0.31 có 453 điều kiện
+như vậy, thuộc 88 quality. `tools/ui/EmptyRequirement.cs` chỉ điền những câu đã duyệt trong `tools/ui/LevelText.cs`
+(đủ cả 453 điều kiện).
 
 ## 5. Font
 

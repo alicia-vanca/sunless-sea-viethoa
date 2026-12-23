@@ -279,12 +279,12 @@
 {"key": "events/RareDefaultEvent:171356/Description", "hash": "e434c784c466", "vi": "Chiến thuật, cách điều tàu, vũ khí... cùng vài món hẳn sẽ khiến Bộ Hải Quân đặc biệt quan tâm.", "status": "final", "note": ""}
 {"key": "events/RareDefaultEvent:171356/Name", "hash": "ae203a14184d", "vi": "Bao nhiêu là tin tình báo!", "status": "final", "note": ""}
 {"key": "events/RareDefaultEvent:171356/Teaser", "hash": "3f3aa69ab412", "vi": "Chiến thuật, cách điều tàu, vũ khí...", "status": "final", "note": ""}
-{"key": "events/RareDefaultEvent:171455/Description", "hash": "48033c91aecc", "vi": "Thân hình đồ sộ của Quái Cần Câu uyển chuyển và nhanh nhẹn đến khó tin. Hôm nay bạn học được khối mánh hay, dù có lắm mánh con tàu chẳng dùng được, trừ phi bạn lắp cho nó mấy cái chân có khớp hoặc một bộ máy săn mồi chạy bằng thủy lực hữu cơ.", "status": "final", "note": ""}
+{"key": "events/RareDefaultEvent:171455/Description", "hash": "48033c91aecc", "vi": "Thân hình đồ sộ của Cua Lồng Đèn uyển chuyển và nhanh nhẹn đến khó tin. Hôm nay bạn học được khối mánh hay, dù có lắm mánh con tàu chẳng dùng được, trừ phi bạn lắp cho nó mấy cái chân có khớp hoặc một bộ máy săn mồi chạy bằng thủy lực hữu cơ.", "status": "final", "note": ""}
 {"key": "events/RareDefaultEvent:171455/Name", "hash": "201bac22a34d", "vi": "Vũ khúc chết người", "status": "final", "note": ""}
-{"key": "events/RareDefaultEvent:171455/Teaser", "hash": "8fee9e745434", "vi": "Quái Cần Câu đồ sộ mà uyển chuyển, nhanh nhẹn đến khó tin...", "status": "final", "note": ""}
-{"key": "events/RareDefaultEvent:171500/Description", "hash": "48033c91aecc", "vi": "Thân hình đồ sộ của Quái Cần Câu uyển chuyển và nhanh nhẹn đến khó tin. Hôm nay bạn học được khối mánh hay, dù có lắm mánh con tàu chẳng dùng được, trừ phi bạn lắp cho nó mấy cái chân có khớp hoặc một bộ máy săn mồi chạy bằng thủy lực hữu cơ.", "status": "final", "note": ""}
+{"key": "events/RareDefaultEvent:171455/Teaser", "hash": "8fee9e745434", "vi": "Cua Lồng Đèn đồ sộ mà uyển chuyển, nhanh nhẹn đến khó tin...", "status": "final", "note": ""}
+{"key": "events/RareDefaultEvent:171500/Description", "hash": "48033c91aecc", "vi": "Thân hình đồ sộ của Cua Lồng Đèn uyển chuyển và nhanh nhẹn đến khó tin. Hôm nay bạn học được khối mánh hay, dù có lắm mánh con tàu chẳng dùng được, trừ phi bạn lắp cho nó mấy cái chân có khớp hoặc một bộ máy săn mồi chạy bằng thủy lực hữu cơ.", "status": "final", "note": ""}
 {"key": "events/RareDefaultEvent:171500/Name", "hash": "201bac22a34d", "vi": "Vũ khúc chết người", "status": "final", "note": ""}
-{"key": "events/RareDefaultEvent:171500/Teaser", "hash": "8fee9e745434", "vi": "Quái Cần Câu đồ sộ mà uyển chuyển, nhanh nhẹn đến khó tin...", "status": "final", "note": ""}
+{"key": "events/RareDefaultEvent:171500/Teaser", "hash": "8fee9e745434", "vi": "Cua Lồng Đèn đồ sộ mà uyển chuyển, nhanh nhẹn đến khó tin...", "status": "final", "note": ""}
 {"key": "events/RareDefaultEvent:182151/Description", "hash": "cca8b4488b43", "vi": "Lấy răng làm chiến lợi phẩm, lấy xương làm gọng áo nịt. Đáng tiếc, bộ ria đã cháy sém hết đường cứu vãn. Hậu thế chẳng còn được chiêm ngưỡng nữa. Suốt ba phiên gác kế tiếp, người ta thấy đám thủy thủ mặc đồ đen để tang.", "status": "final", "note": ""}
 {"key": "events/RareDefaultEvent:182151/Name", "hash": "766bb23bb192", "vi": "Một tổn thất lớn lao", "status": "final", "note": ""}
 {"key": "events/RareDefaultEvent:182151/Teaser", "hash": "e041ed377597", "vi": "Lấy răng làm chiến lợi phẩm, lấy xương làm gọng áo nịt...", "status": "final", "note": ""}
@@ -352,7 +352,7 @@
 {"key": "events/root:171377/Name", "hash": "3ea79f9674bb", "vi": "Bạn đã đánh bại một Thiết Giáp Hạm Cộng Hòa Sắt", "status": "final", "note": ""}
 {"key": "events/root:171377/Teaser", "hash": "9aff31fbcf08", "vi": "Tàu đã về tay bạn! - ", "status": "final", "note": ""}
 {"key": "events/root:171382/Description", "hash": "afce9257d9b7", "vi": "Mảnh đất sét vương vãi khắp boong tàu. Giẫm lên, nghe lạo xạo như mảnh sành. Người Chưa Hoàn Thiện không đầu hàng.", "status": "final", "note": ""}
-{"key": "events/root:171382/Name", "hash": "82f0472ab56a", "vi": "Bạn đã đánh bại Hải Tặc Dở Dang", "status": "final", "note": ""}
+{"key": "events/root:171382/Name", "hash": "82f0472ab56a", "vi": "Bạn đã đánh bại những tên Hải Tặc Dở Dang", "status": "final", "note": ""}
 {"key": "events/root:171382/Teaser", "hash": "c085ffd8b45f", "vi": "Mảnh đất sét vương vãi khắp boong tàu...", "status": "final", "note": ""}
 {"key": "events/root:171394/Description", "hash": "1808ebfd269d", "vi": "Tàu đã về tay bạn! Bạn định làm gì với nó?", "status": "final", "note": ""}
 {"key": "events/root:171394/Name", "hash": "5268dc296e86", "vi": "Bạn đã đánh bại một Xuồng Hơi Nước Hải Tặc Thiện Chiến", "status": "final", "note": ""}
@@ -376,13 +376,13 @@
 {"key": "events/root:171428/Name", "hash": "0c9979d5e8f2", "vi": "Bạn đã đánh bại một con Behemoustache", "status": "final", "note": ""}
 {"key": "events/root:171428/Teaser", "hash": "813154060f92", "vi": "Miệng há hốc...", "status": "final", "note": ""}
 {"key": "events/root:171436/Description", "hash": "0f506ccc8f93", "vi": "Mảnh đất sét vương vãi khắp boong tàu. Giẫm lên, nghe lạo xạo như mảnh sành. Người Chưa Hoàn Thiện không đầu hàng.", "status": "final", "note": ""}
-{"key": "events/root:171436/Name", "hash": "f01a07d086e2", "vi": "Bạn đã tiêu diệt các Nhà Cách Mạng Dở Dang", "status": "final", "note": ""}
+{"key": "events/root:171436/Name", "hash": "f01a07d086e2", "vi": "Bạn đã tiêu diệt những Nhà Cách Mạng Dở Dang", "status": "final", "note": ""}
 {"key": "events/root:171436/Teaser", "hash": "0bec87a47f39", "vi": "Mảnh đất sét vương vãi khắp boong tàu...", "status": "final", "note": ""}
 {"key": "events/root:171442/Description", "hash": "afce9257d9b7", "vi": "Mảnh đất sét vương vãi khắp boong tàu. Giẫm lên, nghe lạo xạo như mảnh sành. Người Chưa Hoàn Thiện không đầu hàng.", "status": "final", "note": ""}
-{"key": "events/root:171442/Name", "hash": "51d205d6ec9c", "vi": "Bạn đã đánh bại các Nhà Cách Mạng Dở Dang", "status": "final", "note": ""}
+{"key": "events/root:171442/Name", "hash": "51d205d6ec9c", "vi": "Bạn đã đánh bại những Nhà Cách Mạng Dở Dang", "status": "final", "note": ""}
 {"key": "events/root:171442/Teaser", "hash": "c085ffd8b45f", "vi": "Mảnh đất sét vương vãi khắp boong tàu...", "status": "final", "note": ""}
 {"key": "events/root:171450/Description", "hash": "f1caa9ae65da", "vi": "Mai vỡ tan. Những sợi cần câu phát sáng nằm im...", "status": "final", "note": ""}
-{"key": "events/root:171450/Name", "hash": "4ece24bb67bc", "vi": "Bạn đã tiêu diệt một con Quái Cần Câu Phương Đông", "status": "final", "note": ""}
+{"key": "events/root:171450/Name", "hash": "4ece24bb67bc", "vi": "Bạn đã tiêu diệt một con Cua Lồng Đèn Phương Đông", "status": "final", "note": ""}
 {"key": "events/root:171450/Teaser", "hash": "f1caa9ae65da", "vi": "Mai vỡ tan. Những sợi cần câu phát sáng nằm im...", "status": "final", "note": ""}
 {"key": "events/root:171456/Description", "hash": "1808ebfd269d", "vi": "Tàu đã về tay bạn! Bạn định làm gì với nó?", "status": "final", "note": ""}
 {"key": "events/root:171456/Name", "hash": "26fe2c4fbf65", "vi": "Bạn đã phá hủy Tàu Hải Tặc Faustic", "status": "final", "note": ""}
@@ -400,7 +400,7 @@
 {"key": "events/root:171490/Name", "hash": "d401765d4dea", "vi": "Bạn đã tiêu diệt đàn Tiên Tri Lam", "status": "final", "note": ""}
 {"key": "events/root:171490/Teaser", "hash": "237d1a5d4935", "vi": "Một trận tử chiến với lũ vẹt...", "status": "final", "note": ""}
 {"key": "events/root:171495/Description", "hash": "f1caa9ae65da", "vi": "Mai vỡ tan. Những sợi cần câu phát sáng nằm im...", "status": "final", "note": ""}
-{"key": "events/root:171495/Name", "hash": "2b42c45160a7", "vi": "Bạn đã tiêu diệt một con Quái Cần Câu Cổ Đại", "status": "final", "note": ""}
+{"key": "events/root:171495/Name", "hash": "2b42c45160a7", "vi": "Bạn đã tiêu diệt một con Cua Lồng Đèn Cổ Đại", "status": "final", "note": ""}
 {"key": "events/root:171495/Teaser", "hash": "f1caa9ae65da", "vi": "Mai vỡ tan. Những sợi cần câu phát sáng nằm im...", "status": "final", "note": ""}
 {"key": "events/root:171852/Description", "hash": "b69ef13aafcc", "vi": "Nghe đâu chỉ thuyền trưởng một con tàu sống mới dám đi vào vùng nước Lối Adam. Nhưng người ta đã gặp bạn bao giờ đâu.", "status": "final", "note": ""}
 {"key": "events/root:171852/Name", "hash": "c71fb290efef", "vi": "Ngược mãi thượng nguồn", "status": "final", "note": ""}

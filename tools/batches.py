@@ -24,7 +24,8 @@ PRIORITY = {"Tutorials": 1, "qualities": 2, "CombatAttacks": 3, "CombatItems": 3
 EARLY = ("BasicAbility", "SidebarAbility", "SpecificAbility", "Menace", "MinorLateral",
          "Goods", "Ship", "Companion")
 FIELDS = ("Name", "Description", "Teaser", "ButtonText", "CompletionMessage",
-          "LevelDescriptionText", "ChangeDescriptionText", "EnhancementsDescription")
+          "LevelDescriptionText", "ChangeDescriptionText", "EnhancementsDescription",
+          "AvailableAt", "HumanName", "MoveMessage", "Tooltip")
 RESULTS = ("DefaultEvent", "SuccessEvent", "RareDefaultEvent", "RareSuccessEvent")
 
 

@@ -27,7 +27,8 @@ NAME_KEYED = {"Associations.json", "CombatAttacks.json", "CombatItems.json", "Fl
               "SpawnedEntities.json", "TileRules.json", "TileSets.json", "Tiles.json"}
 
 TEXT_KEYS = {"Name", "Description", "Teaser", "ButtonText", "CompletionMessage",
-             "LevelDescriptionText", "ChangeDescriptionText", "EnhancementsDescription"}
+             "LevelDescriptionText", "ChangeDescriptionText", "EnhancementsDescription",
+             "AvailableAt", "HumanName", "MoveMessage", "Tooltip"}
 
 
 def load_json(path):

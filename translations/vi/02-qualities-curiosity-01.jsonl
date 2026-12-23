@@ -7,7 +7,7 @@
 {"key": "qualities/root:105975/Description", "hash": "5a73a9bd6dab", "vi": "Sao lại có chuyện như thế được? Ngoài bạn ra, ai hiểu nổi điều ấy có nghĩa gì?", "status": "final", "note": ""}
 {"key": "qualities/root:105975/Name", "hash": "fa0bcf5b3f22", "vi": "Hàm Ý Phi Thường", "status": "final", "note": ""}
 {"key": "qualities/root:108652/Description", "hash": "b88e9949f4a9", "vi": "Một bản báo cáo tường tận về một nơi đáng lưu tâm. Hẳn Bộ Hải Quân sẽ quý lắm.", "status": "final", "note": ""}
-{"key": "qualities/root:108652/Name", "hash": "e4a7443ea8f9", "vi": "Báo Cáo Cảng: Núi Palmerston", "status": "final", "note": ""}
+{"key": "qualities/root:108652/Name", "hash": "e4a7443ea8f9", "vi": "Báo Cáo: Núi Palmerston", "status": "final", "note": ""}
 {"key": "qualities/root:108653/Description", "hash": "cc141b27d6e8", "vi": "Chà. Bộ Hải Quân hẳn muốn biết chuyện này lắm đây.", "status": "final", "note": ""}
 {"key": "qualities/root:108653/Name", "hash": "a79eebf720fa", "vi": "Thông Tin Chiến Lược", "status": "final", "note": ""}
 {"key": "qualities/root:108655/Description", "hash": "6364fd8655ca", "vi": "Do một sinh vật có trí khôn ghè nên, hoặc do biển. Cũng có thể là cả hai.", "status": "final", "note": ""}
@@ -26,6 +26,7 @@
 {"key": "qualities/root:108764/Name", "hash": "b4aa9c55731b", "vi": "Chuyện Kinh Hãi!!", "status": "final", "note": ""}
 {"key": "qualities/root:108975/Description", "hash": "3b72034dd58e", "vi": "Rồi cũng đến lúc bạn rời mắt được thôi. [Nếu đã lập Di Chúc Sắt Đá, bạn có thể biến những báu vật này thành Gia Bảo cho người kế nghiệp.]", "status": "final", "note": ""}
 {"key": "qualities/root:108975/Name", "hash": "715f4e32a599", "vi": "Báu Vật Mê Hồn", "status": "final", "note": ""}
+{"key": "qualities/root:109061/AvailableAt", "hash": "2b9f6653118f", "vi": "Phần này chưa có trong trò chơi.", "status": "final", "note": ""}
 {"key": "qualities/root:109061/Description", "hash": "b870fba9e64a", "vi": "Phần này chưa có trong trò chơi.", "status": "final", "note": ""}
 {"key": "qualities/root:109061/Name", "hash": "e8f8113aa1d0", "vi": "Chìa Khóa Sử Biên Niên", "status": "final", "note": ""}
 {"key": "qualities/root:109102/Description", "hash": "5aecc6280d93", "vi": "Vẫn còn vương hơi lạnh từ những ngón tay Người Đuối...", "status": "final", "note": ""}
@@ -49,19 +50,19 @@
 {"key": "qualities/root:109525/Description", "hash": "6c8c69c133db", "vi": "Anh ta nhất định phải đội mũ mới chịu cho vẽ.", "status": "final", "note": ""}
 {"key": "qualities/root:109525/Name", "hash": "fe253c5d305f", "vi": "Mề Đay Ảnh Chàng Bảnh Bao", "status": "final", "note": ""}
 {"key": "qualities/root:109545/Description", "hash": "9f39bdb60a85", "vi": "Bộ Hải Quân cùng nhiều người khác vẫn luôn để mắt đến chuyện làm ăn của hải tặc.", "status": "final", "note": ""}
-{"key": "qualities/root:109545/Name", "hash": "f3a73fbcffa6", "vi": "Báo Cáo Cảng: Gaider's Mourn", "status": "final", "note": ""}
+{"key": "qualities/root:109545/Name", "hash": "f3a73fbcffa6", "vi": "Báo Cáo: Gaider's Mourn", "status": "final", "note": ""}
 {"key": "qualities/root:109546/Description", "hash": "19acf41b1af1", "vi": "Một nơi kỳ quặc. Tốt hơn cả là để mắt tới.", "status": "final", "note": ""}
-{"key": "qualities/root:109546/Name", "hash": "5097994eca39", "vi": "Báo Cáo Cảng: Tháp Thợ Săn", "status": "final", "note": ""}
+{"key": "qualities/root:109546/Name", "hash": "5097994eca39", "vi": "Báo Cáo: Tháp Thợ Săn", "status": "final", "note": ""}
 {"key": "qualities/root:109547/Description", "hash": "f6f1b27333f8", "vi": "Đảo Thịt Cừu chẳng mấy khi có tin gì mới, nhưng với Bộ Hải Quân, thế cũng là tin tình báo.", "status": "final", "note": ""}
-{"key": "qualities/root:109547/Name", "hash": "9ab39579492e", "vi": "Báo Cáo Cảng: Bến Quaker", "status": "final", "note": ""}
+{"key": "qualities/root:109547/Name", "hash": "9ab39579492e", "vi": "Báo Cáo: Bến Quaker", "status": "final", "note": ""}
 {"key": "qualities/root:109548/Description", "hash": "8184bf33c4b5", "vi": "Chuyện lạ của Nguyên Lý khiến London vừa bối rối vừa tò mò.", "status": "final", "note": ""}
-{"key": "qualities/root:109548/Name", "hash": "eac10b5eaee1", "vi": "Báo Cáo Cảng: Cảng Cecil", "status": "final", "note": ""}
+{"key": "qualities/root:109548/Name", "hash": "eac10b5eaee1", "vi": "Báo Cáo: Cảng Cecil", "status": "final", "note": ""}
 {"key": "qualities/root:109549/Description", "hash": "794bd9bb3e39", "vi": "Sao ở Whither lại có lắm câu hỏi thế?", "status": "final", "note": ""}
-{"key": "qualities/root:109549/Name", "hash": "158ffad2e588", "vi": "Báo Cáo Cảng: Whither", "status": "final", "note": ""}
+{"key": "qualities/root:109549/Name", "hash": "158ffad2e588", "vi": "Báo Cáo: Whither", "status": "final", "note": ""}
 {"key": "qualities/root:109550/Description", "hash": "c8fd1d14ae40", "vi": "Dân Thuộc Địa Mộ bày mưu tính kế cho qua giờ nhàn rỗi. Có những mưu đồ khiến người ở London phải lưu tâm.", "status": "final", "note": ""}
-{"key": "qualities/root:109550/Name", "hash": "6e49add3f4e6", "vi": "Báo Cáo Cảng: Venderbight", "status": "final", "note": ""}
+{"key": "qualities/root:109550/Name", "hash": "6e49add3f4e6", "vi": "Báo Cáo: Venderbight", "status": "final", "note": ""}
 {"key": "qualities/root:109551/Description", "hash": "ab8f41d44e80", "vi": "Chuyện mới xảy ra ở vùng đất ngoài rìa phạm vi ảnh hưởng của London.", "status": "final", "note": ""}
-{"key": "qualities/root:109551/Name", "hash": "2c67010c32a9", "vi": "Báo Cáo Cảng: Đảo Demeaux", "status": "final", "note": ""}
+{"key": "qualities/root:109551/Name", "hash": "2c67010c32a9", "vi": "Báo Cáo: Đảo Demeaux", "status": "final", "note": ""}
 {"key": "qualities/root:109560/Description", "hash": "3315f64a5801", "vi": "Bạn đã kết bạn với người Hãn Quốc.", "status": "final", "note": ""}
 {"key": "qualities/root:109560/Name", "hash": "0dbc9a966cce", "vi": "Ân Huệ: Đầu Ngựa Thiếc", "status": "final", "note": ""}
 {"key": "qualities/root:109561/Description", "hash": "5f53bbd9e1d5", "vi": "Bạn đã kết bạn với những tay săn quái thú ở Chelonate.", "status": "final", "note": ""}
@@ -71,15 +72,15 @@
 {"key": "qualities/root:109774/Description", "hash": "350e1e06ccdf", "vi": "Sức sống và trí khôn. Thiếu hai thứ ấy thì ta xoay xở ra sao? Nhất là khi ta làm gián điệp, nhà ngoại giao hay hải tặc.", "status": "final", "note": "CHOI-CHU: Gợi lại hai nghĩa của tên món tin bằng sức sống và trí khôn."}
 {"key": "qualities/root:109774/Name", "hash": "42e92c3ee57f", "vi": "Tin Tình Báo Sống Còn", "status": "final", "note": ""}
 {"key": "qualities/root:109927/Description", "hash": "0772acbb919c", "vi": "Đèn ở Tháp Thợ Săn đã tắt cả rồi.", "status": "final", "note": ""}
-{"key": "qualities/root:109927/Name", "hash": "a2cfda82d0c7", "vi": "Báo Cáo Cảng: Tháp Tàn", "status": "final", "note": ""}
+{"key": "qualities/root:109927/Name", "hash": "a2cfda82d0c7", "vi": "Báo Cáo: Tháp Tàn", "status": "final", "note": ""}
 {"key": "qualities/root:109928/Description", "hash": "e93276c2d853", "vi": "Qua đôi mắt ông ta, có thứ gì màu bạc nhìn ra.", "status": "final", "note": ""}
 {"key": "qualities/root:109928/Name", "hash": "c110dc69d3ae", "vi": "Ảo Thuật Gia Lịch Lãm", "status": "final", "note": ""}
 {"key": "qualities/root:109949/Description", "hash": "3c3abe4e2437", "vi": "Các nữ tu vẫn trụ vững.", "status": "final", "note": ""}
-{"key": "qualities/root:109949/Name", "hash": "d4481aff0c9b", "vi": "Báo Cáo Cảng: Mỏm Đá Tu Viện", "status": "final", "note": ""}
+{"key": "qualities/root:109949/Name", "hash": "d4481aff0c9b", "vi": "Báo Cáo: Mỏm Đá Tu Viện", "status": "final", "note": ""}
 {"key": "qualities/root:109959/Description", "hash": "884649754138", "vi": "Có chuyện đã xảy ra, hay chí ít cũng có người quả quyết như thế.", "status": "final", "note": ""}
-{"key": "qualities/root:109959/Name", "hash": "381f5422792d", "vi": "Báo Cáo Cảng: Đảo Mục Đồng", "status": "final", "note": ""}
+{"key": "qualities/root:109959/Name", "hash": "381f5422792d", "vi": "Báo Cáo: Đảo Mục Đồng", "status": "final", "note": ""}
 {"key": "qualities/root:109960/Description", "hash": "b36f5a7b7490", "vi": "Ở nơi tận cùng tầm ảnh hưởng của London, người ta làm những việc lạ lùng.", "status": "final", "note": ""}
-{"key": "qualities/root:109960/Name", "hash": "c8a81c7f9f43", "vi": "Báo Cáo Cảng: Trạm III", "status": "final", "note": ""}
+{"key": "qualities/root:109960/Name", "hash": "c8a81c7f9f43", "vi": "Báo Cáo: Trạm III", "status": "final", "note": ""}
 {"key": "qualities/root:109964/Description", "hash": "5e43d1647786", "vi": "Một làn hơi rít khẽ cứ bám theo, rình rập bạn", "status": "final", "note": ""}
 {"key": "qualities/root:109964/Name", "hash": "d4add54f543a", "vi": "Hiểm Họa: Giấc Mơ Khói", "status": "final", "note": ""}
 {"key": "qualities/root:109968/Description", "hash": "0bb8a12d9af1", "vi": "Da rắn xanh màu mộng và mấy mẩu giấy chi chít chữ", "status": "final", "note": ""}
@@ -95,21 +96,21 @@
 {"key": "qualities/root:110313/Description", "hash": "0da06b2b9e7f", "vi": "Con đường lên Mặt Đất, một kỳ công của giới kỹ sư. Bộ Hải Quân quan tâm chút đỉnh.", "status": "final", "note": ""}
 {"key": "qualities/root:110313/Name", "hash": "e847a6ef9413", "vi": "Báo Cáo Cảng Qua Loa: Kênh Cumaean", "status": "final", "note": ""}
 {"key": "qualities/root:110314/Description", "hash": "f0eae40d41f5", "vi": "THÀNH PHỐ THÉT LÊN.", "status": "final", "note": ""}
-{"key": "qualities/root:110314/Name", "hash": "1c3e3b4ec25c", "vi": "Báo Cáo Cảng: Polythreme", "status": "final", "note": ""}
+{"key": "qualities/root:110314/Name", "hash": "1c3e3b4ec25c", "vi": "Báo Cáo: Polythreme", "status": "final", "note": ""}
 {"key": "qualities/root:110315/Description", "hash": "ffaea7f0af1a", "vi": "Hai nhà, danh giá ngang nhau. Nói thế cũng chẳng có gì đáng kể.", "status": "final", "note": "CHOI-CHU: Nhại lời mở đầu của Romeo và Juliet về hai nhà danh giá ngang nhau, rồi hạ giọng giễu nhại."}
-{"key": "qualities/root:110315/Name", "hash": "1a4053a358f5", "vi": "Báo Cáo Cảng: Đảo Pigmote", "status": "final", "note": ""}
+{"key": "qualities/root:110315/Name", "hash": "1a4053a358f5", "vi": "Báo Cáo: Đảo Pigmote", "status": "final", "note": ""}
 {"key": "qualities/root:110316/Description", "hash": "8f91653fe249", "vi": "Một triệu ngọn nến tỏa sáng. Giáo chúng tề tựu.", "status": "final", "note": ""}
-{"key": "qualities/root:110316/Name", "hash": "00346f0047be", "vi": "Báo Cáo Cảng: Nhà Nguyện Ánh Sáng", "status": "final", "note": ""}
+{"key": "qualities/root:110316/Name", "hash": "00346f0047be", "vi": "Báo Cáo: Nhà Nguyện Ánh Sáng", "status": "final", "note": ""}
 {"key": "qualities/root:110317/Description", "hash": "345b37ed8297", "vi": "Bạn đã thấy nơi tận cùng thế giới. Sau những chóp băng kia, có thứ còn lạnh hơn gấp bội.", "status": "final", "note": ""}
-{"key": "qualities/root:110317/Name", "hash": "2659d3f1a92a", "vi": "BC: Chân Trời Khát Khao", "status": "final", "note": ""}
+{"key": "qualities/root:110317/Name", "hash": "2659d3f1a92a", "vi": "Báo Cáo: Chân Trời Khát Khao", "status": "final", "note": ""}
 {"key": "qualities/root:110318/Description", "hash": "30191b7d4589", "vi": "Một nhũ đá rơi xuống. Một tu viện chất đầy của cướp bóc.", "status": "final", "note": ""}
-{"key": "qualities/root:110318/Name", "hash": "c2ab57e0d276", "vi": "Báo Cáo Cảng: Godfall", "status": "final", "note": ""}
+{"key": "qualities/root:110318/Name", "hash": "c2ab57e0d276", "vi": "Báo Cáo: Godfall", "status": "final", "note": ""}
 {"key": "qualities/root:110431/Description", "hash": "96930981774f", "vi": "Một trong những chuyện trùng hợp kỳ khôi nhất thời ta là ngư lôi lại có 'hình ngư lôi'. [Đạn dùng cho Loạt Ngư Lôi.]", "status": "final", "note": ""}
 {"key": "qualities/root:110431/Name", "hash": "9c422172409d", "vi": "Linh Kiện Ngư Lôi", "status": "final", "note": ""}
 {"key": "qualities/root:110466/Description", "hash": "d1347f05da8c", "vi": "Tín vật cho phép bạn buôn bán ở Hãn Quốc.", "status": "final", "note": ""}
 {"key": "qualities/root:110466/Name", "hash": "b274237fe4da", "vi": "Nhẫn Ngọc Bích", "status": "final", "note": ""}
 {"key": "qualities/root:110472/Description", "hash": "afd2cc80374a", "vi": "Sáng, tối, dữ dội, dịu dàng, giàu sang, cùng quẫn. Một nơi phức tạp. Như London.", "status": "final", "note": ""}
-{"key": "qualities/root:110472/Name", "hash": "040b14dac312", "vi": "BC: Trái Tim Khả Hãn", "status": "final", "note": ""}
+{"key": "qualities/root:110472/Name", "hash": "040b14dac312", "vi": "Báo Cáo: Trái Tim Khả Hãn", "status": "final", "note": ""}
 {"key": "qualities/root:110492/Description", "hash": "c15a44e0f12d", "vi": "Violant là màu của những mối ràng buộc cần thiết mà rắc rối. Theo một tích khác, ấy là màu máu đổ nơi có tháp nhọn. Điều gì đã viết bằng mực violant thì khó lòng mà quên được...", "status": "final", "note": ""}
 {"key": "qualities/root:110492/Name", "hash": "968ab5a91026", "vi": "Lọ Mực Violant", "status": "final", "note": ""}
 {"key": "qualities/root:110532/Description", "hash": "c869ba9ffb9b", "vi": "\"Thứ ấy phải có người chui vào trong xem mới được đấy.\" [Trong giao chiến, bạn có thể phái Phụ Tá Rattus Faber đi sửa tàu cho nhanh. Việc này nguy hiểm lắm. Đừng mong họ trở về.]", "status": "final", "note": ""}
@@ -147,31 +148,32 @@
 {"key": "qualities/root:111432/Description", "hash": "bad6d72d7be9", "vi": "Đôi cánh nó mang theo ký ức cả nghìn năm. Chẳng mấy ký ức êm đềm.", "status": "final", "note": ""}
 {"key": "qualities/root:111432/Name", "hash": "eeb78f41d7e8", "vi": "Bướm Đêm Giữ Ký Ức", "status": "final", "note": ""}
 {"key": "qualities/root:111554/Description", "hash": "d921a5f56faf", "vi": "Chỉ có một cây thôi. Tạm thời là thế.", "status": "final", "note": ""}
-{"key": "qualities/root:111554/Name", "hash": "116ada9e0d22", "vi": "Báo Cáo Cảng: Uttershroom", "status": "final", "note": ""}
+{"key": "qualities/root:111554/Name", "hash": "116ada9e0d22", "vi": "Báo Cáo: Uttershroom", "status": "final", "note": ""}
 {"key": "qualities/root:111667/Description", "hash": "aafd823db718", "vi": "Các triết gia đầm lầy tranh biện, cãi vã và cầu nguyện.", "status": "final", "note": ""}
-{"key": "qualities/root:111667/Name", "hash": "9d0e67010683", "vi": "Báo Cáo Cảng: Học Viện Rừng Đước", "status": "final", "note": ""}
+{"key": "qualities/root:111667/Name", "hash": "9d0e67010683", "vi": "Báo Cáo: Học Viện Rừng Đước", "status": "final", "note": ""}
 {"key": "qualities/root:111668/Description", "hash": "80416113e4ac", "vi": "Từng nhát đục, các học giả biến đá thành bí mật.", "status": "final", "note": ""}
-{"key": "qualities/root:111668/Name", "hash": "4aabca3c4ebe", "vi": "Báo Cáo Cảng: Sư Tử Muối", "status": "final", "note": ""}
+{"key": "qualities/root:111668/Name", "hash": "4aabca3c4ebe", "vi": "Báo Cáo: Sư Tử Muối", "status": "final", "note": ""}
+{"key": "qualities/root:111725/AvailableAt", "hash": "115dabf1b512", "vi": "Mọc ở Lối Ma Trơi, gần Học Viện Rừng Đước.", "status": "final", "note": ""}
 {"key": "qualities/root:111725/Description", "hash": "f0418eedc9bc", "vi": "Ăn ít thì thơm ngon, mát ruột. Ăn nhiều thì quả là một trong những cách chết dễ chịu nhất đời.", "status": "final", "note": ""}
 {"key": "qualities/root:111725/Name", "hash": "56adf832274a", "vi": "Quả An Ủi", "status": "final", "note": ""}
 {"key": "qualities/root:111726/Description", "hash": "2fb400c1e059", "vi": "Bí ẩn là lửa. Sự thật làm ta bỏng.", "status": "final", "note": ""}
 {"key": "qualities/root:111726/Name", "hash": "c6524e434636", "vi": "Bí Ẩn Bỏng Rát", "status": "final", "note": ""}
 {"key": "qualities/root:111866/Description", "hash": "0eb8a359af0e", "vi": "\"Một khái niệm là một viên gạch. Có thể dùng nó xây tòa án của lý trí. Cũng có thể ném nó qua cửa sổ.\"", "status": "final", "note": ""}
-{"key": "qualities/root:111866/Name", "hash": "472924e29d46", "vi": "Báo Cáo Cảng: Cộng Hòa Sắt", "status": "final", "note": ""}
+{"key": "qualities/root:111866/Name", "hash": "472924e29d46", "vi": "Báo Cáo: Cộng Hòa Sắt", "status": "final", "note": ""}
 {"key": "qualities/root:111867/Description", "hash": "34af1e894367", "vi": "Phải zzồi. Phải zzồi. Ta biết nhiều zhuyện lắm. Ta về nhà rồi.", "status": "final", "note": "CHOI-CHU: Giữ âm rít lặp lại bằng zz và zhuyện."}
-{"key": "qualities/root:111867/Name", "hash": "76836149aa58", "vi": "Báo Cáo Cảng: London Sa Ngã", "status": "final", "note": ""}
+{"key": "qualities/root:111867/Name", "hash": "76836149aa58", "vi": "Báo Cáo: London Sa Ngã", "status": "final", "note": ""}
 {"key": "qualities/root:112809/Description", "hash": "4b8ceea2848f", "vi": "Một thỏi kim loại ánh bạc, chạm vào lạnh đến rợn người.", "status": "final", "note": ""}
 {"key": "qualities/root:112809/Name", "hash": "1a70f9862ff8", "vi": "Trạm III: Thỏi Tâm Kim", "status": "final", "note": ""}
 {"key": "qualities/root:112872/Description", "hash": "88f90436df63", "vi": "Tạc bằng san hô, quân cờ từng nằm trong Mạch Đập Nguyên Lý.", "status": "final", "note": ""}
 {"key": "qualities/root:112872/Name", "hash": "241a69441acb", "vi": "Quân Cờ Apocyan", "status": "final", "note": ""}
 {"key": "qualities/root:113118/Description", "hash": "2dc631db843f", "vi": "Lạ thật. Ngần ấy người làm sao lại không trông thấy ngần ấy Nhện Sầu?", "status": "final", "note": ""}
-{"key": "qualities/root:113118/Name", "hash": "85a1fbe8800b", "vi": "Báo Cáo Cảng: Rạn Cứu Thế", "status": "final", "note": ""}
+{"key": "qualities/root:113118/Name", "hash": "85a1fbe8800b", "vi": "Báo Cáo: Rạn Cứu Thế", "status": "final", "note": ""}
 {"key": "qualities/root:113119/Description", "hash": "b774466d32e1", "vi": "Xưa kia cũng là một nơi dễ chịu. À, thật ra thì không.", "status": "final", "note": ""}
-{"key": "qualities/root:113119/Name", "hash": "c5b6d1ac285a", "vi": "Báo Cáo Cảng: Rạn Cứu Thế (Đã Bị Phá Hủy)", "status": "final", "note": ""}
+{"key": "qualities/root:113119/Name", "hash": "c5b6d1ac285a", "vi": "Báo Cáo: Rạn Cứu Thế (Đã Bị Phá Hủy)", "status": "final", "note": ""}
 {"key": "qualities/root:113255/Description", "hash": "389c040d282a", "vi": "Nhất định không phải trứng Nhện Sầu. Hãy đưa chúng đến London Sa Ngã.", "status": "final", "note": ""}
 {"key": "qualities/root:113255/Name", "hash": "8c172ede1120", "vi": "Rạn Cứu Thế: Đồ Lặt Vặt. Chỉ Thế Thôi.", "status": "final", "note": ""}
 {"key": "qualities/root:113267/Description", "hash": "62c412f1eab1", "vi": "Hôm nay họ là gì? Còn bạn?", "status": "final", "note": ""}
-{"key": "qualities/root:113267/Name", "hash": "e646d1ca3f90", "vi": "Báo Cáo Cảng: Visage", "status": "final", "note": ""}
+{"key": "qualities/root:113267/Name", "hash": "e646d1ca3f90", "vi": "Báo Cáo: Visage", "status": "final", "note": ""}
 {"key": "qualities/root:113320/Description", "hash": "22d7d90a046a", "vi": "\"Trong sách này có chép đôi điều về một Hải Trình qua [xxxxx], cùng với [xxxxxx], trên [xxxxxx]....\" [Dùng sách để tăng Trang Sách. Miễn là bạn không bán đi, những thuyền trưởng đời sau cũng sẽ được dùng.]", "status": "final", "note": ""}
 {"key": "qualities/root:113320/Name", "hash": "7a894fa73655", "vi": "Cổ Thư Chân Trời", "status": "final", "note": ""}
 {"key": "qualities/root:113386/ChangeDescriptionText", "hash": "3cfc90d13ead", "vi": "1|Bạn đang buôn lậu một lô mật đỏ bị cấm.", "status": "final", "note": ""}
@@ -185,7 +187,7 @@
 {"key": "qualities/root:113440/Description", "hash": "7cda3981abac", "vi": "Phần này đã có khung, chưa có lời - chờ AK viết nốt.", "status": "final", "note": ""}
 {"key": "qualities/root:113440/Name", "hash": "645d028f1c5a", "vi": "AKContent", "status": "final", "note": "GIU-NGUYEN"}
 {"key": "qualities/root:113502/Description", "hash": "a069895ea98d", "vi": "Chốn dung thân trụy lạc của dân buôn lậu, đầy quán bia và quán mật.", "status": "final", "note": ""}
-{"key": "qualities/root:113502/Name", "hash": "be8ca3ffd079", "vi": "Báo Cáo Cảng: Đảo Mèo", "status": "final", "note": ""}
+{"key": "qualities/root:113502/Name", "hash": "be8ca3ffd079", "vi": "Báo Cáo: Đảo Mèo", "status": "final", "note": ""}
 {"key": "qualities/root:113528/Description", "hash": "9e2a023c0608", "vi": "Đen tuyền, có khắc những ký hiệu uốn lượn. ", "status": "final", "note": ""}
 {"key": "qualities/root:113528/Name", "hash": "b236c172695a", "vi": "Mề Đay Thương Gia", "status": "final", "note": ""}
 {"key": "qualities/root:113543/Description", "hash": "3075677d838a", "vi": "Lời to, nếu bạn chẳng có nguyên tắc gì. [Thứ này nguy hiểm đến nỗi người ta còn chẳng dám cấm cho ra cấm. Hãy thận trọng khi mang nó về London.]", "status": "final", "note": ""}
@@ -208,11 +210,11 @@
 {"key": "qualities/root:114671/Description", "hash": "6117d64669d5", "vi": "Thiệp mời đến Viện Đại Học gặp Nữ Phiêu Lưu Duyên Dáng. (Câu chuyện về Đế chế của những Bàn tay tiếp diễn ở đây)", "status": "final", "note": ""}
 {"key": "qualities/root:114671/Name", "hash": "963a1e4e1717", "vi": "Lời Mời Duyên Dáng", "status": "final", "note": ""}
 {"key": "qualities/root:114672/Description", "hash": "f02f45849525", "vi": "Tin mới nhất từ đảo của lũ vượn chuyên đánh cắp linh hồn. Nói cho đúng thì là khỉ.", "status": "final", "note": ""}
-{"key": "qualities/root:114672/Name", "hash": "4611e292d095", "vi": "Báo Cáo Cảng: Đế chế của những Bàn tay", "status": "final", "note": ""}
+{"key": "qualities/root:114672/Name", "hash": "4611e292d095", "vi": "Báo Cáo: Đế chế của những Bàn tay", "status": "final", "note": ""}
 {"key": "qualities/root:114687/Description", "hash": "614e97dd02ff", "vi": "London Nhỏ dạo này ra sao?", "status": "final", "note": ""}
-{"key": "qualities/root:114687/Name", "hash": "e30a692fa2e3", "vi": "Báo Cáo Cảng: Cảng Carnelian", "status": "final", "note": ""}
+{"key": "qualities/root:114687/Name", "hash": "e30a692fa2e3", "vi": "Báo Cáo: Cảng Carnelian", "status": "final", "note": ""}
 {"key": "qualities/root:114688/Description", "hash": "8dc50db21d28", "vi": "Cửa ngõ vào Lục Địa Cổ! Nơi nuốt chửng những kẻ ngây thơ.", "status": "final", "note": ""}
-{"key": "qualities/root:114688/Name", "hash": "cb49bdd5f9dc", "vi": "Báo Cáo Cảng: Lối Adam", "status": "final", "note": ""}
+{"key": "qualities/root:114688/Name", "hash": "cb49bdd5f9dc", "vi": "Báo Cáo: Lối Adam", "status": "final", "note": ""}
 {"key": "qualities/root:114712/Description", "hash": "eba5da08b4ca", "vi": "Bí mật cuối cùng chăng?", "status": "final", "note": ""}
 {"key": "qualities/root:114712/Name", "hash": "61f2a4d3a878", "vi": "Sau Cùng: Khúc Ca Muối", "status": "final", "note": ""}
 {"key": "qualities/root:114767/Description", "hash": "02dade45d01a", "vi": "Tổng Quản Thanh Lịch đưa thứ này cho bạn để trừ lũ Hải Tặc Ăn Thịt Người đang quấy nhiễu Đế chế của những Bàn tay.", "status": "final", "note": ""}
@@ -239,10 +241,12 @@
 {"key": "qualities/root:115051/Description", "hash": "b233add54045", "vi": "Bạn tìm được một món đáng giá! [Trong mỗi hành trình, sẽ có một lần bạn gặp chuyện vui.]", "status": "final", "note": ""}
 {"key": "qualities/root:115051/LevelDescriptionText", "hash": "0e3ae8c90e5d", "vi": "1|Thời Nay~2|Thời Xưa", "status": "final", "note": ""}
 {"key": "qualities/root:115051/Name", "hash": "f5601987e212", "vi": "Hồi Ký: Vận May Lính Mới", "status": "final", "note": ""}
+{"key": "qualities/root:115315/AvailableAt", "hash": "692cc08d2680", "vi": "Bên trong có ảnh một em bé tóc vàng.", "status": "final", "note": ""}
 {"key": "qualities/root:115315/Description", "hash": "eae691c52fc0", "vi": "Nhặt được trên bãi biển ngổn ngang xác chết ở Đế chế của những Bàn tay.", "status": "final", "note": ""}
 {"key": "qualities/root:115315/Name", "hash": "25bd31322390", "vi": "Mề Đay Hoen Gỉ", "status": "final", "note": ""}
 {"key": "qualities/root:115428/Description", "hash": "e61d0b06d3ef", "vi": "Nhìn kỹ hơn thì có vẻ đây là giấy da mới, nhuộm ố bằng thứ gì có mùi như... cà phê?", "status": "final", "note": ""}
 {"key": "qualities/root:115428/Name", "hash": "0f3149c1a99e", "vi": "Bản Đồ Kho Báu Hơi Cổ", "status": "final", "note": ""}
+{"key": "qualities/root:115504/AvailableAt", "hash": "1417bc3302c5", "vi": "Nếu dám dùng, hãy đem nó đến London Sa Ngã", "status": "final", "note": ""}
 {"key": "qualities/root:115504/Description", "hash": "b3201bf073cf", "vi": "Một hộp tài liệu dễ châm ngòi nổi loạn. Với vài tờ trong số ấy, chỉ biết đến sự tồn tại của chúng thôi cũng đủ phạm luật. Những điều luật quá bí mật để có thể viết ra.", "status": "final", "note": ""}
 {"key": "qualities/root:115504/Name", "hash": "340871a49d94", "vi": "Đế chế của những Bàn tay: Cơn Giận Hoàng Đế Khỉ", "status": "final", "note": ""}
 {"key": "qualities/root:115751/Description", "hash": "1e30d780d410", "vi": "Những phong thư không sao chuyển tới tay người nhận.", "status": "final", "note": ""}
@@ -250,7 +254,7 @@
 {"key": "qualities/root:115752/Description", "hash": "2e59adf8a1b5", "vi": "Những lá thư này từng là thư chết, nhưng nay đã có địa chỉ mới.", "status": "final", "note": ""}
 {"key": "qualities/root:115752/Name", "hash": "a600c02f08c3", "vi": "Thư Gửi Được", "status": "final", "note": ""}
 {"key": "qualities/root:115755/Description", "hash": "63c6f970fdcd", "vi": "Khó mà không trông thấy bức tượng.", "status": "final", "note": ""}
-{"key": "qualities/root:115755/Name", "hash": "4dae0bd8f15a", "vi": "Báo Cáo Cảng: Nuncio", "status": "final", "note": ""}
+{"key": "qualities/root:115755/Name", "hash": "4dae0bd8f15a", "vi": "Báo Cáo: Nuncio", "status": "final", "note": ""}
 {"key": "qualities/root:115784/Description", "hash": "22e51d4d5f67", "vi": "Một thoáng phỏng đoán táo bạo đến rợn người, dẫu cả một thời đại vô tri cũng chẳng thể bác bỏ. [Bán đi rồi, e rằng bạn khó kiếm được cái khác thay vào.]", "status": "final", "note": ""}
 {"key": "qualities/root:115784/Name", "hash": "a5dcd8e711df", "vi": "Phỏng Đoán Rợn Người", "status": "final", "note": ""}
 {"key": "qualities/root:115831/Description", "hash": "1f8283f3ce7a", "vi": "Những phương thuốc này chẳng chữa được cho Nhà Vận Động Nhanh Nhảu, nhưng may ra sẽ cho bà ta thêm chút thì giờ. ", "status": "final", "note": ""}
@@ -260,38 +264,39 @@
 {"key": "qualities/root:115930/Description", "hash": "09cffdb14dc0", "vi": "Chà chà! Sẽ có người muốn biết đây.", "status": "final", "note": ""}
 {"key": "qualities/root:115930/Name", "hash": "d9e5d348c509", "vi": "Mẩu Tin Gợi Tò Mò", "status": "final", "note": ""}
 {"key": "qualities/root:115935/Description", "hash": "d64667b8397b", "vi": "Đây là nơi thế giới tận cùng.", "status": "final", "note": ""}
-{"key": "qualities/root:115935/Name", "hash": "aa5864bedf33", "vi": "Báo Cáo Cảng: Lâu Đài Kẻ Ăn Vua", "status": "final", "note": ""}
+{"key": "qualities/root:115935/Name", "hash": "aa5864bedf33", "vi": "Báo Cáo: Lâu Đài Kẻ Ăn Vua", "status": "final", "note": ""}
 {"key": "qualities/root:115944/Description", "hash": "888b7ba7e646", "vi": "Bạn đã thử cứu một tù nhân khỏi nhà ngục giữa Biển Hoa Huệ... ", "status": "final", "note": ""}
 {"key": "qualities/root:115944/Name", "hash": "0a4badc07942", "vi": "Tai Kiếp: Wisdom Đã Hay", "status": "final", "note": ""}
 {"key": "qualities/root:115946/Description", "hash": "e8f31761d0a8", "vi": "Rồi sẽ đến lúc bạn đã đặt chân đến đó.", "status": "final", "note": "CHOI-CHU: Đặt việc đã hoàn tất ở một mốc tương lai theo lối nói của Irem."}
-{"key": "qualities/root:115946/Name", "hash": "ab0a912617f7", "vi": "Báo Cáo Cảng: Irem", "status": "final", "note": ""}
+{"key": "qualities/root:115946/Name", "hash": "ab0a912617f7", "vi": "Báo Cáo: Irem", "status": "final", "note": ""}
+{"key": "qualities/root:116010/AvailableAt", "hash": "f185a1ad56e1", "vi": "Kiếm từ Tiên Tri Lam hoặc Dơi Thợ Mũ.", "status": "final", "note": ""}
 {"key": "qualities/root:116010/Description", "hash": "e96fc94544b8", "vi": "Nhẹ như ý nghĩ, sáng tựa ngọc", "status": "final", "note": ""}
 {"key": "qualities/root:116010/Name", "hash": "90c10b06010d", "vi": "Lông Chim Xanh Vương Giả", "status": "final", "note": ""}
 {"key": "qualities/root:116049/ChangeDescriptionText", "hash": "4ee82271dacb", "vi": "0|Bạn đã tìm ra quán Mối Thù Jonah~1|Có người mách bạn một quán ăn ngon tuyệt hảo ở Venderbight.", "status": "final", "note": ""}
 {"key": "qualities/root:116049/Description", "hash": "d50f51bb7a78", "vi": "\"Ở Venderbight có một quán nhỏ thế này...\"", "status": "final", "note": ""}
 {"key": "qualities/root:116049/Name", "hash": "394e35315e32", "vi": "Lời Mách về Quán Ăn", "status": "final", "note": ""}
 {"key": "qualities/root:116069/Description", "hash": "47be99755b74", "vi": "Những ngọn tháp tinh khôi bằng băng biển. Một trại đầy câu hỏi và câu đố.", "status": "final", "note": ""}
-{"key": "qualities/root:116069/Name", "hash": "10a166909d59", "vi": "Báo Cáo Cảng: Frostfound", "status": "final", "note": ""}
+{"key": "qualities/root:116069/Name", "hash": "10a166909d59", "vi": "Báo Cáo: Frostfound", "status": "final", "note": ""}
 {"key": "qualities/root:116110/Description", "hash": "cb5646cd2497", "vi": "Những kẻ lưu vong chẳng nói năng gì, lũ khỉ cũng chỉ chí chóe gắt gỏng. Thế mà ở đây vẫn có tin để nhặt nhạnh.", "status": "final", "note": ""}
-{"key": "qualities/root:116110/Name", "hash": "408045fbcc85", "vi": "Báo Cáo Cảng: Codex", "status": "final", "note": ""}
+{"key": "qualities/root:116110/Name", "hash": "408045fbcc85", "vi": "Báo Cáo: Codex", "status": "final", "note": ""}
 {"key": "qualities/root:116115/Description", "hash": "4de932e9b002", "vi": "Ánh sáng chói lòa, bỏng rát. Chẳng mấy ai chịu nổi.", "status": "final", "note": ""}
-{"key": "qualities/root:116115/Name", "hash": "eadc3d015a74", "vi": "Báo Cáo Cảng: Aestival", "status": "final", "note": ""}
+{"key": "qualities/root:116115/Name", "hash": "eadc3d015a74", "vi": "Báo Cáo: Aestival", "status": "final", "note": ""}
 {"key": "qualities/root:116116/Description", "hash": "1043a6d36308", "vi": "Phần còn lại của một chiếc mai rùa khổng lồ. Những thợ săn háu đói. Thịt thối rữa.", "status": "final", "note": ""}
-{"key": "qualities/root:116116/Name", "hash": "1caaecc24a52", "vi": "Báo Cáo Cảng: Chelonate", "status": "final", "note": ""}
+{"key": "qualities/root:116116/Name", "hash": "1caaecc24a52", "vi": "Báo Cáo: Chelonate", "status": "final", "note": ""}
 {"key": "qualities/root:116121/Description", "hash": "5a875e2df466", "vi": "Chỉ nhìn thấy được một góc nhỏ của Thành. Nhưng cứ xem khách khứa ra vào cũng học được khối điều. ", "status": "final", "note": ""}
-{"key": "qualities/root:116121/Name", "hash": "7aad9f75a71b", "vi": "Báo Cáo Cảng: Thành Vua Đáy Biển", "status": "final", "note": ""}
+{"key": "qualities/root:116121/Name", "hash": "7aad9f75a71b", "vi": "Báo Cáo: Thành Vua Đáy Biển", "status": "final", "note": ""}
 {"key": "qualities/root:116122/Description", "hash": "f2f8c7598140", "vi": "Thợ thuyền thạo việc cất tiếng hát vang. Những cặp mắt tinh tường dõi theo.", "status": "final", "note": ""}
-{"key": "qualities/root:116122/Name", "hash": "b9baa0fda298", "vi": "BC: Hốc Tinh Thể Lớn", "status": "final", "note": ""}
+{"key": "qualities/root:116122/Name", "hash": "b9baa0fda298", "vi": "Báo Cáo: Hốc Tinh Thể Lớn", "status": "final", "note": ""}
 {"key": "qualities/root:116123/Description", "hash": "42ddbd9ad3a6", "vi": "Những con tàu neo đậu từ lâu cho kẻ lưu vong nương náu.", "status": "final", "note": ""}
-{"key": "qualities/root:116123/Name", "hash": "5fc94ad3da07", "vi": "Báo Cáo Cảng: Bóng Khả Hãn", "status": "final", "note": ""}
+{"key": "qualities/root:116123/Name", "hash": "5fc94ad3da07", "vi": "Báo Cáo: Bóng Khả Hãn", "status": "final", "note": ""}
 {"key": "qualities/root:116124/Description", "hash": "220ac673383b", "vi": "Một đảo tù. Hoặc kho thức ăn của lũ tiên tri thắt nút. ", "status": "final", "note": ""}
-{"key": "qualities/root:116124/Name", "hash": "c100fe12e992", "vi": "Báo Cáo Cảng: Wisdom", "status": "final", "note": ""}
+{"key": "qualities/root:116124/Name", "hash": "c100fe12e992", "vi": "Báo Cáo: Wisdom", "status": "final", "note": ""}
 {"key": "qualities/root:116126/Description", "hash": "1eb98db37af3", "vi": "Thành phố Varchas rực ánh đèn chỉ cho một số ít khách vào thăm.", "status": "final", "note": ""}
-{"key": "qualities/root:116126/Name", "hash": "6a755b83e7f8", "vi": "Báo Cáo Cảng: Varchas", "status": "final", "note": ""}
+{"key": "qualities/root:116126/Name", "hash": "6a755b83e7f8", "vi": "Báo Cáo: Varchas", "status": "final", "note": ""}
 {"key": "qualities/root:116127/Description", "hash": "da68d7909f80", "vi": "Varchas rực ánh đèn. Cửa đã khóa. Người ngoài không được vào.", "status": "final", "note": ""}
-{"key": "qualities/root:116127/Name", "hash": "2e13a1a325c7", "vi": "Báo Cáo Cảng: Varchas, Cấm Người Ngoài", "status": "final", "note": ""}
+{"key": "qualities/root:116127/Name", "hash": "2e13a1a325c7", "vi": "Báo Cáo: Varchas, Cấm Người Ngoài", "status": "final", "note": ""}
 {"key": "qualities/root:116128/Description", "hash": "1aa7c6b9a6cf", "vi": "Varchas xưa sáng rực, nay tối đen. Sự im lặng chất chứa ác ý.", "status": "final", "note": ""}
-{"key": "qualities/root:116128/Name", "hash": "4771b3b29275", "vi": "Báo Cáo Cảng: Varchas Tan Vỡ", "status": "final", "note": ""}
+{"key": "qualities/root:116128/Name", "hash": "4771b3b29275", "vi": "Báo Cáo: Varchas Tan Vỡ", "status": "final", "note": ""}
 {"key": "qualities/root:116130/Description", "hash": "f6695d50c296", "vi": "Nó chờ câu nói sẽ mở khóa cho nó.", "status": "final", "note": ""}
 {"key": "qualities/root:116130/Name", "hash": "9011110e9818", "vi": "Sunless Sea: Hộp Đố Khóa Lời Thì Thầm", "status": "final", "note": ""}
 {"key": "qualities/root:116273/Description", "hash": "bfedb0f05568", "vi": "Nói đúng câu, các chốt sẽ vào hàng và khóa sẽ mở. Nhưng câu nào mới đúng? [Học Giả Đáng Ngại có thể có đôi điều gợi ý.]", "status": "final", "note": ""}
@@ -319,44 +324,52 @@
 {"key": "qualities/root:123537/Description", "hash": "662776d6b902", "vi": "Mỗi ngày, nó lại tan đi một chút.", "status": "final", "note": ""}
 {"key": "qualities/root:123537/Name", "hash": "12dfb2edc411", "vi": "Đứa Trẻ Tuyết", "status": "final", "note": ""}
 {"key": "qualities/root:125675/Description", "hash": "8b89eb665734", "vi": "Công xưởng, thương xá và quê hương của Xì Gà Dưới Nước.", "status": "final", "note": ""}
-{"key": "qualities/root:125675/Name", "hash": "4fe553b2735c", "vi": "Báo Cáo Cảng: Cổng Hồng", "status": "final", "note": ""}
+{"key": "qualities/root:125675/Name", "hash": "4fe553b2735c", "vi": "Báo Cáo: Cổng Hồng", "status": "final", "note": ""}
 {"key": "qualities/root:125687/Name", "hash": "80c628390b71", "vi": "Chủ Tiệm Thuốc Lá Cau Có - THỪA", "status": "final", "note": ""}
+{"key": "qualities/root:125706/AvailableAt", "hash": "70123436f20b", "vi": "Aigul", "status": "final", "note": "GIU-NGUYEN"}
 {"key": "qualities/root:125706/Description", "hash": "d1bddd35325c", "vi": "Bản tường trình những chuyện xảy ra trên tàu Fortas Kettle ở Aigul.", "status": "final", "note": ""}
-{"key": "qualities/root:125706/Name", "hash": "897af6b1b486", "vi": "Báo Cáo Cảng: Aigul", "status": "final", "note": ""}
+{"key": "qualities/root:125706/Name", "hash": "897af6b1b486", "vi": "Báo Cáo: Aigul", "status": "final", "note": ""}
+{"key": "qualities/root:125709/AvailableAt", "hash": "70123436f20b", "vi": "Aigul", "status": "final", "note": "GIU-NGUYEN"}
 {"key": "qualities/root:125709/Description", "hash": "eb6c40db075b", "vi": "Bản tường trình sự việc có đôi chỗ quanh co, đôi chỗ bỏ sót.", "status": "final", "note": ""}
 {"key": "qualities/root:125709/Name", "hash": "9b557bdcbcfd", "vi": "Báo Cáo Cảng Bớt Xén: Aigul", "status": "final", "note": ""}
 {"key": "qualities/root:126190/Description", "hash": "f894ceeace85", "vi": "Một thành phố dựng trên lưng con thú khổng lồ, lúc nào cũng phải sửa sang. Bình yên ở đây phải trả giá rất đắt.", "status": "final", "note": ""}
-{"key": "qualities/root:126190/Name", "hash": "245865208cc3", "vi": "BC: Chốn Ẩn Náu", "status": "final", "note": ""}
+{"key": "qualities/root:126190/Name", "hash": "245865208cc3", "vi": "Báo Cáo: Chốn Ẩn Náu", "status": "final", "note": ""}
+{"key": "qualities/root:126411/AvailableAt", "hash": "167df67d412a", "vi": "Phải lập ở Dahut.", "status": "final", "note": ""}
 {"key": "qualities/root:126411/Description", "hash": "f9d29241543b", "vi": "Bản tường trình tình hình ở Dahut.", "status": "final", "note": ""}
-{"key": "qualities/root:126411/Name", "hash": "4e44b300a99a", "vi": "Báo Cáo Cảng: Dahut", "status": "final", "note": ""}
+{"key": "qualities/root:126411/Name", "hash": "4e44b300a99a", "vi": "Báo Cáo: Dahut", "status": "final", "note": ""}
+{"key": "qualities/root:126412/AvailableAt", "hash": "09d027adf848", "vi": "Có thể đổi bằng một Scintillack ở Thành Vua Đáy Biển; phá được ảo ảnh ở Dahut.", "status": "final", "note": ""}
 {"key": "qualities/root:126412/Description", "hash": "9014284957e2", "vi": "Nghe đâu, nếu có lúc cần phá ảo ảnh ở Dahut, bạn có thể ăn hoa này. Nhưng hãy cẩn thận.", "status": "final", "note": ""}
 {"key": "qualities/root:126412/Name", "hash": "720baa412528", "vi": "Hoa Molly Trắng", "status": "final", "note": ""}
+{"key": "qualities/root:126413/AvailableAt", "hash": "3f984f1a727e", "vi": "Có thể ghi lại khúc ca này ở Wrack.", "status": "final", "note": ""}
 {"key": "qualities/root:126413/Description", "hash": "65e88292671a", "vi": "Một điệu nhạc từ Wrack", "status": "final", "note": ""}
 {"key": "qualities/root:126413/Name", "hash": "a04f31b1128c", "vi": "Khúc Ca Thân Tàu Vỡ", "status": "final", "note": ""}
 {"key": "qualities/root:126763/Description", "hash": "ba2bc40e9aca", "vi": "Những vực sâu bị lãng quên, nơi các loài thủy quái cổ xưa tìm đến để chết.", "status": "final", "note": ""}
-{"key": "qualities/root:126763/Name", "hash": "407fd9aa4d6e", "vi": "Báo Cáo Cảng: Gant Pole", "status": "final", "note": ""}
+{"key": "qualities/root:126763/Name", "hash": "407fd9aa4d6e", "vi": "Báo Cáo: Gant Pole", "status": "final", "note": ""}
 {"key": "qualities/root:126765/Description", "hash": "3c70df36e581", "vi": "Chỉ có dân Chelonate mới thấy món này ngon mắt.", "status": "final", "note": ""}
 {"key": "qualities/root:126765/Name", "hash": "63b09dd1882c", "vi": "Gant Pole: Một Thùng Thịt Ôi", "status": "final", "note": ""}
 {"key": "qualities/root:126780/Description", "hash": "e89920b33316", "vi": "Một cái miệng khổng lồ dưới đáy biển, nơi sinh sống của một giống dân dưới nước chẳng biết đến luật lệ.", "status": "final", "note": ""}
-{"key": "qualities/root:126780/Name", "hash": "e7d9f84ca884", "vi": "Báo Cáo Cảng: Nook", "status": "final", "note": ""}
+{"key": "qualities/root:126780/Name", "hash": "e7d9f84ca884", "vi": "Báo Cáo: Nook", "status": "final", "note": ""}
+{"key": "qualities/root:127128/AvailableAt", "hash": "15cf150564be", "vi": "Phải lập ở Low Barnet.", "status": "final", "note": ""}
 {"key": "qualities/root:127128/Description", "hash": "bfeac66ac6c1", "vi": "Giữa những lời phóng đại và dối trá, may ra cũng nhặt nhạnh được đôi điều thật.", "status": "final", "note": ""}
-{"key": "qualities/root:127128/Name", "hash": "66fefc290e89", "vi": "Báo Cáo Cảng: Low Barnet", "status": "final", "note": ""}
+{"key": "qualities/root:127128/Name", "hash": "66fefc290e89", "vi": "Báo Cáo: Low Barnet", "status": "final", "note": ""}
+{"key": "qualities/root:127569/AvailableAt", "hash": "892ebd012473", "vi": "Có được ở Anthe", "status": "final", "note": ""}
 {"key": "qualities/root:127569/Description", "hash": "e4464c13e145", "vi": "Bản tường trình những chuyện xảy ra ở bến cảng đang độ nở rộ.", "status": "final", "note": "CHOI-CHU: Nở rộ gợi cả cảnh phồn thịnh và những đóa hoa trên người dân Anthe."}
-{"key": "qualities/root:127569/Name", "hash": "998572259691", "vi": "Báo Cáo Cảng: Anthe", "status": "final", "note": ""}
+{"key": "qualities/root:127569/Name", "hash": "998572259691", "vi": "Báo Cáo: Anthe", "status": "final", "note": ""}
 {"key": "qualities/root:127654/Description", "hash": "f6f1b65257de", "vi": "Nó tỏa ánh sáng dịu nhẹ. Vừa đủ soi đường cho bạn ở Nook.", "status": "final", "note": ""}
 {"key": "qualities/root:127654/Name", "hash": "13ba01d0ad0d", "vi": "Nook: Hạch Lân Quang", "status": "final", "note": ""}
 {"key": "qualities/root:127719/Description", "hash": "2e7adc256f02", "vi": "Thành Phố Ký Ức, nơi lịch sử là một bãi chiến trường.", "status": "final", "note": ""}
-{"key": "qualities/root:127719/Name", "hash": "5edd5d0ea92e", "vi": "Báo Cáo Cảng: Scrimshander", "status": "final", "note": ""}
+{"key": "qualities/root:127719/Name", "hash": "5edd5d0ea92e", "vi": "Báo Cáo: Scrimshander", "status": "final", "note": ""}
 {"key": "qualities/root:127721/Description", "hash": "228484c92f8b", "vi": "Tít dưới một ngọn hải đăng đơn độc...", "status": "final", "note": ""}
-{"key": "qualities/root:127721/Name", "hash": "776b8dec3b55", "vi": "Báo Cáo Cảng: Undercrow", "status": "final", "note": ""}
+{"key": "qualities/root:127721/Name", "hash": "776b8dec3b55", "vi": "Báo Cáo: Undercrow", "status": "final", "note": ""}
 {"key": "qualities/root:127722/Description", "hash": "772123cfbf23", "vi": "Nơi bọn Phá Tàu làm thơ. Nơi người ta biết yêu.", "status": "final", "note": ""}
-{"key": "qualities/root:127722/Name", "hash": "a43096486ead", "vi": "Báo Cáo Cảng: Wrack", "status": "final", "note": ""}
+{"key": "qualities/root:127722/Name", "hash": "a43096486ead", "vi": "Báo Cáo: Wrack", "status": "final", "note": ""}
 {"key": "qualities/root:127973/Description", "hash": "dbc786f770da", "vi": "Trên khúc xương này có khắc chuyện con rùa khổng lồ của Chelonate và cái chết của nó. Câu chuyện trái với chính sử. Cần đem khúc xương đến Scrimshander.", "status": "final", "note": ""}
 {"key": "qualities/root:127973/Name", "hash": "1a29afa21f56", "vi": "Thùng Hàng Lời Đáp", "status": "final", "note": ""}
 {"key": "qualities/root:128354/Description", "hash": "d9ab72d2aa82", "vi": "Một niềm đắc thắng? Một nỗi tiếc nuối? Đằng nào cũng khó phai.", "status": "final", "note": ""}
 {"key": "qualities/root:128354/Name", "hash": "3e6c31c0b649", "vi": "Nook: Ký Ức về Nook", "status": "final", "note": ""}
 {"key": "qualities/root:128402/Description", "hash": "4e9538e6a4d1", "vi": "Một tác phẩm Văn Chương Lãng Mạn đã được những người uyên bác nhất Anthe nhuận sắc.", "status": "final", "note": ""}
 {"key": "qualities/root:128402/Name", "hash": "ac3dcb06204e", "vi": "Anthe: Truyện Tình Anthe", "status": "final", "note": ""}
+{"key": "qualities/root:128434/AvailableAt", "hash": "9fb8b9b35a20", "vi": "Người Thừa Kế Cladery có thể làm ca mổ này.", "status": "final", "note": ""}
 {"key": "qualities/root:128434/Description", "hash": "5512107d36b0", "vi": "Người Thừa Kế Cladery đã cắt mất của bạn một thứ.", "status": "final", "note": ""}
 {"key": "qualities/root:128434/Name", "hash": "86d414bcaaa0", "vi": "Một Dái Tai Bị Mất", "status": "final", "note": ""}
 {"key": "qualities/root:128853/Description", "hash": "dc1eee074c51", "vi": "Bản ghi những giấc mơ của thủy thủ đoàn trên một chiếc tàu ngầm sau khi thuyền trưởng của họ nghe đâu đã bị Quý Bà Áo Đen bắt đi.", "status": "final", "note": ""}

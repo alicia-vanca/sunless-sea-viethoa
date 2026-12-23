@@ -65,3 +65,48 @@
 {"key": "Tiles/Tiles:@genericEastOfEmpireofHands/Description", "hash": "7da1ed6ae159", "vi": "Và giờ chúng ta tiến vào vùng Lời Vu Khống. Trong không khí có một mùi hương hoang dại mà tuyệt diệu. Một thứ ánh sáng. Vì sao thủy thủ lại sợ nơi này?", "status": "final", "note": ""}
 {"key": "Tiles/Tiles:@genericEastOfStormbones/Description", "hash": "be8a770a20e1", "vi": "Frostfound, mênh mông và lạnh lẽo. Một pháo đài bị vây hãm bởi những câu hỏi, những lời giải đáp và những câu đố.", "status": "final", "note": ""}
 {"key": "Tiles/Tiles:@genericSouthOfPillaredSea/Description", "hash": "4f090a53e277", "vi": "Phía dưới tính bằng sải, phía trên tính bằng dặm.", "status": "final", "note": ""}
+{"key": "Tiles/Tiles:@AdamsCape/HumanName", "hash": "252292cd6015", "vi": "Mũi Adam", "status": "final", "note": ""}
+{"key": "Tiles/Tiles:@BorealReach/HumanName", "hash": "1e1ed4b587e7", "vi": "Hải Vực Phương Bắc", "status": "final", "note": ""}
+{"key": "Tiles/Tiles:@CarnelianCoast/HumanName", "hash": "3f553e808cc2", "vi": "Bờ Biển Carnelian", "status": "final", "note": ""}
+{"key": "Tiles/Tiles:@Chelonate/HumanName", "hash": "3fcc988e28d3", "vi": "Chelonate", "status": "final", "note": ""}
+{"key": "Tiles/Tiles:@CorsairsForest/HumanName", "hash": "18679674952a", "vi": "Rừng Cướp Biển", "status": "final", "note": ""}
+{"key": "Tiles/Tiles:@CryingHeights/HumanName", "hash": "2f4393db585a", "vi": "Đồi Than Khóc", "status": "final", "note": ""}
+{"key": "Tiles/Tiles:@CumaeanCanal/HumanName", "hash": "159e3ae7f6e5", "vi": "Kênh Cumaean", "status": "final", "note": ""}
+{"key": "Tiles/Tiles:@DawnsEdge/HumanName", "hash": "b439560069b8", "vi": "Rìa Bình Minh", "status": "final", "note": ""}
+{"key": "Tiles/Tiles:@genericSouthOfPillaredSea/HumanName", "hash": "7457a68eaff8", "vi": "Một vùng biển bất kỳ", "status": "final", "note": ""}
+{"key": "Tiles/Tiles:@DemauxsGate/HumanName", "hash": "01ba44c6afa0", "vi": "Cổng Demeaux", "status": "final", "note": ""}
+{"key": "Tiles/Tiles:@EmpireofHands/HumanName", "hash": "ce5692517715", "vi": "Đế chế của những Bàn tay", "status": "final", "note": ""}
+{"key": "Tiles/Tiles:@genericEastOfStormbones/HumanName", "hash": "9ab40f961666", "vi": "Frostfound", "status": "final", "note": "GIU-NGUYEN: tên riêng giữ nguyên."}
+{"key": "Tiles/Tiles:@GossamerWay/HumanName", "hash": "119c0e34327c", "vi": "Lối Tơ Nhện", "status": "final", "note": ""}
+{"key": "Tiles/Tiles:@IronRepublic/HumanName", "hash": "33242ed86439", "vi": "Cộng Hòa Sắt", "status": "final", "note": ""}
+{"key": "Tiles/Tiles:@genericEastOfChelonate/HumanName", "hash": "e22ea982b2f6", "vi": "Myceligaea", "status": "final", "note": "GIU-NGUYEN: tên riêng giữ nguyên."}
+{"key": "Tiles/Tiles:@PalmerstonsReach/HumanName", "hash": "5c5a7a39f048", "vi": "Hải Vực Palmerston", "status": "final", "note": ""}
+{"key": "Tiles/Tiles:@PillaredSea/HumanName", "hash": "b7ea784a86a6", "vi": "Biển Trụ Đá", "status": "final", "note": ""}
+{"key": "Tiles/Tiles:@PrinciplesofCoral/HumanName", "hash": "66b451b57111", "vi": "Nguyên Lý San Hô", "status": "final", "note": ""}
+{"key": "Tiles/Tiles:@PromisedSea/HumanName", "hash": "2cbd3d5ab804", "vi": "Biển Hứa", "status": "final", "note": ""}
+{"key": "Tiles/Tiles:@Rattsey/HumanName", "hash": "a7462ca6774c", "vi": "Rattsey", "status": "final", "note": "GIU-NGUYEN: tên riêng giữ nguyên."}
+{"key": "Tiles/Tiles:@SaltSteppes/HumanName", "hash": "056fc65ca225", "vi": "Thảo Nguyên Muối", "status": "final", "note": ""}
+{"key": "Tiles/Tiles:@SeaofAutumns/HumanName", "hash": "60e2a3bf723b", "vi": "Biển Thu", "status": "final", "note": ""}
+{"key": "Tiles/Tiles:@SeaofLilies/HumanName", "hash": "fa78d81990f9", "vi": "Biển Hoa Huệ", "status": "final", "note": ""}
+{"key": "Tiles/Tiles:@SeaOfStatues/HumanName", "hash": "7ee1f7c4a72e", "vi": "Biển Tượng", "status": "final", "note": ""}
+{"key": "Tiles/Tiles:@SeaofVoices/HumanName", "hash": "80083b897dd0", "vi": "Biển Muôn Giọng", "status": "final", "note": ""}
+{"key": "Tiles/Tiles:@SeaOfWings/HumanName", "hash": "d73c76e7b03b", "vi": "Biển Lông Vũ", "status": "final", "note": ""}
+{"key": "Tiles/Tiles:@ShepherdWash/HumanName", "hash": "af2cf3eab11c", "vi": "Vịnh Mục Đồng", "status": "final", "note": ""}
+{"key": "Tiles/Tiles:@SouthernArchipelago/HumanName", "hash": "77b8bc5c8fbe", "vi": "Quần Đảo Phương Nam", "status": "final", "note": ""}
+{"key": "Tiles/Tiles:@SouthernWall/HumanName", "hash": "4d31bb2e25e8", "vi": "Vách Phương Nam", "status": "final", "note": ""}
+{"key": "Tiles/Tiles:@SouthernWallTiling/HumanName", "hash": "4c340be45056", "vi": "Vách Phương Nam", "status": "final", "note": ""}
+{"key": "Tiles/Tiles:@StamfordsExpanse/HumanName", "hash": "9158f59f2abc", "vi": "Biển Rộng Stamford", "status": "final", "note": ""}
+{"key": "Tiles/Tiles:@StonesoulIsles/HumanName", "hash": "0b7bf7b639b2", "vi": "Quần Đảo Hồn Đá", "status": "final", "note": ""}
+{"key": "Tiles/Tiles:@Stormbones/HumanName", "hash": "381928860116", "vi": "Xương Bão", "status": "final", "note": ""}
+{"key": "Tiles/Tiles:@genericEastOfEmpireofHands/HumanName", "hash": "5d9d70cb5a35", "vi": "Lời Vu Khống", "status": "final", "note": ""}
+{"key": "Tiles/Tiles:@TheSnares/HumanName", "hash": "777cda536c0b", "vi": "Cạm Bẫy", "status": "final", "note": ""}
+{"key": "Tiles/Tiles:@TombColonies/HumanName", "hash": "85807b0094e4", "vi": "Thuộc Địa Mộ", "status": "final", "note": ""}
+{"key": "Tiles/Tiles:@VoidsApproach/HumanName", "hash": "be334a4d41ab", "vi": "Lối Vào Hư Không", "status": "final", "note": ""}
+{"key": "Tiles/Tiles:@GenericRocks1/HumanName", "hash": "30887a381839", "vi": "Unterzee tăm tối", "status": "final", "note": ""}
+{"key": "Tiles/Tiles:@GenericRocks2/HumanName", "hash": "1aec8cf764ab", "vi": "Unterzee tăm tối", "status": "final", "note": ""}
+{"key": "Tiles/Tiles:@GenericRocks3/HumanName", "hash": "1aec8cf764ab", "vi": "Unterzee tăm tối", "status": "final", "note": ""}
+{"key": "Tiles/Tiles:@Generic_Reefs/HumanName", "hash": "1aec8cf764ab", "vi": "Unterzee tăm tối", "status": "final", "note": ""}
+{"key": "Tiles/Tiles:@Generic_Ruins/HumanName", "hash": "1aec8cf764ab", "vi": "Unterzee tăm tối", "status": "final", "note": ""}
+{"key": "Tiles/Tiles:@Generic_Shroomy1/HumanName", "hash": "1aec8cf764ab", "vi": "Unterzee tăm tối", "status": "final", "note": ""}
+{"key": "Tiles/Tiles:@GenericEye/HumanName", "hash": "1aec8cf764ab", "vi": "Unterzee tăm tối", "status": "final", "note": ""}
+{"key": "Tiles/Tiles:@Generic_Volcanic1/HumanName", "hash": "1aec8cf764ab", "vi": "Unterzee tăm tối", "status": "final", "note": ""}
