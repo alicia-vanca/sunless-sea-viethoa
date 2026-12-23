@@ -19,8 +19,14 @@ reports/
 fonts/*.ttf
 fonts/*.otf
 
-# Hiện toàn bộ kết quả build trong Git.
+# Giữ bản dựng, khung dựng và phông trong Git: GitHub Actions cần chúng vì không có tệp game.
 !build/**
+# Kết quả của các công cụ cũ. Có chứa dữ liệu của game, không đưa vào repo.
+build/addon/
+build/display/
+build/ui/
+build/fonts/resources.assets
+build/fonts/review.html
 
 # Gói phát hành
 dist/

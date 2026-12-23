@@ -30,7 +30,7 @@ Lần chuyển đầu tiên, công cụ đưa addon `zz_VietHoa` ra ngoài thư 
 | `tests/` | Test pytest của `tools/` (fixture tự viết, không chứa chữ của game) |
 | `glossary/` | Bảng thuật ngữ `thuat-ngu.tsv` |
 | `translations/` | File dịch (nguồn của bản Việt hoá); `translations/vi/` là kho dịch thật, `translations/poc/` xem bên dưới |
-| `build/` | Phông đã Việt hoá trong Git và kết quả build cục bộ |
+| `build/` | Bản dựng của mod, khung dựng và phông đã Việt hoá. GitHub Actions cần cả ba |
 
 ## Đường dẫn liên quan
 
