@@ -34,4 +34,4 @@ Dùng chung được với các mod BepInEx khác. Mod nội dung nào thay cùn
 truyện thì đoạn ấy hiện theo mod đó.
 
 Sunless Sea thuộc về Failbetter Games. Đây là mod phi thương mại của người
-hâm mộ, cần có bản game hợp lệ. Xem GIAY-PHEP.txt về các thành phần kèm theo.
+hâm mộ, cần có bản game hợp lệ.
