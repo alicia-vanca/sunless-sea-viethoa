@@ -202,8 +202,7 @@ def _write_addon(out_dir: Path, subfolder: dict[str, str], emitted: dict[str, li
     """Xoá `out_dir/zz_VietHoa` cũ rồi ghi các file đã tính xong.
 
     Không có tính nguyên tử: một OSError sau khi đã xoá bản cũ (ổ đầy, file bị khoá...) có thể để lại
-    `build/addon` ghi dở, không còn bản build cũ. Việc cài vào game là bước riêng (`install.py`), nên
-    không có gì hỏng ở thư mục game; chỉ cần build lại.
+    `build/addon` ghi dở, không còn bản build cũ. Thư mục game không bị đụng tới; chỉ cần build lại.
     """
     addon = Path(out_dir) / ADDON_NAME
     if addon.exists():

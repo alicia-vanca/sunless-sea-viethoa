@@ -1,14 +1,23 @@
-"""Dựng chữ Việt từ đúng năm mặt chữ nhúng của Sunless Sea bằng Việt Font Kit."""
+"""Dựng chữ Việt từ đúng năm mặt chữ nhúng của Sunless Sea bằng Việt Font Kit.
+
+Cần `requirements-fonts.txt`. Kết quả ghi vào `build/fonts`, sau đó chạy `mod.py build`.
+"""
+import argparse
 import json
 import math
+from pathlib import Path
 import subprocess
 import sys
+import tempfile
 
 import pathops
 from fontTools.pens.boundsPen import BoundsPen
 from fontTools.pens.t2CharStringPen import T2CharStringPen
 from fontTools.pens.transformPen import TransformPen
 from fontTools.ttLib import TTFont
+
+from common import GAME_DIR
+from font_bundle import FONTS, face_name, load_stock, verify_face
 
 
 # Vị trí thanh ngang đo trên thân d/D và độ dày nét giữa E (đơn vị của Droid Serif).
@@ -160,3 +169,31 @@ def build_face(src, tools, out):
     run("winfix", result)
     run("kiemword", result, "--src", src)
     return result
+
+
+def rebuild(game, kit, out):
+    raw = {bytes(obj.read_typetree()["m_FontData"]) for obj in load_stock(game).objects.values()
+           if obj.type.name == "Font"}
+    with tempfile.TemporaryDirectory() as temp:
+        work = Path(temp)
+        prepare_kit(kit, work / "kit")
+        (work / "src").mkdir()
+        done = {}
+        for data in raw:
+            src = work / "src" / face_name(data)
+            src.write_bytes(data)
+            done[src.name] = build_face(src, work / "kit", work / "faces" / src.stem).read_bytes()
+            verify_face(data, done[src.name])
+    out.mkdir(parents=True, exist_ok=True)
+    for name, data in done.items():
+        (out / name).write_bytes(data)
+    return sorted(done)
+
+
+if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--game", type=Path, default=GAME_DIR)
+    parser.add_argument("--kit", type=Path, default=Path(r"D:\Tools\viet-font-kit"))
+    parser.add_argument("--out", type=Path, default=FONTS)
+    args = parser.parse_args()
+    print("Đã dựng:", ", ".join(rebuild(args.game, args.kit, args.out)))

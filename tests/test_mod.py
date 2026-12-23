@@ -1,4 +1,4 @@
-"""Kiểm tra bộ đọc C# bằng dữ liệu tổng hợp và chuyển bản cài trong thư mục tạm."""
+"""Kiểm tra bộ đọc C# bằng dữ liệu tổng hợp và cập nhật plugin trong thư mục tạm."""
 import json
 import os
 from pathlib import Path
@@ -8,8 +8,6 @@ import pytest
 
 from content_catalog import write_catalog
 import mod
-import patch_fonts
-import ui_install
 
 
 def test_content_runtime_preserves_raw_json_and_skips_foreign_files(tmp_path):
@@ -59,67 +57,81 @@ class Test {
     assert path.read_bytes() == raw
 
 
-@pytest.fixture
-def previous(tmp_path, monkeypatch):
-    game, data, source = (tmp_path / name for name in ("game", "data", "source"))
-    source.mkdir()
+def package(folder, content):
+    folder.mkdir(parents=True, exist_ok=True)
     for name in mod.FILES:
-        (source / name).write_bytes(name.encode())
-    (source / mod.MANIFEST).write_text(json.dumps(mod.hashes(source)), encoding="utf-8")
-    monkeypatch.setattr(ui_install, "game_running", lambda: False)
-    monkeypatch.setattr(ui_install, "check_version", lambda _: None)
-    monkeypatch.setattr(patch_fonts, "STOCK", patch_fonts.digest(b"stock"))
-    for rel in ui_install.REQUIRED:
-        path = game / rel
+        (folder / name).write_bytes(content + name.encode())
+    mod.write_manifest(folder)
+
+
+@pytest.fixture
+def installed(tmp_path, monkeypatch):
+    game, data, source = (tmp_path / name for name in ("game", "data", "source"))
+    monkeypatch.setattr(mod, "game_running", lambda: False)
+    monkeypatch.setattr(mod, "check_version", lambda _: None)
+    for relative, content in (("BepInEx/core/BepInEx.dll", b"loader"), (mod.RESOURCE, b"stock"),
+                              (mod.PLUGIN.parent / "Other.dll", b"foreign")):
+        path = game / relative
         path.parent.mkdir(parents=True, exist_ok=True)
-        path.write_bytes(b"old")
-    ui_install.seal(game)
-    resource = game / patch_fonts.RESOURCE
-    resource.parent.mkdir()
-    resource.write_bytes(b"patched")
-    (game / patch_fonts.BACKUP).write_bytes(b"stock")
-    (game / patch_fonts.STATE).write_text(patch_fonts.digest(b"patched"), encoding="ascii")
+        path.write_bytes(content)
+    monkeypatch.setattr(mod, "STOCK", mod.digest(game / mod.RESOURCE))
     (data / "entities").mkdir(parents=True)
-    (data / "addon/zz_VietHoa").mkdir(parents=True)
-    (data / "addon/zz_VietHoa/test").write_bytes(b"old")
-    (data / "addon/other").mkdir()
-    (game / mod.PLUGIN.parent / "Other.dll").write_bytes(b"foreign")
+    (data / "addon/other").mkdir(parents=True)
+    package(source, b"old")
+    mod.apply(game, data, source)
+    package(source, b"new")
     return game, data, source
 
 
-def test_migration_update_and_backup(previous):
-    game, data, source = previous
+def snapshot(*roots):
+    return {p: p.read_bytes() for root in roots for p in root.rglob("*") if p.is_file()}
+
+
+def test_update_replaces_only_the_plugin(installed):
+    game, data, source = installed
+    before = snapshot(game, data)
     for _ in range(2):
         mod.apply(game, data, source)
         mod.verify(game, data, source)
-    assert (game / mod.PLUGIN.parent / "Other.dll").read_bytes() == b"foreign"
-    assert (data / "addon/other").is_dir()
-    assert next(data.glob(".vi-previous-*/test")).read_bytes() == b"old"
-    assert next(game.glob(".vi-previous-*/resources.assets")).read_bytes() == b"patched"
-    assert (game / "BepInEx/core/BepInEx.dll").read_bytes() == b"old"
-    (game / mod.PLUGIN / "display.tsv").write_bytes(b"edited")
-    with pytest.raises(ValueError):
-        mod.apply(game, data, source)
-    assert (game / mod.PLUGIN / "display.tsv").read_bytes() == b"edited"
+    after = snapshot(game, data)
+    assert after.keys() == before.keys()
+    assert {p.name for p in after if after[p] != before[p]} == {*mod.FILES, mod.MANIFEST}
 
 
-@pytest.mark.parametrize("failure", ["busy", "backup", "legacy", "verify"])
-def test_migration_on_failure_preserves_active_files(previous, monkeypatch, failure):
-    game, data, source = previous
+@pytest.mark.parametrize("failure", ["busy", "starts", "edited", "unmanaged", "source", "loader", "addon", "verify"])
+def test_failed_update_keeps_every_file(installed, monkeypatch, failure):
+    game, data, source = installed
     if failure == "busy":
-        monkeypatch.setattr(ui_install, "game_running", lambda: True)
-    elif failure == "backup":
-        (game / patch_fonts.BACKUP).write_bytes(b"wrong")
-    elif failure == "legacy":
-        (game / mod.PLUGIN / "VietHoa.dll").write_bytes(b"unmanaged")
+        monkeypatch.setattr(mod, "game_running", lambda: True)
+    elif failure == "starts":
+        running = iter([False, True])
+        monkeypatch.setattr(mod, "game_running", lambda: next(running))
+    elif failure == "edited":
+        (game / mod.PLUGIN / "display.tsv").write_bytes(b"edited")
+    elif failure == "unmanaged":
+        (game / mod.PLUGIN / mod.MANIFEST).unlink()
+    elif failure == "source":
+        (source / "content.bin").write_bytes(b"damaged")
+    elif failure == "loader":
+        (game / "BepInEx/core/BepInEx.dll").unlink()
+    elif failure == "addon":
+        (data / "addon/zz_VietHoa").mkdir()
     else:
         def fail(*args):
             raise ValueError("Kiểm tra sau cài thất bại")
         monkeypatch.setattr(mod, "verify", fail)
-    paths = [p for root in (game, data) for p in root.rglob("*") if p.is_file()]
-    original = {p: p.read_bytes() for p in paths}
+    before = snapshot(game, data)
     with pytest.raises(ValueError):
         mod.apply(game, data, source)
-    assert {p: p.read_bytes() for p in paths} == original
-    assert not (game / mod.PLUGIN / "content.bin").exists()
-    assert not (game / mod.PLUGIN / mod.MANIFEST).exists()
+    assert {p: p.read_bytes() for p in before} == before
+
+
+@pytest.mark.parametrize("damage", ["changed", "missing"])
+def test_only_the_supported_game_version(tmp_path, monkeypatch, damage):
+    exe = tmp_path / "Sunless Sea.exe"
+    exe.write_bytes(b"game")
+    monkeypatch.setattr(mod, "TARGETS", {exe.name: mod.digest(exe)})
+    mod.check_version(tmp_path)
+    exe.write_bytes(b"updated") if damage == "changed" else exe.unlink()
+    with pytest.raises(ValueError):
+        mod.check_version(tmp_path)

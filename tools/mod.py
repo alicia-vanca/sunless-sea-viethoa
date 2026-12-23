@@ -1,6 +1,8 @@
 """Dựng và áp dụng một mod BepInEx trên bản Steam Windows 3.0.0.31."""
 import argparse
 from contextlib import ExitStack
+import csv
+import hashlib
 import json
 import os
 from pathlib import Path
@@ -11,18 +13,42 @@ import tempfile
 
 from common import DATA_DIR, GAME_DIR
 from content_catalog import build_content
-from font_bundle import build_bundle
+from font_bundle import RESOURCE, STOCK, build_bundle
 import frame
-import patch_fonts
 from store import load_store
 import ui_catalog
-import ui_install
 
 ROOT = Path(__file__).resolve().parents[1]
-PLUGIN = Path(ui_install.PLUGIN)
+PLUGIN = Path("BepInEx/plugins/VietHoa")
 OUTPUT = ROOT / "build" / PLUGIN
 FILES = ("VietHoa.dll", "content.bin", "display.tsv", "fonts.bundle")
 MANIFEST = "VietHoa.json"
+TARGETS = {
+    "Sunless Sea.exe": "203092458e2fc01e8b66d69b627c911d40145c0bf1c2fde65ddd977d932fa60d",
+    "Sunless Sea_Data/Managed/Sunless.Game.dll": "e40189302338b9bdc879b8474107c5e08d66a706c6a0dcd89250106066d0fdf4",
+    "Sunless Sea_Data/Managed/Failbetter.Core.dll": "38086ba0c8c86be0c9de596048fe64d19d2a3b987a4ed056300225dfa9010a24",
+}
+
+
+def digest(file):
+    with file.open("rb") as source:
+        return hashlib.file_digest(source, "sha256").hexdigest()
+
+
+def game_running():
+    if os.name != "nt":
+        raise ValueError("Công cụ này dành cho Windows.")
+    task = subprocess.run(["tasklist.exe", "/fi", "IMAGENAME eq Sunless Sea.exe", "/fo", "csv", "/nh"],
+                          check=True, capture_output=True, creationflags=subprocess.CREATE_NO_WINDOW)
+    return any(line and line[0].casefold() == "sunless sea.exe"
+               for line in csv.reader(task.stdout.decode("mbcs", errors="replace").splitlines()))
+
+
+def check_version(game):
+    for relative, expected in TARGETS.items():
+        path = game / relative
+        if not path.is_file() or digest(path) != expected:
+            raise ValueError(f"Không khớp bản Windows 3.0.0.31: {path}")
 
 
 def compile_plugin(game, out):
@@ -66,7 +92,7 @@ def build_display(game, out, frame_path):
 
 
 def hashes(folder):
-    return {name: ui_install.digest(folder / name) for name in FILES}
+    return {name: digest(folder / name) for name in FILES}
 
 
 def write_manifest(folder):
@@ -81,7 +107,7 @@ def checked(folder):
 
 
 def build(game=GAME_DIR):
-    ui_install.check_version(game)
+    check_version(game)
     OUTPUT.parent.mkdir(parents=True, exist_ok=True)
     with tempfile.TemporaryDirectory(dir=OUTPUT.parent) as temp:
         folder = Path(temp) / "VietHoa"
@@ -120,53 +146,37 @@ def build(game=GAME_DIR):
 
 
 def verify(game, data, source):
-    ui_install.check_version(game)
+    check_version(game)
     if not (game / "BepInEx/core/BepInEx.dll").is_file():
         raise ValueError("Thiếu BepInEx 5.")
     if checked(game / PLUGIN) != checked(source):
         raise ValueError("Bản cài khác bản dựng.")
     if (data / "addon/zz_VietHoa").exists():
         raise ValueError("Addon cũ vẫn hoạt động.")
-    if ui_install.digest(game / patch_fonts.RESOURCE) != patch_fonts.STOCK:
+    if digest(game / RESOURCE) != STOCK:
         raise ValueError("resources.assets chưa về nguyên bản.")
 
 
 def apply(game=GAME_DIR, data=DATA_DIR, source=OUTPUT):
-    """Đổi từ addon + phông nhúng sang plugin. Giữ bản cũ ngoài đường nạp của game."""
+    """Thay plugin đang cài bằng bản dựng. Có lỗi thì trả lại đúng các tệp cũ."""
     game, data = game.resolve(strict=True), data.resolve(strict=True)
-    ui_install.check_version(game)
-    if ui_install.game_running():
+    check_version(game)
+    if game_running():
         raise ValueError("Hãy đóng Sunless Sea trước khi áp dụng.")
     if not (data / "entities").is_dir():
         raise ValueError(f"Thiếu dữ liệu trò chơi tại {data}")
-    target = game / PLUGIN
-    addon = data / "addon/zz_VietHoa"
-    resource = game / patch_fonts.RESOURCE
-    original = game / patch_fonts.BACKUP
-    state = game / patch_fonts.STATE
-    legacy = game / ui_install.STATE
-    for root, path in [(data, addon), (game, target), (game, resource), (game, original),
-                       (game, state), (game, legacy), *((game, target / name) for name in (*FILES, MANIFEST))]:
-        if path.resolve() != path or not path.is_relative_to(root):
-            raise ValueError(f"Không theo đường dẫn liên kết: {path}")
-    expected = checked(source)
-    if legacy.exists():
-        ui_install.checked(game)
-        if any((target / file).exists() for file in ("content.bin", "fonts.bundle", MANIFEST)):
-            raise ValueError("Có tệp mod chưa được quản lý trong thư mục cũ.")
-    elif (target / MANIFEST).exists():
-        checked(target)
-    elif any((target / file).exists() for file in FILES):
-        raise ValueError(f"Đã có plugin chưa được quản lý tại {target}")
-    current = ui_install.digest(resource)
-    restore = current != patch_fonts.STOCK
-    if restore and (current != state.read_text(encoding="ascii").strip()
-                    or ui_install.digest(original) != patch_fonts.STOCK):
-        raise ValueError("Không nhận ra bản vá phông hoặc bản sao gốc.")
     if not (game / "BepInEx/core/BepInEx.dll").is_file():
         raise ValueError("Cần BepInEx 5 trước khi áp dụng.")
+    target = game / PLUGIN
+    for path in (target, *(target / name for name in (*FILES, MANIFEST))):
+        if path.resolve() != path:
+            raise ValueError(f"Không theo đường dẫn liên kết: {path}")
+    expected = checked(source)
+    if (target / MANIFEST).exists():
+        checked(target)
+    elif any((target / name).exists() for name in FILES):
+        raise ValueError(f"Đã có plugin chưa được quản lý tại {target}")
     backup = Path(tempfile.mkdtemp(prefix=".vi-previous-", dir=game))
-    migrating = legacy.exists() or restore or addon.exists()
     with ExitStack() as rollback:
         def save(path, saved):
             path.rename(saved)
@@ -175,21 +185,8 @@ def apply(game=GAME_DIR, data=DATA_DIR, source=OUTPUT):
         target.mkdir(parents=True, exist_ok=True)
         for name in (*FILES, MANIFEST):
             shutil.copyfile(source / name, backup / ("new-" + name))
-        if ui_install.game_running() or hashes(source) != expected:
+        if game_running() or hashes(source) != expected:
             raise ValueError("Game đang chạy hoặc bản dựng đã thay đổi.")
-        if addon.exists():
-            saved_addon = data / backup.name
-            save(addon, saved_addon)
-            print(f"Addon cũ: {saved_addon}")
-        if restore:
-            if ui_install.digest(resource) != current:
-                raise ValueError("Tài nguyên game đã thay đổi.")
-            shutil.copyfile(original, backup / "stock")
-            save(resource, backup / "resources.assets")
-            save(state, backup / state.name)
-            save(backup / "stock", resource)
-        if legacy.exists():
-            save(legacy, backup / legacy.name)
         for name in (*FILES, MANIFEST):
             path = target / name
             if path.exists():
@@ -197,10 +194,7 @@ def apply(game=GAME_DIR, data=DATA_DIR, source=OUTPUT):
             save(backup / ("new-" + name), path)
         verify(game, data, source)
         rollback.pop_all()
-    if migrating:
-        print(f"Bản cài cũ: {backup}")
-    else:
-        shutil.rmtree(backup)
+    shutil.rmtree(backup)
     print(f"Đã áp dụng và xác minh: {target}")
 
 

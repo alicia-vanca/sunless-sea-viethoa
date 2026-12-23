@@ -1,8 +1,11 @@
 """Tạo UnityFS chỉ chứa chín phông Việt và material/texture của chúng."""
 from copy import copy
 from hashlib import sha256
+import io
 from pathlib import Path
 
+from fontTools.pens.recordingPen import RecordingPen
+from fontTools.ttLib import TTFont
 import UnityPy
 from UnityPy.enums import ArchiveFlags, ClassIDType
 from UnityPy.files.BundleFile import BundleFile
@@ -10,9 +13,61 @@ from UnityPy.files.ObjectReader import ObjectReader
 from UnityPy.helpers.Tpk import get_typetree_node
 from UnityPy.helpers.TypeTreeNode import TypeTreeNode
 
-from patch_fonts import BACKUP, RESOURCE, STOCK, face_name, runtime_face, set_font_ascent, verify_face
+from survey_fonts import VI
 
 FONTS = Path(__file__).resolve().parents[1] / "build/fonts"
+RESOURCE = Path("Sunless Sea_Data/resources.assets")
+STOCK = "e596cab37fe8f2192859d02e6eae00ed67d9fa36efef6dce3c49ec59381d0193"
+
+
+def face_name(data):
+    font = TTFont(io.BytesIO(data))
+    return font["name"].getDebugName(6) + (".otf" if "CFF " in font else ".ttf")
+
+
+def runtime_face(data):
+    """Đồng bộ giới hạn phía trên với nét dấu xếp tầng của Droid Serif."""
+    with TTFont(io.BytesIO(data), recalcTimestamp=False) as font:
+        if not font["name"].getDebugName(6).startswith("DroidSerif"):
+            return data, None
+        head, hhea, os2 = font["head"], font["hhea"], font["OS/2"]
+        ascent = max(head.yMax, hhea.ascent, os2.sTypoAscender, os2.usWinAscent)
+        hhea.ascent = os2.sTypoAscender = os2.usWinAscent = ascent
+        out = io.BytesIO()
+        font.save(out)
+        return out.getvalue(), ascent / head.unitsPerEm
+
+
+def set_font_ascent(tree, ascent):
+    if ascent is not None:
+        scaled = ascent * tree["m_FontSize"]
+        tree["m_LineSpacing"] += scaled - tree["m_Ascent"]
+        tree["m_Ascent"] = scaled
+
+
+def verify_face(source, result):
+    before, after = (TTFont(io.BytesIO(data)) for data in (source, result))
+    if face_name(source) != face_name(result) or before.sfntVersion != after.sfntVersion:
+        raise ValueError("Sai mặt hoặc định dạng phông.")
+    cmap = after.getBestCmap()
+    if any(cmap.get(cp) != glyph for cp, glyph in before.getBestCmap().items()):
+        raise ValueError("Bảng mã gốc đã thay đổi.")
+    if any(ord(ch) not in cmap for ch in VI):
+        raise ValueError("Thiếu chữ tiếng Việt.")
+    left, right = before.getGlyphSet(), after.getGlyphSet()
+    for name in before.getGlyphOrder():
+        a, b = RecordingPen(), RecordingPen()
+        left[name].draw(a)
+        right[name].draw(b)
+        if a.value != b.value or before["hmtx"][name] != after["hmtx"][name]:
+            raise ValueError(f"Nét hoặc khoảng cách của {name} đã thay đổi.")
+
+
+def load_stock(game):
+    data = (game / RESOURCE).read_bytes()
+    if sha256(data).hexdigest() != STOCK:
+        raise ValueError("Cần resources.assets gốc của Sunless Sea 3.0.0.31.")
+    return UnityPy.load(data).file
 
 
 def pointer(path_id):
@@ -20,13 +75,7 @@ def pointer(path_id):
 
 
 def build_bundle(game):
-    original = game / RESOURCE
-    if sha256(original.read_bytes()).hexdigest() != STOCK:
-        original = game / BACKUP
-    data = original.read_bytes()
-    if sha256(data).hexdigest() != STOCK:
-        raise ValueError("Cần resources.assets gốc của Sunless Sea 3.0.0.31.")
-    assets = UnityPy.load(data).file
+    assets = load_stock(game)
     keep, fonts, faces = {}, {}, {}
     for obj in assets.objects.values():
         if obj.type != ClassIDType.Font:

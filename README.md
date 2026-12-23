@@ -10,9 +10,7 @@ Máy phát triển cần môi trường Python ở `.venv`, trình biên dịch 
 đã cài trong thư mục Sunless Sea. Chạy game ít nhất một lần để có dữ liệu gốc.
 
 Một plugin trong `BepInEx/plugins/VietHoa/` xử lý cả nội dung, giao diện và phông chữ.
-Lần chuyển đầu tiên, công cụ đưa addon `zz_VietHoa` ra ngoài thư mục `addon`, khôi phục
-`resources.assets` từ bản gốc đã xác minh và giữ bản cài cũ trong các thư mục `.vi-previous-…`
-ở thư mục game và dữ liệu người dùng. Đường dẫn sao lưu hiện trong kết quả lệnh.
+Nếu cập nhật thất bại, công cụ trả lại đúng các tệp đang cài.
 Để tắt bản dịch, đóng game và chuyển thư mục `VietHoa` ra ngoài `BepInEx/plugins`.
 
 ## Tài liệu
@@ -124,8 +122,8 @@ nên chỉ sửa câu chữ thì commit tệp dịch là đủ. Hãy chạy `too
 Quên bước này thì Actions dừng và nêu tên phần cần dựng lại. Vẫn nên chạy `tools\check.py` trước khi commit, vì
 Actions không có câu gốc để soát đủ các lỗi.
 
-Để tự đóng gói trên máy, lệnh sau tạo `dist\SunlessSea-VietHoa-1.0.zip`, kèm hướng dẫn
-và giấy phép trong [docs/phat-hanh](docs/phat-hanh). Thư mục `dist/` không được commit.
+Để tự đóng gói trên máy, lệnh sau tạo `dist\SunlessSea-VietHoa-1.0.zip`, kèm hướng dẫn cài đặt
+trong [docs/phat-hanh](docs/phat-hanh). Thư mục `dist/` không được commit.
 
 ```powershell
 .\.venv\Scripts\python tools\release.py 1.0
@@ -141,14 +139,13 @@ và giấy phép trong [docs/phat-hanh](docs/phat-hanh). Thư mục `dist/` khô
 | `fonts.bundle` | Chín đối tượng phông Unity tạo từ [năm mặt chữ Việt](build/fonts), giữ cỡ và liên kết phông. |
 | `VietHoa.json` | Mã băm bốn tệp trên để kiểm tra khi cập nhật. |
 
-`tools/mod.py` dùng chung quy tắc dịch với bộ dựng addon cũ, gồm xử lý tên quality, token và các
-bản sao nhúng. Plugin thay chuỗi trong kết quả `FileHelper.ReadTextFile` trước khi game đọc JSON.
+`tools/build.py` giữ quy tắc áp bản dịch, gồm xử lý tên quality, token và các bản sao nhúng. Plugin thay chuỗi trong kết quả `FileHelper.ReadTextFile` trước khi game đọc JSON.
 Game vẫn nạp addon khác theo thứ tự của nó. Addon thay cùng đối tượng có thể ghi đè bản dịch.
 Nếu dữ liệu gốc đổi, plugin dừng khởi tạo và báo tên tệp trong `BepInEx/LogOutput.log`.
 Kiểm tra phiên bản game rồi dựng lại mod. Công cụ hiện nhắm đến bản Steam Windows 3.0.0.31.
 
-Các công cụ `build.py`, `install.py`, `ui_install.py` và `patch_fonts.py` còn phục vụ việc đối chiếu
-và chuyển đổi bản cũ. [Xem mẫu phông](build/fonts/font-preview.png).
+Muốn vẽ lại năm mặt chữ thì cài `requirements-fonts.txt`, chạy `tools\viet_fonts.py` rồi dựng lại mod.
+[Xem mẫu phông](build/fonts/font-preview.png).
 
 ## Kiểm thử
 

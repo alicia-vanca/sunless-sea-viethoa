@@ -105,7 +105,7 @@ chỉ đổi tiêu đề trang phải, nên tiêu đề trang trái của thẻ 
 Addon thử gồm 46 mục (`translations/poc/poc.jsonl`, ghi chú `POC`, sẽ dịch lại sau G2):
 tutorial 1, quality Terror (102025) và Addressed as (102969), area Fallen London và Hunter's Keep,
 event cảng Hunter's Keep (143373) và một phần event cảng London (141880).
-Build ra 77 object; cài bằng `tools/install.py`; chơi trên save có sẵn (đã sao lưu và khôi phục nguyên trạng sau thử).
+Build ra 77 object; cài vào thư mục `addon`; chơi trên save có sẵn (đã sao lưu và khôi phục nguyên trạng sau thử).
 
 | Câu hỏi | Kết quả |
 |---|---|
