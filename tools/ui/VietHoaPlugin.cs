@@ -31,8 +31,7 @@ namespace VietHoa
                 var table = Path.Combine(assets, "display.tsv");
                 var rows = File.ReadAllLines(table, new UTF8Encoding(false, true));
                 catalog = new DisplayMap(rows);
-                content = new ContentMap(Path.Combine(assets, "content.bin"));
-                content.VerifySources(Application.persistentDataPath);
+                content = new ContentMap(Path.Combine(assets, "content.tsv"));
                 fonts = AssetBundle.LoadFromFile(Path.Combine(assets, "fonts.bundle"));
                 if (fonts == null) throw new InvalidDataException("Không nạp được fonts.bundle.");
                 foreach (var face in fonts.LoadAllAssets<Font>())
@@ -65,6 +64,7 @@ namespace VietHoa
                         postfix: new HarmonyMethod(typeof(VietHoaPlugin), "ApplySeaFont"));
                 PrintedText.Install(patches, faces, text => log.LogWarning(text));
                 EmptyShop.Install(patches, text => log.LogWarning(text));
+                TooltipEnd.Install(patches, text => log.LogWarning(text));
                 var replace = new HarmonyMethod(typeof(VietHoaPlugin), "ReadForDisplay");
                 patches.Patch(AccessTools.DeclaredMethod(typeof(Text), "OnPopulateMesh", new [] { typeof(VertexHelper) }),
                     prefix: new HarmonyMethod(typeof(VietHoaPlugin), "KeepLastLine"),
@@ -98,12 +98,18 @@ namespace VietHoa
         {
             try
             {
-                __result = content.Translate(__0, __result);
+                __result = content.Translate(__0, __result, Changed);
             }
             catch (Exception e)
             {
                 log.LogError(e);
             }
+        }
+
+        // Game đọc một tệp nhiều lần, chỉ báo lần đầu.
+        private static void Changed(string text)
+        {
+            if (seen.Add(text)) log.LogWarning(text);
         }
 
         private static void SelectFont(ref Font __0)

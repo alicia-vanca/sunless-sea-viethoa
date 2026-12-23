@@ -12,7 +12,6 @@ import sys
 import tempfile
 
 from common import DATA_DIR, GAME_DIR
-from content_catalog import build_content
 from font_bundle import RESOURCE, STOCK, build_bundle
 import frame
 from store import load_store
@@ -21,7 +20,7 @@ import ui_catalog
 ROOT = Path(__file__).resolve().parents[1]
 PLUGIN = Path("BepInEx/plugins/VietHoa")
 OUTPUT = ROOT / "build" / PLUGIN
-FILES = ("VietHoa.dll", "content.bin", "display.tsv", "fonts.bundle")
+FILES = ("VietHoa.dll", "content.tsv", "display.tsv", "fonts.bundle")
 MANIFEST = "VietHoa.json"
 TARGETS = {
     "Sunless Sea.exe": "203092458e2fc01e8b66d69b627c911d40145c0bf1c2fde65ddd977d932fa60d",
@@ -91,17 +90,21 @@ def build_display(game, out, frame_path):
     print(f"Giao diện: {len(rows)} quy tắc, trong đó {dynamic} quy tắc cho chữ tạo từ mã.")
 
 
-def hashes(folder):
-    return {name: digest(folder / name) for name in FILES}
+def hashes(folder, files=FILES):
+    return {name: digest(folder / name) for name in files}
 
 
 def write_manifest(folder):
     (folder / MANIFEST).write_text(json.dumps(hashes(folder), indent=2) + "\n", encoding="utf-8", newline="\n")
 
 
-def checked(folder):
-    result = hashes(folder)
-    if json.loads((folder / MANIFEST).read_text(encoding="utf-8")) != result:
+def read_manifest(folder):
+    return json.loads((folder / MANIFEST).read_text(encoding="utf-8"))
+
+
+def checked(folder, files=FILES):
+    result = hashes(folder, files)
+    if read_manifest(folder) != result:
         raise ValueError(f"Tệp mod đã thay đổi: {folder}")
     return result
 
@@ -118,7 +121,7 @@ def build(game=GAME_DIR):
             shutil.copyfile(OUTPUT / "VietHoa.dll", folder / "VietHoa.dll")
         else:
             compile_plugin(game, folder / "VietHoa.dll")
-        report = build_content(folder / "content.bin", base / frame.CONTENT)
+        report = frame.build_content(folder / "content.tsv", base / frame.CONTENT)
         print(f"Nội dung: {report.applied} mục, {report.stale} mục cũ, "
               f"{len(report.dropped_token)} mục bị loại do token.")
         build_display(game, folder / "display.tsv", base / frame.DISPLAY)
@@ -168,12 +171,16 @@ def apply(game=GAME_DIR, data=DATA_DIR, source=OUTPUT):
     if not (game / "BepInEx/core/BepInEx.dll").is_file():
         raise ValueError("Cần BepInEx 5 trước khi áp dụng.")
     target = game / PLUGIN
-    for path in (target, *(target / name for name in (*FILES, MANIFEST))):
+    # Bản cũ có thể gồm tệp mà bản mới không còn dùng, ví dụ content.bin.
+    installed = tuple(read_manifest(target)) if (target / MANIFEST).exists() else ()
+    if any(Path(name).name != name for name in installed):
+        raise ValueError(f"Danh sách tệp không hợp lệ tại {target / MANIFEST}")
+    for path in (target, *(target / name for name in (*installed, *FILES, MANIFEST))):
         if path.resolve() != path:
             raise ValueError(f"Không theo đường dẫn liên kết: {path}")
     expected = checked(source)
-    if (target / MANIFEST).exists():
-        checked(target)
+    if installed:
+        checked(target, installed)
     elif any((target / name).exists() for name in FILES):
         raise ValueError(f"Đã có plugin chưa được quản lý tại {target}")
     backup = Path(tempfile.mkdtemp(prefix=".vi-previous-", dir=game))
@@ -187,11 +194,11 @@ def apply(game=GAME_DIR, data=DATA_DIR, source=OUTPUT):
             shutil.copyfile(source / name, backup / ("new-" + name))
         if game_running() or hashes(source) != expected:
             raise ValueError("Game đang chạy hoặc bản dựng đã thay đổi.")
+        for name in dict.fromkeys((*installed, *FILES, MANIFEST)):
+            if (target / name).exists():
+                save(target / name, backup / name)
         for name in (*FILES, MANIFEST):
-            path = target / name
-            if path.exists():
-                save(path, backup / name)
-            save(backup / ("new-" + name), path)
+            save(backup / ("new-" + name), target / name)
         verify(game, data, source)
         rollback.pop_all()
     shutil.rmtree(backup)

@@ -17,8 +17,8 @@ Thứ tự: 01 → 02 → 03; plan 04 chạy song song với 03 sau khi có kế
 
 Dự án dùng một [plugin BepInEx 5](../README.md#cơ-chế-plugin) cho cả ba phần của bản dịch.
 
-1. **Truyện và dữ liệu** được thay trong bộ nhớ khi game đọc JSON. Plugin kiểm tra mã băm
-   của từng tệp gốc trước khi áp dụng các chuỗi trong `content.bin`.
+1. **Truyện và dữ liệu** được thay trong bộ nhớ khi game đọc JSON. Plugin tìm từng câu
+   theo `Id` đối tượng, tên trường và câu gốc rồi thay bằng câu trong `content.tsv`. Câu không khớp giữ nguyên tiếng Anh.
 2. **Tên quality** đi kèm bảng ánh xạ Anh → Việt. Bộ dựng viết lại token `[q:…]` và `[qb:…]`
    trong cả trường logic lẫn trường chữ, giữ tên dùng để tra cứu và kiểm tra trùng tên.
 3. **Repo S3** giữ nguyên `Name` làm định danh, trừ Tutorials.

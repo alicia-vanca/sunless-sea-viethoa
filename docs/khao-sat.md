@@ -74,6 +74,10 @@ Trường `Teaser` vẫn được dịch cho khớp. (`TeaserMax` nằm trong `F
 **Tiêu đề sót ở thẻ Cửa Hàng.** Lỗi có sẵn của game: khi cảng không có cửa hàng, `ExchangeProvider.DisplayExchange`
 chỉ đổi tiêu đề trang phải, nên tiêu đề trang trái của thẻ vừa xem còn lại. Plugin ẩn tiêu đề đó ở `tools/ui/EmptyShop.cs`.
 
+**Dòng thừa cuối tooltip.** Lỗi có sẵn của game: ở trang kết quả, `CoreMessage.StoreQualityInfo` ghép
+`Name + "\n" + Description + "\n" + EnhancementsDescription`. Phần cuối thường trống nên khung thừa một dòng.
+Plugin cắt khoảng trắng ở cuối chuỗi trong `tools/ui/TooltipEnd.cs`.
+
 ## 5. Font
 
 - Giao diện dùng uGUI `Text` với font kiểu cũ (`Font`), không dùng TextMeshPro, không nạp font lúc chạy.

@@ -23,8 +23,9 @@ Bật hay tắt lúc nào cũng được, hành trình đang dở vẫn chơi ti
 
 NẾU GAME VẪN HIỆN TIẾNG ANH
 - Kiểm tra lại đường dẫn ở bước 4.
-- Mở BepInEx\LogOutput.log và tìm dòng có chữ "VietHoa". Khi game lên phiên bản
-  mới, dữ liệu gốc đổi, bản Việt hoá sẽ tự ngừng và ghi tên tệp bị đổi ở đó.
+- Mở BepInEx\LogOutput.log và tìm dòng có chữ "Viet Hoa" để xem lỗi.
+- Nếu chỉ vài câu còn tiếng Anh sau khi game cập nhật: đó là câu game mới thêm
+  hoặc vừa sửa. Các câu khác không bị ảnh hưởng, hãy chờ bản Việt hoá mới.
 - Trên Steam Deck hoặc Linux (Proton), đặt Launch Options là
   WINEDLLOVERRIDES="winhttp=n,b" %command%
   Cách này chưa được thử.

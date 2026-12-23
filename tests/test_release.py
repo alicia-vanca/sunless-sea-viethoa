@@ -21,7 +21,7 @@ def test_pack_layout_and_tamper_check(tmp_path):
         assert set(archive.namelist()) == {
             "HUONG-DAN.txt", *(f"BepInEx/plugins/VietHoa/{n}" for n in (*mod.FILES, mod.MANIFEST))}
         assert archive.read("HUONG-DAN.txt") == "\ufeffĐóng game\r\nxong".encode("utf-8")
-        assert archive.read("BepInEx/plugins/VietHoa/content.bin") == b"content.bin"
-    (source / "content.bin").write_bytes(b"khac")
+        assert archive.read("BepInEx/plugins/VietHoa/content.tsv") == b"content.tsv"
+    (source / "content.tsv").write_bytes(b"khac")
     with pytest.raises(ValueError):
         release.pack("1.0", source, docs, tmp_path / "dist")

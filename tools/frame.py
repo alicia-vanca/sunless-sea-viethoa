@@ -1,34 +1,32 @@
 """Khung dựng: đủ để ghép bản dịch thành mod khi không có tệp game, ví dụ trên GitHub Actions.
 
 `mod.py build` cần game và ghi khung vào `build/frame/`:
-- `content.json`: vị trí byte cần thay trong từng tệp JSON gốc, khoá dịch ở vị trí đó, mã băm để đối chiếu.
+- `content.json`: mã nhận ra từng câu trong dữ liệu game, khoá dịch của câu đó, mã băm để đối chiếu.
 - `display.json`: đường dẫn đối tượng của từng nhãn, mã băm các tệp mà sửa vào là phải dựng lại trên máy có game.
 
-`frame.py` đọc khung và `translations/`, ghi lại `content.bin`, `display.tsv` và `VietHoa.json`.
+`frame.py` đọc khung và `translations/`, ghi lại `content.tsv`, `display.tsv` và `VietHoa.json`.
 `VietHoa.dll` và `fonts.bundle` lấy nguyên từ bản dựng đã có. Khi khung không còn khớp thì dừng với `ValueError`.
 """
 import base64
 from collections import Counter
-from hashlib import sha256
+from hashlib import sha1, sha256
 import json
 from pathlib import Path
 import re
-from struct import pack
 import sys
 
-from build import BUILD_STATUSES, STORE_ROOT, apply_entries, load_build_store, select_entries
+from build import BUILD_STATUSES, STORE_ROOT, load_build_store, select_entries, translate_content
 from check import player_init_name_problem, quality_name_units, token_counts
+from common import CONTENT_FILES, iter_content_files, load_json
 import ui_catalog
 from store import load_store
-from units import Unit, unit_hash
+from units import Unit, iter_string_slots, unit_hash
 
 ROOT = Path(__file__).resolve().parents[1]
 FRAME = ROOT / "build/frame"
 CONTENT, DISPLAY = "content.json", "display.json"
 REBUILD = "Chạy tools/mod.py build trên máy có game rồi commit thư mục build."
 
-# Dấu đặt tạm vào chỗ của bản dịch để biết mỗi vị trí lấy chữ từ đâu. Hai mã này không có trong dữ liệu game.
-MARK = re.compile("\ue000([kn])([0-9]+)\ue001")
 SHAPE_TAG = re.compile(r"</?[A-Za-z][^>]*>|\{[^{}]*\}")
 QUALITY_NAME = re.compile(r"qualities/root:[^/]+/Name")
 LEVELS = re.compile(r"(?:\A|~)([^|~]*)\|")
@@ -70,53 +68,53 @@ def _tokens(text):
     return {name for kind, name in token_counts(text, {}) if kind != "d"}
 
 
-def content_frame(sources, base, store):
-    """`sources` là byte gốc theo đường dẫn, `base` là JSON đã đọc theo tên tệp."""
-    from content_catalog import QUOTED, strings
+def content_key(*parts):
+    """Mã nhận ra một câu hoặc một tên. `ContentMap.Hash` trong plugin phải tính giống hệt."""
+    return sha1("\n".join(parts).encode()).hexdigest()[:16]
 
-    units, applicable, name_map, _ = select_entries(base, store)
+
+def _owner(holder):
+    """Id của đối tượng chứa câu, không có thì Name, đúng như plugin đọc từ JSON."""
+    value = holder.get("Id", holder.get("Name", ""))
+    return value if isinstance(value, str) else json.dumps(value)
+
+
+def content_frame(base, store):
+    """Khung của `base` (JSON đã đọc theo tên tệp) và báo cáo chọn mục dịch."""
+    units, applicable, name_map, report = select_entries(base, store)
     keys = list(applicable)
     index = {key: i for i, key in enumerate(keys)}
     groups = {}
     for unit in quality_name_units(units):
         groups.setdefault(unit.src, []).append(unit.key)
     renamed = list(name_map)
-    marked = apply_entries(base, {key: f"\ue000k{i}\ue001" for key, i in index.items()},
-                           {src: f"\ue000n{i}\ue001" for i, src in enumerate(renamed)})
     files = []
-    for relative, raw in sources.items():
-        name = relative.split("/")[1]
-        source = raw.removeprefix(b"\xef\xbb\xbf")
-        edits = []
-        for match, old, new in zip(QUOTED.finditer(source), strings(base[name]), strings(marked[name]), strict=True):
-            if new == old:
-                continue
-            if "\ue000" in old:
-                raise ValueError(f"{relative}: dữ liệu gốc chứa ký tự dùng làm dấu.")
-            place = [match.start(), len(match[0])]
-            whole = MARK.fullmatch(new)
-            if whole and whole[1] == "k":
+    for folder, names in CONTENT_FILES.items():
+        for name in names:
+            rows = {}
+            for key, holder, field in iter_string_slots(name, base.get(name, [])):
+                if key not in index:
+                    continue
+                src = holder[field]
                 # 1: câu gốc xuống dòng bằng \r\n.
-                edits.append([*place, int(whole[2]), int("\r\n" in old)])
-                continue
-            pieces, start = [], 0
-            for mark in MARK.finditer(new):
-                pieces += [new[start:mark.start()], int(mark[2])]
-                start = mark.end()
-            edits.append([*place, pieces + [new[start:]], unit_hash(old)])
-        if edits:
-            files.append({"path": relative, "sha256": sha256(source).hexdigest(), "edits": edits})
+                row = [index[key], int("\r\n" in src)]
+                other = rows.setdefault(content_key(_owner(holder), field, src), row)
+                if other != row:
+                    raise ValueError(f"Không phân biệt được {key} với {keys[other[0]]}.")
+            if rows:
+                files.append({"path": f"{folder}/{name}", "rows": [[code, *row] for code, row in rows.items()]})
     usable = [key for key, entry in store.items() if entry.status in BUILD_STATUSES and entry.vi.strip()]
     return {
         "files": files,
         "entries": [[key, store[key].hash, shape(key, store[key].vi)] for key in keys],
-        "names": [groups[src] for src in renamed],
+        # Mã của tên quality gốc và các mục dịch cho tên đó.
+        "names": [[content_key(src), groups[src]] for src in renamed],
         # Quality giữ tên gốc. Tên dịch khác không được trùng với chúng.
         "fixed": sorted(unit_hash(src) for src in groups if src not in name_map),
         "unused": {key: store[key].hash for key in usable if key not in index},
         "foreign": {key: sorted(extra) for key in keys
                     if (extra := _tokens(store[key].vi) - set(name_map.values()))},
-    }
+    }, report
 
 
 def _fail(problem):
@@ -124,7 +122,7 @@ def _fail(problem):
 
 
 def content_from_frame(frame, store, path):
-    """Ghép `content.bin` từ khung. Kết quả giống từng byte với bản dựng có game."""
+    """Ghép `content.tsv` từ khung: tệp hoặc `quality`, mã nhận dạng, bản dịch dạng chuỗi JSON."""
     entries = {key: (digest, form) for key, digest, form in frame["entries"]}
     usable = {key for key, entry in store.items() if entry.status in BUILD_STATUSES and entry.vi.strip()}
     if changed := usable ^ (entries.keys() | frame["unused"].keys()):
@@ -142,12 +140,12 @@ def content_from_frame(frame, store, path):
         if problem := player_init_name_problem(Unit(key, "", "Name", source, digest, ""), vi):
             raise ValueError(f"{key}: {problem}")
     names = []
-    for members in frame["names"]:
+    for _, members in frame["names"]:
         found = {store[key].vi for key in members}
         if len(found) != 1:
             raise ValueError(f"Các quality chung tên gốc phải chung tên dịch: {', '.join(members)}")
         names.append(found.pop())
-    grouped = {key for members in frame["names"] for key in members}
+    grouped = {key for _, members in frame["names"] for key in members}
     for key in entries:
         if QUALITY_NAME.fullmatch(key) and key not in grouped and unit_hash(store[key].vi) != entries[key][0]:
             _fail(f"{key}: quality này trước đây giữ tên gốc.")
@@ -159,25 +157,28 @@ def content_from_frame(frame, store, path):
             raise ValueError(f"{key}: token trỏ tới tên không có: {', '.join(sorted(unknown))}")
 
     keys = list(entries)
-    with Path(path).open("wb") as out:
-        out.write(b"VI01")
-        for file in frame["files"]:
-            edits = []
-            for start, length, what, extra in file["edits"]:
-                if isinstance(what, int):
-                    value, digest = store[keys[what]].vi, entries[keys[what]][0]
-                    if extra:
-                        value = re.sub(r"(?<!\r)\n", "\r\n", value)
-                else:
-                    value, digest = "".join(names[p] if isinstance(p, int) else p for p in what), extra
-                if unit_hash(value) != digest:
-                    edits.append((start, length, json.dumps(value, ensure_ascii=False).encode()))
-            if edits:
-                name = file["path"].encode()
-                out.write(pack("<i", len(name)) + name + bytes.fromhex(file["sha256"]) + pack("<i", len(edits)))
-                for start, length, value in edits:
-                    out.write(pack("<iii", start, length, len(value)) + value)
+    lines = [("quality", code, name) for (code, _), name in zip(frame["names"], names, strict=True)]
+    for file in frame["files"]:
+        for code, entry, crlf in file["rows"]:
+            vi = store[keys[entry]].vi
+            lines.append((file["path"], code, re.sub(r"(?<!\r)\n", "\r\n", vi) if crlf else vi))
+    Path(path).write_text("".join(f"{where}\t{code}\t{json.dumps(vi, ensure_ascii=False)}\n" for where, code, vi in lines),
+                          encoding="utf-8", newline="\n")
     return len(keys)
+
+
+def build_content(path, frame_path):
+    """Dựng `content.tsv` và khung từ dữ liệu game trên máy này."""
+    files = list(iter_content_files())
+    if len(files) != sum(map(len, CONTENT_FILES.values())):
+        raise ValueError("Thiếu dữ liệu gốc. Chạy game một lần rồi dựng lại mod.")
+    base = {name: load_json(file) for _, name, file in files}
+    store = load_build_store(STORE_ROOT)
+    translate_content(base, store)  # chạy các chốt chặn trên kết quả đã áp bản dịch
+    content, report = content_frame(base, store)
+    write(frame_path, content)
+    content_from_frame(content, store, path)
+    return report
 
 
 def display_frame(paths):
@@ -220,7 +221,7 @@ def rebuild(folder, frame=FRAME):
     sources, paths = display_sources(display, folder / "display.tsv", store)
     rows, _ = mod.display_rows(sources, store, paths)
     content = json.loads((frame / CONTENT).read_text(encoding="utf-8"))
-    count = content_from_frame(content, load_build_store(STORE_ROOT), folder / "content.bin")
+    count = content_from_frame(content, load_build_store(STORE_ROOT), folder / "content.tsv")
     ui_catalog.write_scoped_catalog(folder / "display.tsv", rows)
     mod.write_manifest(folder)
     return count, len(rows)

@@ -116,7 +116,7 @@ Bản dựng dùng các mục nội dung `reviewed` và `final` còn khớp câu
 rồi tạo release `v1.0.N` kèm tệp zip ([phat-hanh.yml](.github/workflows/phat-hanh.yml)). Gói có nội dung giống
 bản trước thì không tạo release mới. Có thể chạy tay ở thẻ Actions của repo.
 
-Máy của GitHub không có game. `tools/frame.py` dùng khung ở `build/frame/`, gồm vị trí và mã băm của câu gốc,
+Máy của GitHub không có game. `tools/frame.py` dùng khung ở `build/frame/`, gồm mã nhận ra từng câu và mã băm của câu gốc,
 nên chỉ sửa câu chữ thì commit tệp dịch là đủ. Hãy chạy `tools\mod.py build` trên máy có game rồi commit cả thư mục
 `build` khi sửa `tools/ui/*.cs`, sửa phông, thêm hay bớt mục dịch, hoặc khi game cập nhật.
 Quên bước này thì Actions dừng và nêu tên phần cần dựng lại. Vẫn nên chạy `tools\check.py` trước khi commit, vì
@@ -134,15 +134,15 @@ trong [docs/phat-hanh](docs/phat-hanh). Thư mục `dist/` không được commi
 | Tệp | Vai trò |
 |---|---|
 | `VietHoa.dll` | Plugin BepInEx 5 dùng Harmony để can thiệp khi đọc nội dung và hiển thị chữ. |
-| `content.bin` | Các chuỗi JSON cần thay và vị trí byte UTF-8. Chỉ áp cho đúng đường dẫn và mã SHA-256 của nguồn. |
+| `content.tsv` | Bản dịch của từng câu trong dữ liệu game. Mỗi câu được nhận ra bằng mã của `Id` đối tượng, tên trường và câu gốc. |
 | `display.tsv` | Quy tắc giao diện theo đường dẫn đối tượng Unity. Chuỗi DLL chưa xác định vị trí được báo riêng khi dựng. |
 | `fonts.bundle` | Chín đối tượng phông Unity tạo từ [năm mặt chữ Việt](build/fonts), giữ cỡ và liên kết phông. |
 | `VietHoa.json` | Mã băm bốn tệp trên để kiểm tra khi cập nhật. |
 
 `tools/build.py` giữ quy tắc áp bản dịch, gồm xử lý tên quality, token và các bản sao nhúng. Plugin thay chuỗi trong kết quả `FileHelper.ReadTextFile` trước khi game đọc JSON.
 Game vẫn nạp addon khác theo thứ tự của nó. Addon thay cùng đối tượng có thể ghi đè bản dịch.
-Nếu dữ liệu gốc đổi, plugin dừng khởi tạo và báo tên tệp trong `BepInEx/LogOutput.log`.
-Kiểm tra phiên bản game rồi dựng lại mod. Công cụ hiện nhắm đến bản Steam Windows 3.0.0.31.
+Khi game thêm hoặc sửa câu nào thì câu đó hiện tiếng Anh, các câu còn lại vẫn là tiếng Việt. Số câu gốc đã đổi được ghi
+trong `BepInEx/LogOutput.log`. Lúc đó hãy dịch bù rồi dựng lại mod. Công cụ hiện nhắm đến bản Steam Windows 3.0.0.31.
 
 Muốn vẽ lại năm mặt chữ thì cài `requirements-fonts.txt`, chạy `tools\viet_fonts.py` rồi dựng lại mod.
 [Xem mẫu phông](build/fonts/font-preview.png).

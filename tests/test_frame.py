@@ -4,8 +4,6 @@ import shutil
 
 import pytest
 
-import build
-import content_catalog
 import frame
 import mod
 from store import Entry
@@ -26,8 +24,6 @@ def game():
             {"Id": 432, "Name": "Luck"}],
         "events.json": [{"Id": 9, "Name": "Rum", "QualityName": "Rum", "Rule": "[q:Rum]+[q:Salt]"}],
     }
-    sources = {"entities/" + name: json.dumps(data, ensure_ascii=False, indent=1).encode("utf-8-sig")
-               for name, data in base.items()}
     pairs = [("qualities/root:1/Name", "Rum", "Rượu Rum"),
              ("qualities/root:1/Description", "A cask.\r\nFull.", "Một thùng.\nĐầy ắp."),
              ("qualities/root:1/LevelDescriptionText", "1|One~5|Five", "1|Một~5|Năm"),
@@ -36,25 +32,22 @@ def game():
              ("qualities/root:432/Name", "Luck", "Vận May"),
              # Bản dịch trùng câu gốc: chưa có gì để thay, nhưng sửa sau này vẫn phải có tác dụng.
              ("events/root:9/Name", "Rum", "Rum")]
-    return base, sources, {key: entry(key, src, vi) for key, src, vi in pairs}
+    return base, {key: entry(key, src, vi) for key, src, vi in pairs}
 
 
 def both(game, tmp_path, change=lambda store: None):
-    base, sources, store = game
-    saved = json.loads(json.dumps(frame.content_frame(sources, base, store)))
+    """Ghép từ khung cũ sau khi sửa bản dịch, và dựng lại từ đầu trên máy có game."""
+    base, store = game
+    saved = json.loads(json.dumps(frame.content_frame(base, store)[0]))
     change(store)
-    frame.content_from_frame(saved, store, tmp_path / "frame.bin")
-    translated, _ = build.translate_content(base, store)
-    content_catalog.write_catalog(tmp_path / "game.bin", sources, base, translated)
-    return (tmp_path / "frame.bin").read_bytes(), (tmp_path / "game.bin").read_bytes()
+    results = []
+    for content in (saved, frame.content_frame(base, store)[0]):
+        frame.content_from_frame(content, store, tmp_path / "content.tsv")
+        results.append((tmp_path / "content.tsv").read_bytes())
+    return results
 
 
-def test_same_bytes_as_the_build_with_the_game(game, tmp_path):
-    ours, theirs = both(game, tmp_path)
-    assert ours == theirs
-
-
-def test_later_edits_and_renames_match_too(game, tmp_path):
+def test_later_edits_and_renames_match_a_real_build(game, tmp_path):
     def change(store):
         store["qualities/root:1/Name"].vi = "Rum Ngầm"
         store["qualities/root:2/Description"].vi = "Dùng [q:Rum Ngầm] những hai lần."
@@ -62,7 +55,7 @@ def test_later_edits_and_renames_match_too(game, tmp_path):
         store["events/root:9/Name"].vi = "Cơn Say"
     ours, theirs = both(game, tmp_path, change)
     assert ours == theirs
-    assert "[q:Rum Ngầm]+[q:Muối]".encode() in ours and "Cơn Say".encode() in ours
+    assert '"Rum Ngầm"'.encode() in ours and "Cơn Say".encode() in ours and rb"\r\n" in ours
 
 
 @pytest.mark.parametrize("key, vi, problem", [
@@ -84,8 +77,8 @@ def test_new_or_removed_entries_need_a_real_build(game, tmp_path):
 
 
 def test_frame_holds_no_text_from_the_game(game):
-    base, sources, store = game
-    text = json.dumps(frame.content_frame(sources, base, store))
+    base, store = game
+    text = json.dumps(frame.content_frame(base, store)[0])
     assert not any(word in text for word in ("cask", "Salt", "Luck", "Uses", "Five"))
 
 
