@@ -70,6 +70,7 @@ dịch tay toàn bộ khoảng 230 ngày công (2.000 từ/ngày).
 
 - [ ] Chơi thử theo từng vùng biển.
 - [x] Đóng gói phát hành bằng `tools/release.py`.
+- [x] GitHub Actions tự dựng từ `build/frame/` và tạo release khi push lên `main`.
 - [x] Kiểm tra chuyển bản cài cũ, sao lưu và hoàn tác khi xác minh thất bại.
 - [ ] Sau mỗi bản cập nhật game, đối chiếu dữ liệu và điểm can thiệp, dịch phần mới rồi dựng lại plugin.
 

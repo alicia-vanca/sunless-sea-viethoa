@@ -114,7 +114,17 @@ Dùng `tools\mod.py verify` để đối chiếu bản cài với bản dựng v
 Bản dựng dùng các mục nội dung `reviewed` và `final` còn khớp câu gốc. Các mục thử trong
 `translations/poc/` nằm ngoài kho dịch chính.
 
-**5. Đóng gói phát hành** sau khi kiểm tra đạt. Lệnh sau tạo `dist\SunlessSea-VietHoa-1.0.zip`, kèm hướng dẫn
+**5. Phát hành.** Mỗi lần push thay đổi lên `main`, GitHub Actions tự ghép bản dịch vào mod, chạy kiểm thử
+rồi tạo release `v1.0.N` kèm tệp zip ([phat-hanh.yml](.github/workflows/phat-hanh.yml)). Gói có nội dung giống
+bản trước thì không tạo release mới. Có thể chạy tay ở thẻ Actions của repo.
+
+Máy của GitHub không có game. `tools/frame.py` dùng khung ở `build/frame/`, gồm vị trí và mã băm của câu gốc,
+nên chỉ sửa câu chữ thì commit tệp dịch là đủ. Hãy chạy `tools\mod.py build` trên máy có game rồi commit cả thư mục
+`build` khi sửa `tools/ui/*.cs`, sửa phông, thêm hay bớt mục dịch, hoặc khi game cập nhật.
+Quên bước này thì Actions dừng và nêu tên phần cần dựng lại. Vẫn nên chạy `tools\check.py` trước khi commit, vì
+Actions không có câu gốc để soát đủ các lỗi.
+
+Để tự đóng gói trên máy, lệnh sau tạo `dist\SunlessSea-VietHoa-1.0.zip`, kèm hướng dẫn
 và giấy phép trong [docs/phat-hanh](docs/phat-hanh). Thư mục `dist/` không được commit.
 
 ```powershell

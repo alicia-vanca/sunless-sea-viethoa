@@ -12,6 +12,7 @@ import tempfile
 from common import DATA_DIR, GAME_DIR
 from content_catalog import build_content
 from font_bundle import build_bundle
+import frame
 import patch_fonts
 from store import load_store
 import ui_catalog
@@ -40,27 +41,36 @@ def compile_plugin(game, out):
                     *sorted((ROOT / "tools/ui").glob("*.cs"))], check=True)
 
 
-def build_display(game, out):
-    paths = {}
-    sources = ui_catalog.index_sources(ui_catalog.extract_sources(game, paths))
-    store = load_store(ROOT / "translations/ui")
-    ui_catalog.verify_baseline(ui_catalog.BASELINE, sources, store)
+def display_rows(sources, store, paths):
+    """Mọi quy tắc giao diện, và số quy tắc cho chữ tạo từ mã."""
     ui_catalog.compile_catalog(sources, store)
     rows, _ = ui_catalog.compile_scoped_catalog(sources, store, paths, allow_unscoped=True)
-    sites = ui_catalog.read_dll_sites()
-    ui_catalog.verify_patch_targets(game, sites, sources)
-    dynamic = ui_catalog.compile_dll_catalog(sources, store, sites)
+    dynamic = ui_catalog.compile_dll_catalog(sources, store, ui_catalog.read_dll_sites())
     rows.extend(dynamic)
     # Bảng tên hiển thị đè đúng phạm vi đã nêu, ví dụ nhãn tab cần bản ngắn.
     table = {(scope, src): vi for scope, src, vi in rows}
     table.update(ui_catalog.read_shown_names())
-    rows = [(scope, src, vi) for (scope, src), vi in table.items()]
+    return [(scope, src, vi) for (scope, src), vi in table.items()], len(dynamic)
+
+
+def build_display(game, out, frame_path):
+    paths = {}
+    sources = ui_catalog.index_sources(ui_catalog.extract_sources(game, paths))
+    store = load_store(ROOT / "translations/ui")
+    ui_catalog.verify_baseline(ui_catalog.BASELINE, sources, store)
+    ui_catalog.verify_patch_targets(game, ui_catalog.read_dll_sites(), sources)
+    rows, dynamic = display_rows(sources, store, paths)
     ui_catalog.write_scoped_catalog(out, rows)
-    print(f"Giao diện: {len(rows)} quy tắc, trong đó {len(dynamic)} quy tắc cho chữ tạo từ mã.")
+    frame.write(frame_path, frame.display_frame(paths))
+    print(f"Giao diện: {len(rows)} quy tắc, trong đó {dynamic} quy tắc cho chữ tạo từ mã.")
 
 
 def hashes(folder):
     return {name: ui_install.digest(folder / name) for name in FILES}
+
+
+def write_manifest(folder):
+    (folder / MANIFEST).write_text(json.dumps(hashes(folder), indent=2) + "\n", encoding="utf-8", newline="\n")
 
 
 def checked(folder):
@@ -76,14 +86,22 @@ def build(game=GAME_DIR):
     with tempfile.TemporaryDirectory(dir=OUTPUT.parent) as temp:
         folder = Path(temp) / "VietHoa"
         folder.mkdir()
-        compile_plugin(game, folder / "VietHoa.dll")
-        report = build_content(folder / "content.bin")
+        base = Path(temp) / "frame"
+        if frame.plugin_current():
+            # Trình biên dịch ghi thời điểm vào DLL. Mã không đổi thì giữ tệp cũ để bản dựng không đổi theo.
+            shutil.copyfile(OUTPUT / "VietHoa.dll", folder / "VietHoa.dll")
+        else:
+            compile_plugin(game, folder / "VietHoa.dll")
+        report = build_content(folder / "content.bin", base / frame.CONTENT)
         print(f"Nội dung: {report.applied} mục, {report.stale} mục cũ, "
               f"{len(report.dropped_token)} mục bị loại do token.")
-        build_display(game, folder / "display.tsv")
+        build_display(game, folder / "display.tsv", base / frame.DISPLAY)
         (folder / "fonts.bundle").write_bytes(build_bundle(game))
-        (folder / MANIFEST).write_text(json.dumps(hashes(folder), indent=2) + "\n", encoding="utf-8")
-        checked(folder)
+        write_manifest(folder)
+        expected = checked(folder)
+        frame.rebuild(folder, base)
+        if checked(folder) != expected:
+            raise ValueError("Bản ghép từ khung khác bản dựng từ game.")
         old = Path(temp) / "previous"
         if OUTPUT.exists():
             if any(p.name not in (*FILES, MANIFEST) for p in OUTPUT.iterdir()):
@@ -95,6 +113,9 @@ def build(game=GAME_DIR):
             if old.exists():
                 old.rename(OUTPUT)
             raise
+        frame.FRAME.mkdir(parents=True, exist_ok=True)
+        for name in (frame.CONTENT, frame.DISPLAY):
+            os.replace(base / name, frame.FRAME / name)
     print(f"Mod: {OUTPUT}")
 
 

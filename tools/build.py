@@ -238,9 +238,9 @@ def build_addon(base: dict[str, list], store: dict[str, Entry], out_dir: Path,
     return report
 
 
-def translate_content(base: dict[str, list], store: dict[str, Entry],
-                      statuses: frozenset[str] = BUILD_STATUSES) -> tuple[dict[str, list], BuildReport]:
-    """Áp cùng quy tắc cho plugin và bản addon đối chiếu, giữ nguyên thứ tự dữ liệu gốc."""
+def select_entries(base: dict[str, list], store: dict[str, Entry], statuses: frozenset[str] = BUILD_STATUSES
+                   ) -> tuple[dict[str, Unit], dict[str, str], dict[str, str], BuildReport]:
+    """Chọn mục dịch dùng được: `(units, khoá → vi, tên quality gốc → tên dịch, báo cáo)`. `emitted` để trống."""
     subfolder = {name: sub for sub, names in CONTENT_FILES.items() for name in names}
     unknown = sorted(name for name in base if name not in subfolder)
     if unknown:
@@ -281,11 +281,23 @@ def translate_content(base: dict[str, list], store: dict[str, Entry],
         else:
             applicable[key] = entry.vi
 
-    translated = {name: _translate_file(name, data, applicable, name_map) for name, data in base.items()}
-    return translated, BuildReport(
-        emitted={name: sum(a != b for a, b in zip(rows, base[name])) for name, rows in translated.items()},
-        applied=len(applicable), stale=stale, skipped_status=skipped_status,
+    return units, applicable, name_map, BuildReport(
+        emitted={}, applied=len(applicable), stale=stale, skipped_status=skipped_status,
         dropped_token=dropped_token, skipped_group=skipped_group, retained_runtime_names=retained_runtime_names)
+
+
+def apply_entries(base: dict[str, list], applicable: dict[str, str], name_map: dict[str, str]) -> dict[str, list]:
+    """Áp các mục đã chọn lên bản sao của `base`, giữ nguyên thứ tự dữ liệu gốc."""
+    return {name: _translate_file(name, data, applicable, name_map) for name, data in base.items()}
+
+
+def translate_content(base: dict[str, list], store: dict[str, Entry],
+                      statuses: frozenset[str] = BUILD_STATUSES) -> tuple[dict[str, list], BuildReport]:
+    """Áp cùng quy tắc cho plugin và bản addon đối chiếu, giữ nguyên thứ tự dữ liệu gốc."""
+    _, applicable, name_map, report = select_entries(base, store, statuses)
+    translated = apply_entries(base, applicable, name_map)
+    report.emitted = {name: sum(a != b for a, b in zip(rows, base[name])) for name, rows in translated.items()}
+    return translated, report
 
 
 # ---------------------------------------------------------------- CLI

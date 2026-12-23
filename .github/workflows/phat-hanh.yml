@@ -1,0 +1,101 @@
+name: Dựng và phát hành
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "translations/**"
+      - "build/BepInEx/**"
+      - "build/frame/**"
+      - "docs/phat-hanh/**"
+      - "tools/**"
+      - "tests/**"
+      - ".github/workflows/phat-hanh.yml"
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: phat-hanh-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  dung:
+    name: Dựng và kiểm thử
+    # Windows có sẵn trình biên dịch C# mà các kiểm thử plugin cần.
+    runs-on: windows-latest
+    timeout-minutes: 15
+    env:
+      PYTHONUTF8: "1"
+      # Máy này không có game. Kiểm thử cần dữ liệu thật sẽ tự bỏ qua.
+      SUNLESS_GAME_DIR: 'C:\khong-co-game'
+      SUNLESS_DATA_DIR: 'C:\khong-co-du-lieu'
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.14"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: Ghép bản dịch vào mod
+        run: python tools/frame.py
+      - name: Kiểm thử
+        run: python -m pytest -q
+      - name: Đóng gói
+        run: python tools/release.py "1.0.${{ github.run_number }}"
+      - uses: actions/upload-artifact@v7
+        with:
+          name: goi-phat-hanh
+          path: dist/*.zip
+          if-no-files-found: error
+
+  phat-hanh:
+    name: Tạo release
+    needs: dung
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+      VERSION: 1.0.${{ github.run_number }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          fetch-depth: 0
+      - uses: actions/download-artifact@v8
+        with:
+          name: goi-phat-hanh
+          path: dist
+      - name: Tạo release nếu nội dung gói có thay đổi
+        run: |
+          zip="dist/SunlessSea-VietHoa-$VERSION.zip"
+          # Mã theo từng tệp trong gói, không tính thời điểm nén.
+          code=$(python3 - "$zip" <<'PY'
+          import hashlib, sys, zipfile
+          total = hashlib.sha256()
+          with zipfile.ZipFile(sys.argv[1]) as archive:
+              for name in sorted(archive.namelist()):
+                  total.update(name.encode() + b"\0" + hashlib.sha256(archive.read(name)).digest())
+          print(total.hexdigest())
+          PY
+          )
+          last=$(gh release list --exclude-drafts --limit 1 --json tagName --jq '.[0].tagName // ""')
+          if [ -n "$last" ] && gh release view "$last" --json body --jq .body | grep -qF "$code"; then
+            echo "Nội dung giống bản $last, không tạo release mới." | tee -a "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          {
+            echo "Bản Việt hoá cho *Sunless Sea: Zubmariner* 3.0.0.31 (Steam, Windows)."
+            echo "Tải tệp zip bên dưới rồi làm theo \`HUONG-DAN.txt\` trong gói."
+            if [ -n "$last" ]; then
+              printf '\n## Thay đổi từ %s\n\n' "$last"
+              git log --format='- %s' "$last..HEAD" -- translations build/BepInEx tools/ui docs/phat-hanh
+            fi
+            printf '\nMã nội dung: `%s`\n' "$code"
+          } > notes.md
+          gh release create "v$VERSION" "$zip" --target "$GITHUB_SHA" \
+            --title "Sunless Sea Việt hoá $VERSION" --notes-file notes.md

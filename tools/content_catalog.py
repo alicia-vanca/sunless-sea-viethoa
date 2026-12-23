@@ -6,6 +6,7 @@ from struct import pack
 
 from build import STORE_ROOT, load_build_store, translate_content
 from common import CONTENT_FILES, iter_content_files, load_json
+import frame
 
 # Chỉ quét chuỗi sau khi json.loads đã kiểm tra tài liệu. Tính cả khoá và chuỗi trong mảng.
 QUOTED = re.compile(rb'"(?:[^"\\]++|\\.)*+"')
@@ -59,7 +60,7 @@ def write_catalog(path, sources, base, translated):
                 out.write(pack("<iii", start, length, len(replacement)) + replacement)
 
 
-def build_content(path):
+def build_content(path, frame_path=None):
     files = list(iter_content_files())
     if len(files) != sum(map(len, CONTENT_FILES.values())):
         raise ValueError("Thiếu dữ liệu gốc. Chạy game một lần rồi dựng lại mod.")
@@ -67,4 +68,6 @@ def build_content(path):
     translated, report = translate_content(base, load_build_store(STORE_ROOT))
     sources = {f"{folder}/{name}": file.read_bytes() for folder, name, file in files}
     write_catalog(path, sources, base, translated)
+    if frame_path:
+        frame.write(frame_path, frame.content_frame(sources, base, load_build_store(STORE_ROOT)))
     return report
