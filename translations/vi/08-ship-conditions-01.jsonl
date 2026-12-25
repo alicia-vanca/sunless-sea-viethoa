@@ -427,9 +427,9 @@
 {"key": "events/root:146619/Description", "hash": "33434ff1c7a2", "vi": "Cõi Ngầm, hang động ôm trọn biển Unterzee, bị những giấc mơ rình rập. Tương truyền nơi này từng là hộp sọ của một vị thần đã chết. Biết đâu lời đồn ấy giải thích được mọi chuyện.", "status": "final", "note": ""}
 {"key": "events/root:146619/Name", "hash": "a36e63e5e925", "vi": "Sự thật trong giấc mơ?", "status": "final", "note": ""}
 {"key": "events/root:146619/Teaser", "hash": "58bfeadfd1f6", "vi": "Giấc mơ rình rập Cõi Ngầm, hang động ôm trọn biển Unterzee...", "status": "final", "note": ""}
-{"key": "events/root:147221/Description", "hash": "86a952607913", "vi": "\"Thủy thủ Macfadzean treo cổ tự vẫn, [q:Danh Xưng] . Xác chị ấy được đặt dưới khoang rồi. Ta sẽ - ý tôi là, ờ, đám tang, ờ, đám tang chứ?\" Thủy thủ trưởng nom đầy lấm lét.", "status": "final", "note": ""}
+{"key": "events/root:147221/Description", "hash": "86a952607913", "vi": "\"Thủy thủ Macfadzean treo cổ tự vẫn, thưa [q:Danh Xưng] . Xác chị ấy được đặt dưới khoang rồi. Ta sẽ - ý tôi là, ờ, đám tang, ờ, đám tang chứ?\" Thủy thủ trưởng nom đầy lấm lét.", "status": "final", "note": ""}
 {"key": "events/root:147221/Name", "hash": "9091ef49dacb", "vi": "Biện pháp tuyệt vọng", "status": "final", "note": ""}
-{"key": "events/root:147221/Teaser", "hash": "a8b2e12703bb", "vi": "\"Thủy thủ Macfadzean treo cổ tự vẫn, [q:Danh Xưng] ...", "status": "final", "note": ""}
+{"key": "events/root:147221/Teaser", "hash": "a8b2e12703bb", "vi": "\"Thủy thủ Macfadzean treo cổ tự vẫn, thưa [q:Danh Xưng] ...", "status": "final", "note": ""}
 {"key": "events/root:147224/Description", "hash": "daa40a5c91e4", "vi": "Thủy thủ đoàn rên rỉ vì đói. [Thủy thủ đoàn cần Lương Thực. Tất cả có thể thắt lưng buộc bụng, nhưng rồi sẽ có chuyện chẳng lành. Thẻ này sẽ còn xuất hiện chừng nào Cơn Đói còn trên 50. Đừng để Cơn Đói chạm 100.]", "status": "final", "note": ""}
 {"key": "events/root:147224/Name", "hash": "898b220c4b56", "vi": "Thêm miệng ăn", "status": "final", "note": ""}
 {"key": "events/root:147224/Teaser", "hash": "3b60704e1da3", "vi": "Thủy thủ đoàn rên rỉ vì đói...", "status": "final", "note": ""}

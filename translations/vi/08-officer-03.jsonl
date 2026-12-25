@@ -20,7 +20,7 @@
 {"key": "events/ChildBranches:137105/Name", "hash": "3e5ff24e0e0c", "vi": "Để bà ta đi", "status": "final", "note": ""}
 {"key": "events/ChildBranches:137106/Description", "hash": "99cecac0598c", "vi": "Bạn chẳng thể làm gì thêm cho bà ta.", "status": "final", "note": ""}
 {"key": "events/ChildBranches:137106/Name", "hash": "3e5ff24e0e0c", "vi": "Để bà ta đi", "status": "final", "note": ""}
-{"key": "events/ChildBranches:144718/Description", "hash": "d7ebb0788ab4", "vi": "\"Chào buổi chiều, [q:Danh Xưng]. Đang tìm một pháo thủ sao? Tôi muốn giúp thuyền trưởng thổi bay lũ quái vật, nếu thuyền trưởng nhận tôi.\" [Nữ Phiêu Lưu là một Pháo Thủ, tăng Sắt và Mạng Che.]", "status": "final", "note": ""}
+{"key": "events/ChildBranches:144718/Description", "hash": "d7ebb0788ab4", "vi": "\"Chào buổi chiều, thưa [q:Danh Xưng]. Đang tìm một pháo thủ sao? Tôi muốn giúp thuyền trưởng thổi bay lũ quái vật, nếu thuyền trưởng nhận tôi.\" [Nữ Phiêu Lưu là một Pháo Thủ, tăng Sắt và Mạng Che.]", "status": "final", "note": ""}
 {"key": "events/ChildBranches:144718/Name", "hash": "0e3d82319ea2", "vi": "Mời một Sĩ Quan: Nữ Phiêu Lưu Giáo Quốc", "status": "final", "note": ""}
 {"key": "events/ChildBranches:146370/Description", "hash": "4e073db72d23", "vi": "Lục soát mọi buồng. Mở mọi hòm khóa.", "status": "final", "note": ""}
 {"key": "events/ChildBranches:146370/Name", "hash": "3021bab535db", "vi": "Truy tìm gián điệp", "status": "final", "note": ""}

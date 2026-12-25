@@ -28,7 +28,7 @@
 {"key": "events/ChildBranches:143331/Name", "hash": "bb54db510a92", "vi": "Nhận lời", "status": "final", "note": ""}
 {"key": "events/ChildBranches:143333/Description", "hash": "91037998e9d2", "vi": "Có con khỉ kh__n kiếp nào lấy mất ư? Đến quỷ cũng còn biết mở lời xin! Được lắm, chúng chẳng giữ được lâu đâu!", "status": "final", "note": ""}
 {"key": "events/ChildBranches:143333/Name", "hash": "0a4e40843664", "vi": "Tìm lại linh hồn mình", "status": "final", "note": ""}
-{"key": "events/ChildBranches:143334/Description", "hash": "9a45e132afe5", "vi": "Từ đây Thống Đốc cai quản rẻo đất xa xăm này của đế quốc Nữ Hoàng.", "status": "final", "note": ""}
+{"key": "events/ChildBranches:143334/Description", "hash": "9a45e132afe5", "vi": "Nơi Thống Đốc trông coi một mẩu đất xa xôi của đế quốc của Nữ Hoàng.", "status": "final", "note": ""}
 {"key": "events/ChildBranches:143334/Name", "hash": "5765861f052b", "vi": "Ghé Nhà Heartscross", "status": "final", "note": ""}
 {"key": "events/ChildBranches:143336/Description", "hash": "94445258ab49", "vi": "Để mạng lưới làm ăn khá hơn, bạn sẽ cần... một thứ gì đó. Hãy tìm hiểu xem là thứ gì. [Việc này sẽ củng cố Mạng Lưới tại đây.]", "status": "final", "note": ""}
 {"key": "events/ChildBranches:143336/Name", "hash": "21742f1b51ca", "vi": "Tìm hiểu các gián điệp cần gì", "status": "final", "note": ""}
@@ -169,9 +169,9 @@
 {"key": "events/DefaultEvent:175545/Description", "hash": "e25fb08bc606", "vi": "Khỉ Pentecost trộm cả linh hồn lẫn tính nết và điệu bộ của nạn nhân. Cứ tìm con nào trông quen nhất là được.", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:175545/Name", "hash": "9bc4c04621f6", "vi": "Một cuộc săn lùng nhọc nhằn", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:175545/Teaser", "hash": "00ed46f3f55f", "vi": "Khỉ Pentecost trộm cả linh hồn lẫn tính nết và điệu bộ của nạn nhân...", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:175546/Description", "hash": "38a27ca2d66f", "vi": "Thống Đốc bận lắm, bận lắm. Một viên tùy viên mời bạn một bát nấm bụp ngào đường, rồi giảng giải công việc của Thống Đốc với dân bản xứ. \"Phải chiều cho họ vui chứ, nhỉ? Dù gì thì họ cũng <i>là</i> hổ mà.\" ", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:175546/Description", "hash": "38a27ca2d66f", "vi": "Thống Đốc bận, bận lắm. Một viên tùy viên mời bạn một bát nấm bụp ngào đường, rồi giảng giải công việc của Thống Đốc với dân bản xứ. \"Phải chiều cho họ vui chứ, nhỉ? Dù gì thì họ cũng là <i>hổ</i> mà.\" ", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:175546/Name", "hash": "6dd34e772353", "vi": "Một Báo Cáo Cảng", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:175546/Teaser", "hash": "b61ffd584943", "vi": "Thống Đốc bận lắm, bận lắm...", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:175546/Teaser", "hash": "b61ffd584943", "vi": "Thống Đốc bận, bận lắm...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:175593/Description", "hash": "c562f567c3a3", "vi": "Thị Trưởng Đầy Bọ Chét ngồi gãi sồn sột trên chiếc ghế ghép từ thùng gỗ, xung quanh toàn những kiện hàng thối rữa đã lâu. Giá có năm linh hồn, ông ta đã có thể xin gia nhập Triều Đình. Đằng này, lệnh cấm vận giam chân ông ta mãi ở ngoài. Một tay đốc công ba linh hồn chẳng có tài giữ trật tự.", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:175593/Name", "hash": "429828d56092", "vi": "Vua của tòa lâu đài trống rỗng", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:175593/Teaser", "hash": "a1ecf1cd90f5", "vi": "Thị Trưởng Đầy Bọ Chét ngồi gãi trên chiếc ghế ghép từ thùng gỗ...", "status": "final", "note": ""}
@@ -344,7 +344,7 @@
 {"key": "events/root:175485/Description", "hash": "2a027a4b2db7", "vi": "Lũ khỉ đói khát linh hồn miễn cưỡng trông coi trạm buôn bán này, chỉ chực có dịp trốn đi. Những con bọ chét căng tròn nhảy từ khỉ sang người, từ người sang khỉ, cứ thế đánh chén, chẳng buồn phân biệt.", "status": "final", "note": ""}
 {"key": "events/root:175485/Name", "hash": "2c1a4d964823", "vi": "Cảng Stanton", "status": "final", "note": ""}
 {"key": "events/root:175485/Teaser", "hash": "dd07b4b6ee17", "vi": "Lũ khỉ đói khát linh hồn miễn cưỡng trông coi trạm buôn bán này...", "status": "final", "note": ""}
-{"key": "events/root:175505/Description", "hash": "12f340eaae18", "vi": "Thuộc địa đầu tiên của London ở Unterzee đẫm mồ hôi dưới hơi nóng phương nam trùm kín. Bên phải bến tàu, những hầm mỏ Lam Ngọc há miệng. Bên trái, dinh Thống Đốc đứng chỉnh tề như một biệt thự Elderwick. Xa hơn nữa là rừng nấm trắng tím, chập chờn như bóng ma.", "status": "final", "note": ""}
+{"key": "events/root:175505/Description", "hash": "12f340eaae18", "vi": "Thuộc địa đầu tiên của London ở Unterzee đẫm mồ hôi dưới hơi nóng phương nam trùm kín. Bên phải bến tàu, các cửa mỏ lam ngọc mở toang. Bên trái, dinh Thống Đốc đứng chỉnh tề như một biệt thự Elderwick. Xa hơn nữa là rừng nấm trắng tím, chập chờn như bóng ma.", "status": "final", "note": ""}
 {"key": "events/root:175505/Name", "hash": "94a9586f33cb", "vi": "Cảng Carnelian", "status": "final", "note": ""}
 {"key": "events/root:175505/Teaser", "hash": "a27d17097267", "vi": "Thuộc địa đầu tiên của London ở Unterzee đẫm mồ hôi vì nóng...", "status": "final", "note": ""}
 {"key": "events/root:175542/Description", "hash": "5b13ea0123ec", "vi": "\"Đá ấy chứa đầy ký ức xa xưa. Chợ vẫn uống những ký ức ấy.\" Cô ta hất đầu về những ngọn tháp nhọn sừng sững trên London, những tay chân đen ngòm vươn khắp phố phường. \"Tôi biết một nơi đáng đem đá đến hơn. Hãy giúp chúng tôi đem ánh sáng xuống chốn này, rồi chúng tôi sẽ hậu tạ thuyền trưởng - hậu tạ thật xứng đáng.\"", "status": "final", "note": "XUNG-HO: Tín Đồ Trình Tự Mắt Sáng xưng tôi, gọi thuyền trưởng, lời kể dùng cô ta."}

@@ -2,7 +2,7 @@
 {"key": "events/ChildBranches:163474/Name", "hash": "49abb071cf71", "vi": "Giúp [q:Đảo Pigmote: Chủ Quyền] giải quyết một nan đề", "status": "final", "note": ""}
 {"key": "events/ChildBranches:163482/Description", "hash": "ab3559065e87", "vi": "Đám chuột này sẽ lên cả con tàu đang chìm. Miễn thủy thủ đoàn chịu mang vài món dụng cụ nặng hơn. [Tăng Văn Minh của Đảo Pigmote để được giá tốt hơn]", "status": "final", "note": ""}
 {"key": "events/ChildBranches:163482/Name", "hash": "0fe9a9297a11", "vi": "Yêu cầu sửa chữa", "status": "final", "note": ""}
-{"key": "events/ChildBranches:163483/Description", "hash": "6d5a7e270658", "vi": "Lưới của Chuột Lang lấp lánh kho báu mới. [Tăng Văn Minh của Đảo Pigmote để được giá tốt hơn]", "status": "final", "note": ""}
+{"key": "events/ChildBranches:163483/Description", "hash": "6d5a7e270658", "vi": "Lưới của bọn Chuột Lang lấp lánh kho báu mới. [Tăng Văn Minh của Đảo Pigmote để được giá tốt hơn]", "status": "final", "note": ""}
 {"key": "events/ChildBranches:163483/Name", "hash": "5bc34a20fbeb", "vi": "Mua Scintillack", "status": "final", "note": ""}
 {"key": "events/ChildBranches:163484/Description", "hash": "ead3d9d45e0f", "vi": "Murinia chẳng đối xử tử tế với kẻ thù.", "status": "final", "note": ""}
 {"key": "events/ChildBranches:163484/Name", "hash": "99f14650675e", "vi": "Thăm Khu Biệt Cư Chuột Lang", "status": "final", "note": ""}
@@ -118,7 +118,7 @@
 {"key": "events/ChildBranches:166813/Name", "hash": "35af1fc713db", "vi": "Khuyên nhắm mắt làm ngơ", "status": "final", "note": ""}
 {"key": "events/ChildBranches:167769/Description", "hash": "e97b34547fe1", "vi": "Đã ở đây thì tiện thể làm luôn.", "status": "final", "note": ""}
 {"key": "events/ChildBranches:167769/Name", "hash": "8d3929871e52", "vi": "Soạn Báo Cáo Cảng", "status": "final", "note": ""}
-{"key": "events/ChildBranches:168606/Description", "hash": "545fc47ff67d", "vi": "Scintillack Xanh Lam! Chuột Lang canh nó rất gắt, nhưng có thể vẫn có cách. Hoặc những phương án vòng vo hơn, có lẽ vậy. [Hạ Sức Mạnh của Đảo Pigmote để việc này dễ hơn]", "status": "final", "note": ""}
+{"key": "events/ChildBranches:168606/Description", "hash": "545fc47ff67d", "vi": "Scintillack Xanh Lam! Bọn Chuột Lang canh nó rất gắt, nhưng có thể vẫn có cách. Hoặc những phương án vòng vo hơn, có lẽ vậy. [Hạ Sức Mạnh của Đảo Pigmote để việc này dễ hơn]", "status": "final", "note": ""}
 {"key": "events/ChildBranches:168606/Name", "hash": "6c917a76c77a", "vi": "Đánh cắp Mắt của Đức Bà", "status": "final", "note": ""}
 {"key": "events/ChildBranches:173524/Description", "hash": "d5965a7f386b", "vi": "Chỗ này cách London đủ xa rồi. Thế là được.", "status": "final", "note": ""}
 {"key": "events/ChildBranches:173524/Name", "hash": "7242e3b437e5", "vi": "Giao hàng cho Ngài Bao Tải", "status": "final", "note": ""}
@@ -131,9 +131,9 @@
 {"key": "events/DefaultEvent:208089/Description", "hash": "ac9a56e5da10", "vi": "Lũ chuột làm việc xuất sắc, vá chỗ rò rồi nện thân tàu cho ra hình ra dạng. Như người ta vẫn nói ở Bến Wolfstack, mọi chuyện rồi sẽ ổn.", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:208089/Name", "hash": "3888038233a6", "vi": "Khôi phục Trật Tự", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:208089/Teaser", "hash": "0a864b5b4bfe", "vi": "Lũ chuột vá chỗ rò, nện thân tàu cho ra hình...", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:208090/Description", "hash": "d8bdc90df6ac", "vi": "Chuột lang giật giật ria mép đầy tự hào khi bạn đưa mắt qua mẻ thu hoạch của chúng và chọn những mảnh đẹp nhất.", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:208090/Description", "hash": "d8bdc90df6ac", "vi": "Đám chuột lang giật giật ria mép đầy tự hào khi bạn đưa mắt qua mẻ thu hoạch của chúng và chọn những mảnh đẹp nhất.", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:208090/Name", "hash": "888e7d685452", "vi": "Sản vật của biển", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:208090/Teaser", "hash": "a9008d733a3b", "vi": "Chuột lang hãnh diện rung râu khi bạn chọn những mảnh đẹp nhất...", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:208090/Teaser", "hash": "a9008d733a3b", "vi": "Đám chuột lang hãnh diện rung râu khi bạn chọn những mảnh đẹp nhất...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:208093/Description", "hash": "ee3b71371ec1", "vi": "Bạn bịt miệng tên lính gác trước khi tiếng thét của nó gây quá nhiều chú ý. Nó vùng vẫy tuyệt vọng, cào bạn rách da chảy máu, rồi mới tắt thở trong tay bạn. Khốn kiếp. Chẳng mấy chốc sẽ có thêm dân Murinia tới xem chuyện gì mà ầm ĩ thế. Sao Chuột đành phải đợi.", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:208093/Name", "hash": "0026acb282cb", "vi": "\"Báo độ-!\"", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:208093/Teaser", "hash": "f876a460280e", "vi": "Bạn làm người gác im tiếng trước khi tiếng hét...", "status": "final", "note": ""}
@@ -152,9 +152,9 @@
 {"key": "events/DefaultEvent:208108/Description", "hash": "ec8fc1bb7c29", "vi": "Người Đuối trở về tàu, đôi chân phình to nhóp nhép mỗi bước giận dữ. Đại sứ Visage im lặng sau mặt nạ. Chẳng vị chủ nào của họ chịu để lời lăng mạ này trôi qua.", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:208108/Name", "hash": "1c42a43c928c", "vi": "Ván đã đóng thuyền", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:208108/Teaser", "hash": "d4f004ab75b5", "vi": "Người Đuối trở về tàu, đôi chân phình to nhóp nhép...", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:208110/Description", "hash": "1834f302cb8f", "vi": "Chuột lang hãnh diện đóng con dấu khắc từ nấm lên tờ giấy của bạn. \"Chào mừng đến Cavia,\" nó tuyên bố, rồi chào kiểu nhà binh. \"Chúc bạn vui vẻ.\"", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:208110/Description", "hash": "1834f302cb8f", "vi": "Con chuột lang hãnh diện đóng con dấu khắc từ nấm lên tờ giấy của bạn. \"Chào mừng đến Cavia,\" nó tuyên bố, rồi chào kiểu nhà binh. \"Chúc bạn vui vẻ.\"", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:208110/Name", "hash": "68e3745538d4", "vi": "Trở Về Đảo Pigmote", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:208110/Teaser", "hash": "6c67e772798f", "vi": "Chuột lang hãnh diện đóng con dấu khắc từ nấm lên tờ giấy của bạn...", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:208110/Teaser", "hash": "6c67e772798f", "vi": "Con chuột lang hãnh diện đóng con dấu khắc từ nấm lên tờ giấy của bạn...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:208114/Description", "hash": "fc966b898c7b", "vi": "Một tiểu đoàn gặm nhấm nhỏ bé nhưng quyết tâm đáp lại việc bạn trở về bằng ý chí sắt đá.", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:208114/Name", "hash": "354b39dca36b", "vi": "Đông là có sức", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:208114/Teaser", "hash": "a754cddd98c5", "vi": "Một tiểu đoàn gặm nhấm nhỏ bé nhưng quyết tâm...", "status": "final", "note": ""}
@@ -200,9 +200,9 @@
 {"key": "events/DefaultEvent:209968/Description", "hash": "c6af2162f16c", "vi": "Vài mảnh Scintillack đập vào mắt khi bạn trở về tàu. Bạn mang chúng theo, cùng câu chuyện về nơi này.", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:209968/Name", "hash": "177d2b9f71a4", "vi": "Kết thúc một giấc mơ", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:209968/Teaser", "hash": "27a770288b69", "vi": "Vài mảnh Scintillack đập vào mắt khi bạn trở về tàu...", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:209973/Description", "hash": "1834f302cb8f", "vi": "Chuột lang hãnh diện đóng con dấu khắc từ nấm lên tờ giấy của bạn. \"Chào mừng đến Cavia,\" nó tuyên bố, rồi chào kiểu nhà binh. \"Chúc bạn vui vẻ.\"", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:209973/Description", "hash": "1834f302cb8f", "vi": "Con chuột lang hãnh diện đóng con dấu khắc từ nấm lên tờ giấy của bạn. \"Chào mừng đến Cavia,\" nó tuyên bố, rồi chào kiểu nhà binh. \"Chúc bạn vui vẻ.\"", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:209973/Name", "hash": "68e3745538d4", "vi": "Trở Về Đảo Pigmote", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:209973/Teaser", "hash": "6c67e772798f", "vi": "Chuột lang hãnh diện đóng con dấu khắc từ nấm lên tờ giấy của bạn...", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:209973/Teaser", "hash": "6c67e772798f", "vi": "Con chuột lang hãnh diện đóng con dấu khắc từ nấm lên tờ giấy của bạn...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:209975/Description", "hash": "ac33a5ac80b0", "vi": "Con chuột hãnh diện đóng con dấu khắc từ nấm lên tờ giấy của bạn. \"Chào mừng đến Murinia,\" nó tuyên bố, rồi chào kiểu nhà binh. \"Chúc bạn vui vẻ.\"", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:209975/Name", "hash": "68e3745538d4", "vi": "Trở Về Đảo Pigmote", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:209975/Teaser", "hash": "6bd58b648957", "vi": "Con chuột hãnh diện đóng con dấu khắc từ nấm lên tờ giấy của bạn...", "status": "final", "note": ""}

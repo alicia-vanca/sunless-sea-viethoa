@@ -368,7 +368,7 @@
 {"key": "ui/7fe1e9b05005", "hash": "7fe1e9b05005", "vi": "Học Trò: Giữ lại 50% Gương và 50% Tiếng Vọng.", "status": "final", "note": "Lựa chọn di sản kế thừa một phần chỉ số Gương và tiền."}
 {"key": "ui/802aa6576577", "hash": "802aa6576577", "vi": "Tải bản lưu", "status": "final", "note": ""}
 {"key": "ui/802fe035c071", "hash": "802fe035c071", "vi": "...nhưng bạn đã dùng hết ", "status": "final", "note": "UI-PART; Mảnh mở đầu thông báo tiêu hao cơ hội thứ hai; giữ khoảng trắng cuối trước tên chỉ số."}
-{"key": "ui/80cf96ed4997", "hash": "80cf96ed4997", "vi": " đã thất bại trong một thử thách! Thử lại, có thể bạn sẽ gặp may hơn...", "status": "final", "note": "UI-PART; Mảnh nối sau tên và cấp chỉ số trong thông báo thất bại thử thách; giữ khoảng trắng đầu."}
+{"key": "ui/80cf96ed4997", "hash": "80cf96ed4997", "vi": " đã thất bại trong một thử thách! Lần tới, có thể bạn sẽ gặp may hơn...", "status": "final", "note": "UI-PART; Mảnh nối sau tên và cấp chỉ số trong thông báo thất bại thử thách; giữ khoảng trắng đầu."}
 {"key": "ui/816c52fd2bdd", "hash": "816c52fd2bdd", "vi": "Không", "status": "final", "note": ""}
 {"key": "ui/816d956970fa", "hash": "816d956970fa", "vi": "Hiện không có cửa hàng nào", "status": "final", "note": "Tiêu đề trang trao đổi khi không có hàng để mua bán."}
 {"key": "ui/8175e3c8753a", "hash": "8175e3c8753a", "vi": "đàn ông", "status": "final", "note": "Mô tả giới tính dạng ngắn trong phần hiển thị nhân vật."}
