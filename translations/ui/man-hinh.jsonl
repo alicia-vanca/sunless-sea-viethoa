@@ -320,7 +320,7 @@
 {"key": "ui/6dbc665d6e35", "hash": "6dbc665d6e35", "vi": "1 Tiếng Vọng", "status": "final", "note": "Cách hiển thị một đơn vị tiền Tiếng Vọng theo thuật ngữ đã duyệt."}
 {"key": "ui/6dceb99b8fbf", "hash": "6dceb99b8fbf", "vi": "Lắp vào: ", "status": "final", "note": "UI-PART; Nhãn ngắn cho vị trí lắp vật phẩm; giữ khoảng trắng cuối để nối với tên vị trí."}
 {"key": "ui/6e98f4757c81", "hash": "6e98f4757c81", "vi": "Kiểm thử & chơi thử", "status": "final", "note": "Vai trò kiểm thử trò chơi trong phần ghi công."}
-{"key": "ui/6ea01c46987f", "hash": "6ea01c46987f", "vi": "Địa Chí ", "status": "final", "note": "Tooltip mở sổ ghi chép khám phá."}
+{"key": "ui/6ea01c46987f", "hash": "6ea01c46987f", "vi": "Sổ Tay ", "status": "final", "note": "Tooltip mở sổ ghi chép khám phá."}
 {"key": "ui/6efb95668220", "hash": "6efb95668220", "vi": "Có Gì Đó Đang Đợi ở cảng", "status": "final", "note": "Giữ nguyên tên trạng thái Có Gì Đó Đang Đợi theo van-phong.md."}
 {"key": "ui/6f7db0167aa4", "hash": "6f7db0167aa4", "vi": "Bạn không thể tấn công mục tiêu này vì ", "status": "final", "note": "UI-PART; Mảnh mở đầu lý do không thể tấn công; giữ khoảng trắng cuối trước phần lý do."}
 {"key": "ui/6f87c5e09046", "hash": "6f87c5e09046", "vi": "' của bạn giờ là ", "status": "final", "note": "UI-PART; Mảnh đóng tên chỉ số và nêu mức mới; giữ dấu nháy và khoảng trắng."}

@@ -21,7 +21,7 @@
 {"key": "Tutorials/root:11/Name", "hash": "1e3732aec487", "vi": "Bí Mật", "status": "final", "note": ""}
 {"key": "Tutorials/root:11/Description", "hash": "91c9fe0aec58", "vi": "Muốn dùng Bí Mật để nâng năng lực, hãy bấm chuột phải vào một sĩ quan để bắt chuyện.", "status": "final", "note": ""}
 {"key": "Tutorials/root:12/Name", "hash": "acc46d2c8534", "vi": "Có Gì Đó Đang Đợi", "status": "final", "note": ""}
-{"key": "Tutorials/root:12/Description", "hash": "08760919bb1c", "vi": "Ra biển một lát, bạn sẽ thấy biểu tượng ngọn đèn hiện lên phía trên sổ hải trình. Đó là dấu hiệu có cơ hội đang đợi ở cảng kế tiếp.", "status": "final", "note": ""}
+{"key": "Tutorials/root:12/Description", "hash": "08760919bb1c", "vi": "Sau khi ra khơi một lúc, bạn sẽ thấy biểu tượng ngọn đèn hiện lên phía trên sổ hải trình. Đó là dấu hiệu có điều đang đợi ở cảng kế tiếp.", "status": "final", "note": ""}
 {"key": "Tutorials/root:13/Name", "hash": "16c2eb4dbbcd", "vi": "Bến cảng", "status": "final", "note": ""}
 {"key": "Tutorials/root:13/Description", "hash": "3668d3d0a753", "vi": "Vòng sáng kia là một bến cảng! Hãy ghé vào đó để khám phá những câu chuyện.", "status": "final", "note": ""}
 {"key": "Tutorials/root:14/Name", "hash": "9c648dc8c39e", "vi": "Dơi biển", "status": "final", "note": ""}
@@ -51,7 +51,7 @@
 {"key": "Tutorials/root:26/Name", "hash": "977addfa2840", "vi": "Kinh Hãi ", "status": "final", "note": ""}
 {"key": "Tutorials/root:26/Description", "hash": "090716eb7f89", "vi": "Kinh Hãi của thủy thủ đoàn đang lên tới mức nguy hiểm. Bạn có thể hạ chỉ số này ở một số cảng. Đi sát đất liền và giữ đèn mũi tàu sáng sẽ giúp Kinh Hãi tăng chậm hơn.", "status": "final", "note": ""}
 {"key": "Tutorials/root:27/Name", "hash": "7bf6d1d3a58a", "vi": "Hư hại", "status": "final", "note": ""}
-{"key": "Tutorials/root:27/Description", "hash": "a38e6906f4a2", "vi": "Cẩn thận! Thân tàu vừa hư hại vì va chạm. Nếu khó lái vòng tránh đá, hãy thử giảm tốc hoặc lùi lại bằng phím S.", "status": "final", "note": ""}
+{"key": "Tutorials/root:27/Description", "hash": "a38e6906f4a2", "vi": "Cẩn thận! Thân tàu vừa hư hại vì va chạm. Nếu thấy khó tránh đá, hãy thử giảm tốc hoặc lùi lại bằng phím S.", "status": "final", "note": ""}
 {"key": "Tutorials/root:28/Name", "hash": "3bd32832287a", "vi": "Khoang Hàng", "status": "final", "note": ""}
 {"key": "Tutorials/root:28/Description", "hash": "7dc959045be0", "vi": "Khoang hàng sắp đầy. Nếu chở quá tải khi ở ngoài cảng, bạn sẽ phải ném bớt hàng xuống biển.", "status": "final", "note": ""}
 {"key": "Tutorials/root:29/Name", "hash": "a1eabbb04c3a", "vi": "Thân Tàu hư hại ", "status": "final", "note": ""}
@@ -59,7 +59,7 @@
 {"key": "Tutorials/root:30/Name", "hash": "bf8549c2076d", "vi": "Còi tàu", "status": "final", "note": ""}
 {"key": "Tutorials/root:30/Description", "hash": "e1c24c9f231a", "vi": "Bấm phím H để kéo còi. Kéo còi chẳng ích gì, lại có thể chọc giận thủy quái hay tàu địch quanh đó.", "status": "final", "note": ""}
 {"key": "Tutorials/root:31/Name", "hash": "896be92f6914", "vi": "Giàu có biết bao!", "status": "final", "note": ""}
-{"key": "Tutorials/root:31/Description", "hash": "3cfa5c74a05d", "vi": "Bạn đã kiếm đủ Tiếng Vọng để sắm trang bị tốt hơn cho tàu! Bấm vào thẻ cửa hàng. Hãy thử sắm động cơ mới hoặc vũ khí mới cho boong tàu trước.", "status": "final", "note": ""}
+{"key": "Tutorials/root:31/Description", "hash": "3cfa5c74a05d", "vi": "Bạn đã kiếm đủ Tiếng Vọng để sắm trang bị tốt hơn cho tàu! Bấm vào thẻ cửa hàng. Động cơ hoặc pháo boong mới là một lựa chọn tốt.", "status": "final", "note": ""}
 {"key": "Tutorials/root:32/Name", "hash": "31d4321bb31d", "vi": "Tiếp tế đầy đủ", "status": "final", "note": ""}
 {"key": "Tutorials/root:32/Description", "hash": "585c9e5a1fdc", "vi": "Tàu đã đủ đồ tiếp tế! Hãy thử mạo hiểm đi xa London hơn. Rủi ro lớn hơn, nhưng phần thưởng cũng vậy.", "status": "final", "note": ""}
 {"key": "Tutorials/root:33/Name", "hash": "ba7862065829", "vi": "Lặn", "status": "final", "note": ""}

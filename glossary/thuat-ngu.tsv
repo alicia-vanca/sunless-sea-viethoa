@@ -62,7 +62,7 @@ Strategic Information	Thông Tin Chiến Lược	vat-pham	Tin tình báo Bộ H�
 Vital Intelligence	Tin Tình Báo Sống Còn	vat-pham	Tin tình báo quý; gốc chơi chữ "vitality and intelligence", không giữ được ở tên, xử lý ở mô tả nếu cần	approved	
 Recent News	Tin Mới	vat-pham	Tin tức từ London, thuộc địa xa thèm có. Chỉ áp khi viết hoa là tên quality	approved	
 Prisoner	Tù Nhân	vat-pham	Người bị nhốt trong lồng dưới khoang hàng. Chỉ áp khi viết hoa là tên quality/hàng; "prisoner" thường dịch "tù nhân" viết thường	approved	
-Gazetteer	Địa Chí	giao-dien	Sổ ghi chép khám phá trong giao diện. Từ cổ đúng nghĩa	approved	
+Gazetteer	Sổ Tay	giao-dien	Sổ ghi chép khám phá trong giao diện. Nút đóng sổ chỉ ghi "Đóng"	approved	
 Lodgings	Nhà Trọ	co-che	Chỗ ở của thuyền trưởng ở London (nhận thưởng, thăm con). Viết hoa khi là tên chỗ	approved	
 Nightmare	Ác Mộng	co-che	Cơn ác mộng do Kinh Hãi cao, có thể thành quality. Viết hoa khi là quality/thực thể	approved	
 Restful Night	Đêm Yên Giấc	co-che	Giấc ngủ không mộng, giúp chống Ác Mộng	approved	
@@ -1649,7 +1649,7 @@ Is-Not	Cõi Không-Là	khai-niem	Cõi đối lập với cái đang hiện hữu
 Cavy Ghetto	Khu Biệt Cư Chuột Lang	dia-danh	địa danh khu cư trú của chuột lang	approved	
 House of Cavy	Triều Đình Chuột Lang	phe	thế lực/triều đình của chuột lang	approved	
 First Minister	Đại Thần	chuc-danh	chức danh quan đứng đầu	approved	
-Lady's Eye	Mắt của Quý Bà	vat-pham	vật phẩm Mắt của Quý Bà	approved	
+Lady's Eye	Mắt của Đức Bà	vat-pham	Báu vật Chuột Lang thờ phụng, loài chuột gọi là Sao Chuột. "Our Lady" theo nghĩa tôn giáo	approved	
 Once-Moth	Bướm Đêm Một Thuở	sinh-vat	tên sinh vật/biểu tượng	approved	
 The Impossible Lamb	Chiên Bất Khả Thi	sinh-vat	tên riêng sinh vật	approved	
 The Game	Ván Cờ	khai-niem	Ván cờ liên quan tới Mặt Đất và các vì sao trong lời Cô Con Gái.	approved	
