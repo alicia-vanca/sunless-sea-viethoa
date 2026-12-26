@@ -43,7 +43,7 @@
 {"key": "events/ChildBranches:146679/Description", "hash": "b40040fcd017", "vi": "\"Có lẽ sẽ hơi lộn xộn đấy,\" ông ta báo trước. \"Thuyền trưởng cho hai thủy thủ khỏe mạnh đứng chờ sẵn được không? Dặn họ hễ có chuyện là đóng sập nắp hộp lại.\" Ông ta giơ một lọ cồn thuốc phiện lên. \"Còn <i>tôi</i>, tôi sẽ ngủ <i>rất say</i>.\"", "status": "final", "note": ""}
 {"key": "events/ChildBranches:146679/Name", "hash": "6ebb5c850114", "vi": "Để Thợ Cơ Khí tận hưởng giấc ngủ", "status": "final", "note": ""}
 {"key": "events/ChildBranches:146905/Description", "hash": "9b6fc507f09d", "vi": "\"Tôi vừa định- Ồ, thôi đi, chuyện ấy để sau cũng được!\" [Thợ Cơ Khí thích vận dụng trí óc. Hãy chắc rằng Trang Sách cao hơn Trái Tim ít nhất hai mươi điểm.]", "status": "final", "note": ""}
-{"key": "events/ChildBranches:146905/Name", "hash": "e2f0c04f8d87", "vi": "Ngỏ lời với Thợ Cơ Khí Không Mỏi", "status": "final", "note": ""}
+{"key": "events/ChildBranches:146905/Name", "hash": "e2f0c04f8d87", "vi": "Ngỏ lời với Thợ Cơ Khí Không Biết Mệt", "status": "final", "note": ""}
 {"key": "events/ChildBranches:146908/Description", "hash": "0c2522f96148", "vi": "Một mối tình với Sĩ Quan dễ mang tiếng không đứng đắn. Phải kín đáo mới được.", "status": "final", "note": ""}
 {"key": "events/ChildBranches:146908/Name", "hash": "1d3dcee8017c", "vi": "Trao nhau một nụ cười ý nhị", "status": "final", "note": ""}
 {"key": "events/ChildBranches:147149/Description", "hash": "e25f2999bb58", "vi": "\"Chuyện là thế này. Tôi trộm một bí mật từ Chợ Tiếng Vọng. Có Fingerking giúp sức. Thuyền trưởng biết đấy, lũ rắn cai quản cõi mộng ấy. Rồi tôi bội ước với đám Fingerking. Đừng nhìn tôi như vậy. Hay thuyền trưởng muốn tôi giao bí mật ấy cho chúng hơn?\"", "status": "final", "note": ""}
@@ -159,7 +159,7 @@
 {"key": "events/DefaultEvent:181078/Name", "hash": "e6365ed7b795", "vi": "Màn náo nhiệt nho nhỏ", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:181078/Teaser", "hash": "7114f982a2f9", "vi": "Người Đất Sét gầm lên. Bạn chạy bổ về buồng Thợ Cơ Khí...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:181421/Description", "hash": "cf0d30a40eb4", "vi": "Đầu óc Thợ Cơ Khí dường như luôn giằng co giữa đam mê và xao lãng. Bạn không khỏi tự hỏi liệu tâm trí ông ta có đang ở nơi nào khác. Mà nghĩ lại, đôi tay ông ta quả thật khéo léo. Xong xuôi, ông ta thì thầm: \"Tiến hết tốc lực!\" rồi cười khúc khích mãi. Bạn hoàn toàn có thể đẩy ông ta khỏi giường. Dù sao, bạn cũng là thuyền trưởng. [Ngoài khơi sẽ còn những dịp hẹn hò vụng trộm, giúp giảm đáng kể Kinh Hãi. Nhưng nếu bạn có người tình ở cảng, người ấy có thể biết chuyện.]", "status": "final", "note": ""}
-{"key": "events/DefaultEvent:181421/Name", "hash": "8ba1c8d8c9c2", "vi": "Không Mỏi", "status": "final", "note": ""}
+{"key": "events/DefaultEvent:181421/Name", "hash": "8ba1c8d8c9c2", "vi": "Không Biết Mệt", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:181421/Teaser", "hash": "95c4a03d8d8f", "vi": "Đầu óc Thợ Cơ Khí dường như luôn giằng co giữa đam mê và xao lãng...", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:181424/Description", "hash": "cd7b4555463c", "vi": "[Ra khơi sẽ còn dịp hẹn hò vụng trộm - nhưng chưa phải lúc này.]", "status": "final", "note": ""}
 {"key": "events/DefaultEvent:181424/Name", "hash": "fd4a00a29ed8", "vi": "Sau này...", "status": "final", "note": ""}
@@ -276,7 +276,7 @@
 {"key": "events/root:148792/Name", "hash": "24918b1bbbc0", "vi": "Nói chuyện với Kẻ Lưu Vong Carnelian", "status": "final", "note": ""}
 {"key": "events/root:148792/Teaser", "hash": "25b02c570ea8", "vi": "Cô ta có thói quen khó chịu - đến phát cáu - là cứ trả lời trước...", "status": "final", "note": ""}
 {"key": "events/root:148797/Description", "hash": "691f10a5f860", "vi": "\"Chào, chào. Giờ tôi bận, nhưng với thuyền trưởng thì lúc nào tôi cũng có thì giờ.\"", "status": "final", "note": ""}
-{"key": "events/root:148797/Name", "hash": "3c800385bd35", "vi": "Nói chuyện với Thợ Cơ Khí Không Mỏi", "status": "final", "note": ""}
+{"key": "events/root:148797/Name", "hash": "3c800385bd35", "vi": "Nói chuyện với Thợ Cơ Khí Không Biết Mệt", "status": "final", "note": ""}
 {"key": "events/root:148797/Teaser", "hash": "5bbb1c72475f", "vi": "\"Chào chào...", "status": "final", "note": ""}
 {"key": "events/root:148802/Description", "hash": "21fb217f6cb9", "vi": "\"Xin chào!! Thuyền trưởng cần gì? Tôi có danh sách!!\"", "status": "final", "note": "XUNG-HO: Tay Pháo Bất Trị xưng tôi, gọi thuyền trưởng, lời kể lặp Tay Pháo, không gán giới."}
 {"key": "events/root:148802/Name", "hash": "2a6bfbaa0e4b", "vi": "Nói chuyện với Tay Pháo Bất Trị", "status": "final", "note": ""}

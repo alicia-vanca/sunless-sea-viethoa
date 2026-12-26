@@ -296,7 +296,7 @@ Genial Magician	Ảo Thuật Gia Hiền Hòa	nhan-vat	Sĩ quan ảo thuật gia 
 Urbane Magician	Ảo Thuật Gia Lịch Lãm	nhan-vat	Dạng khác của ảo thuật gia, lịch lãm. Giữ lối xưng tôi, gọi thuyền trưởng và lời kể ông ta ngay cả khi thân phận đổi khác.	approved	
 Nacreous Outcast	Kẻ Lạc Loài Xà Cừ	nhan-vat	Kẻ bị ruồng bỏ, da óng ánh xà cừ. XUNG-HO: nói đớt, thay âm s đầu từ bằng th. Lời kể dùng nó.	approved	
 Mechanic	Thợ Cơ Khí	nhan-vat	Danh từ gốc của Tireless Mechanic; khác Engineer (Thợ Máy). Chỉ áp khi viết hoa là danh hiệu XUNG-HO: Thợ Cơ Khí xưng tôi, gọi thuyền trưởng, lời kể dùng ông ta	approved	
-Tireless Mechanic	Thợ Cơ Khí Không Mỏi	nhan-vat	Sĩ quan thợ cơ khí làm không biết mệt XUNG-HO: Thợ Cơ Khí Không Mỏi xưng tôi, gọi thuyền trưởng, lời kể dùng ông ta.	approved	
+Tireless Mechanic	Thợ Cơ Khí Không Biết Mệt	nhan-vat	Sĩ quan thợ cơ khí làm không biết mệt XUNG-HO: Thợ Cơ Khí Không Biết Mệt xưng tôi, gọi thuyền trưởng, lời kể dùng ông ta.	approved	
 Exile	Kẻ Lưu Vong	nhan-vat	Gọi tắt của Carnelian Exile (sĩ quan, tăng Gương và Trang Sách). Chỉ áp khi viết hoa là danh hiệu	approved	
 Carnelian Exile	Kẻ Lưu Vong Carnelian	nhan-vat	Người lưu vong từ vùng Carnelian XUNG-HO: Kẻ Lưu Vong Carnelian xưng tôi, gọi thuyền trưởng, lời kể dùng cô ta.	approved	
 Wistful Deviless	Nữ Quỷ Bâng Khuâng	nhan-vat	Nữ quỷ u buồn có thể làm sĩ quan XUNG-HO: Nữ Quỷ Bâng Khuâng xưng tôi, gọi thuyền trưởng, lời kể dùng cô ta.	approved	
@@ -885,7 +885,7 @@ Flaming Letters	Lá Thư Bốc Cháy	vat-pham	Trong câu chuyện ở Nuncio.	ap
 Postman	Phu Trạm	chuc-danh	Dùng khi nói về phu trạm tại Nuncio.	approved	
 Tree of a Single Day	Cây Một Ngày	dia-danh		approved	
 Red Table	Bàn Đỏ	dia-danh		approved	
-Impeller	Máy Đẩy	vat-pham	Động cơ trong truyện của Thợ Cơ Khí Không Mỏi.	approved	
+Impeller	Máy Đẩy	vat-pham	Động cơ trong truyện của Thợ Cơ Khí Không Biết Mệt.	approved	
 Calendar Council	Hội Đồng Lịch	phe		approved	
 Commodore	Đề Đốc	chuc-danh	Ở Hốc Tinh Thể Lớn.	approved	
 Artefact	Cổ Vật	vat-pham	Dạng gọi tắt Cổ Vật Kỳ Dị.	approved	

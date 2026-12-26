@@ -77,7 +77,7 @@
 {"key": "events/ChildBranches:147450/Name", "hash": "c7ab6f074557", "vi": "Cho Hoa Tiêu nhập bọn với những Kẻ Lưu Vong Câm", "status": "final", "note": ""}
 {"key": "events/ChildBranches:147629/Description", "hash": "70a5bc157676", "vi": "Không ai chịu nói. Đây là một thử thách.", "status": "final", "note": ""}
 {"key": "events/ChildBranches:147629/Name", "hash": "8d3929871e52", "vi": "Soạn Báo Cáo Cảng", "status": "final", "note": ""}
-{"key": "events/ChildBranches:173534/Description", "hash": "d22a86984c25", "vi": "Nó co rúm trước Mãnh Thú Đỏ Thẫm, tuyết trên người nó vẫn còn lắng xuống.", "status": "final", "note": ""}
+{"key": "events/ChildBranches:173534/Description", "hash": "d22a86984c25", "vi": "Nó co rúm trước Mãnh Thú Đỏ Thẫm, tuyết trên người vẫn còn rơi lả tả.", "status": "final", "note": ""}
 {"key": "events/ChildBranches:173534/Name", "hash": "30dc5356394b", "vi": "Đến gần Đứa Trẻ Tuyết", "status": "final", "note": ""}
 {"key": "events/ChildBranches:175678/Description", "hash": "973459731a8c", "vi": "...nếu ở đây thực sự có gì để thu thập, nơi chẳng thứ gì chuyển động.", "status": "final", "note": ""}
 {"key": "events/ChildBranches:175678/Name", "hash": "303a1dbc9dcc", "vi": "Thu thập tin tình báo", "status": "final", "note": ""}
@@ -249,7 +249,7 @@
 {"key": "events/root:153222/Description", "hash": "9eaf17aa024a", "vi": "Một Kẻ Lưu Vong Câm muốn gia nhập thủy thủ đoàn của bạn. Bạn có cho phép không?", "status": "final", "note": ""}
 {"key": "events/root:153222/Name", "hash": "ee3bd5748551", "vi": "Một Kẻ Lưu Vong trên tàu?", "status": "final", "note": ""}
 {"key": "events/root:153222/Teaser", "hash": "75440dcda1e2", "vi": "Một Kẻ Lưu Vong Câm muốn gia nhập thủy thủ đoàn của bạn...", "status": "final", "note": ""}
-{"key": "events/root:153237/Description", "hash": "a826eda362a9", "vi": "Hai hình thù có cánh khổng lồ canh một cánh cổng làm bằng thứ gì đó giống nhựa cây, nhẵn mà gồ ghề. Nó có màu gant đậm - màu còn lại khi mọi màu khác đã bị nuốt chửng. Băng đóng trên khe nứt giữa hai cánh cửa. Lại gần, hơi thở bạn đông cứng, rơi leng keng thành mảnh vụn trong không khí. Chạm vào thứ đó ắt là ngu xuẩn hết mức.\r\n\r\nMột ngọn gió không khoan nhượng thổi từ mọi nơi tới mọi nơi. Nó xuyên qua áo khoác trên đài chỉ huy, da thịt, phổi bạn chẳng chút khó nhọc. Bến tàu vắng tanh.", "status": "final", "note": ""}
+{"key": "events/root:153237/Description", "hash": "a826eda362a9", "vi": "Hai hình thù có cánh khổng lồ canh một cánh cổng làm bằng thứ gì đó giống nhựa cây, nhẵn mà gồ ghề. Nó có màu gant đậm - màu còn lại khi mọi màu khác đã bị nuốt chửng. Băng đóng trên khe nứt giữa hai cánh cửa. Lại gần, hơi thở bạn đông cứng, rơi leng keng thành mảnh vụn trong không khí. Chạm vào thứ đó ắt là ngu xuẩn hết mức.\r\n\r\nMột cơn gió tàn nhẫn thổi từ khắp nơi đến khắp chốn. Nó xuyên qua áo bành tô sĩ quan, qua da thịt, qua buồng phổi bạn, dễ như không. Bến tàu vắng tanh.", "status": "final", "note": ""}
 {"key": "events/root:153237/Name", "hash": "79c8214a1c97", "vi": "Chân Trời Khát Khao", "status": "final", "note": ""}
 {"key": "events/root:153237/Teaser", "hash": "27712edb17c0", "vi": "Hai hình thù có cánh khổng lồ canh một cánh cổng giống nhựa cây...", "status": "final", "note": ""}
 {"key": "events/root:153495/Description", "hash": "13dca2025253", "vi": "Ta có thể gọi các linh hồn từ vực sâu mênh mông!", "status": "final", "note": ""}

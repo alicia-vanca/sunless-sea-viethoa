@@ -237,9 +237,9 @@
 {"key": "qualities/root:114980/Name", "hash": "6185d6a1b7b3", "vi": "Bào Tử Uttershroom", "status": "final", "note": ""}
 {"key": "qualities/root:114994/Description", "hash": "25d6f2e69ee1", "vi": "Mảnh này được đẽo từ sườn Núi Ánh Sáng, tức vị thần mang tên Đá. Đây là vật thiêng. Hãy đối đãi cho phải phép. [Nếu không coi nó là vật thiêng, bạn vẫn có thể bán nó như một Báu Vật Mê Hồn.]", "status": "final", "note": ""}
 {"key": "qualities/root:114994/Name", "hash": "9152790e32ea", "vi": "Mảnh Núi", "status": "final", "note": ""}
-{"key": "qualities/root:115051/ChangeDescriptionText", "hash": "09a134a5db31", "vi": "1|Thời nay!~2|Thời xưa!", "status": "final", "note": ""}
+{"key": "qualities/root:115051/ChangeDescriptionText", "hash": "09a134a5db31", "vi": "1|Thời tới!~2|Thời đã qua!", "status": "final", "note": ""}
 {"key": "qualities/root:115051/Description", "hash": "b233add54045", "vi": "Bạn tìm được một món đáng giá! [Trong mỗi hành trình, sẽ có một lần bạn gặp chuyện vui.]", "status": "final", "note": ""}
-{"key": "qualities/root:115051/LevelDescriptionText", "hash": "0e3ae8c90e5d", "vi": "1|Thời Nay~2|Thời Xưa", "status": "final", "note": ""}
+{"key": "qualities/root:115051/LevelDescriptionText", "hash": "0e3ae8c90e5d", "vi": "1|Thời Tới~2|Thời Đã Qua", "status": "final", "note": ""}
 {"key": "qualities/root:115051/Name", "hash": "f5601987e212", "vi": "Hồi Ký: Vận May Lính Mới", "status": "final", "note": ""}
 {"key": "qualities/root:115315/AvailableAt", "hash": "692cc08d2680", "vi": "Bên trong có ảnh một em bé tóc vàng.", "status": "final", "note": ""}
 {"key": "qualities/root:115315/Description", "hash": "eae691c52fc0", "vi": "Nhặt được trên bãi biển ngổn ngang xác chết ở Đế chế của những Bàn tay.", "status": "final", "note": ""}
