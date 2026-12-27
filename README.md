@@ -116,11 +116,14 @@ Bản dựng dùng các mục nội dung `reviewed` và `final` còn khớp câu
 rồi tạo release `v1.0.N` kèm tệp zip ([phat-hanh.yml](.github/workflows/phat-hanh.yml)). Gói có nội dung giống
 bản trước thì không tạo release mới. Có thể chạy tay ở thẻ Actions của repo.
 
-Máy của GitHub không có game. `tools/frame.py` dùng khung ở `build/frame/`, gồm mã nhận ra từng câu và mã băm của câu gốc,
-nên chỉ sửa câu chữ thì commit tệp dịch là đủ. Hãy chạy `tools\mod.py build` trên máy có game rồi commit cả thư mục
-`build` khi sửa `tools/ui/*.cs`, sửa phông, thêm hay bớt mục dịch, hoặc khi game cập nhật.
-Quên bước này thì Actions dừng và nêu tên phần cần dựng lại. Vẫn nên chạy `tools\check.py` trước khi commit, vì
-Actions không có câu gốc để soát đủ các lỗi.
+Trên Windows, cả `tools/frame.py` và `tools/mod.py build` đều dùng khung trong `build/frame/` và chạy được
+khi chưa cài game. Khi sửa bản dịch hoặc `tools/ui/*.cs`, chỉ cần commit tệp nguồn đã sửa.
+Nếu mã C# thay đổi, công cụ tự tải Roslyn, BepInEx và các thư viện tham chiếu Unity bằng `curl.exe`,
+kiểm tra SHA-256 rồi lưu vào `work/plugin-packages/` để dùng lại. Gói phát hành chỉ chứa mod và hướng dẫn.
+
+Khi đổi phông, đổi bảng vị trí giao diện, thêm hoặc bớt mục dịch hay cập nhật game, chạy
+`tools/mod.py refresh` trên máy có game rồi commit cả `build/` để cập nhật khung.
+Vẫn nên chạy `tools/check.py` trước khi commit vì Actions không có câu gốc để soát đủ các lỗi.
 
 Để tự đóng gói trên máy, lệnh sau tạo `dist\SunlessSea-VietHoa-1.0.zip`, kèm hướng dẫn cài đặt
 trong [docs/phat-hanh](docs/phat-hanh). Thư mục `dist/` không được commit.

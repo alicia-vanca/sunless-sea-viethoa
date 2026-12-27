@@ -1,6 +1,6 @@
 """Dựng chữ Việt từ đúng năm mặt chữ nhúng của Sunless Sea bằng Việt Font Kit.
 
-Cần `requirements-fonts.txt`. Kết quả ghi vào `build/fonts`, sau đó chạy `mod.py build`.
+Cần `requirements-fonts.txt`. Kết quả ghi vào `build/fonts`, sau đó chạy `mod.py refresh`.
 """
 import argparse
 import json

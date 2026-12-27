@@ -14,6 +14,7 @@ import tempfile
 from common import DATA_DIR, GAME_DIR
 from font_bundle import RESOURCE, STOCK, build_bundle
 import frame
+from plugin_build import compile_plugin
 from store import load_store
 import ui_catalog
 
@@ -48,22 +49,6 @@ def check_version(game):
         path = game / relative
         if not path.is_file() or digest(path) != expected:
             raise ValueError(f"Không khớp bản Windows 3.0.0.31: {path}")
-
-
-def compile_plugin(game, out):
-    compiler = Path(os.environ["WINDIR"]) / "Microsoft.NET/Framework64/v4.0.30319/csc.exe"
-    core = game / "BepInEx/core"
-    managed = game / "Sunless Sea_Data/Managed"
-    references = [core / "0Harmony.dll", core / "BepInEx.dll"]
-    references.extend(managed / (name + ".dll") for name in (
-        "netstandard", "UnityEngine", "UnityEngine.CoreModule", "UnityEngine.TextRenderingModule",
-        "UnityEngine.UI", "UnityEngine.UIModule", "UnityEngine.AssetBundleModule"))
-    for path in [compiler, *references]:
-        if not path.is_file():
-            raise FileNotFoundError(f"Thiếu thư viện hoặc trình biên dịch: {path}")
-    subprocess.run([str(compiler), "/nologo", "/target:library", "/optimize+", "/codepage:65001",
-                    f"/out:{out}", *(f"/r:{p}" for p in references),
-                    *sorted((ROOT / "tools/ui").glob("*.cs"))], check=True)
 
 
 def display_rows(sources, store, paths):
@@ -109,7 +94,7 @@ def checked(folder, files=FILES):
     return result
 
 
-def build(game=GAME_DIR):
+def refresh(game=GAME_DIR):
     check_version(game)
     OUTPUT.parent.mkdir(parents=True, exist_ok=True)
     with tempfile.TemporaryDirectory(dir=OUTPUT.parent) as temp:
@@ -117,10 +102,9 @@ def build(game=GAME_DIR):
         folder.mkdir()
         base = Path(temp) / "frame"
         if frame.plugin_current():
-            # Trình biên dịch ghi thời điểm vào DLL. Mã không đổi thì giữ tệp cũ để bản dựng không đổi theo.
             shutil.copyfile(OUTPUT / "VietHoa.dll", folder / "VietHoa.dll")
         else:
-            compile_plugin(game, folder / "VietHoa.dll")
+            compile_plugin(folder / "VietHoa.dll")
         report = frame.build_content(folder / "content.tsv", base / frame.CONTENT)
         print(f"Nội dung: {report.applied} mục, {report.stale} mục cũ, "
               f"{len(report.dropped_token)} mục bị loại do token.")
@@ -209,14 +193,16 @@ if __name__ == "__main__":
     for stream in (sys.stdout, sys.stderr):
         stream.reconfigure(encoding="utf-8")
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("command", choices=["build", "apply", "verify"])
+    parser.add_argument("command", choices=["build", "refresh", "apply", "verify"])
     args = parser.parse_args()
     try:
         if args.command == "verify":
             verify(GAME_DIR, DATA_DIR, OUTPUT)
             print("Bản cài khớp bản dựng, tài nguyên gốc còn nguyên và addon cũ đã tắt.")
+        elif args.command == "build":
+            frame.build_mod(OUTPUT)
         else:
-            build()
+            refresh()
             if args.command == "apply":
                 apply()
     except (ValueError, OSError, subprocess.SubprocessError) as error:

@@ -1,31 +1,35 @@
 """Khung dựng: đủ để ghép bản dịch thành mod khi không có tệp game, ví dụ trên GitHub Actions.
 
-`mod.py build` cần game và ghi khung vào `build/frame/`:
+`mod.py refresh` cần game và ghi khung vào `build/frame/`:
 - `content.json`: mã nhận ra từng câu trong dữ liệu game, khoá dịch của câu đó, mã băm để đối chiếu.
-- `display.json`: đường dẫn đối tượng của từng nhãn, mã băm các tệp mà sửa vào là phải dựng lại trên máy có game.
+- `display.json`: đường dẫn đối tượng của từng nhãn, mã băm của mã plugin, phông và bảng giao diện.
 
 `frame.py` đọc khung và `translations/`, ghi lại `content.tsv`, `display.tsv` và `VietHoa.json`.
-`VietHoa.dll` và `fonts.bundle` lấy nguyên từ bản dựng đã có. Khi khung không còn khớp thì dừng với `ValueError`.
+Tự biên dịch VietHoa.dll nếu C# thay đổi và giữ fonts.bundle đã có. Khi khung không còn khớp thì dừng với `ValueError`.
 """
 import base64
 from collections import Counter
 from hashlib import sha1, sha256
 import json
+import os
 from pathlib import Path
 import re
+import subprocess
 import sys
+import tempfile
 
 from build import BUILD_STATUSES, STORE_ROOT, load_build_store, select_entries, translate_content
 from check import player_init_name_problem, quality_name_units, token_counts
 from common import CONTENT_FILES, iter_content_files, load_json
 import ui_catalog
+from plugin_build import compile_plugin
 from store import load_store
 from units import Unit, iter_string_slots, unit_hash
 
 ROOT = Path(__file__).resolve().parents[1]
 FRAME = ROOT / "build/frame"
 CONTENT, DISPLAY = "content.json", "display.json"
-REBUILD = "Chạy tools/mod.py build trên máy có game rồi commit thư mục build."
+REBUILD = "Chạy tools/mod.py refresh trên máy có game rồi commit thư mục build."
 
 SHAPE_TAG = re.compile(r"</?[A-Za-z][^>]*>|\{[^{}]*\}")
 QUALITY_NAME = re.compile(r"qualities/root:[^/]+/Name")
@@ -33,7 +37,7 @@ LEVELS = re.compile(r"(?:\A|~)([^|~]*)\|")
 
 
 def pins():
-    """Mã băm nguồn của phần chỉ dựng được khi có game. Tính theo LF để như nhau trên mọi máy."""
+    """Mã băm của mã plugin, phông và bảng giao diện. Tính theo LF để như nhau trên mọi máy."""
     plugin = sorted((ROOT / "tools/ui").glob("*.cs"))
     fonts = sorted(p for p in (ROOT / "build/fonts").iterdir() if p.suffix in (".ttf", ".otf"))
     tables = [ui_catalog.BASELINE, ui_catalog.DLL_SITES]
@@ -206,7 +210,7 @@ def display_sources(frame, table, store):
     return sources, {loc: {"key": baseline[loc], "path": path} for loc, path in frame["paths"].items()}
 
 
-def rebuild(folder, frame=FRAME):
+def rebuild(folder, frame):
     """Ghép lại bản dựng trong `folder` theo `translations/` hiện tại."""
     import mod
 
@@ -214,16 +218,28 @@ def rebuild(folder, frame=FRAME):
     mod.checked(folder)
     display = json.loads((frame / DISPLAY).read_text(encoding="utf-8"))
     current = pins()
-    if changed := sorted(name for name in display["pins"].keys() | current.keys()
-                         if display["pins"].get(name) != current.get(name)):
-        _fail(f"Đã sửa {', '.join(changed)} mà chưa dựng lại.")
+    changed = {name for name in display["pins"].keys() | current.keys()
+               if display["pins"].get(name) != current.get(name)}
+    if stale := sorted(name for name in changed if not name.endswith(".cs")):
+        _fail(f"Đã sửa {', '.join(stale)} mà chưa dựng lại.")
     store = load_store(ROOT / "translations/ui")
     sources, paths = display_sources(display, folder / "display.tsv", store)
     rows, _ = mod.display_rows(sources, store, paths)
     content = json.loads((frame / CONTENT).read_text(encoding="utf-8"))
-    count = content_from_frame(content, load_build_store(STORE_ROOT), folder / "content.tsv")
-    ui_catalog.write_scoped_catalog(folder / "display.tsv", rows)
-    mod.write_manifest(folder)
+    with tempfile.TemporaryDirectory(dir=folder.parent) as tmp:
+        stage = Path(tmp)
+        count = content_from_frame(content, load_build_store(STORE_ROOT), stage / "content.tsv")
+        ui_catalog.write_scoped_catalog(stage / "display.tsv", rows)
+        if changed:
+            compile_plugin(stage / "VietHoa.dll")
+            display["pins"] = current
+            write(stage / DISPLAY, display)
+            os.replace(stage / "VietHoa.dll", folder / "VietHoa.dll")
+        for name in ("content.tsv", "display.tsv"):
+            os.replace(stage / name, folder / name)
+        mod.write_manifest(folder)
+        if changed:
+            os.replace(stage / DISPLAY, frame / DISPLAY)
     return count, len(rows)
 
 
@@ -241,12 +257,16 @@ def write(path, data):
     path.write_text(lines(data, 4) + "\n", encoding="utf-8", newline="\n")
 
 
+def build_mod(folder):
+    entries, labels = rebuild(folder, FRAME)
+    print(f"Đã ghép {entries} mục nội dung và {labels} quy tắc giao diện vào {folder}")
+
+
 if __name__ == "__main__":
     import mod
     for stream in (sys.stdout, sys.stderr):
         stream.reconfigure(encoding="utf-8")
     try:
-        entries, labels = rebuild(mod.OUTPUT)
-        print(f"Đã ghép {entries} mục nội dung và {labels} quy tắc giao diện vào {mod.OUTPUT}")
-    except (ValueError, OSError) as error:
+        build_mod(mod.OUTPUT)
+    except (ValueError, OSError, subprocess.SubprocessError) as error:
         sys.exit(f"Lỗi: {error}")

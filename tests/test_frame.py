@@ -72,7 +72,7 @@ def test_unsafe_edits_are_refused(game, tmp_path, key, vi, problem):
 
 
 def test_new_or_removed_entries_need_a_real_build(game, tmp_path):
-    with pytest.raises(ValueError, match="mod.py build"):
+    with pytest.raises(ValueError, match="mod.py refresh"):
         both(game, tmp_path, lambda store: store.pop("events/root:9/Name"))
 
 
@@ -87,16 +87,39 @@ def output(tmp_path):
     return shutil.copytree(mod.OUTPUT, tmp_path / "VietHoa")
 
 
-def test_the_repository_can_be_built_without_the_game(output):
-    frame.rebuild(output)
+@pytest.fixture
+def base_frame(tmp_path):
+    return shutil.copytree(frame.FRAME, tmp_path / "frame")
+
+
+def test_the_repository_can_be_built_without_the_game(output, base_frame):
+    frame.rebuild(output, base_frame)
     first = mod.checked(output)
-    frame.rebuild(output)
+    frame.rebuild(output, base_frame)
     assert mod.checked(output) == first
-    assert first["VietHoa.dll"] == mod.checked(mod.OUTPUT)["VietHoa.dll"]
+    assert frame.plugin_current(output, base_frame)
 
 
-def test_changed_plugin_code_needs_a_real_build(output, monkeypatch):
-    monkeypatch.setattr(frame, "pins", lambda: {"tools/ui/Moi.cs": "0"})
-    assert not frame.plugin_current(output)
-    with pytest.raises(ValueError, match="tools/ui/Moi.cs"):
-        frame.rebuild(output)
+def test_changed_plugin_code_recompiles_once(output, base_frame, monkeypatch):
+    updated = {**frame.pins(), "tools/ui/Moi.cs": "0"}
+    monkeypatch.setattr(frame, "pins", lambda: updated)
+    calls = []
+
+    def compile_plugin(path):
+        calls.append(path.name)
+        path.write_bytes(b"new plugin")
+
+    monkeypatch.setattr(frame, "compile_plugin", compile_plugin)
+    assert not frame.plugin_current(output, base_frame)
+    frame.rebuild(output, base_frame)
+    assert frame.plugin_current(output, base_frame)
+    assert (output / "VietHoa.dll").read_bytes() == b"new plugin"
+    frame.rebuild(output, base_frame)
+    assert calls == ["VietHoa.dll"]
+
+
+def test_changed_font_still_requires_refresh(output, base_frame, monkeypatch):
+    updated = {**frame.pins(), "build/fonts/new.ttf": "0"}
+    monkeypatch.setattr(frame, "pins", lambda: updated)
+    with pytest.raises(ValueError, match="new.ttf.*mod.py refresh"):
+        frame.rebuild(output, base_frame)
