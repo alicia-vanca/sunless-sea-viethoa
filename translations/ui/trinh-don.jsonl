@@ -1,6 +1,6 @@
 {"key": "ui/019db7160b52", "hash": "019db7160b52", "vi": "Sĩ quan có thể bổ nhiệm", "status": "final", "note": ""}
 {"key": "ui/0bfbcafcfb92", "hash": "0bfbcafcfb92", "vi": "Mọi truyện đều đã cập nhật!", "status": "final", "note": ""}
-{"key": "ui/0f5f4cb2c00f", "hash": "0f5f4cb2c00f", "vi": "<b>Hàng:</b> ", "status": "final", "note": ""}
+{"key": "ui/0f5f4cb2c00f", "hash": "0f5f4cb2c00f", "vi": "<b>Hàng:</b> ", "status": "final", "note": "Tiền tố nhãn hàng hóa ghép với số đếm. Nhãn này (JettisonButton/Label) được cho tràn ngang trong VietHoaPlugin để không xuống dòng."}
 {"key": "ui/102da49b7841", "hash": "102da49b7841", "vi": "<b>Tên đăng nhập:</b> ", "status": "final", "note": ""}
 {"key": "ui/14fb7fc31c4a", "hash": "14fb7fc31c4a", "vi": "Đóng", "status": "final", "note": ""}
 {"key": "ui/173f2907262d", "hash": "173f2907262d", "vi": "Tàu chưa đặt tên", "status": "final", "note": ""}

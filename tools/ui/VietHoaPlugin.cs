@@ -127,24 +127,44 @@ namespace VietHoa
             if (face != __instance.font) __instance.font = face;
         }
 
+        private struct OverflowState { public bool vertical; public bool horizontal; }
+
         // Phông mới có dòng cao hơn một chút. Khung thiếu vài điểm ảnh thì Unity bỏ cả dòng cuối.
         // Cho chữ tràn đúng lần vẽ đó. Ghi vào FontData vì thuộc tính của Text đòi dựng lại khi đang dựng.
-        private static void KeepLastLine(Text __instance, FontData ___m_FontData, out bool __state)
+        private static void KeepLastLine(Text __instance, FontData ___m_FontData, out OverflowState __state)
         {
-            __state = false;
+            __state = default(OverflowState);
             var face = __instance.font;
-            if (face == null || face.fontSize <= 0 || __instance.resizeTextForBestFit
-                || ___m_FontData.verticalOverflow != VerticalWrapMode.Truncate) return;
-            float room = __instance.rectTransform.rect.height;
-            float line = (float)face.lineHeight * __instance.fontSize / face.fontSize;
-            if (room < line * 0.75f || __instance.preferredHeight - room > line * 0.5f) return;
-            ___m_FontData.verticalOverflow = VerticalWrapMode.Overflow;
-            __state = true;
+            if (face == null || face.fontSize <= 0 || __instance.resizeTextForBestFit) return;
+            if (___m_FontData.verticalOverflow == VerticalWrapMode.Truncate)
+            {
+                float room = __instance.rectTransform.rect.height;
+                float line = (float)face.lineHeight * __instance.fontSize / face.fontSize;
+                if (!(room < line * 0.75f || __instance.preferredHeight - room > line * 0.5f))
+                {
+                    ___m_FontData.verticalOverflow = VerticalWrapMode.Overflow;
+                    __state.vertical = true;
+                }
+            }
+            // Nhãn Hàng (JettisonButton/Label) là một dòng "Hàng: n/n"; phông rộng hơn làm nó
+            // xuống dòng. Cho tràn ngang để giữ một dòng thay vì ngắt số đếm.
+            if (___m_FontData.horizontalOverflow == HorizontalWrapMode.Wrap && IsCargoLabel(__instance))
+            {
+                ___m_FontData.horizontalOverflow = HorizontalWrapMode.Overflow;
+                __state.horizontal = true;
+            }
         }
 
-        private static void RestoreOverflow(FontData ___m_FontData, bool __state)
+        private static void RestoreOverflow(FontData ___m_FontData, OverflowState __state)
         {
-            if (__state) ___m_FontData.verticalOverflow = VerticalWrapMode.Truncate;
+            if (__state.vertical) ___m_FontData.verticalOverflow = VerticalWrapMode.Truncate;
+            if (__state.horizontal) ___m_FontData.horizontalOverflow = HorizontalWrapMode.Wrap;
+        }
+
+        private static bool IsCargoLabel(Text text)
+        {
+            var parent = text.transform.parent;
+            return text.name == "Label" && parent != null && parent.name == "JettisonButton";
         }
 
         // Nhãn đảo trên biển dùng TextMesh. Đổi phông phải đổi cả vật liệu chứa ảnh chữ.
