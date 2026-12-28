@@ -66,6 +66,7 @@ namespace VietHoa
                 EmptyShop.Install(patches, text => log.LogWarning(text));
                 TooltipEnd.Install(patches, text => log.LogWarning(text));
                 EmptyRequirement.Install(patches, text => log.LogWarning(text));
+                MenuCredit.Install(patches, text => log.LogWarning(text));
                 var replace = new HarmonyMethod(typeof(VietHoaPlugin), "ReadForDisplay");
                 patches.Patch(AccessTools.DeclaredMethod(typeof(Text), "OnPopulateMesh", new [] { typeof(VertexHelper) }),
                     prefix: new HarmonyMethod(typeof(VietHoaPlugin), "KeepLastLine"),
